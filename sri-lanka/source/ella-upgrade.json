@@ -1,0 +1,86 @@
+{
+  "researched": "2026-12-14",
+  "target": {
+    "check_in": "2027-01-02",
+    "check_out": "2027-01-09",
+    "adults": 2,
+    "rooms": 1,
+    "nights": 7,
+    "target_total_pln_max": 3500,
+    "target_total_usd_max": 846.98
+  },
+  "recommendation": "Retain Leisure Dream Inn as the priced mountain-view base. No refundable pool hotel within 300–500 PLN/night was verified for the full stay. Describe Leisure Dream honestly as a well-priced guesthouse with views and breakfast, not as a top-1% hotel. Use the separately priced Ravana pool-club outing for an exceptional pool setting. Zion View is a conditional alternative only if an OTA releases suitable stock at an acceptable total.",
+  "main": {
+    "name": "Leisure Dream Inn",
+    "total_usd": 504,
+    "nightly_usd": 72,
+    "nightly_pln": 297.54,
+    "includes": "Breakfast, mountain views; no pool",
+    "quote_status": "Parent's earlier date-specific quote snapshot; not rechecked by this research task",
+    "standard": "Scenic, smaller guesthouse; rooms and common spaces are simpler than the trip's photogenic resort stays",
+    "avoid_claim": "Do not present as a luxury resort or rate as objectively top 1%."
+  },
+  "candidate": {
+    "name": "Zion View Ella Green Retreat",
+    "official": "https://zionviewella.com/",
+    "rooms": "https://zionviewella.com/rooms",
+    "dated_direct": "https://app.book247.direct/booking2/booknow?checkin=2027-01-02&checkout=2027-01-09&nadult=2&nchild=0&nroom=1&promocode=&property_id=10263",
+    "dated_ota": "https://www.booking.com/hotel/lk/zion-view.html?checkin=2027-01-02&checkout=2027-01-09&group_adults=2&no_rooms=1&group_children=0",
+    "live_direct_result": {
+      "checked": "2026-12-14",
+      "browser": "Cloud browser after connected-browser plugin was unavailable",
+      "checkin_displayed": "02 Jan 27 Sat",
+      "checkout_displayed": "09 Jan 27 Sat",
+      "guests_displayed": "2 Adults 1 Room",
+      "stay_displayed": "7-Night Stay",
+      "message": "No rooms are available for the selected dates. Please try different dates.",
+      "interpretation": "No direct inventory returned for the requested 7-night stay. This does not establish that all OTA allotments are unavailable.",
+      "exact_date_price": null,
+      "room_name": null,
+      "rate_cancellation": null
+    },
+    "official_amenities": [
+      "Mountain-view outdoor pool",
+      "Private mountain-view balconies with hanging chairs and hammocks",
+      "Direct booking includes breakfast and pool access",
+      "Spa and daily yoga",
+      "Restaurant and bar",
+      "Complimentary Ella railway-station shuttle by prior arrangement",
+      "Laundry for stays of two or more nights"
+    ],
+    "work_amenities": "Booking listing says air conditioning, desk and Wi-Fi, but the desk and reliable speed for the exact room must be confirmed. No measured current upload/download or backup-power evidence verified.",
+    "convenience": "Hotel says 9-minute walk to Ella town, with a steep final 300 metres. Factor in the climb or a short tuk-tuk after the gym. Complimentary station shuttle is documented; ordinary daily taxi rides are not advertised as free.",
+    "general_direct_terms": "Official site says free cancellation until 3 days before arrival, first night nonrefundable within 3 days, card details to secure with pay at property. No date-specific room/rate was available, so these must not be presented as a verified cancellable offer.",
+    "photo_pool": {
+      "url": "https://zionviewella.com/assets/img/pool-view.jpg",
+      "caption": "Zion View official mountain-view pool photograph",
+      "source": "https://zionviewella.com/",
+      "local": null,
+      "download_status": "Official source URL verified by web image retrieval; direct workspace download returned HTTP403. No local image exists."
+    },
+    "photo_room": {
+      "url": "https://zionviewella.com/assets/img/roomsheaderimg.jpg",
+      "caption": "Zion View official room/view photograph; representative, not a quoted room category",
+      "source": "https://zionviewella.com/rooms",
+      "local": null,
+      "download_status": "Official source URL verified by web image retrieval; direct workspace download returned HTTP403. No local image exists."
+    },
+    "price_warning": "A cached Google hotel price of USD103/night concerns unspecified other dates. It is not a January 2–9 quote and must not enter the trip budget. Vio shows some January nights around USD219–309 for its offered room inventory, also not a 7-night quote. No budget-fit claim is established.",
+    "refs": [
+      "turn851585106view0",
+      "turn851585106view1",
+      "turn699012253search3",
+      "turn850923030view2",
+      "turn851585106search0"
+    ]
+  },
+  "other_considered": [
+    {
+      "name": "Morning Dew Boutique Hotel",
+      "official": "https://morningdewboutiquehotel.com/",
+      "pros": "Photogenic rooftop pool and mountain views, hotel claims high-speed Wi-Fi.",
+      "limitations": "Exact-date all-in rate not verified. Historical guest reports flag the steep hill and inconsistent in-room Wi-Fi. Those reviews are not current speed measurements, but weaken the case for changing the main workation base without further validation.",
+      "verdict": "Do not force an upgrade on an unverified price and work setup."
+    }
+  ]
+}

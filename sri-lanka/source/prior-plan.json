@@ -1,0 +1,1274 @@
+{
+  "hotels": [
+    {
+      "name": "Seraya Retreat",
+      "base": "Unawatuna",
+      "dates": "20 Dec – 2 Jan  ·  13 nights",
+      "price": "465 zł/night  ·  6,046 zł  ·  $1,463",
+      "room": "Luxury Bungalow · king, kitchen, pool view · breakfast",
+      "why": "Our best long stay. A steep timber roof, warm light and a pool among trees make even a work morning feel special.",
+      "caveat": "Inland. Budget a ride to the beach. Ask for two usable work chairs and a room speed test.",
+      "gym": "Friends & Fitness · 5–10 min by tuk-tuk · about LKR 1,000 each.",
+      "refund": "Refundable before 19 Dec",
+      "src": "https://www.expedia.com/Unawatuna-Hotels-Seraya-Retreat.h138722693.Hotel-Information?chkin=2026-12-20&chkout=2027-01-02&startDate=2026-12-20&endDate=2027-01-02&adults=2&rooms=1",
+      "map": "https://www.google.com/maps/search/?api=1&query=Seraya%20Retreat%20Unawatuna%2C%20Sri%20Lanka",
+      "pics": [
+        "hotel/ser0",
+        "hotel/ser1"
+      ],
+      "usd": 1463,
+      "n": 13
+    },
+    {
+      "name": "Leisure Dream Inn",
+      "base": "Ella",
+      "dates": "2–9 Jan  ·  7 nights",
+      "price": "298 zł/night  ·  2,083 zł  ·  $504",
+      "room": "Deluxe Double · queen, mountain view · breakfast",
+      "why": "Best view per złoty. Have breakfast on the terrace with the clouds moving through the valley.",
+      "caveat": "Simple guesthouse, no pool. Spend once at Ravana Pool Club. Get an evening upload test before committing.",
+      "gym": "Power Gym Ella · allow 10–15 min · reported €2.90 each. Verify hours.",
+      "refund": "Refundable before 31 Dec",
+      "src": "https://www.expedia.com/Ella-Hotels-Leisure-Dream-Inn.h133449663.Hotel-Information?chkin=2027-01-02&chkout=2027-01-09&startDate=2027-01-02&endDate=2027-01-09&adults=2&rooms=1",
+      "map": "https://www.google.com/maps/search/?api=1&query=Leisure%20Dream%20Inn%20Ella%2C%20Sri%20Lanka",
+      "pics": [
+        "hotel/ella0",
+        "hotel/ella1",
+        "hotel/ella2"
+      ],
+      "usd": 504,
+      "n": 7
+    },
+    {
+      "name": "Fox Kandy",
+      "base": "Kandy",
+      "dates": "9–12 Jan  ·  3 nights",
+      "price": "741 zł/night  ·  2,223 zł  ·  $538",
+      "room": "Superior Mountain Glimpse · queen · room only",
+      "why": "The splurge. A hillside infinity pool gives you the best sunset of this leg. Arrive before dusk on Saturday.",
+      "caveat": "The room only promises a partial view. Choose Mount Blue if the pool alone is hard to justify.",
+      "gym": "Iron King Fitness Club · allow 20–35 min into town. Pair with the lake.",
+      "refund": "Refundable before 2 Jan",
+      "src": "https://www.expedia.com/Kandy-Hotels-FOX-Resorts-Kandy.h17399100.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1",
+      "map": "https://www.google.com/maps/search/?api=1&query=Fox%20Kandy%20by%20Fox%20Resorts%2C%20Sri%20Lanka",
+      "pics": [
+        "hotel/fox0",
+        "hotel/fox1",
+        "hotel/fox4"
+      ],
+      "usd": 538,
+      "n": 3
+    },
+    {
+      "name": "Sigiriya Village",
+      "base": "Sigiriya",
+      "dates": "12–16 Jan  ·  4 nights",
+      "price": "651 zł/night  ·  2,603 zł  ·  $630",
+      "room": "Superior Double · double or twin beds · breakfast buffet",
+      "why": "The pool looks toward Lion Rock. Strong guest Wi-Fi ratings and short rides to both climbs make this worth the upgrade.",
+      "caveat": "Request a double. Confirm a private desk by noon on arrival and test the actual cottage connection before the refund deadline.",
+      "gym": "Sri Gym, Kimbissa · allow 15–20 min. Call +94 77 187 6198 first.",
+      "refund": "Refundable before 29 Dec",
+      "src": "https://www.expedia.com/Sigiriya-Hotels-Sigiriya-Village.h4031520.Hotel-Information?chkin=2027-01-12&chkout=2027-01-16&startDate=2027-01-12&endDate=2027-01-16&adults=2&rooms=1",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sigiriya%20Village%20Hotel%2C%20Sri%20Lanka",
+      "pics": [
+        "hotel/sv0",
+        "hotel/sv1"
+      ],
+      "usd": 630,
+      "n": 4
+    },
+    {
+      "name": "Marino Beach Colombo",
+      "base": "Colombo",
+      "dates": "16–20 Jan  ·  4 nights",
+      "price": "487 zł/night  ·  1,946 zł  ·  $471",
+      "room": "Superior King · room only · keep the room on 19 Jan",
+      "why": "Best city value. The rooftop pool faces the ocean, so skip the sea-view room upgrade and swim at sunset.",
+      "caveat": "You pay for the last night to keep a private desk and shower until the car leaves at 20:50 on 19 Jan.",
+      "gym": "Hotel fitness centre · on site. Use it before breakfast on the final days.",
+      "refund": "Refundable before 15 Jan",
+      "src": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-16&chkout=2027-01-20&startDate=2027-01-16&endDate=2027-01-20&adults=2&rooms=1",
+      "map": "https://www.google.com/maps/search/?api=1&query=Marino%20Beach%20Colombo%20Colombo%2C%20Sri%20Lanka",
+      "pics": [
+        "hotel/col0",
+        "hotel/col1",
+        "hotel/col2"
+      ],
+      "usd": 471,
+      "n": 4
+    },
+    {
+      "name": "Mount Blue Kandy",
+      "base": "Kandy",
+      "dates": "9–12 Jan  ·  3 nights",
+      "price": "331 zł/night  ·  992 zł  ·  $240",
+      "room": "Kandy alternative · Deluxe Twin, mountain view · room only",
+      "why": "The value swap saves about 1,230 zł. The pool still looks over the hills and the saving almost buys the sail for two.",
+      "caveat": "Two separate beds at this price. Check the hillside access and evening internet before switching.",
+      "gym": "Iron King Fitness Club · allow 15–25 min each way by car.",
+      "refund": "Refundable before 8 Jan",
+      "src": "https://www.expedia.com/Kandy-Hotels-Mount-Blue-Kandy.h34070354.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mount%20Blue%20Kandy%20Kandy%2C%20Sri%20Lanka",
+      "pics": [
+        "hotel/blue0",
+        "hotel/blue1"
+      ],
+      "usd": 240,
+      "n": 3
+    }
+  ],
+  "days": [
+    {
+      "date": "Sat 19 Dec",
+      "base": "In transit",
+      "title": "Gdańsk to Dubai",
+      "detail": "Fly from GDN at 20:50. One connection in Dubai. Total journey time 12 h 25.",
+      "work": false,
+      "acts": []
+    },
+    {
+      "date": "Sun 20 Dec",
+      "base": "Unawatuna",
+      "title": "Land at 13:45",
+      "detail": "Allow 90 min for bags and formalities. Leave CMB at 15:15 for Seraya, 2½–3 h by car.",
+      "work": false,
+      "acts": []
+    },
+    {
+      "date": "Mon 21 Dec",
+      "base": "Unawatuna",
+      "title": "Ease into the coast",
+      "detail": "08:30 weights at Friends & Fitness, then a late breakfast and pool time. Test both work setups.",
+      "work": true,
+      "acts": []
+    },
+    {
+      "date": "Tue 22 Dec",
+      "base": "Unawatuna",
+      "title": "Old Galle at first light",
+      "detail": "Walk the lighthouse loop. Optional portraits in the first hour. Coffee afterwards and home by 10:00.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "coast/galle",
+          "title": "Galle Fort & lighthouse",
+          "verdict": "Must do",
+          "time": "07:00–09:15 · 2 h 15",
+          "travel": "15–25 min each way",
+          "cost": "Free walk · breakfast extra",
+          "why": "Follow the ramparts from the lighthouse to Flag Rock. The quiet lanes behind the walls are just as good as the water.",
+          "shot": "Start tight on a wooden shutter. Turn the corner to reveal the white lighthouse between palms.",
+          "tip": "Save the cafés for the end of the walk.",
+          "src": "https://directiatravel.com/viajes-sri-lanka/guia/que-ver-y-hacer/galle",
+          "map": "https://www.google.com/maps/search/?api=1&query=Galle%20Lighthouse%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "extra/gshoot",
+          "title": "Galle portraits for two",
+          "verdict": "Optional",
+          "time": "07:00–08:00 · allow 1 h",
+          "travel": "Within the fort walk",
+          "cost": "From $190 + travel · get a quote",
+          "why": "Give a photographer the first hour of your existing walk. Start in the arched doorways and finish by the water so both of you appear in the story.",
+          "shot": "Ask Yehen Fernando at Y Creations for one wide vertical shot, a close portrait and a few walking shots. Request short video separately.",
+          "tip": "Ask for an all-in quote including travel, permits, delivery and any holiday fee. Confirm the session length. Skip if you only want phone clips.",
+          "src": "https://www.ycreationsphotography.com/locations/galle",
+          "map": "https://www.google.com/maps/search/?api=1&query=Galle%20Fort%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Wed 23 Dec",
+      "base": "Unawatuna",
+      "title": "A boat through the mangroves",
+      "detail": "Choose a small boat. Leave the rest of the morning open for the pool or weights.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "coast/koggala",
+          "title": "Koggala Lake",
+          "verdict": "Worth it",
+          "time": "07:30–09:00 · 1 h 30",
+          "travel": "25–40 min each way",
+          "cost": "Quote for a private boat",
+          "why": "Ask the skipper to cut the engine in the mangroves. Listen for birds and watch how the light moves across the water.",
+          "shot": "Sit in the bow and film your partner framed by branches with the wake behind.",
+          "tip": "Agree on the jetty, full price and a route without sales stops.",
+          "src": "https://www.kkcollection.com/kahanda-kanda/experiences/koggala-lake-boat-trip",
+          "map": "https://www.google.com/maps/search/?api=1&query=Koggala%20Lake%20Boat%20Safari%20Koggala%20Bridge%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Thu 24 Dec",
+      "base": "Unawatuna",
+      "title": "Palms on Christmas Eve",
+      "detail": "Start at Dalawella. Only go to the ALĀIA party if you finish work early enough.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "coast/dalawella",
+          "title": "Dalawella Beach",
+          "verdict": "Must do",
+          "time": "07:15–08:45 · 1 h 30",
+          "travel": "15–20 min each way",
+          "cost": "Free beach · swing extra",
+          "why": "Frog Rock and leaning coconut palms are close together. It is the easiest morning for a tropical portrait near the hotel.",
+          "shot": "Shoot low from the sand so the arc of the palm fills the top of a vertical frame.",
+          "tip": "The photo shows sunset. Expect softer colours in the morning. Check the tide from shore.",
+          "src": "https://feelfreetravel.com/blog/bucket-list-inspo/10-absolute-must-dos-when-travelling-sri-lanka/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Dalawella%20Beach%20Frog%20Rock%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "ny/alaia-crowd",
+          "title": "Christmas at ALĀIA",
+          "verdict": "Optional",
+          "time": "20:00–23:00 · 3 h max",
+          "travel": "35–50 min each way",
+          "cost": "LKR 6,000 for the party",
+          "why": "A small beachfront Christmas party with DJs. If you have the evening free, come for the whole set.",
+          "shot": "A quick clip of the two of you entering the crowd is enough. Save your energy for NYE.",
+          "tip": "With a 20:45 finish you get barely an hour. Skip it on a full workday.",
+          "src": "https://www.thehotel-sl.com/pages/christmas",
+          "map": "https://www.google.com/maps/search/?api=1&query=AL%C4%80IA%20The%20Hotel%20Ahangama%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Fri 25 Dec",
+      "base": "Unawatuna",
+      "title": "Tea country by the sea",
+      "detail": "Confirm the Christmas opening first. Keep the afternoon quiet and order dinner in.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "coast/teacups",
+          "title": "Handunugoda Tea Estate",
+          "verdict": "Worth it",
+          "time": "09:30–11:00 · 1 h 30",
+          "travel": "35–50 min each way",
+          "cost": "About LKR 2,000",
+          "why": "Walk from lowland tea bushes to the tasting table. Compare the colour and aroma of teas made on the same estate.",
+          "shot": "Cut from a close-up of two leaves and a bud to the line of cups, pale to deep amber.",
+          "tip": "Confirm the holiday tour. If closed, switch with the 30 December pagoda visit.",
+          "src": "https://hermanteas.com/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Handunugoda%20Tea%20Estate%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Sat 26 Dec",
+      "base": "Unawatuna",
+      "title": "A day under sail",
+      "detail": "Leave at 04:55 for Mirissa. Back around 15:00. Rest before an optional dinner on the rocks.",
+      "work": false,
+      "acts": [
+        {
+          "pic": "coast/sailday",
+          "title": "Mirissa by catamaran",
+          "verdict": "Must do",
+          "time": "06:30–13:30 · 7 h",
+          "travel": "55–75 min each way",
+          "cost": "From $310 · shared boat",
+          "why": "Sail Lanka takes you offshore to look for whales and dolphins, with lunch aboard and a swim if conditions allow.",
+          "shot": "Film the two of you on the forward net under the sail. Treat any wildlife footage as a bonus.",
+          "tip": "Confirm the berth, check-in time and sea forecast. Sightings vary. Skip if prone to seasickness.",
+          "src": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mirissa%20Fisheries%20Harbour%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "extra/dining2",
+          "title": "Dinner among the rocks",
+          "verdict": "Worth it",
+          "time": "18:00–20:00 · allow 2 h",
+          "travel": "25–40 min each way from Seraya",
+          "cost": "LKR 67,604 before tax · about 842 zł",
+          "why": "At Jetwing Lighthouse a table sits between the boulders by the ocean. The seafood barbecue for two includes a bottle of wine. This is my first choice for a date night.",
+          "shot": "Get there while the sky is still blue. Take one wide shot from behind the rocks before the food arrives.",
+          "tip": "Call +94 91 222 3744 before buying a voucher. Confirm the time, outside guests, final price, sea conditions and rain alternative. If the sail runs late, try Sunday instead.",
+          "src": "https://vouchers.jetwinghotels.com/product/seafood-bbq-dinner-among-the-rocks-for-two/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Jetwing%20Lighthouse%20Galle%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Sun 27 Dec",
+      "base": "Unawatuna",
+      "title": "The pool day",
+      "detail": "Train at PALM if the gym is open to guests. Have a long lunch and swim until late afternoon.",
+      "work": false,
+      "acts": [
+        {
+          "pic": "coast/palm",
+          "title": "PALM Ahangama",
+          "verdict": "Must do",
+          "time": "09:30–16:00 · 6 h 30",
+          "travel": "40–55 min each way",
+          "cost": "LKR 14,000 · food & drink credit",
+          "why": "A long pool, black steel pavilion and coconut grove. The day pass turns into food and drink credit, so make lunch the centre of the day.",
+          "shot": "Walk across the frame at the far end of the pool. Let the reflection do the work.",
+          "tip": "Book ahead for Sunday. Bring towels. Confirm gym access and cost separately.",
+          "src": "https://www.palmhotelsrilanka.com/eat-drink-v2",
+          "map": "https://www.google.com/maps/search/?api=1&query=PALM%20Hotel%20Ahangama%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Mon 28 Dec",
+      "base": "Unawatuna",
+      "title": "Learn to surf together",
+      "detail": "Ask for two instructors and a short vertical video. Get back to Seraya before lunch.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "coast/weligama",
+          "title": "Weligama surf lesson",
+          "verdict": "Worth it",
+          "time": "08:00–09:30 · 1 h 30",
+          "travel": "45–65 min each way",
+          "cost": "LKR 12,000 · filming extra",
+          "why": "Take two beginner lessons together at Weligama Surf Center. A coach for each of you means less time waiting for a turn.",
+          "shot": "Ask a shore photographer for one ride each and a shot of you both carrying boards out.",
+          "tip": "Book the same start time. Agree the video price and delivery before entering the water.",
+          "src": "https://www.weligamasurfcenter.com/book-online",
+          "map": "https://www.google.com/maps/search/?api=1&query=Weligama%20Surf%20Center%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Tue 29 Dec",
+      "base": "Unawatuna",
+      "title": "Mirissa at sunrise",
+      "detail": "An early ride for one photograph. Swap for a lie-in if the sky is grey.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "coast/mirissa",
+          "title": "Coconut Tree Hill",
+          "verdict": "Optional",
+          "time": "06:15–07:00 · 45 min",
+          "travel": "50–70 min + 10 min walk each way",
+          "cost": "Free viewpoint",
+          "why": "A red-earth headland with a dense row of palms facing the sea. Lovely light, though the drive takes longer than the visit.",
+          "shot": "Use the gaps between the trunks to frame a silhouette. Keep the horizon level.",
+          "tip": "Leave at 04:50. For better value, go after the sail on Saturday and sleep in today.",
+          "src": "https://unsplash.com/pt-br/fotografias/palmeiras-na-costa-da-praia-durante-o-dia-iduEaeBB_rQ",
+          "map": "https://www.google.com/maps/search/?api=1&query=Coconut%20Tree%20Hill%20Mirissa%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Wed 30 Dec",
+      "base": "Unawatuna",
+      "title": "A quiet headland",
+      "detail": "Visit the white pagoda. Train, do laundry and confirm both NYE car pickups.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "coast/peace",
+          "title": "Japanese Peace Pagoda",
+          "verdict": "Worth it",
+          "time": "08:00–08:45 · 45 min",
+          "travel": "10–20 min each way",
+          "cost": "Free · donations welcome",
+          "why": "The white dome sits above the bay on Rumassala hill. This quiet stop leaves time for a proper training session.",
+          "shot": "Use the trees to frame the clean white curve. The aerial photo shows the setting.",
+          "tip": "Cover shoulders and knees, remove shoes and keep clear of worshippers.",
+          "src": "https://rubyasiatravels.com/blog/hidden-gems-sri-lanka",
+          "map": "https://www.google.com/maps/search/?api=1&query=Japanese%20Peace%20Pagoda%20Unawatuna%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Thu 31 Dec",
+      "base": "Unawatuna",
+      "title": "New Year’s Eve at KAI",
+      "detail": "Eat before the last call. Leave at 20:50 for Weligama. Dance until 03:00 and take the arranged car back.",
+      "work": true,
+      "acts": []
+    },
+    {
+      "date": "Fri 1 Jan",
+      "base": "Unawatuna",
+      "title": "The slowest morning",
+      "detail": "Sleep in. Eat by the pool, finish work, pack tonight and have the safari car confirmed.",
+      "work": true,
+      "acts": []
+    },
+    {
+      "date": "Sat 2 Jan",
+      "base": "Ella",
+      "title": "Elephants on the way to Ella",
+      "detail": "06:00 car to Udawalawe, 3 h jeep safari, then the hills. Keep the driver with the luggage.",
+      "work": false,
+      "acts": [
+        {
+          "pic": "coast/elephant",
+          "title": "Udawalawe safari",
+          "verdict": "Must do",
+          "time": "09:00–12:00 · 3 h",
+          "travel": "2¼–2¾ h in · 2¼–2¾ h onward",
+          "cost": "About $151 · jeep and entry",
+          "why": "A private jeep lets you wait quietly by water as elephants move through the grass. It breaks the long journey to Ella.",
+          "shot": "Use a longer lens from your seat. Stay wide enough to show how a family moves together.",
+          "tip": "Get a written 09:00 start, park fee and meeting gate. The separate through-car keeps your bags.",
+          "src": "https://safa.lk/guides/udawalawe-safari-cost",
+          "map": "https://www.google.com/maps/search/?api=1&query=Udawalawe%20National%20Park%20Entrance%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "hill/ravanafalls",
+          "title": "Ravana Falls",
+          "verdict": "Optional",
+          "time": "About 15:00 · 15–20 min",
+          "travel": "En route · then 15–20 min to Ella",
+          "cost": "Free viewpoint",
+          "why": "White water drops across a series of ledges beside the road. A quick stop if you still have daylight and a legal pull-in.",
+          "shot": "Stay on the viewpoint side and frame the whole cascade between the trees.",
+          "tip": "Skip if the car is running late. No separate trip needed.",
+          "src": "https://advantiko.com/en/countries/sri-lanka-en/ella-city-in-sri-lanka/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Ravana%20Falls%20Ella%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Sun 3 Jan",
+      "base": "Ella",
+      "title": "Up to Ella Rock",
+      "detail": "Hike while it is cool, then rest on the terrace. Café Chill serves dinner and has a late menu after 22:00.",
+      "work": false,
+      "acts": [
+        {
+          "pic": "hill/ellarock",
+          "title": "Ella Rock",
+          "verdict": "Worth it",
+          "time": "06:30–10:30 · 4 h",
+          "travel": "10–20 min each way to trail access",
+          "cost": "Local guide by quote",
+          "why": "A steeper climb through trees leads to a high ledge above Ella Gap. Sunday gives you room to take it slowly.",
+          "shot": "Frame your partner between the trees with the drop into the valley in the background.",
+          "tip": "Use a guide for a route off the railway. Skip in rain or low cloud and keep Tuesday’s easier hike.",
+          "src": "https://www.visitella.com/things-to-do/ella-rock",
+          "map": "https://www.google.com/maps/search/?api=1&query=Kithal%20Ella%20Ella%20Rock%20trailhead%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Mon 4 Jan",
+      "base": "Ella",
+      "title": "The blue train viewpoint",
+      "detail": "Ask the station about trains before leaving. Use a viewpoint, then return for breakfast.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "hill/ninearch",
+          "title": "Nine Arch Bridge",
+          "verdict": "Must do",
+          "time": "07:00–08:30 · 1 h 30",
+          "travel": "10–15 min + 10 min walk each way",
+          "cost": "View free · café order extra",
+          "why": "Curved masonry arches rise above the tea bushes. The train adds movement, but the bridge itself is worth the walk.",
+          "shot": "Choose a hillside café overlooking the full curve. Keep the camera still as the train enters.",
+          "tip": "Ask Ella station about services the night before. Stay off the tracks.",
+          "src": "https://letsride.lk/guides/nine-arch-bridge-ella",
+          "map": "https://www.google.com/maps/search/?api=1&query=Nine%20Arch%20Bridge%20viewpoint%20Ella%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Tue 5 Jan",
+      "base": "Ella",
+      "title": "Little Adam’s Peak",
+      "detail": "A shorter ridge walk. Back early for coffee and an unhurried lifting session.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "hill/littleadam",
+          "title": "Little Adam’s Peak",
+          "verdict": "Must do",
+          "time": "06:15–08:15 · 2 h",
+          "travel": "10–15 min each way",
+          "cost": "Free hike",
+          "why": "A short ascent opens onto a grassy ridge with Ella Rock directly opposite. The best mountain view for the least effort.",
+          "shot": "One person walks along the broad path while the other films the ridgeline from behind.",
+          "tip": "Go before the clouds build. If you only do one Ella hike, make it this one.",
+          "src": "https://www.thesrilankaguides.com/city/ella/little-adams-peak/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Little%20Adams%20Peak%20trailhead%20Ella%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Wed 6 Jan",
+      "base": "Ella",
+      "title": "The mountain pool",
+      "detail": "Book the smallest suitable lounge. Allow a full three hours before lunch.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "hill/ravanapool",
+          "title": "Ravana Pool Club",
+          "verdict": "Must do",
+          "time": "08:30–11:30 · 3 h",
+          "travel": "15–25 min each way with walk",
+          "cost": "LKR 20,000 · full-day lounge",
+          "why": "Reserve a main pool lounge for a swim facing Ella Rock. One paid morning gets the view missing from the guesthouse.",
+          "shot": "Shoot at water level, with the edge of the pool cutting across the green valley.",
+          "tip": "Ask for shorter access first. The published lounge fits up to four, so skip VIP for two.",
+          "src": "https://www.ravanapoolclub.com/packages",
+          "map": "https://www.google.com/maps/search/?api=1&query=Ravana%20Pool%20Club%20Ella%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Thu 7 Jan",
+      "base": "Ella",
+      "title": "Flying Ravana",
+      "detail": "Go early for a double zipline ride. Skip the queue if a storm moves in.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "hill/zipline",
+          "title": "Flying Ravana",
+          "verdict": "Optional",
+          "time": "09:00–10:00 · 1 h",
+          "travel": "10–15 min + 10 min walk each way",
+          "cost": "Check two rides and video",
+          "why": "Race side by side over the tea bushes. The actual flight is brief. The main attraction here is a moving shot together.",
+          "shot": "Ask the operator about mounted video of both lines. Keep phones secured during the ride.",
+          "tip": "If you only want the view, yesterday’s pool already delivered it. Check weather before leaving.",
+          "src": "https://www.flyingravana.com/activities/mega-zip-line.html",
+          "map": "https://www.google.com/maps/search/?api=1&query=Flying%20Ravana%20Mega%20Zipline%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Fri 8 Jan",
+      "base": "Ella",
+      "title": "Breakfast above the tea fields",
+      "detail": "Ask 98 Acres about outside dining. Pack before calls and settle the bill tonight.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "hill/acres",
+          "title": "98 Acres terrace",
+          "verdict": "Worth it",
+          "time": "09:00–10:15 · 1 h 15",
+          "travel": "15–25 min each way",
+          "cost": "Order from the menu",
+          "why": "A slow final breakfast or tea overlooking the estate with the peak behind it. The setting is the reason to come.",
+          "shot": "Begin on the cup and lift the camera to the tea fields. The aerial photo shows the estate.",
+          "tip": "Ask Restaurant 98 to confirm outside guests and a terrace table. Otherwise stay at the inn.",
+          "src": "https://www.resort98acres.com/dining/98-restaurant-bar/",
+          "map": "https://www.google.com/maps/search/?api=1&query=98%20Acres%20Resort%20and%20Spa%20Ella%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Sat 9 Jan",
+      "base": "Kandy",
+      "title": "Cross the highlands",
+      "detail": "Leave at 08:00. Allow 4½–6 h by private car to Fox Kandy. Spend sunset in the infinity pool.",
+      "work": false,
+      "acts": []
+    },
+    {
+      "date": "Sun 10 Jan",
+      "base": "Kandy",
+      "title": "Tower and royal gardens",
+      "detail": "Leave at 07:15 for the tower. Stop for lunch on the way back, then walk the palm avenue.",
+      "work": false,
+      "acts": [
+        {
+          "pic": "city/ambuluwawa",
+          "title": "Ambuluwawa Tower",
+          "verdict": "Worth it",
+          "time": "08:30–10:15 · 1 h 45",
+          "travel": "50–75 min to gate · add shuttle",
+          "cost": "LKR 5,500 · shuttle extra",
+          "why": "A white spiral staircase twists around a tower above the hills. The best view of the spiral is from below.",
+          "shot": "Look up from the base for the curve against the sky. The aerial view here is for orientation.",
+          "tip": "The upper stairs narrow quickly. Stop at a comfortable landing. Skip in strong wind or mist.",
+          "src": "https://ambuluwawa.com/faq-2/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Ambuluwawa%20Tower%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "city/peradeniya",
+          "title": "Peradeniya gardens",
+          "verdict": "Must do",
+          "time": "13:00–15:00 · 2 h",
+          "travel": "45–70 min from tower · 20–35 min home",
+          "cost": "LKR 7,080",
+          "why": "See the Royal Palm Avenue, giant trees and the orchid house. This is the place for a relaxed couple’s shoot in Kandy.",
+          "shot": "Stand on the centre line and use a longer lens to bring the palms closer together.",
+          "tip": "Have lunch on the way from the tower. If the morning ran late, keep the palm avenue.",
+          "src": "https://en.botanicgardens.gov.lk/service/royal-botanic-gardens-peradeniya/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Royal%20Botanic%20Gardens%20Peradeniya%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Mon 11 Jan",
+      "base": "Kandy",
+      "title": "The temple and lake",
+      "detail": "Allow time for the morning service. Walk by the lake and head back by 11:30.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "city/temple",
+          "title": "Temple of the Tooth",
+          "verdict": "Worth it",
+          "time": "08:45–10:45 · 2 h",
+          "travel": "20–35 min each way",
+          "cost": "About LKR 6,000",
+          "why": "Walk the lakeside approach and hear the drums during the morning offering. This is a working shrine and can get very busy.",
+          "shot": "Photograph the exterior from the lake. Put the phone away for the ceremony.",
+          "tip": "Allow 30 minutes for screening. Cover shoulders and knees. Verify the 09:30 service.",
+          "src": "https://sridaladamaligawa.lk/faq/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Sri%20Dalada%20Maligawa%20Kandy%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Tue 12 Jan",
+      "base": "Sigiriya",
+      "title": "Move to Sigiriya",
+      "detail": "Leave at 07:30. Allow 2½–3½ h. Confirm a private desk by noon before agreeing to this transfer.",
+      "work": true,
+      "acts": []
+    },
+    {
+      "date": "Wed 13 Jan",
+      "base": "Sigiriya",
+      "title": "Balloon morning",
+      "detail": "First of three possible dawns. If cancelled, move the flight to 14 Jan and shift the fortress to Friday.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "tri/balloon",
+          "title": "Balloon at first light",
+          "verdict": "Must do",
+          "time": "05:15–09:15 · 50–70 min aloft",
+          "travel": "About 4 h total with pickup",
+          "cost": "Shared flight $500 · about 2,066 zł",
+          "why": "Watch the envelope inflate, then glide above rice fields, water and forest. The best splurge if the flight itself excites you.",
+          "shot": "Film the burner before lift-off. Then catch the shadow of the balloon moving over the fields.",
+          "tip": "Wind sets the route. No guaranteed Lion Rock flyover. Operator weather cancellations qualify for a refund.",
+          "src": "https://www.srilankaballoon.com/hot-air-ballooning-sri-lanka/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Kandalama%20Dambulla%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Thu 14 Jan",
+      "base": "Sigiriya",
+      "title": "The fortress climb",
+      "detail": "Climb early to beat the heat. If the balloon moved here, skip the fortress today.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "tri/lion",
+          "title": "Sigiriya fortress",
+          "verdict": "Must do",
+          "time": "06:30–09:15 · 2 h 45",
+          "travel": "5–15 min each way",
+          "cost": "About $70",
+          "why": "Cross the water gardens, climb through the lion paws and see the foundations of a royal palace on the summit.",
+          "shot": "Start the sequence on the central garden path and end on the summit looking back down that line.",
+          "tip": "Aerial view for context. Respect the no-photo areas, especially the fresco gallery.",
+          "src": "https://www.sigiriya.info/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Sigiriya%20Lion%20Rock%20ticket%20office%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Fri 15 Jan",
+      "base": "Sigiriya",
+      "title": "The view back to Lion Rock",
+      "detail": "Best photo for the money. Drop this climb if balloon weather has pushed the fortress to today.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "tri/pidu",
+          "title": "Pidurangala at dawn",
+          "verdict": "Must do",
+          "time": "05:30–07:30 · 2 h",
+          "travel": "10–20 min each way",
+          "cost": "LKR 2,000 · bring cash",
+          "why": "The best place to see the whole profile of Lion Rock across the forest. It costs a fraction of the balloon flight.",
+          "shot": "Frame the person small against the rock as the sun reaches the forest. Leave plenty of sky.",
+          "tip": "Bring headlamps and temple cover-ups. The last section is a boulder scramble. Skip when wet.",
+          "src": "https://sigiriyalionrock.org/pidurangala/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Pidurangala%20Rock%20Sigiriya%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Sat 16 Jan",
+      "base": "Colombo",
+      "title": "Cave temples to the capital",
+      "detail": "Leave by 07:30. Allow 4–5½ h of driving plus the caves and lunch. Get to the roof for sunset.",
+      "work": false,
+      "acts": [
+        {
+          "pic": "tri/dambulla",
+          "title": "Dambulla cave temples",
+          "verdict": "Worth it",
+          "time": "08:15–09:45 · 1 h 30",
+          "travel": "30–45 min in · 3½–4¾ h onward",
+          "cost": "About $20",
+          "why": "The painted ceilings curve over rows of Buddhist statues in five caves. An excellent last stop before the city.",
+          "shot": "Where allowed, frame the painted ceiling from near the doorway. No flash or posed Buddha selfies.",
+          "tip": "Buy tickets at the bottom before climbing. Keep socks and modest clothing handy.",
+          "src": "https://www.srilanka.travel/attractions/dambulla-cavetemple",
+          "map": "https://www.google.com/maps/search/?api=1&query=Dambulla%20Royal%20Cave%20Temple%20ticket%20counter%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "hotel/col0",
+          "title": "Marino at sunset",
+          "verdict": "Must do",
+          "time": "16:45–18:30 · 1 h 45",
+          "travel": "Hotel lift to the rooftop",
+          "cost": "Included for guests",
+          "why": "From the infinity edge the water seems to run into the Indian Ocean. Keep the first city evening free for it.",
+          "shot": "Place the horizon just above the waterline. Film the same frame again as the city lights come on.",
+          "tip": "Confirm guest pool hours at check-in. Keep the rooftop clear of luggage.",
+          "src": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-16&chkout=2027-01-20&startDate=2027-01-16&endDate=2027-01-20&adults=2&rooms=1",
+          "map": "https://www.google.com/maps/search/?api=1&query=Marino%20Beach%20Colombo%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Sun 17 Jan",
+      "base": "Colombo",
+      "title": "Colombo after dark",
+      "detail": "Take the morning off. Walk Galle Face, then book a skyline table at Virticle for 18:00.",
+      "work": false,
+      "acts": [
+        {
+          "pic": "city/gallewalk",
+          "title": "Galle Face Green",
+          "verdict": "Worth it",
+          "time": "16:15–17:30 · 1 h 15",
+          "travel": "15–25 min from Marino",
+          "cost": "Free promenade",
+          "why": "Walk by the sea with families, food carts and the skyline behind you. Sunday has the best atmosphere.",
+          "shot": "Follow a kite or a passer-by through the frame with the hotels in the distance.",
+          "tip": "Leave by 17:30 for your rooftop reservation. Ask the driver for a pickup point in advance.",
+          "src": "https://www.ayuinthewild.com/blog/colombo-city-walk/youd-love-this-curated-colombo-city-walk",
+          "map": "https://www.google.com/maps/search/?api=1&query=Galle%20Face%20Green%20Colombo%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "city/virticle",
+          "title": "Virticle by Jetwing",
+          "verdict": "Must do",
+          "time": "18:00–20:30 · 2 h 30",
+          "travel": "10–25 min in · 15–30 min home",
+          "cost": "Dinner and drinks à la carte",
+          "why": "Reserve an outside table for the change from daylight to city lights. This is the dinner worth dressing up for.",
+          "shot": "Lock the framing on a glass with the skyline behind it. Match the same shot after dark.",
+          "tip": "Ask for an open-view table and a rain backup. Give the driver Access Tower II on Union Place.",
+          "src": "https://www.virticlebyjetwing.com/bar",
+          "map": "https://www.google.com/maps/search/?api=1&query=Virticle%20by%20Jetwing%20Access%20Tower%20II%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Mon 18 Jan",
+      "base": "Colombo",
+      "title": "Pettah in the morning",
+      "detail": "Photograph the red mosque from the street. Skip the tower if yesterday’s skyline was enough.",
+      "work": true,
+      "acts": [
+        {
+          "pic": "city/redmosque",
+          "title": "Pettah & the Red Mosque",
+          "verdict": "Worth it",
+          "time": "08:30–09:30 · 1 h",
+          "travel": "20–35 min from Marino",
+          "cost": "Free exterior walk",
+          "why": "The striped façade rises straight out of the market streets. Go for the contrast between the still building and the moving city.",
+          "shot": "Stay on the pavement across the street. Let a tuk-tuk pass through the bottom of the frame.",
+          "tip": "Plan an exterior visit. Keep doorways clear and ask before making portraits.",
+          "src": "https://www.jatiewpainai.com/2019/08/04/%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B2-a-mini-guide-to-sri-lanka-colombo-kandy-dambulla/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Jami%20Ul%20Alfar%20Mosque%20Colombo%2C%20Sri%20Lanka"
+        },
+        {
+          "pic": "city/lotus",
+          "title": "Lotus Tower",
+          "verdict": "Optional",
+          "time": "10:15–11:15 · 1 h",
+          "travel": "15–25 min in · 15–30 min home",
+          "cost": "$40 for the observation deck",
+          "why": "The deck gives a daytime view of the port and lake. After two nights of rooftop views, I would save the ticket money.",
+          "shot": "The tower itself is the more distinctive subject. A skyline shot from the lake works well.",
+          "tip": "Check opening hours before adding the deck. Otherwise head straight back for the gym.",
+          "src": "https://tickets.colombolotustower.lk/foreign-visitors/",
+          "map": "https://www.google.com/maps/search/?api=1&query=Colombo%20Lotus%20Tower%2C%20Sri%20Lanka"
+        }
+      ]
+    },
+    {
+      "date": "Tue 19 Jan",
+      "base": "Colombo",
+      "title": "Swim, work, fly",
+      "detail": "Pack by lunch. Work until 20:45, car at 20:50, airport around 21:35–22:05. Settle the hotel bill early.",
+      "work": true,
+      "acts": []
+    },
+    {
+      "date": "Wed 20 Jan",
+      "base": "In transit",
+      "title": "Home via Dubai",
+      "detail": "02:40 flight from CMB. Land in Gdańsk at 12:15. Total journey time 14 h 05. Keep arrival day clear.",
+      "work": false,
+      "acts": []
+    }
+  ],
+  "party": [
+    {
+      "pic": "ny/kai-poster",
+      "title": "KAI Beach Club · Weligama",
+      "verdict": "Must do",
+      "time": "18:00–03:00 · about 5 h after work",
+      "travel": "45–65 min each way, plus holiday traffic",
+      "cost": "Two entries LKR 40,000 (≈498 zł) · table for two LKR 110,000 (≈1,370 zł)",
+      "why": "Rob R, Kevin Fernando, Jarvis and Teej play the beachfront pool party with dancers, light shows and fireworks at midnight. Buy general admission for the dancing. The table includes a bottle, but the closer DJ package showed sold out.",
+      "shot": "Film a pool reflection, turn to the dance floor, then hold a wide shot of the fireworks with both of you in frame.",
+      "tip": "Tickets are final. Confirm entry around 22:00 and any table hold with +94 76 202 7711 before paying. Eat before work ends. Leave at 20:50, arrange the return for 03:05. Open the original ticket on your phone and bring ID. Screenshots are refused.",
+      "src": "https://discoverkai.com/events/nye-pool-party-2026/",
+      "map": "https://www.google.com/maps/search/?api=1&query=KAI%20Beach%20Club%20Weligama%2C%20Sri%20Lanka"
+    },
+    {
+      "pic": "ny/alaia-fireworks",
+      "title": "ALĀIA · Ahangama",
+      "verdict": "Worth it",
+      "time": "20:30–03:00 · about 5½ h after work",
+      "travel": "35–50 min each way, plus holiday traffic",
+      "cost": "$80 for two through 23 Dec, then $100 · $30 combined bar credit",
+      "why": "The more intimate choice. A DJ, midnight fireworks on the ocean, photo booth and 01:00 burgers. Choose this if KAI will not guarantee late entry, or if you want a more romantic night.",
+      "shot": "Take a photo-booth strip before midnight and match it to a toast against the fireworks.",
+      "tip": "Dinner sold out. Party tickets have no reserved seats. Confirm late arrival with +94 74 104 0000. Pick one party and keep the same return driver.",
+      "src": "https://www.thehotel-sl.com/pages/nye",
+      "map": "https://www.google.com/maps/search/?api=1&query=AL%C4%80IA%20The%20Hotel%20Ahangama%2C%20Sri%20Lanka"
+    }
+  ],
+  "notes": [
+    {
+      "title": "The cost for two",
+      "body": "Your flight screenshot shows 9,396 zł. Five refundable stays cost $3,606 (about 14,902 zł for 31 paid nights, 481 zł per night). Together that is about 24,298 zł before food, rides, activities and visas. No bookings made.",
+      "src": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+    },
+    {
+      "title": "Where to spend",
+      "body": "KAI entry, the catamaran, a private safari jeep with entry, balloon, PALM day passes, a Ravana lounge and the two Sigiriya climbs add about 5,207 zł for two. Swap Fox for Mount Blue to save about 1,230 zł. Skip the balloon to save 2,066 zł and keep the best view of Lion Rock at Pidurangala. The selected extras bring the subtotal to about 29,505 zł. The Galle shoot and seafood dinner are optional and cost extra.",
+      "src": ""
+    },
+    {
+      "title": "Booking order",
+      "body": "Check visas first. Hold refundable rooms, especially Seraya. Get late NYE admission and a return car in writing. Then reserve the 26 Dec boat, 27 Dec pool pass, 2 Jan jeep and 13 Jan balloon. Price snapshots are from 14 Dec 2026. Check refund cutoffs in local time at checkout.",
+      "src": ""
+    },
+    {
+      "title": "Working days",
+      "body": "Protect 14:45–20:45 in Sri Lanka, equivalent to 10:15–16:15 in Poland. Aim to be back by 12:45. No weekday off is assumed. On quiet mornings train 08:00–09:15, eat by the pool, then take a long lunch before work. Plan food ahead on late calls.",
+      "src": ""
+    },
+    {
+      "title": "A desk for each of you",
+      "body": "Before a refund cutoff, ask the hotel for an evening speed test from the actual room, two chairs, power backup and mobile signal. Carry two network options and test both. In Sigiriya, get a private space from noon on 12 Jan. If that falls through, book the room from the previous night or take the afternoon off.",
+      "src": ""
+    },
+    {
+      "title": "Ella and Sigiriya backups",
+      "body": "For non-confidential work, try Barista at Ella Junction (+94 57 222 1375) or 121/A Main Road, Sigiriya (+94 66 212 1599). Check opening and laptop policy first. A café is a poor fallback for private calls.",
+      "src": "https://reviewguru.lk/biz/barista-sigiriya"
+    },
+    {
+      "title": "Your visa dates",
+      "body": "You are in Sri Lanka on 32 calendar dates, 20 Dec through 20 Jan. A 30-day tourist permission would fall short. Check both passports and arrange coverage for the full stay before relying on the fare.",
+      "src": "https://www.immigration.gov.lk/pages_e.php?id=45-2"
+    },
+    {
+      "title": "Working from Sri Lanka",
+      "body": "Tourist status restricts employment and self-employment. Confirm suitable permission with Immigration before committing. Sri Lanka publishes a digital nomad visa for overseas remote work. A longer tourist stay alone does not resolve the work issue.",
+      "src": "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf"
+    },
+    {
+      "title": "The last night",
+      "body": "Keep Marino to 20 Jan but leave at 20:50 on 19 Jan. Allow 45–75 min to CMB via expressway. Expected arrival 21:35–22:05, ahead of the four-hour target of 22:40. Check traffic before the final call and move pickup earlier if needed.",
+      "src": "https://www.airport.lk/passenger_guide/departure_info/procedures"
+    },
+    {
+      "title": "How to read prices",
+      "body": "Attraction prices cover two people, generally before transport. Hotel totals include listed taxes and fees. Rounded at 4.1325 zł per USD and roughly 80.3 LKR per zł. Times are estimates from the listed stay unless a preceding stop is shown. Photos illustrate the setting. Tap one to see its source.",
+      "src": "https://www.investing.com/currencies/pln-lkr-historical-data"
+    },
+    {
+      "title": "Map credits",
+      "body": "Regional maps use OpenStreetMap contributors, OpenFreeMap, OpenMapTiles and AWS Terrain Tiles. Island relief uses Natural Earth, Mapzen and USGS. The lines show the order of stops. Use the linked pins for navigation.",
+      "src": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "title": "Late dinners in Ella",
+      "body": "Café Chill lists a 22:00 kitchen close and a late menu afterwards. It is a useful option after a 20:45 finish.",
+      "src": "https://www.cafechill.lk/"
+    }
+  ],
+  "images": {
+    "hotel/ser0": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Unawatuna-Hotels-Seraya-Retreat.h138722693.Hotel-Information?chkin=2026-12-20&chkout=2027-01-02&startDate=2026-12-20&endDate=2027-01-02&adults=2&rooms=1"
+    },
+    "hotel/ser1": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Unawatuna-Hotels-Seraya-Retreat.h138722693.Hotel-Information?chkin=2026-12-20&chkout=2027-01-02&startDate=2026-12-20&endDate=2027-01-02&adults=2&rooms=1"
+    },
+    "hotel/ella0": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Ella-Hotels-Leisure-Dream-Inn.h133449663.Hotel-Information?chkin=2027-01-02&chkout=2027-01-09&startDate=2027-01-02&endDate=2027-01-09&adults=2&rooms=1"
+    },
+    "hotel/ella1": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Ella-Hotels-Leisure-Dream-Inn.h133449663.Hotel-Information?chkin=2027-01-02&chkout=2027-01-09&startDate=2027-01-02&endDate=2027-01-09&adults=2&rooms=1"
+    },
+    "hotel/ella2": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Ella-Hotels-Leisure-Dream-Inn.h133449663.Hotel-Information?chkin=2027-01-02&chkout=2027-01-09&startDate=2027-01-02&endDate=2027-01-09&adults=2&rooms=1"
+    },
+    "hotel/ella3": {
+      "page": "https://www.expedia.com/Ella-Hotels-Leisure-Dream-Inn.h133449663.Hotel-Information?chkin=2027-01-02&chkout=2027-01-09&startDate=2027-01-02&endDate=2027-01-09&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/fox0": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Kandy-Hotels-FOX-Resorts-Kandy.h17399100.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1"
+    },
+    "hotel/fox1": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Kandy-Hotels-FOX-Resorts-Kandy.h17399100.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1"
+    },
+    "hotel/fox2": {
+      "page": "https://www.expedia.com/Kandy-Hotels-FOX-Resorts-Kandy.h17399100.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/fox3": {
+      "page": "https://www.expedia.com/Kandy-Hotels-FOX-Resorts-Kandy.h17399100.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/fox4": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Kandy-Hotels-FOX-Resorts-Kandy.h17399100.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1"
+    },
+    "hotel/fl0": {
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Flower-Garden-Eco-Village.h17510969.Hotel-Information?chkin=2027-01-12&chkout=2027-01-16&startDate=2027-01-12&endDate=2027-01-16&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/fl1": {
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Flower-Garden-Eco-Village.h17510969.Hotel-Information?chkin=2027-01-12&chkout=2027-01-16&startDate=2027-01-12&endDate=2027-01-16&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/fl2": {
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Flower-Garden-Eco-Village.h17510969.Hotel-Information?chkin=2027-01-12&chkout=2027-01-16&startDate=2027-01-12&endDate=2027-01-16&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/fl3": {
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Flower-Garden-Eco-Village.h17510969.Hotel-Information?chkin=2027-01-12&chkout=2027-01-16&startDate=2027-01-12&endDate=2027-01-16&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/col0": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-16&chkout=2027-01-20&startDate=2027-01-16&endDate=2027-01-20&adults=2&rooms=1"
+    },
+    "hotel/col1": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-16&chkout=2027-01-20&startDate=2027-01-16&endDate=2027-01-20&adults=2&rooms=1"
+    },
+    "hotel/col2": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-16&chkout=2027-01-20&startDate=2027-01-16&endDate=2027-01-20&adults=2&rooms=1"
+    },
+    "hotel/col3": {
+      "page": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-16&chkout=2027-01-20&startDate=2027-01-16&endDate=2027-01-20&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/tree0": {
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Back-Of-Beyond-Pidurangala.h11768155.Hotel-Information?chkin=2027-01-12&chkout=2027-01-16&startDate=2027-01-12&endDate=2027-01-16&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/tree1": {
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Back-Of-Beyond-Pidurangala.h11768155.Hotel-Information?chkin=2027-01-12&chkout=2027-01-16&startDate=2027-01-12&endDate=2027-01-16&adults=2&rooms=1",
+      "credit": "Hotel gallery via Expedia"
+    },
+    "hotel/blue0": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Kandy-Hotels-Mount-Blue-Kandy.h34070354.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1"
+    },
+    "hotel/blue1": {
+      "credit": "Hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Kandy-Hotels-Mount-Blue-Kandy.h34070354.Hotel-Information?chkin=2027-01-09&chkout=2027-01-12&startDate=2027-01-09&endDate=2027-01-12&adults=2&rooms=1"
+    },
+    "hotel/sv0": {
+      "credit": "Sigiriya Village hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Sigiriya-Village.h4031520.Hotel-Information"
+    },
+    "hotel/sv1": {
+      "credit": "Sigiriya Village hotel gallery via Expedia",
+      "page": "https://www.expedia.com/Sigiriya-Hotels-Sigiriya-Village.h4031520.Hotel-Information"
+    },
+    "coast/galle": {
+      "credit": "Directia Travel",
+      "page": "https://directiatravel.com/viajes-sri-lanka/guia/que-ver-y-hacer/galle"
+    },
+    "coast/koggala": {
+      "credit": "Kahanda Kanda / KK Collection",
+      "page": "https://www.kkcollection.com/kahanda-kanda/experiences/koggala-lake-boat-trip"
+    },
+    "coast/palm": {
+      "credit": "Holly Farrier / Wallpaper*",
+      "page": "https://www.wallpaper.com/travel/sri-lanka/ahangama/hotels/palm-hotel"
+    },
+    "coast/palmfit": {
+      "credit": "PALM Hotel",
+      "page": "https://www.palmhotelsrilanka.com/journal/new-classes-at-palm-fit"
+    },
+    "coast/palmpool": {
+      "page": "https://www.palmhotelsrilanka.com/about",
+      "credit": "PALM Hotel"
+    },
+    "coast/dalawella": {
+      "credit": "Feel Free Travel",
+      "page": "https://feelfreetravel.com/blog/bucket-list-inspo/10-absolute-must-dos-when-travelling-sri-lanka/"
+    },
+    "coast/weligama": {
+      "credit": "Elsewhere Surf Camps / BookSurfCamps",
+      "page": "https://www.booksurfcamps.com/elsewhere-surf-camps/8-days-surf-camp-sri-lanka"
+    },
+    "coast/mirissa": {
+      "credit": "Dinuka Lankaloka / Unsplash",
+      "page": "https://unsplash.com/pt-br/fotografias/palmeiras-na-costa-da-praia-durante-o-dia-iduEaeBB_rQ"
+    },
+    "coast/sail": {
+      "page": "https://www.klook.com/ko/activity/15327-private-sunset-cruise-mirissa/",
+      "credit": "Mirissa private sunset cruise / Klook"
+    },
+    "coast/sailday": {
+      "credit": "Sail Lanka Charter / Expedia",
+      "page": "https://www.expedia.co.nz/things-to-do/sail-lanka-charter-pvt-ltd.a48272894.activity-details"
+    },
+    "coast/tea": {
+      "page": "https://www.independent.co.uk/travel/asia/sri-lanka-travel-guide-weekend-break-colombo-galle-a8852241.html",
+      "credit": "Steve Pretty / The Independent"
+    },
+    "coast/teafield": {
+      "page": "https://meetinsrilanka.com/relish-the-luxurious-white-tea-experience/",
+      "credit": "Sri Lanka Convention Bureau"
+    },
+    "coast/teacups": {
+      "credit": "Handunugoda Estate tour / GetYourGuide",
+      "page": "https://www.getyourguide.com/weligama-l97536/galle-handunugoda-tea-estate-tour-with-white-tea-tasting-t1234881/"
+    },
+    "coast/peace": {
+      "credit": "Ruby Asia Travels",
+      "page": "https://rubyasiatravels.com/blog/hidden-gems-sri-lanka"
+    },
+    "coast/elephant": {
+      "credit": "Udawalawe Safari Jeep",
+      "page": "https://www.udawalawesafarijeep.com/"
+    },
+    "coast/hiri": {
+      "page": "https://matadornetwork.com/read/idyllic-sri-lankan-beach-every-type-traveler/",
+      "credit": "Matador Network"
+    },
+    "coast/dondra": {
+      "page": "https://www.wayfair.com/decor-pillows/pdp/breakwater-bay-dondra-head-lighthouse-by-kuzina1964-wrapped-canvas-photograph-w011082556.html",
+      "credit": "Kuzina1964 / Breakwater Bay via Wayfair"
+    },
+    "city/ambuluwawa": {
+      "credit": "Sociedad Geográfica de las Indias",
+      "page": "https://www.lasociedadgeografica.com/blog/sgi/ambuluwawa-la-torre-de-sri-lanka-que-no-conocias/"
+    },
+    "city/peradeniya": {
+      "credit": "Ji-Elle / CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_Palm_Avenue-Jardin_botanique_de_Kandy_(2).jpg"
+    },
+    "city/temple": {
+      "credit": "Shanali Weerasinghe / CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Tooth_Relic_in_Kandy.jpg"
+    },
+    "city/lotus": {
+      "credit": "FIDIC ASPAC Colombo / ICGE 2026",
+      "page": "https://fidicaspac.acesl.lk/travel-tours/"
+    },
+    "city/redmosque": {
+      "credit": "Jatiewpainai",
+      "page": "https://www.jatiewpainai.com/2019/08/04/%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B2-a-mini-guide-to-sri-lanka-colombo-kandy-dambulla/"
+    },
+    "city/galleface": {
+      "page": "https://srilankayo.lk/galle-face-green-colombo/",
+      "credit": "SriLankaYo"
+    },
+    "city/virticle": {
+      "credit": "Virticle by Jetwing",
+      "page": "https://www.virticlebyjetwing.com/bar"
+    },
+    "city/towersteps": {
+      "page": "https://www.wildsidetravellers.com/a-guide-to-visiting-ambuluwawa-tower-from-kandy-sri-lanka/",
+      "credit": "Chloe Butcher / Wild Side Travellers"
+    },
+    "city/lotuslake": {
+      "page": "https://www.myentertainmenthub.com/spend-a-memorable-couple-of-days-in-colombo-a-bustling-metropolis-worth-exploring.html/amp",
+      "credit": "My Entertainment Hub"
+    },
+    "city/mosqueclose": {
+      "page": "https://unsplash.com/photos/red-concrete-building-PwHQahVJ_ag",
+      "credit": "Farhath Firous / Unsplash"
+    },
+    "city/gallewalk": {
+      "credit": "Ayu in the Wild",
+      "page": "https://www.ayuinthewild.com/blog/colombo-city-walk/youd-love-this-curated-colombo-city-walk"
+    },
+    "hill/ninearch": {
+      "credit": "Life to Reset (2019)",
+      "page": "https://lifetoreset.wordpress.com/2019/03/29/demodara-nine-arch-bridge-sri-lanka/",
+      "license": "Rights reserved by original rights holder. No reuse licence stated."
+    },
+    "hill/littleadam": {
+      "credit": "Sri Lankan Expeditions",
+      "page": "https://www.srilankanexpeditions.co.uk/ella-little-adams-peak-hike.php",
+      "license": "Rights reserved by original rights holder. No reuse licence stated."
+    },
+    "hill/ravanafalls": {
+      "credit": "Advantiko",
+      "page": "https://advantiko.com/en/countries/sri-lanka-en/ella-city-in-sri-lanka/",
+      "license": "Rights reserved by original rights holder. No reuse licence stated."
+    },
+    "hill/ravanapool": {
+      "credit": "Shan Travels",
+      "page": "https://shantravels.lk/ravana-pool-club-the-ultimate-chill-spot-in-ella/",
+      "license": "Rights reserved by original rights holder. No reuse licence stated."
+    },
+    "hill/zipline": {
+      "credit": "Flying Ravana, 98 Adventures",
+      "page": "https://www.flyingravana.com/gallery.html",
+      "license": "Rights reserved by original rights holder. No reuse licence stated."
+    },
+    "hill/teahills": {
+      "page": "https://www.jennyfaraway.com/liptons-seat-sri-lanka/",
+      "credit": "Jenny Far Away"
+    },
+    "hill/acres": {
+      "credit": "Planet Escape",
+      "page": "https://planetescape.pl/en/hotels/sri-lanka-98-acres-resort/",
+      "license": "Rights reserved by original rights holder. No reuse licence stated."
+    },
+    "hill/diyaluma": {
+      "page": "https://www.wellknownplaces.com/a-visit-to-diyaluma-falls.html",
+      "credit": "Dilu753, Diyaluma Sri Lanka, Wikimedia Commons"
+    },
+    "hill/ellarock": {
+      "credit": "kimkim",
+      "page": "https://www.kimkim.com/c/immersive-exploration-of-sri-lanka-11-days",
+      "license": "Rights reserved by original rights holder. No reuse licence stated."
+    },
+    "tri/balloon": {
+      "credit": "Sri Lanka Balloon",
+      "page": "https://www.srilankaballoon.com/"
+    },
+    "tri/balloonfields": {
+      "page": "https://www.laurewanders.com/things-to-do-in-sigiriya/",
+      "credit": "Laure Wanders"
+    },
+    "tri/lion": {
+      "credit": "Secret Escapes",
+      "page": "https://co.uk.sales.secretescapes.com/147488/sri-lanka-in-a-nutshell/"
+    },
+    "tri/pidu": {
+      "credit": "Man Vs Globe",
+      "page": "https://www.manvsglobe.com/sunrise-pidurangala-rock-sri-lanka/"
+    },
+    "tri/pidusun": {
+      "page": "https://www.expedia.co.in/Ancient-City-Of-Sigiriya-Sigiriya.d6121056.Attraction",
+      "credit": "Expedia"
+    },
+    "tri/dambulla": {
+      "credit": "David Reed / Bunnik Tours",
+      "page": "https://www.bunniktours.com.au/blog/cultural-triangle-sri-lanka"
+    },
+    "tri/canoe": {
+      "page": "https://www.getyourguide.com/hiriwadunna-l148619/hiriwadunna-villagelake-fishing-local-culinary-experience-t867299/",
+      "credit": "Hiriwadunna Village / GetYourGuide"
+    },
+    "tri/heritage": {
+      "page": "https://archeyes.com/the-kandalama-hotel-geoffrey-bawas-architectural-masterpiece-in-sri-lanka/",
+      "credit": "Heritance Kandalama / ArchEyes"
+    },
+    "tri/vines": {
+      "page": "https://archeyes.com/the-kandalama-hotel-geoffrey-bawas-architectural-masterpiece-in-sri-lanka/",
+      "credit": "Heritance Kandalama / ArchEyes"
+    },
+    "tri/dusk": {
+      "page": "https://archeyes.com/the-kandalama-hotel-geoffrey-bawas-architectural-masterpiece-in-sri-lanka/",
+      "credit": "Heritance Kandalama / ArchEyes"
+    },
+    "tri/lakepool": {
+      "page": "https://archeyes.com/the-kandalama-hotel-geoffrey-bawas-architectural-masterpiece-in-sri-lanka/",
+      "credit": "Heritance Kandalama / ArchEyes"
+    },
+    "tri/pool": {
+      "page": "https://www.edeltrips.com/sri-lanka-heritance-kandalama/",
+      "credit": "Edeltrips"
+    },
+    "ny/kai-aerial": {
+      "page": "https://discoverkai.com/properties/kai-weligama-beach-club/",
+      "credit": "KAI / promotional image"
+    },
+    "ny/kai-poster": {
+      "page": "https://discoverkai.com/events/nye-pool-party-2026/",
+      "credit": "KAI / promotional image"
+    },
+    "ny/alaia-crowd": {
+      "page": "https://www.thehotel-sl.com/pages/nye",
+      "credit": "ALĀIA / promotional image"
+    },
+    "ny/alaia-fireworks": {
+      "page": "https://www.thehotel-sl.com/pages/nye",
+      "credit": "ALĀIA / promotional image"
+    },
+    "extra/gshoot": {
+      "page": "https://www.ycreationsphotography.com/locations/galle",
+      "credit": "Yehen Fernando / Y Creations"
+    },
+    "extra/gshoot2": {
+      "page": "https://www.ycreationsphotography.com/locations/galle",
+      "credit": "Yehen Fernando / Y Creations"
+    },
+    "extra/dining": {
+      "page": "https://www.jetwinghotels.com/jetwinglighthouse/dining/signature-dining/",
+      "credit": "Jetwing Lighthouse"
+    },
+    "extra/dining2": {
+      "page": "https://vouchers.jetwinghotels.com/product/seafood-bbq-dinner-among-the-rocks-for-two/",
+      "credit": "Jetwing Lighthouse"
+    },
+    "local1": {
+      "page": "https://www.openstreetmap.org/copyright",
+      "credit": "© OpenStreetMap contributors, OpenFreeMap, OpenMapTiles, AWS Terrain Tiles"
+    },
+    "local2": {
+      "page": "https://www.openstreetmap.org/copyright",
+      "credit": "© OpenStreetMap contributors, OpenFreeMap, OpenMapTiles, AWS Terrain Tiles"
+    },
+    "local3": {
+      "page": "https://www.openstreetmap.org/copyright",
+      "credit": "© OpenStreetMap contributors, OpenFreeMap, OpenMapTiles, AWS Terrain Tiles"
+    },
+    "local4": {
+      "page": "https://www.openstreetmap.org/copyright",
+      "credit": "© OpenStreetMap contributors, OpenFreeMap, OpenMapTiles, AWS Terrain Tiles"
+    },
+    "local5": {
+      "page": "https://www.openstreetmap.org/copyright",
+      "credit": "© OpenStreetMap contributors, OpenFreeMap, OpenMapTiles, AWS Terrain Tiles"
+    }
+  }
+}

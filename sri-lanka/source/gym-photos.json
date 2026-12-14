@@ -1,0 +1,68 @@
+[
+  {
+    "gym_id": "friends",
+    "file": "assets/gym-friends.webp",
+    "url": "https://reviewguru.lk/uploads/businesses/gym-friends-fitness-sports-club/cover.jpg",
+    "source_url": "https://reviewguru.lk/biz/gym-friends-fitness-sports-club",
+    "credit": "GYM Friends & Fitness / listing photo via Review Guru",
+    "alt": "Actual interior of Friends & Fitness Unawatuna with benches and resistance equipment",
+    "visually_checked": true,
+    "rights_note": "Source credited; photo belongs to its original owner. No open licence verified.",
+    "photo_key": "gym-friends"
+  },
+  {
+    "gym_id": "fitforward",
+    "file": "assets/gym-fitforward.webp",
+    "url": "https://cdn.top-rated.online/places/ChIJ54p3t09k5DoRg7ZZ6gGej_s/0235451bfe2f71b0e923b45caf7dc8eafc7032d3dc641822181f478cca049de0-r1-768w.webp",
+    "source_url": "https://www.top-rated.online/cities/Kithal%2BElla/place/p/10219071/Ella%2BFit%2BForward%2BGym",
+    "credit": "Ella Fit Forward / listing photo via Top-Rated.online",
+    "alt": "Actual Ella Fit Forward interior with its name on the wall and strength machines",
+    "visually_checked": true,
+    "rights_note": "Source credited; photo belongs to its original owner. No open licence verified.",
+    "photo_key": "gym-fitforward"
+  },
+  {
+    "gym_id": "teshal",
+    "file": "assets/gym-teshal.webp",
+    "url": "https://reviewguru.lk/uploads/businesses/teshal-fitness-club/cover.jpg",
+    "source_url": "https://reviewguru.lk/biz/teshal-fitness-club",
+    "credit": "Teshal Fitness Club / listing photo via Review Guru",
+    "alt": "Actual Teshal Fitness Club interior, including cardio machines and branded wall",
+    "visually_checked": true,
+    "rights_note": "Source credited; photo belongs to its original owner. No open licence verified.",
+    "photo_key": "gym-teshal"
+  },
+  {
+    "gym_id": "iron",
+    "file": "assets/gym-iron.webp",
+    "url": "https://tzwzeefmybclqglisjrc.supabase.co/storage/v1/object/public/gym-photos/8783c29d-2d49-4343-ba4f-1d25d3bfcdd7/1.jpg",
+    "source_url": "https://www.dailysweat.co/sri-lanka/kandy/iron-king-fitness-club-d602db",
+    "credit": "Iron King Fitness Club / traveller photo via Daily Sweat",
+    "alt": "Actual Iron King Kandy weight room with racks, benches and plates",
+    "visually_checked": true,
+    "rights_note": "Source credited; photo belongs to its original owner. No open licence verified.",
+    "photo_key": "gym-iron"
+  },
+  {
+    "gym_id": "royal",
+    "file": "assets/gym-royal.webp",
+    "url": "https://reviewguru.lk/uploads/businesses/royal-fitness/cover.jpg",
+    "source_url": "https://reviewguru.lk/biz/royal-fitness",
+    "credit": "Royal Fitness Dambulla / listing photo via Review Guru",
+    "alt": "Actual Royal Fitness Dambulla strength equipment and plate-loaded machines",
+    "visually_checked": true,
+    "rights_note": "Source credited; photo belongs to its original owner. No open licence verified.",
+    "photo_key": "gym-royal"
+  },
+  {
+    "gym_id": "marino",
+    "file": "assets/gym-marino.webp",
+    "url": "https://www.marinobeach.com/images/gym.jpg",
+    "source_url": "https://www.marinobeach.com/gym.php",
+    "credit": "Marino Beach Colombo",
+    "alt": "Actual official photograph of Marino Beach hotel fitness centre",
+    "visually_checked": true,
+    "rights_note": "Source credited; photo belongs to its original owner. No open licence verified.",
+    "photo_key": "gym-marino"
+  }
+]

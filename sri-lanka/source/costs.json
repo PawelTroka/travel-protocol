@@ -1,0 +1,786 @@
+{
+  "researched": "2026-12-14",
+  "scope": "Cost allowances andpublishedreferenceprices for two. No reservations, no contact with vendors.",
+  "fx": {
+    "USD_PLN": 4.1325,
+    "LKR_per_PLN": 80.3,
+    "USD_date": "2026-12-11",
+    "source_keys": [
+      "nbp",
+      "lkr"
+    ],
+    "note": "Reference rates, not card exchange quotes. Allow 2–3% FX reserve on foreign payments."
+  },
+  "flight_pln": 9396,
+  "hotel_total_usd": 3606,
+  "hotel_total_pln": 14902,
+  "paid_nights": 31,
+  "transfers": [
+    {
+      "id": "airport-south",
+      "date": "2026-12-20",
+      "from": "Bandaranaike International Airport (CMB)",
+      "to": "Seraya Retreat, Unawatuna",
+      "via": [],
+      "road_km": 155,
+      "road_km_range": [
+        150,
+        165
+      ],
+      "driving_hours": [
+        2.5,
+        3
+      ],
+      "schedule": {
+        "pickup": "15:15",
+        "arrival": "17:45–18:15"
+      },
+      "party_size": 2,
+      "mode": "Private air-conditioned sedan",
+      "cost": {
+        "currency": "LKR",
+        "low": 17500,
+        "base": 23000,
+        "high": 30000,
+        "low_pln": 218,
+        "base_pln": 286,
+        "high_pln": 374
+      },
+      "evidence": "Published fare references; budget rounds up for exact hotel and date.",
+      "sources": [
+        "cmb_fabloos",
+        "cmb_taxigo"
+      ],
+      "notes": "Fare is for both and luggage. Ask for flight monitoring, tolls, parking and immigration waiting in the final quote."
+    },
+    {
+      "id": "south-ella",
+      "date": "2027-01-02",
+      "from": "Seraya Retreat, Unawatuna",
+      "to": "Leisure Dream Inn, Ella",
+      "via": [
+        "Udawalawe National Park"
+      ],
+      "road_km": 225,
+      "road_km_range": [
+        215,
+        250
+      ],
+      "driving_hours": [
+        4.2,
+        5.5
+      ],
+      "schedule": {
+        "pickup": "12:00",
+        "safari": "14:20–18:00",
+        "arrival": "20:00–20:30",
+        "total_hours": [
+          8,
+          9
+        ]
+      },
+      "party_size": 2,
+      "mode": "Private air-conditioned sedan",
+      "cost": {
+        "currency": "USD",
+        "low": 145,
+        "base": 160,
+        "high": 190,
+        "low_pln": 599,
+        "base_pln": 661,
+        "high_pln": 785
+      },
+      "evidence": "USD 160 is a derived allocation within the published USD 310.86 combined package, after allocating USD 150.86 to the jeep and park tickets. Confirm the afternoon departure price.",
+      "sources": [
+        "safari",
+        "safari_timing",
+        "safari_distance1",
+        "safari_distance2"
+      ],
+      "notes": "Transport only here. Add US$150.86 once for jeep and park tickets. Keep luggage in the through-car. The old 09:00 start was a custom request, not the published schedule."
+    },
+    {
+      "id": "ella-kandy",
+      "date": "2027-01-09",
+      "from": "Leisure Dream Inn, Ella",
+      "to": "Fox Kandy",
+      "via": [],
+      "road_km": 140,
+      "road_km_range": [
+        130,
+        155
+      ],
+      "driving_hours": [
+        4.5,
+        6
+      ],
+      "schedule": {
+        "pickup": "08:00",
+        "arrival": "12:30–14:00"
+      },
+      "party_size": 2,
+      "mode": "Private air-conditioned sedan",
+      "cost": {
+        "currency": "LKR",
+        "low": 20000,
+        "base": 26500,
+        "high": 35000,
+        "low_pln": 249,
+        "base_pln": 330,
+        "high_pln": 436
+      },
+      "evidence": "Provider sedan reference LKR 25,690; exact hotel and road may differ.",
+      "sources": [
+        "ella"
+      ],
+      "notes": "Direct route estimate. A Nuwara Eliya tea stop/scenic detour needs extra time and a quote. Some map calculators give about 3h35 driving; the itinerary leaves space for hill roads and breaks."
+    },
+    {
+      "id": "kandy-sigiriya",
+      "date": "2027-01-12",
+      "from": "Fox Kandy",
+      "to": "Sigiriya Village",
+      "via": [],
+      "road_km": 95,
+      "road_km_range": [
+        90,
+        105
+      ],
+      "driving_hours": [
+        2.5,
+        3.5
+      ],
+      "schedule": {
+        "pickup": "07:30",
+        "arrival": "10:00–11:00"
+      },
+      "party_size": 2,
+      "mode": "Private air-conditioned sedan",
+      "cost": {
+        "currency": "LKR",
+        "low": 14000,
+        "base": 18000,
+        "high": 24000,
+        "low_pln": 174,
+        "base_pln": 224,
+        "high_pln": 299
+      },
+      "evidence": "Published town fares vary; exact hotel-to-hotel figure is a planning allowance.",
+      "sources": [
+        "kandy",
+        "sigiriya"
+      ],
+      "notes": "Usable private workspace before 14:45 must be arranged. Hotel check-in may be later."
+    },
+    {
+      "id": "sigiriya-colombo",
+      "date": "2027-01-16",
+      "from": "Sigiriya Village",
+      "to": "Marino Beach Colombo",
+      "via": [
+        "Dambulla Cave Temple"
+      ],
+      "road_km": 190,
+      "road_km_range": [
+        180,
+        205
+      ],
+      "driving_hours": [
+        4,
+        5.5
+      ],
+      "schedule": {
+        "pickup": "07:30",
+        "caves": "08:15–09:45",
+        "arrival": "13:30–15:00",
+        "total_hours": [
+          6,
+          7.5
+        ]
+      },
+      "party_size": 2,
+      "mode": "Private air-conditioned sedan",
+      "cost": {
+        "currency": "LKR",
+        "low": 28000,
+        "base": 33000,
+        "high": 43000,
+        "low_pln": 349,
+        "base_pln": 411,
+        "high_pln": 535
+      },
+      "evidence": "Town transfer advertisedLKR 28,180. Budget adds hotel access and90-minute temple waiting.",
+      "sources": [
+        "sigiriya",
+        "caves_distance"
+      ],
+      "notes": "Get waiting and parking included. Dambulla entry tickets remain in the activity budget."
+    },
+    {
+      "id": "colombo-airport",
+      "date": "2027-01-19",
+      "from": "Marino Beach Colombo",
+      "to": "Bandaranaike International Airport (CMB)",
+      "via": [],
+      "road_km": 36,
+      "road_km_range": [
+        36,
+        43
+      ],
+      "driving_hours": [
+        0.75,
+        1.25
+      ],
+      "schedule": {
+        "pickup": "20:50",
+        "arrival": "21:35–22:05",
+        "flight": "2027-01-20 02:40"
+      },
+      "party_size": 2,
+      "mode": "Private air-conditioned sedan",
+      "cost": {
+        "currency": "LKR",
+        "low": 8000,
+        "base": 8000,
+        "high": 12000,
+        "low_pln": 100,
+        "base_pln": 100,
+        "high_pln": 149
+      },
+      "evidence": "Published hotel-specific sedan fareLKR 8,000 all-in.",
+      "sources": [
+        "marino"
+      ],
+      "notes": "Keep the room through 20 Jan for the last workday and shower. No new hotel cost is added here. Recheck traffic before the final call."
+    }
+  ],
+  "transfer_base_total_pln": 2012,
+  "main_route_km_approx": 841,
+  "safari_split": {
+    "full_reference_usd": 310.86,
+    "transfer_usd": 160,
+    "jeep_and_entry_usd": 150.86,
+    "must_not_double_count": true,
+    "sources": [
+      "safari",
+      "safari_timing"
+    ],
+    "allocation_note": "USD 160 is the remainder of the published USD 310.86 combined price after USD 150.86 jeep and entry. Treat it as a budget allocation, not an independently bookable transfer quote."
+  },
+  "local_transport_crosscheck": {
+    "include_in_total": false,
+    "reason": "Parent will calculate per-outing rides plus gym transport and an errands buffer. The per-base values are crosschecks, not extra budget lines.",
+    "bases": [
+      {
+        "base": "Unawatuna",
+        "days": 13,
+        "cost": {
+          "currency": "LKR",
+          "low": 45000,
+          "base": 65000,
+          "high": 95000,
+          "low_pln": 560,
+          "base_pln": 809,
+          "high_pln": 1183
+        },
+        "scope": "All ordinary local trips including gyms, beach, Galle, lake, tea, PALM and Mirissa boat. NYE excluded."
+      },
+      {
+        "base": "Ella",
+        "days": 7,
+        "cost": {
+          "currency": "LKR",
+          "low": 12000,
+          "base": 17500,
+          "high": 28000,
+          "low_pln": 149,
+          "base_pln": 218,
+          "high_pln": 349
+        },
+        "scope": "Tuk-tuks to trailheads, bridge, pool club and gyms. Long waterfall excursions excluded."
+      },
+      {
+        "base": "Kandy",
+        "days": 3,
+        "cost": {
+          "currency": "LKR",
+          "low": 18000,
+          "base": 32000,
+          "high": 45000,
+          "low_pln": 224,
+          "base_pln": 399,
+          "high_pln": 560
+        },
+        "scope": "One Sunday car with tower and gardens plus local temple/gym rides."
+      },
+      {
+        "base": "Sigiriya",
+        "days": 4,
+        "cost": {
+          "currency": "LKR",
+          "low": 6000,
+          "base": 9000,
+          "high": 14000,
+          "low_pln": 75,
+          "base_pln": 112,
+          "high_pln": 174
+        },
+        "scope": "Climbs and gym rides. Balloon pickup included in flight package, no added fare."
+      },
+      {
+        "base": "Colombo",
+        "days": 4,
+        "cost": {
+          "currency": "LKR",
+          "low": 6000,
+          "base": 8000,
+          "high": 14000,
+          "low_pln": 75,
+          "base_pln": 100,
+          "high_pln": 174
+        },
+        "scope": "City rides, market and rooftop dinner. Hotel gym requires no transport."
+      }
+    ],
+    "base_total_pln": 1638
+  },
+  "food": {
+    "unit": "For both adults",
+    "days": 31,
+    "daily_lkr": {
+      "low": 6500,
+      "base": 10000,
+      "high": 15000
+    },
+    "daily_base_breakdown_lkr": {
+      "lunch": 3000,
+      "dinner": 4500,
+      "coffee": 1200,
+      "water_and_snacks": 1300
+    },
+    "paid_breakfast_mornings": 6,
+    "paid_breakfast_lkr_for_two": {
+      "low": 2000,
+      "base": 3000,
+      "high": 5000
+    },
+    "gross_food_for_trip": {
+      "currency": "LKR",
+      "low": 213500,
+      "base": 328000,
+      "high": 495000,
+      "low_pln": 2659,
+      "base_pln": 4085,
+      "high_pln": 6164
+    },
+    "meal_credits": [
+      {
+        "id": "palm",
+        "currency": "LKR",
+        "amount": 14000,
+        "when": "Two PALM day passes selected and credit spent on food and drink.",
+        "verified_by": "Parent activity research"
+      },
+      {
+        "id": "ravana",
+        "currency": "LKR",
+        "amount": 10000,
+        "when": "Corresponding main pool lounge selected and food credit verified.",
+        "verified_by": "Parent activity research"
+      },
+      {
+        "id": "sail_lunch",
+        "currency": "LKR",
+        "amount": 3000,
+        "when": "Whale sail selected with lunch included",
+        "evidence": "Estimate of the ordinary lunch displaced. Hotel breakfast is already paid, so no additional breakfast deduction."
+      },
+      {
+        "id": "alaia",
+        "currency": "USD",
+        "amount": 30,
+        "when": "Two ALĀIA party tickets selected instead of KAI and the bar credit spent.",
+        "verified_by": "Parent activity research"
+      }
+    ],
+    "net_standard_food_lkr": 301000,
+    "net_standard_food_pln": 3748,
+    "notes": [
+      "Breakfast is included in 24 of the 30 mornings actually spent in Sri Lanka. Only six breakfasts are purchased separately, three in Kandy and three in Colombo. No breakfast on 20 Jan because the flight leaves at 02:40.",
+      "Food envelopes allow for typical final bills. Do not add blanket service/tax again.",
+      "Virticle dinner, NYE drinks and optional Jetwing dinner need top-ups or replacements of ordinary meal allowances. Avoid duplicate full meals.",
+      "Beverage preferences can move this budget substantially. The default assumes water, cafés and occasional drinks."
+    ],
+    "sources": [
+      "food",
+      "food_tax",
+      "virticle",
+      "virticle_bar"
+    ]
+  },
+  "extras": [
+    {
+      "id": "nye-car",
+      "name": "New Year’s Eve private return car",
+      "cost": {
+        "currency": "LKR",
+        "low": 14000,
+        "base": 18000,
+        "high": 25000,
+        "low_pln": 174,
+        "base_pln": 224,
+        "high_pln": 311
+      },
+      "unit": "One car for two, two timed pickups",
+      "route_km_roundtrip": 56,
+      "minutes_each_way": [
+        45,
+        65
+      ],
+      "evidence": "Allowance based on ordinary one-way fare from LKR 6,600 and a peak-night margin. No NYE fare quoted.",
+      "sources": [
+        "nye_road",
+        "nye_fare"
+      ],
+      "notes": "Agree 20:50 Seraya pickup and 03:05 KAI pickup, holiday waiting and return in writing. If a day off is taken, amend outbound time."
+    },
+    {
+      "id": "data",
+      "name": "Two networks plus data top-ups",
+      "cost": {
+        "currency": "LKR",
+        "low": 3990,
+        "base": 6500,
+        "high": 15000,
+        "low_pln": 50,
+        "base_pln": 81,
+        "high_pln": 187
+      },
+      "unit": "Two people for 32 calendar dates",
+      "evidence": "Dialog 50 GB/month is LKR 2,450 plus Mobitel 30 GB/30 days at LKR 1,540. Add budget for renewal and backup usage.",
+      "sources": [
+        "dialog",
+        "mobitel"
+      ],
+      "notes": "One network on each phone provides two hotspot options. These packages supplement room Wi-Fi. A 30-day pack activated on 20 Dec may expire before the 19 Jan work block. Renew beforehand. Heavy video fallback can exceed the allowance."
+    },
+    {
+      "id": "laundry",
+      "name": "Four laundry loads",
+      "cost": {
+        "currency": "LKR",
+        "low": 6000,
+        "base": 12000,
+        "high": 20000,
+        "low_pln": 75,
+        "base_pln": 149,
+        "high_pln": 249
+      },
+      "unit": "About 24 kg total for two, including delivery margin",
+      "evidence": "Allowance. Colombo example LKR 150/kg standard or 300/kg express, 6 kg minimum. Tourist towns may be dearer.",
+      "sources": [
+        "laundry"
+      ],
+      "notes": "A reasonable long-stay default. Hotel per-piece laundering may cost much more."
+    },
+    {
+      "id": "insurance",
+      "name": "Travel insurance",
+      "cost": {
+        "currency": "PLN",
+        "low": 350,
+        "base": 700,
+        "high": 1100,
+        "low_pln": 350,
+        "base_pln": 700,
+        "high_pln": 1100
+      },
+      "unit": "Two adults for the whole trip",
+      "evidence": "Planning allowance, not an insurance quote.",
+      "sources": [],
+      "notes": "Use an actual policy quote and existing cover. Required cover depends on activities and medical history. Do not duplicate if already covered."
+    },
+    {
+      "id": "tips",
+      "name": "Optional tips",
+      "cost": {
+        "currency": "LKR",
+        "low": 5000,
+        "base": 10000,
+        "high": 20000,
+        "low_pln": 62,
+        "base_pln": 125,
+        "high_pln": 249
+      },
+      "unit": "Whole trip",
+      "evidence": "Discretionary allowance.",
+      "sources": [],
+      "notes": "Driver, jeep, housekeeping and guides. Pay if pleased. This is not a mandatory fee."
+    },
+    {
+      "id": "cash-card",
+      "name": "ATM and card fees",
+      "cost": {
+        "currency": "PLN",
+        "low": 25,
+        "base": 75,
+        "high": 180,
+        "low_pln": 25,
+        "base_pln": 75,
+        "high_pln": 180
+      },
+      "unit": "Whole trip",
+      "evidence": "Allowance for bank and ATM fees, depending on the card.",
+      "sources": [],
+      "notes": "Choose local currency at the terminal. Do not add the same charges to an FX buffer again."
+    },
+    {
+      "id": "poland-airport",
+      "name": "Home–GDN return ground transport",
+      "cost": {
+        "currency": "PLN",
+        "low": 140,
+        "base": 240,
+        "high": 400,
+        "low_pln": 140,
+        "base_pln": 240,
+        "high_pln": 400
+      },
+      "unit": "Both travellers, outbound and return",
+      "evidence": "Allowance for private rides.",
+      "sources": [],
+      "notes": "Replace with actual parking or ride cost if preferred."
+    },
+    {
+      "id": "airport-food",
+      "name": "GDN/Dubai airport food and drinks",
+      "cost": {
+        "currency": "PLN",
+        "low": 100,
+        "base": 220,
+        "high": 450,
+        "low_pln": 100,
+        "base_pln": 220,
+        "high_pln": 450
+      },
+      "unit": "Both journeys for two",
+      "evidence": "Allowance. Airline meals may reduce it.",
+      "sources": [],
+      "notes": "Separate from the 31 Sri Lanka days."
+    },
+    {
+      "id": "consumables",
+      "name": "Small supplies and replacements",
+      "cost": {
+        "currency": "PLN",
+        "low": 80,
+        "base": 160,
+        "high": 300,
+        "low_pln": 80,
+        "base_pln": 160,
+        "high_pln": 300
+      },
+      "unit": "Whole trip",
+      "evidence": "Allowance.",
+      "sources": [],
+      "notes": "Toiletries, laundry bags and minor replacements. Excludes new camera or clothes."
+    },
+    {
+      "id": "special-food-topups",
+      "name": "Virticle and New Year’s Eve food/drink top-ups",
+      "cost": {
+        "currency": "PLN",
+        "low": 150,
+        "base": 400,
+        "high": 850,
+        "low_pln": 150,
+        "base_pln": 400,
+        "high_pln": 850
+      },
+      "unit": "Two special evenings for two",
+      "evidence": "Allowance above the ordinary meal budget, based on the official Virticle menu.",
+      "sources": [
+        "virticle",
+        "virticle_bar"
+      ],
+      "notes": "If pricing these evenings in activity cards, remove this row. Optional Jetwing dinner requires its own incremental quote."
+    }
+  ],
+  "permits": {
+    "status": "Appropriate permission for planned remote work requires confirmation before booking.",
+    "passport_assumption": "Assumes both travellers have ordinary Polish passports. Change if different.",
+    "tourism_only": {
+      "initial_eta_usd_each": 0,
+      "extension_usd_each": 100,
+      "total_usd": 200,
+      "total_pln": 826,
+      "sources": [
+        "eta",
+        "extension"
+      ],
+      "note": "An extended tourist visa covers length of stay. It does not settle permission for remote work."
+    },
+    "remote_work": {
+      "visa_usd_each": 500,
+      "total_usd_two_independent_applicants": 1000,
+      "total_pln": 4132,
+      "sources": [
+        "nomad",
+        "visa_general"
+      ],
+      "note": "Official digital nomad fees. Eligibility, processing and additional documents must be confirmed. An unmarried partner cannot be assumed to qualify as a spouse. This replaces the tourist extension cost."
+    },
+    "length": "Arrival on 20 Dec 2026 and departure on 20 Jan 2027 touch 32 calendar dates. A 30-day permission falls short."
+  },
+  "sources": {
+    "nbp": {
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "ref": "turn845535200search0",
+      "evidence": "NBP table 241/A/NBP/2026, 11 December 2026, USD 4.1325 PLN."
+    },
+    "lkr": {
+      "url": "https://www.forexinvestors.com/exchange-rates/lkr-to-pln/",
+      "ref": "turn845535200search6",
+      "evidence": "Indicative market history around LKR80.2–80.7 per PLN, 11–14 December 2026. Rounded planning rate retained as LKR80.3 per PLN."
+    },
+    "cmb_fabloos": {
+      "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-unawatuna/",
+      "ref": "turn203982557view3",
+      "evidence": "Published sedan LKR17,500, 155km, 2.5–3h. Includes fuel, tolls, parking and waiting. Confirm exact hotel and arrival date."
+    },
+    "cmb_taxigo": {
+      "url": "https://taxigo.lk/taxi-routes/colombo-airport",
+      "ref": "turn206861656search10",
+      "evidence": "Airport to Unawatuna sedan LKR22,795, per car, 151km."
+    },
+    "safari": {
+      "url": "https://safa.lk/guides/safari-from-galle-and-unawatuna",
+      "ref": "turn174689948view0",
+      "evidence": "Published Galle/Unawatuna–Udawalawe–Ella reference US$310.86 for two including through-vehicle, private jeep and park tickets."
+    },
+    "safari_timing": {
+      "url": "https://safa.lk/guides/ella-to-the-coast-yala-or-udawalawe",
+      "ref": "turn185387347search1",
+      "evidence": "Unawatuna noon pickup, safari14:20–18:00, Ella around20:00. Dawn option03:30 pickup for06:00–10:00 safari. Afternoon price must be reconfirmed."
+    },
+    "safari_distance1": {
+      "url": "https://www.rome2rio.com/s/Unawatuna/Udawalawe-National-Park",
+      "ref": "turn791505518search1",
+      "evidence": "Approx134km to the park. Entrances and exact pickup change the route."
+    },
+    "safari_distance2": {
+      "url": "https://taxigo.lk/transfer/taxi-from-udawalawe-national-park-to-ella",
+      "ref": "turn791505518search0",
+      "evidence": "91km from park reference point to Ella."
+    },
+    "ella": {
+      "url": "https://taxigo.lk/transfer/taxi-from-ella-sri-lanka-to-kandy",
+      "ref": "turn203982557view0",
+      "evidence": "Published sedan LKR25,690 all-in, 134km. Quoted via Mahaweli roads. Allow more for hotel access, breaks or a scenic Nuwara Eliya route."
+    },
+    "kandy": {
+      "url": "https://srilankataxilist.com/taxi/kandy-to-sigiriya",
+      "ref": "turn203982557view2",
+      "evidence": "89.6 km, about 2h33. Published sedan price reference LKR 13,800 from 10 September. Confirm the exact hotel pickups and peak date."
+    },
+    "sigiriya": {
+      "url": "https://taxigo.lk/sigiriya-taxi-rates",
+      "ref": "turn762979462search2",
+      "evidence": "Published town-to-town sedan LKR 28,180, 176 km, 3h45. Confirm Dambulla visit waiting and the Marino hotel drop."
+    },
+    "caves_distance": {
+      "url": "https://www.rome2rio.com/s/Sigiriya-Village/Dambulla",
+      "ref": "turn791505518search23",
+      "evidence": "18.8km from Sigiriya Village to Dambulla."
+    },
+    "marino": {
+      "url": "https://taxigo.lk/transfer/taxi-from-marino-beach-colombo-to-colombo-bandaranaike-international-airport",
+      "ref": "turn203982557view1",
+      "evidence": "Hotel-specific sedan LKR 8,000 includes tolls, fuel, parking and driver. Published 36 km, 48 min reference."
+    },
+    "nye_road": {
+      "url": "https://www.unawatunataxi.com/taxi/68/unawatuna-to-from-weligama",
+      "ref": "turn185387347search5",
+      "evidence": "Town-to-town reference of 23 km, 35–45 min. Add Seraya/KAI access and holiday traffic."
+    },
+    "nye_fare": {
+      "url": "https://taxigo.lk/transfer/taxi-from-unawatuna-beach-to-weligama",
+      "ref": "turn780411243search14",
+      "evidence": "Ordinary one-way fare from LKR 6,600. NYE return planning range is an allowance, not a quoted event fare."
+    },
+    "food": {
+      "url": "https://www.thesrilankaguides.com/practical/budget-and-costs/",
+      "ref": "turn780411243search1",
+      "evidence": "Tourist restaurant meals LKR 1,500–4,000. Food budget is a scenario based on café/local meals, not a package."
+    },
+    "food_tax": {
+      "url": "https://blog.reservations.lk/sri-lanka-travel-costs-budget-guide/",
+      "ref": "turn780411243search0",
+      "evidence": "Restaurant/hotel menus may add service and taxes. Our spending envelopes intend to cover final bills."
+    },
+    "virticle": {
+      "url": "https://www.virticlebyjetwing.com/restaurant-menu",
+      "ref": "turn667290405view1",
+      "evidence": "Published mains include chicken LKR 3,500, tuna 4,800 and prawn 4,800. Imported steak mains are LKR 10,300–14,400. Confirm tax and service treatment."
+    },
+    "virticle_bar": {
+      "url": "https://www.virticlebyjetwing.com/bar-menu",
+      "ref": "turn667290405view2",
+      "evidence": "Official bar menu. Specific drinks determine final spend."
+    },
+    "dialog": {
+      "url": "https://dialog.lk/buy-best-tourist-sim-plan-in-sri-lanka",
+      "ref": "turn185321409view0",
+      "evidence": "Monthly tourist plans including tax are LKR 1,399 for 20 GB, 1,799 for 30 GB and 2,450 for 50 GB."
+    },
+    "mobitel": {
+      "url": "https://www.trc.gov.lk/content/files/tariff/tariff2026/TRC-M-PER-25-06-Mobitel%20Tourist%20Plans.pdf",
+      "ref": "turn185321409view2",
+      "evidence": "Regulator tariff including tax is LKR 1,540 for 30 GB/30 days, 821 for 15 GB/7 days, or 5,131 for unlimited data subject to FUP/30 days. Confirm the current counter offer."
+    },
+    "laundry": {
+      "url": "https://cliqwash.com/services/",
+      "ref": "turn762979462search0",
+      "evidence": "Colombo provider wash/dry/fold is LKR 150/kg standard or 300/kg express, minimum 6 kg. Delivery may cost extra. Coast/Ella tourist shops may charge more."
+    },
+    "eta": {
+      "url": "https://www.immigration.gov.lk/pages_s.php?id=60",
+      "ref": "turn286914956search0",
+      "evidence": "Polish nationals are eligible for free 30-day ETA from 25 May 2026. ETA still required before arrival. Extensions are charged."
+    },
+    "extension": {
+      "url": "https://www.immigration.gov.lk/pages_e.php?id=45-2",
+      "ref": "turn286914956search3",
+      "evidence": "Published tourist extension table lists USD 100/person through day 90 for Poland. This trip touches 32 calendar dates."
+    },
+    "nomad": {
+      "url": "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
+      "ref": "turn185321409view3",
+      "evidence": "Digital nomad visa is USD 500/year for the main applicant, spouse and each dependent. This is the overseas remote work category, subject to eligibility. A partner cannot automatically be treated as a spouse."
+    },
+    "visa_general": {
+      "url": "https://www.immigration.gov.lk/pages_e.php?id=14",
+      "ref": "turn286914956search5",
+      "evidence": "Visa rules limit permitted employment to the visa category. Appropriate permission remains to be confirmed."
+    }
+  },
+  "budget_rules": [
+    "Use attraction rides plus gym rides plus small errands, OR the local transport allowance. Never both.",
+    "Safari transfer USD 160 and jeep/entry USD 150.86 comprise the one USD 310.86 package.",
+    "All transfer costs are for the whole car. Food allowances are for both adults.",
+    "Balloon pickup is included in the flight package. No extra taxi line.",
+    "PALM and Ravana food credits reduce ordinary food cash only if actually redeemed. ALĀIA credit only applies if ALĀIA is selected.",
+    "Full Jetwing dinner replaces one ordinary dinner. A party table bottle replaces corresponding drinks.",
+    "Keep the 31st paid room night for 19 Jan work and a shower. Do not add a dayroom charge.",
+    "Hotel prices are from the preceding browser check. Do not call them freshly verified live availability.",
+    "Low/base/high values are planning allowances. Add a contingency to uncertain local spending after applying credits."
+  ],
+  "unpriced_or_excluded": [
+    "Optional baggage or seat upgrades, verify the airfare",
+    "Personal shopping and souvenirs",
+    "Travel photographer travel charge",
+    "New computer or camera equipment",
+    "Visa-related medical or document fees if required",
+    "Lost paid work time"
+  ]
+}

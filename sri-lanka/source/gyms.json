@@ -1,0 +1,942 @@
+{
+  "as_of": "2026-12-14",
+  "currency": "LKR",
+  "scope": "Venue logistics and costs for two people, Sri Lanka, 20 December 2026–20 January 2027",
+  "key_decision": "Unawatuna and Colombo support an easy everyday routine. Ella has the largest gym compromise; Sigiriya has a weaker verified local choice. Do not sell either as assured premium lifting convenience.",
+  "evidence_policy": "Official prices are marked official; traveller prices are historical reports; unquoted fees and all local transfers are planning allowances. Published hours can change around holidays. A 140 kgbench setup is not promised without a current equipment inventory.",
+  "route_policy": "Distances are road routes where stated, not straight-line separation. Car routing used public OSRM/OSM 14 Dec 2026. Displayed travel times add realistic local traffic/terrain allowance, not live traffic. Approximate venue pins explicitly labelled.",
+  "hotels": [
+    {
+      "id": "coast",
+      "base": "Unawatuna",
+      "hotel": "Seraya Retreat",
+      "checkin": "2026-12-20",
+      "checkout": "2027-01-02",
+      "nights": 13,
+      "lat": 6.022949,
+      "lon": 80.253861,
+      "coordinate_note": "Inherited hotel location from route research; use hotel name for navigation."
+    },
+    {
+      "id": "ella",
+      "base": "Ella",
+      "hotel": "Leisure Dream Inn",
+      "checkin": "2027-01-02",
+      "checkout": "2027-01-09",
+      "nights": 7,
+      "lat": 6.870058,
+      "lon": 81.046771,
+      "coordinate_note": "Hotel schema metadata on Expedia, exact published hotel pin.",
+      "sources": [
+        "leisure_hotel"
+      ]
+    },
+    {
+      "id": "kandy",
+      "base": "Kandy",
+      "hotel": "Fox Kandy by Fox Resorts",
+      "checkin": "2027-01-09",
+      "checkout": "2027-01-12",
+      "nights": 3,
+      "lat": 7.2754,
+      "lon": 80.6262,
+      "coordinate_note": "Corroborated hotel listing location.",
+      "sources": [
+        "fox_hotel"
+      ]
+    },
+    {
+      "id": "sigiriya",
+      "base": "Sigiriya",
+      "hotel": "Sigiriya Village",
+      "checkin": "2027-01-12",
+      "checkout": "2027-01-16",
+      "nights": 4,
+      "lat": 7.949608,
+      "lon": 80.761271,
+      "coordinate_note": "Inherited verified hotel location from route research; use hotel name for navigation."
+    },
+    {
+      "id": "colombo",
+      "base": "Colombo",
+      "hotel": "Marino Beach Colombo",
+      "checkin": "2027-01-16",
+      "checkout": "2027-01-20",
+      "nights": 4,
+      "lat": 6.9000496,
+      "lon": 79.8516646,
+      "coordinate_note": "Published business pin.",
+      "sources": [
+        "marino_hotel"
+      ]
+    }
+  ],
+  "gyms": [
+    {
+      "id": "friends",
+      "base": "coast",
+      "name": "GYM Friends & Fitness Sports Club",
+      "role": "Default everyday gym",
+      "lat": 6.0224063,
+      "lon": 80.2473848,
+      "coordinate_confidence": "Published precise venue pin",
+      "address": "26 CW+XX 6, A 2, Unawatuna",
+      "phone": "+94 77 354 3776",
+      "hours": "Mon–Sat 06:00–21:45; Sunday 05:45–13:00",
+      "hours_evidence": "Current business listing; holiday hours unconfirmed",
+      "equipment": "Two floors of free weights, barbells, benches, cable stations and machines. No AC. Actual photo confirms substantial lifting equipment; total available plates and rack safety specification unverified.",
+      "heavy_lifting_verdict": "Best convenient daily choice here. Confirm a 20 kg bar, enough plates and a suitable bench/rack for your normal loads on first visit.",
+      "cost_lkr_pp": 1000,
+      "cost_lkr_two": 2000,
+      "cost_status": "Reported March/April 2026 strength day pass",
+      "cardio_day_lkr_pp": 1500,
+      "weekly_lkr_pp": null,
+      "monthly_lkr_pp": null,
+      "membership_note": "A two-week or multi-entry price may save money; no current public rate verified. Budget uses 9 day passes.",
+      "route_km_oneway": 1.0,
+      "route_km_return": 2.0,
+      "route_evidence": "OSRM road route 0.9875 km; public OSM routing,14 Dec 2026",
+      "drive_mins_each way": [
+        5,
+        10
+      ],
+      "walk_mins_each way": [
+        15,
+        20
+      ],
+      "transport_return_lkr_two": 600,
+      "transport_return_lkr_range": [
+        400,
+        800
+      ],
+      "transport_evidence": "Planning allowance for a shared tuk-tuk, not a quoted fare; walking reduces this to zero.",
+      "total_time_minutes": [
+        90,
+        120
+      ],
+      "work_fit": "Easy before work; walk or short tuk-tuk, then breakfast.",
+      "sessions_pp": 9,
+      "provisional_dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "photo": "friends.jpg",
+      "sources": [
+        "friends_rates",
+        "friends_photo"
+      ],
+      "hotel": "Seraya Retreat",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=GYM%20Friends%20%26%20Fitness%20Sports%20Club%2C%2026CW%2BXX6%2C%20A2%2C%20Unawatuna",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Seraya%20Retreat%2C%20Sri%20Lanka&destination=GYM%20Friends%20%26%20Fitness%20Sports%20Club%2C%2026CW%2BXX6%2C%20A2%2C%20Unawatuna&travelmode=driving",
+      "source_urls": [
+        "https://gymnavigator.com/gyms/199785/gym-friends-and-fitness-sports-club/",
+        "https://reviewguru.lk/biz/gym-friends-fitness-sports-club"
+      ],
+      "photo_path": "research/gym-images/friends.jpg"
+    },
+    {
+      "id": "palm",
+      "base": "coast",
+      "name": "CrossFit Ceylon PALM",
+      "role": "One destination training day combined with PALM pool day",
+      "lat": 5.98936,
+      "lon": 80.38217,
+      "coordinate_confidence": "PALM property pin; gym within hotel",
+      "address": "PALM Sri Lanka, Ahangama",
+      "phone": null,
+      "hours": "Open-gym timetable must be checked with PALM; class slots differ",
+      "hours_evidence": "Official rates verified; current holiday timetable not captured",
+      "equipment": "Purpose-built functional training space with barbells and rig; access to open gym rather than a class is the relevant purchase.",
+      "heavy_lifting_verdict": "Good aspirational training setting; ask about open-gym times, bench availability and plate stock.",
+      "cost_lkr_pp": 3000,
+      "cost_lkr_two": 6000,
+      "cost_status": "Official published open-gym drop-in",
+      "weekly_lkr_pp": 17500,
+      "monthly_lkr_pp": 26000,
+      "membership_note": "Weekly unlimited membership costs LKR 17,500 and includes classes and open gym; monthly open gym costs LKR 26,000. The pool pass does not include gym access.",
+      "route_km_oneway": 19.1,
+      "route_km_return": 38.2,
+      "route_evidence": "OSRM road route 19.112 km to PALM property,14 Dec 2026",
+      "drive_mins_each way": [
+        40,
+        55
+      ],
+      "walk_mins_each way": null,
+      "transport_return_lkr_two": 0,
+      "transport_return_lkr_range": [
+        0,
+        0
+      ],
+      "transport_evidence": "Incrementalgym transport 0: use existing PALM attraction day transport line. This is not a free transfer.",
+      "total_time_minutes": [
+        180,
+        210
+      ],
+      "work_fit": "Sunday 27 December: train for 75–90 minutes as part of the PALM pool and food day.",
+      "sessions_pp": 1,
+      "provisional_dates": [
+        "2026-12-27"
+      ],
+      "photo": null,
+      "photo_note": "Use existing PALM gym image already sourced by main project; no extra copy fetched.",
+      "sources": [
+        "palm_rates"
+      ],
+      "hotel": "Seraya Retreat",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=CrossFit%20Ceylon%20PALM%2C%20PALM%20Sri%20Lanka%2C%20Ahangama",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Seraya%20Retreat%2C%20Sri%20Lanka&destination=CrossFit%20Ceylon%20PALM%2C%20PALM%20Sri%20Lanka%2C%20Ahangama&travelmode=driving",
+      "source_urls": [
+        "https://crossfitceylon.com/palm/pricing/"
+      ]
+    },
+    {
+      "id": "power_ella",
+      "base": "ella",
+      "name": "Power Gym Ella",
+      "role": "Unverified central candidate — do not rely on it yet",
+      "lat": 6.873606,
+      "lon": 81.048993,
+      "coordinate_confidence": "Approximate Ella town-center pin, not a verified gym entrance",
+      "address": "Directory gives No. 2 Ella–Passara Road, Ella",
+      "phone": "+94 77 406 3014",
+      "hours": "24 hours claimed by one directory",
+      "hours_evidence": "Uncorroborated. Do not promise 24-hour access.",
+      "equipment": "No dependable equipment inventory or interior photos found.",
+      "heavy_lifting_verdict": "Unknown. Cannot honestly call this suitable for an advanced lifter.",
+      "cost_lkr_pp": null,
+      "cost_lkr_two": null,
+      "cost_status": "One directory claims EUR 2.90/day; no confirmed LKR rate",
+      "budget_allowance_lkr_pp": 1500,
+      "weekly_lkr_pp": null,
+      "monthly_lkr_pp": null,
+      "membership_note": "Do not use cheap advertised price as a guaranteed trip cost.",
+      "route_km_oneway": 0.8,
+      "route_km_return": 1.6,
+      "route_evidence": "OSRM 0.770 km toapproximate towncenter, not a confirmed gym location",
+      "drive_mins_each way": [
+        5,
+        10
+      ],
+      "walk_mins_each way": [
+        10,
+        15
+      ],
+      "transport_return_lkr_two": 600,
+      "transport_return_lkr_range": [
+        400,
+        800
+      ],
+      "transport_evidence": "Planning allowance only; irrelevant until venue pin is confirmed.",
+      "total_time_minutes": [
+        90,
+        120
+      ],
+      "work_fit": "Would be the easiest Ella commute if the venue and equipment are confirmed.",
+      "sessions_pp": 0,
+      "photo": null,
+      "photo_note": "Equipment photos not verified",
+      "sources": [
+        "power"
+      ],
+      "hotel": "Leisure Dream Inn",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Power%20Gym%20Ella%2C%20Directory%20gives%20No.2Ella%E2%80%93PassaraRoad%2C%20Ella",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Leisure%20Dream%20Inn%2C%20Sri%20Lanka&destination=Power%20Gym%20Ella%2C%20Directory%20gives%20No.2Ella%E2%80%93PassaraRoad%2C%20Ella&travelmode=driving",
+      "source_urls": [
+        "https://www.wheretolift.eu/gyms/power-gym-ella/"
+      ]
+    },
+    {
+      "id": "fitforward",
+      "base": "ella",
+      "name": "Ella Fit Forward Gym",
+      "role": "Photographed nearby option; operation must be confirmed",
+      "lat": 6.8717791,
+      "lon": 81.0583154,
+      "coordinate_confidence": "Precise published venue coordinate",
+      "address": "3 rd Mile Post, Ella–Passara Road",
+      "phone": "+94 76 795 8590",
+      "hours": "07:00–21:00 daily listed; another directory marks temporarily closed",
+      "hours_evidence": "Conflicting operation status: Top-Rated page updated 26 Oct 2026 says temporarily closed; business search shows open.",
+      "equipment": "Actual interior photo shows machines, benches and a small free-weight area. Visitor reports say dumbbells mostly 20 kg with a few heavier options and no proper free-bar bench.",
+      "heavy_lifting_verdict": "Maintenance/accessory sessions plausible; weak choice for heavy bench work. Confirm reopening and equipment before making this the everyday plan.",
+      "cost_lkr_pp": 2100,
+      "cost_lkr_two": 4200,
+      "cost_status": "Visitor-reported drop-in; used as a planning allowance pending reopening confirmation",
+      "weekly_lkr_pp": null,
+      "monthly_lkr_pp": null,
+      "membership_note": "No current weekly rate verified.",
+      "route_km_oneway": 2.1,
+      "route_km_return": 4.2,
+      "route_evidence": "OSRM road route 2.102 km from exact Leisure Dream Inn pin,14 Dec 2026",
+      "drive_mins_each way": [
+        8,
+        15
+      ],
+      "walk_mins_each way": [
+        30,
+        40
+      ],
+      "transport_return_lkr_two": 1600,
+      "transport_return_lkr_range": [
+        1200,
+        2000
+      ],
+      "transport_evidence": "Shared tuk-tuk planning allowance, not a quote.",
+      "total_time_minutes": [
+        105,
+        135
+      ],
+      "work_fit": "Before work if open; nearby but hilly road makes a tuk-tuk more convenient.",
+      "sessions_pp": 4,
+      "provisional_dates": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-08"
+      ],
+      "photo": "fitforward.jpg",
+      "sources": [
+        "fitforward",
+        "fitforward_listing"
+      ],
+      "hotel": "Leisure Dream Inn",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Ella%20Fit%20Forward%20Gym%2C%203rd%20Mile%20Post%2C%20Ella%E2%80%93PassaraRoad",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Leisure%20Dream%20Inn%2C%20Sri%20Lanka&destination=Ella%20Fit%20Forward%20Gym%2C%203rd%20Mile%20Post%2C%20Ella%E2%80%93PassaraRoad&travelmode=driving",
+      "source_urls": [
+        "https://www.top-rated.online/cities/Kithal%2BElla/place/p/10219071/Ella%2BFit%2BForward%2BGym",
+        "https://www.ellopages.com/listing/ellafitforwardgym"
+      ],
+      "photo_path": "research/gym-images/fitforward.jpg"
+    },
+    {
+      "id": "teshal",
+      "base": "ella",
+      "name": "Teshal Fitness Club",
+      "role": "Best evidenced serious lifting option near Ella; long commute",
+      "lat": 6.833875,
+      "lon": 80.988812,
+      "coordinate_confidence": "Official Google Maps destination link",
+      "address": "24 Beragala–Hali Ela Highway, Bandarawela",
+      "phone": "+94 76 752 1368",
+      "hours": "06:00–22:00 daily",
+      "hours_evidence": "Official website",
+      "equipment": "Officially advertises dumbbells to 60 kg, Olympic power cages, competition bars, deadlift platforms and Arsenal Strength machines.",
+      "heavy_lifting_verdict": "Strongest verified equipment fit around Ella. A daily 25–40 min commute each way undermines everyday lifestyle; use one heavy session or negotiate membership if switching all Ella training here.",
+      "cost_lkr_pp": 3000,
+      "cost_lkr_two": 6000,
+      "cost_status": "Visitor-reported day pass; official site publishes memberships instead",
+      "weekly_lkr_pp": null,
+      "monthly_lkr_pp": 4500,
+      "couple_monthly_lkr": 8000,
+      "admission_lkr_pp": 2000,
+      "membership_note": "Official monthly rates: LKR 4,500 per person or LKR 8,000 for a couple. LKR 2,000 admission appears for monthly and six-month plans. Confirm visitor eligibility and whether admission applies per person before assuming these lower total rates.",
+      "route_km_oneway": 11.6,
+      "route_km_return": 23.2,
+      "route_evidence": "OSRM road route 11.635 km,14 Dec 2026; mountainous traffic makes freeflow ETA unrealistic",
+      "drive_mins_each way": [
+        25,
+        40
+      ],
+      "walk_mins_each way": null,
+      "transport_return_lkr_two": 5000,
+      "transport_return_lkr_range": [
+        4000,
+        6000
+      ],
+      "transport_evidence": "Shared roundtrip tuk/car planning allowance; no quote.",
+      "total_time_minutes": [
+        140,
+        180
+      ],
+      "work_fit": "Allow a whole morning, still possible before work. Leave around 08:00, train for 90 minutes and return before 11:30 with a buffer.",
+      "sessions_pp": 1,
+      "provisional_dates": [
+        "2027-01-07"
+      ],
+      "photo": "teshal.jpg",
+      "sources": [
+        "teshal_official",
+        "teshal_rates"
+      ],
+      "hotel": "Leisure Dream Inn",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Teshal%20Fitness%20Club%2C%2024Beragala%E2%80%93HaliElaHighway%2C%20Bandarawela",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Leisure%20Dream%20Inn%2C%20Sri%20Lanka&destination=Teshal%20Fitness%20Club%2C%2024Beragala%E2%80%93HaliElaHighway%2C%20Bandarawela&travelmode=driving",
+      "source_urls": [
+        "https://www.teshalfitnessclub.com/",
+        "https://reviewguru.lk/biz/teshal-fitness-club"
+      ],
+      "photo_path": "research/gym-images/teshal.jpg"
+    },
+    {
+      "id": "iron",
+      "base": "kandy",
+      "name": "Iron King Fitness Club",
+      "role": "Default Kandy strength gym",
+      "lat": 7.291041,
+      "lon": 80.646742,
+      "coordinate_confidence": "Exact embedded venue coordinate",
+      "address": "Sangamitta Mawatha, Kandy",
+      "phone": "+94 77 875 1557",
+      "hours": "Mon–Sat 06:00–20:00; Sunday closed",
+      "hours_evidence": "Directory last checked September 2026; holiday hours may vary",
+      "equipment": "Old-school racks, barbells, benches, machines and plates visible in actual traveller photos. Total plate stock and bench safety details not verified.",
+      "heavy_lifting_verdict": "Good candidate for serious training; ask about available load. Fox hotel is on a hill, so the commute is longer than map proximity suggests.",
+      "cost_lkr_pp": 2000,
+      "cost_lkr_two": 4000,
+      "cost_status": "Reported 29 Jan 2026 day pass",
+      "weekly_lkr_pp": null,
+      "monthly_lkr_pp": null,
+      "membership_note": "Only two visits planned; daily rates used.",
+      "route_km_oneway": 5.9,
+      "route_km_return": 11.8,
+      "route_evidence": "OSRM road route 5.9047 km from Fox Kandy 7.2754,80.6262;14 Dec 2026",
+      "drive_mins_each way": [
+        20,
+        35
+      ],
+      "walk_mins_each way": [
+        75,
+        100
+      ],
+      "transport_return_lkr_two": 2000,
+      "transport_return_lkr_range": [
+        1600,
+        2600
+      ],
+      "transport_evidence": "Shared tuk-tuk return allowance; not a quote.",
+      "total_time_minutes": [
+        130,
+        165
+      ],
+      "work_fit": "Monday morning fits; schedule the other visit after Saturday arrival. Closed Sunday 10 January.",
+      "sessions_pp": 2,
+      "provisional_dates": [
+        "2027-01-09",
+        "2027-01-11"
+      ],
+      "photo": "iron2.jpg",
+      "sources": [
+        "iron",
+        "iron_location"
+      ],
+      "hotel": "Fox Kandy by Fox Resorts",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Iron%20King%20Fitness%20Club%2C%20SangamittaMawatha%2C%20Kandy",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Fox%20Kandy%20by%20Fox%20Resorts%2C%20Sri%20Lanka&destination=Iron%20King%20Fitness%20Club%2C%20SangamittaMawatha%2C%20Kandy&travelmode=driving",
+      "source_urls": [
+        "https://www.dailysweat.co/sri-lanka/kandy/iron-king-fitness-club-d602db",
+        "https://www.ellopages.com/listing/ironkingfitnessclub-kandy"
+      ],
+      "photo_path": "research/gym-images/iron2.jpg"
+    },
+    {
+      "id": "sri",
+      "base": "sigiriya",
+      "name": "Sri Gym",
+      "role": "Local convenience candidate; confirm before relying",
+      "lat": 7.9400906,
+      "lon": 80.7279357,
+      "coordinate_confidence": "Precise directory coordinate, current operation unconfirmed",
+      "address": "Coop City Building, Sigiriya Road, Kimbissa",
+      "phone": "+94 77 187 6198",
+      "hours": "05:00–22:00 daily listed",
+      "hours_evidence": "Old directory listing; operation and holiday hours not verified",
+      "equipment": "No current interior equipment photographs or reliable inventory found.",
+      "heavy_lifting_verdict": "Potential low-friction local sessions; cannot verify a rack or plates sufficient for heavy lifting. Royal in Dambulla is the evidenced fallback.",
+      "cost_lkr_pp": 1000,
+      "cost_lkr_two": 2000,
+      "cost_status": "Budget allowance only — not a published fee",
+      "fee_estimate_range_lkr_pp": [
+        500,
+        1500
+      ],
+      "weekly_lkr_pp": null,
+      "monthly_lkr_pp": null,
+      "membership_note": "Call or inspect on arrival; if unsuitable switch session budget to Royal.",
+      "route_km_oneway": 4.4,
+      "route_km_return": 8.8,
+      "route_evidence": "OSRM road route 4.3653 km from Sigiriya Village pin,14 Dec 2026",
+      "drive_mins_each way": [
+        10,
+        15
+      ],
+      "walk_mins_each way": [
+        50,
+        65
+      ],
+      "transport_return_lkr_two": 1800,
+      "transport_return_lkr_range": [
+        1400,
+        2400
+      ],
+      "transport_evidence": "Shared tuk-tuk planning allowance, not a quote.",
+      "total_time_minutes": [
+        105,
+        130
+      ],
+      "work_fit": "Fits before work if open; a balloon morning may need a shorter session or a different gym day.",
+      "sessions_pp": 2,
+      "provisional_dates": [],
+      "photo": null,
+      "photo_note": "Equipment photos not verified",
+      "sources": [
+        "sri",
+        "sri_contact"
+      ],
+      "hotel": "Sigiriya Village",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Sri%20Gym%2C%20CoopCityBuilding%2C%20SigiriyaRoad%2C%20Kimbissa",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Sigiriya%20Village%2C%20Sri%20Lanka&destination=Sri%20Gym%2C%20CoopCityBuilding%2C%20SigiriyaRoad%2C%20Kimbissa&travelmode=driving",
+      "source_urls": [
+        "https://lk.near-place.com/sri-gym-kimbissa",
+        "https://rainbowpages.lk/health/fitness-centre/sri-gym/"
+      ]
+    },
+    {
+      "id": "royal",
+      "base": "sigiriya",
+      "name": "Royal Fitness Dambulla",
+      "role": "Heavy lifting fallback / one stronger session",
+      "lat": 7.87051,
+      "lon": 80.65151,
+      "coordinate_confidence": "Approximate New Bus Stand neighborhood marker; NOT a verified gym entrance. Use name/place ID route link.",
+      "place_id": "ChIJM5BqBACl_DoRiSBKy4go-FU",
+      "address": "New Economic Center Road, near new bus stand, Dambulla",
+      "phone": "+94 76 975 9230",
+      "hours": "04:30–22:30 daily listed",
+      "hours_evidence": "Current business listings; reconfirm early morning opening",
+      "equipment": "Visitor describes rack with barbell and dumbbells to 50 kg, numerous machines; photo confirms substantial plate-loaded/machine space.",
+      "heavy_lifting_verdict": "Better documented strength equipment than Sri Gym ; 30–40 min each way makes frequent visits poor everyday value from Sigiriya.",
+      "cost_lkr_pp": 3000,
+      "cost_lkr_two": 6000,
+      "cost_status": "Visitor report explicitly dated Dec 2025, corroborated by other visitors; not a current quote",
+      "weekly_lkr_pp": null,
+      "monthly_lkr_pp": null,
+      "membership_note": "Ask for multi-visit rate if Sri Gym unavailable; public weekly rate unknown.",
+      "route_km_oneway": 19.0,
+      "route_km_return": 38.0,
+      "route_km_range": [
+        18,
+        21
+      ],
+      "route_evidence": "Planning road distance to Dambulla New Bus Stand area; exact entrance not verified",
+      "drive_mins_each way": [
+        30,
+        40
+      ],
+      "walk_mins_each way": null,
+      "transport_return_lkr_two": 6000,
+      "transport_return_lkr_range": [
+        5000,
+        7000
+      ],
+      "transport_evidence": "Shared tuk-tuk/car return planning allowance, not a quote.",
+      "total_time_minutes": [
+        150,
+        180
+      ],
+      "work_fit": "Allow a whole morning including 90 minutes of training. Combine with Dambulla only if the attraction schedule leaves enough time.",
+      "sessions_pp": 1,
+      "provisional_dates": [],
+      "photo": "royal.jpg",
+      "sources": [
+        "royal",
+        "royal_location",
+        "royal_area"
+      ],
+      "hotel": "Sigiriya Village",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Royal+Fitness+Dambulla&query_place_id=ChIJM5BqBACl_DoRiSBKy4go-FU",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Sigiriya%20Village%2C%20Sri%20Lanka&destination=Royal%20Fitness%20Dambulla%2C%20NewEconomicCenterRoad%2C%20near%20newbusstand%2C%20Dambulla&travelmode=driving&destination_place_id=ChIJM5BqBACl_DoRiSBKy4go-FU",
+      "source_urls": [
+        "https://reviewguru.lk/biz/royal-fitness",
+        "https://pinkbazaar.in/service/royal-fitness-136219/",
+        "https://mapcarta.com/W191390686"
+      ],
+      "photo_path": "research/gym-images/royal.jpg"
+    },
+    {
+      "id": "marino",
+      "base": "colombo",
+      "name": "Marino Beach Fitness Centre",
+      "role": "Included onsite everyday gym",
+      "lat": 6.9000496,
+      "lon": 79.8516646,
+      "coordinate_confidence": "Hotel location; gym onsite",
+      "address": "590 Marine Drive, Colombo 03",
+      "phone": null,
+      "hours": "06:00–23:00 daily",
+      "hours_evidence": "Official hotel website",
+      "equipment": "1,860 sqft fitness center, treadmills, bikes, cross-trainers, rowing machines and dumbbells; actual official photo shows benches and resistance equipment.",
+      "heavy_lifting_verdict": "Excellent convenience for maintaining routine. A free Olympic bar bench and enough plates for 140 kg are not verified; request inventory if maximal bench training is essential.",
+      "cost_lkr_pp": 0,
+      "cost_lkr_two": 0,
+      "cost_status": "Hotel guest use assumed included as an onsite amenity; confirm booking terms",
+      "weekly_lkr_pp": 0,
+      "monthly_lkr_pp": null,
+      "membership_note": "No external membership needed for ordinary hotel gym use.",
+      "route_km_oneway": 0,
+      "route_km_return": 0,
+      "route_evidence": "Onsite",
+      "drive_mins_each way": [
+        0,
+        0
+      ],
+      "walk_mins_each way": [
+        2,
+        5
+      ],
+      "transport_return_lkr_two": 0,
+      "transport_return_lkr_range": [
+        0,
+        0
+      ],
+      "transport_evidence": "Onsite, no transfer",
+      "total_time_minutes": [
+        75,
+        100
+      ],
+      "work_fit": "Best gym convenience of all five bases: morning training, then breakfast or pool.",
+      "sessions_pp": 2,
+      "provisional_dates": [
+        "2027-01-17",
+        "2027-01-19"
+      ],
+      "photo": "marino.jpg",
+      "sources": [
+        "marino"
+      ],
+      "hotel": "Marino Beach Colombo",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Marino%20Beach%20Fitness%20Centre%2C%20590MarineDrive%2C%20Colombo03",
+      "route_url": "https://www.google.com/maps/dir/?api=1&origin=Marino%20Beach%20Colombo%2C%20Sri%20Lanka&destination=Marino%20Beach%20Fitness%20Centre%2C%20590MarineDrive%2C%20Colombo03&travelmode=driving",
+      "source_urls": [
+        "https://www.marinobeach.com/gym.php"
+      ],
+      "photo_path": "research/gym-images/marino.jpg"
+    }
+  ],
+  "photos": [
+    {
+      "gym_id": "friends",
+      "file": "friends.jpg",
+      "url": "https://reviewguru.lk/uploads/businesses/gym-friends-fitness-sports-club/cover.jpg",
+      "source_url": "https://reviewguru.lk/biz/gym-friends-fitness-sports-club",
+      "credit": "GYM Friends & Fitness / listing photo via Review Guru",
+      "alt": "Actual interior of Friends & Fitness Unawatuna with benches and resistance equipment",
+      "visually_checked": true,
+      "local_path": "/workspace/scratch/903e0e3a5c97/research/gym-images/friends.jpg",
+      "rights_note": "Source credited; photo belongs to its original owner. No open licence verified."
+    },
+    {
+      "gym_id": "fitforward",
+      "file": "fitforward.jpg",
+      "url": "https://cdn.top-rated.online/places/ChIJ54p3t09k5DoRg7ZZ6gGej_s/0235451bfe2f71b0e923b45caf7dc8eafc7032d3dc641822181f478cca049de0-r1-768w.webp",
+      "source_url": "https://www.top-rated.online/cities/Kithal%2BElla/place/p/10219071/Ella%2BFit%2BForward%2BGym",
+      "credit": "Ella Fit Forward / listing photo via Top-Rated.online",
+      "alt": "Actual Ella Fit Forward interior with its name on the wall and strength machines",
+      "visually_checked": true,
+      "local_path": "/workspace/scratch/903e0e3a5c97/research/gym-images/fitforward.jpg",
+      "rights_note": "Source credited; photo belongs to its original owner. No open licence verified."
+    },
+    {
+      "gym_id": "teshal",
+      "file": "teshal.jpg",
+      "url": "https://reviewguru.lk/uploads/businesses/teshal-fitness-club/cover.jpg",
+      "source_url": "https://reviewguru.lk/biz/teshal-fitness-club",
+      "credit": "Teshal Fitness Club / listing photo via Review Guru",
+      "alt": "Actual Teshal Fitness Club interior, including cardio machines and branded wall",
+      "visually_checked": true,
+      "local_path": "/workspace/scratch/903e0e3a5c97/research/gym-images/teshal.jpg",
+      "rights_note": "Source credited; photo belongs to its original owner. No open licence verified."
+    },
+    {
+      "gym_id": "iron",
+      "file": "iron2.jpg",
+      "url": "https://tzwzeefmybclqglisjrc.supabase.co/storage/v1/object/public/gym-photos/8783c29d-2d49-4343-ba4f-1d25d3bfcdd7/1.jpg",
+      "source_url": "https://www.dailysweat.co/sri-lanka/kandy/iron-king-fitness-club-d602db",
+      "credit": "Iron King Fitness Club / traveller photo via Daily Sweat",
+      "alt": "Actual Iron King Kandy weight room with racks, benches and plates",
+      "visually_checked": true,
+      "local_path": "/workspace/scratch/903e0e3a5c97/research/gym-images/iron2.jpg",
+      "rights_note": "Source credited; photo belongs to its original owner. No open licence verified."
+    },
+    {
+      "gym_id": "royal",
+      "file": "royal.jpg",
+      "url": "https://reviewguru.lk/uploads/businesses/royal-fitness/cover.jpg",
+      "source_url": "https://reviewguru.lk/biz/royal-fitness",
+      "credit": "Royal Fitness Dambulla / listing photo via Review Guru",
+      "alt": "Actual Royal Fitness Dambulla strength equipment and plate-loaded machines",
+      "visually_checked": true,
+      "local_path": "/workspace/scratch/903e0e3a5c97/research/gym-images/royal.jpg",
+      "rights_note": "Source credited; photo belongs to its original owner. No open licence verified."
+    },
+    {
+      "gym_id": "marino",
+      "file": "marino.jpg",
+      "url": "https://www.marinobeach.com/images/gym.jpg",
+      "source_url": "https://www.marinobeach.com/gym.php",
+      "credit": "Marino Beach Colombo",
+      "alt": "Actual official photograph of Marino Beach hotel fitness centre",
+      "visually_checked": true,
+      "local_path": "/workspace/scratch/903e0e3a5c97/research/gym-images/marino.jpg",
+      "rights_note": "Source credited; photo belongs to its original owner. No open licence verified."
+    }
+  ],
+  "sources": {
+    "friends_rates": {
+      "url": "https://gymnavigator.com/gyms/199785/gym-friends-and-fitness-sports-club/",
+      "type": "traveller reviews",
+      "claim": "March and April 2026 visitors report LKR 1,000 for strength entry; March review LKR 1,500 including cardio. Coordinates from page structured data.",
+      "ref": "turn485688421view1"
+    },
+    "friends_photo": {
+      "url": "https://reviewguru.lk/biz/gym-friends-fitness-sports-club",
+      "type": "business listing",
+      "claim": "Venue interior photo.",
+      "ref": "turn623609819view1"
+    },
+    "palm_rates": {
+      "url": "https://crossfitceylon.com/palm/pricing/",
+      "type": "official",
+      "claim": "Open gym drop-in LKR 3,000; weekly unlimited 17,500; monthly open gym 26,000.",
+      "ref": "turn698248656view0"
+    },
+    "power": {
+      "url": "https://www.wheretolift.eu/gyms/power-gym-ella/",
+      "type": "single directory, weak verification",
+      "claim": "Advertises EUR 2.90/day and 24 h, but no equipment photos or useful reviews.",
+      "ref": "turn485688421view0"
+    },
+    "fitforward": {
+      "url": "https://www.top-rated.online/cities/Kithal%2BElla/place/p/10219071/Ella%2BFit%2BForward%2BGym",
+      "type": "business listing and reviews",
+      "claim": "Location and photo; page marked temporarily closed and last updated 26 Oct 2026, conflicting with other listing hours.",
+      "ref": "turn129520212view0"
+    },
+    "fitforward_listing": {
+      "url": "https://www.ellopages.com/listing/ellafitforwardgym",
+      "type": "business listing",
+      "claim": "Phone and address. Live business search reports LKR 2,100 visitor entry and light free-weight limitations.",
+      "ref": "turn623609819view2"
+    },
+    "teshal_official": {
+      "url": "https://www.teshalfitnessclub.com/",
+      "type": "official",
+      "claim": "06:00–22:00, power cages, competition bars, deadlift platforms, dumbbells to 60 kg; membership rates.",
+      "ref": "turn395535524view0"
+    },
+    "teshal_rates": {
+      "url": "https://reviewguru.lk/biz/teshal-fitness-club",
+      "type": "visitor review",
+      "claim": "Reported LKR 3,000 day pass; venue photo.",
+      "ref": "turn310559108view1"
+    },
+    "iron": {
+      "url": "https://www.dailysweat.co/sri-lanka/kandy/iron-king-fitness-club-d602db",
+      "type": "traveller gym directory and review",
+      "claim": "LKR 2,000/day reported 29 Jan 2026; 06–20 Mon–Sat/Sunday closed, equipment photos.",
+      "ref": "turn129520212view1"
+    },
+    "iron_location": {
+      "url": "https://www.ellopages.com/listing/ironkingfitnessclub-kandy",
+      "type": "business listing",
+      "claim": "Exact embedded coordinates 7.291041,80.646742.",
+      "ref": "turn708928964search3"
+    },
+    "sri": {
+      "url": "https://lk.near-place.com/sri-gym-kimbissa",
+      "type": "older directory",
+      "claim": "Coordinates 7.9400906,80.7279357 and 05–22 hours; recent operation/equipment not established.",
+      "ref": "turn485688421view4"
+    },
+    "sri_contact": {
+      "url": "https://rainbowpages.lk/health/fitness-centre/sri-gym/",
+      "type": "business directory",
+      "claim": "Coop City Building, Kimbissa; phone+94771876198.",
+      "ref": "turn160107944search6"
+    },
+    "royal": {
+      "url": "https://reviewguru.lk/biz/royal-fitness",
+      "type": "visitor reviews and business listing",
+      "claim": "LKR 3,000/day (explicitly Dec 2025 report); rack and dumbbells to 50 kg. Photo and opening hours.",
+      "ref": "turn669665034search4"
+    },
+    "royal_location": {
+      "url": "https://pinkbazaar.in/service/royal-fitness-136219/",
+      "type": "business listing",
+      "claim": "Near new bus stand, New Economic Center Road Dambulla; place IDCh IJM 5 Bq BACl_Do Ri SBKy 4 go-FU.",
+      "ref": "turn669665034search7"
+    },
+    "royal_area": {
+      "url": "https://mapcarta.com/W191390686",
+      "type": "OpenStreetMap-derived",
+      "claim": "Dambulla New Bus Station area coordinate only; approximate orientation pin for Royal, not exact entrance.",
+      "ref": "turn669665034search0"
+    },
+    "marino": {
+      "url": "https://www.marinobeach.com/gym.php",
+      "type": "official",
+      "claim": "06:00–23:00,1,860 sqft, machines/cardio/dumbbells and actual gym photo.",
+      "ref": "turn485688421view5"
+    },
+    "leisure_hotel": {
+      "url": "https://www.expedia.com/Ella-Hotels-Leisure-Dream-Inn.h133449663.Hotel-Information",
+      "type": "hotel booking listing structured metadata",
+      "claim": "Hotel schema latitude 6.870058 longitude 81.046771. Destination search center in same page is different: do not use that for hotel.",
+      "ref": null
+    },
+    "fox_hotel": {
+      "url": "https://mytriv.com/en/hotel/kandy-fox-kandy-by-fox-resorts",
+      "type": "hotel booking listing",
+      "claim": "Coordinates 7.2754,80.6262, corroborated by two listings.",
+      "ref": "turn986411162search3"
+    },
+    "marino_hotel": {
+      "url": "https://lk.near-place.com/marino-beach-colombo-590-marine-drive-colombo",
+      "type": "business listing",
+      "claim": "Coordinates 6.9000496,79.8516646.",
+      "ref": "turn986411162search4"
+    }
+  },
+  "cost_scenario": {
+    "label": "Two trainees, 22 visits each, including one PALM session and one heavy session in Ella and Sigiriya",
+    "people": 2,
+    "sessions_per_person": 22,
+    "person_visits": 44,
+    "fees_lkr": 64800,
+    "shared_transport_lkr": 30400,
+    "total_lkr": 95200,
+    "bases": [
+      {
+        "base": "coast",
+        "sessions_per_person": 10,
+        "two_people_fees_lkr": 24000,
+        "shared_transport_lkr": 5400,
+        "total_lkr": 29400,
+        "gym_breakdown": [
+          {
+            "id": "friends",
+            "visits": 9,
+            "fees_lkr_two": 18000,
+            "rides_lkr_two": 5400
+          },
+          {
+            "id": "palm",
+            "visits": 1,
+            "fees_lkr_two": 6000,
+            "rides_lkr_two": 0
+          }
+        ]
+      },
+      {
+        "base": "ella",
+        "sessions_per_person": 5,
+        "two_people_fees_lkr": 22800,
+        "shared_transport_lkr": 11400,
+        "total_lkr": 34200,
+        "gym_breakdown": [
+          {
+            "id": "fitforward",
+            "visits": 4,
+            "fees_lkr_two": 16800,
+            "rides_lkr_two": 6400
+          },
+          {
+            "id": "teshal",
+            "visits": 1,
+            "fees_lkr_two": 6000,
+            "rides_lkr_two": 5000
+          }
+        ]
+      },
+      {
+        "base": "kandy",
+        "sessions_per_person": 2,
+        "two_people_fees_lkr": 8000,
+        "shared_transport_lkr": 4000,
+        "total_lkr": 12000,
+        "gym_breakdown": [
+          {
+            "id": "iron",
+            "visits": 2,
+            "fees_lkr_two": 8000,
+            "rides_lkr_two": 4000
+          }
+        ]
+      },
+      {
+        "base": "sigiriya",
+        "sessions_per_person": 3,
+        "two_people_fees_lkr": 10000,
+        "shared_transport_lkr": 9600,
+        "total_lkr": 19600,
+        "gym_breakdown": [
+          {
+            "id": "sri",
+            "visits": 2,
+            "fees_lkr_two": 4000,
+            "rides_lkr_two": 3600
+          },
+          {
+            "id": "royal",
+            "visits": 1,
+            "fees_lkr_two": 6000,
+            "rides_lkr_two": 6000
+          }
+        ]
+      },
+      {
+        "base": "colombo",
+        "sessions_per_person": 2,
+        "two_people_fees_lkr": 0,
+        "shared_transport_lkr": 0,
+        "total_lkr": 0,
+        "gym_breakdown": [
+          {
+            "id": "marino",
+            "visits": 2,
+            "fees_lkr_two": 0,
+            "rides_lkr_two": 0
+          }
+        ]
+      }
+    ],
+    "assumptions": [
+      "Four Ella sessions reserve LKR 2,100 per person at Fit Forward or a confirmed nearby replacement; its operating status is unresolved.",
+      "Two Sri Gym sessions reserve LKR 1,000 per person. This is a planning allowance, not a quoted fee.",
+      "PALM gym entry of LKR 6,000 for two is included here; remove it from any separate PALM attraction cost line to avoid double counting.",
+      "PALM transport is allocated to the PALM attraction day, so there is no additional gym transfer here.",
+      "All dedicated gym rides are included here; exclude them from the general local rides budget.",
+      "The Marino gym is assumed included for hotel guests. No membership discounts are assumed elsewhere.",
+      "Training dates are provisional and should fit around the final attraction schedule. Iron King is closed on Sunday 10 January."
+    ],
+    "savings": [
+      {
+        "decision": "Walk to Friends & Fitness instead of nine return tuk-tuk trips",
+        "save_lkr": 5400
+      },
+      {
+        "decision": "Confirm the Teshal couple membership if training there repeatedly",
+        "save_lkr": null,
+        "note": "Published couple rate is LKR 8,000 per month plus possible admission fees. Confirm visitor eligibility and charges; daily transport still adds up."
+      }
+    ],
+    "fallback_costs": [
+      {
+        "scenario": "Replace both Sri Gym visits with Royal day passes and rides",
+        "extra_lkr": 16400,
+        "new_trip_gym_total_lkr": 111600
+      },
+      {
+        "scenario": "Replace all four conditional Fit Forward sessions with Teshal day passes and rides",
+        "extra_lkr": 20800,
+        "new_trip_gym_total_lkr": 116000
+      }
+    ]
+  }
+}
