@@ -1,0 +1,819 @@
+{
+  "slug": "taiwan",
+  "name": "Taiwan",
+  "country": "Taiwan",
+  "dateStart": "2026-12-20",
+  "dateEnd": "2027-01-20",
+  "dateLabel": "20 Dec 2026–20 Jan 2027 · 31 nights",
+  "kind": "self",
+  "workLabel": "Remote calls roughly 17:15–23:15 local (Poland 10:15–16:15)",
+  "budget": {
+    "flightPLN": 8500,
+    "foodPLN": 7900,
+    "transportPLN": 3200,
+    "gymPLN": 700,
+    "visaPLN": 0,
+    "insurancePLN": 850,
+    "dataPLN": 300,
+    "otherPLN": 1000,
+    "reserve": 8,
+    "notes": "Flights and hotel rates are preliminary planning targets. Taipei 101 NYE public access/crowds and the work-hours conflict need a separate plan. Taiwan entry requirements depend on passport."
+  },
+  "hero": {
+    "photo": "https://cdn.fontrip.com/fontour/file/show/e8L31/1024.jpg",
+    "alt": "Alishan historic mountain railway and forest",
+    "source": "https://alishan.welcometw.com/tour/RwBQ?lang=en_US"
+  },
+  "tagline": "Ride historic forest trains, see sea turtles and start the New Year under Taipei 101 fireworks — with long mornings free before work.",
+  "routeNote": "Four longer bases to protect the work routine. Mountain trips deserve weekends; the Kenting gym is a commute.",
+  "lifestyle": "The primary weakness is NYE: finishing calls at 23:15 leaves little time to reach Taipei 101 before midnight. Plan a walkable rooftop/viewpoint or arrange 1–2 hours off. December is not tropical swimming season in northern Taiwan.",
+  "title": "City lights, wild mountains, deep blue sea.",
+  "gymHeadline": "Gym access depends on your base",
+  "costConclusion": "Planning budget for two, including the selected hotels, activities and reserve. Prices are estimates; availability needs confirmation.",
+  "disclaimer": "All prices in PLN for TWO. Hotel/package values are snapshots or estimates, not verified Christmas inventory. Check flight days, tour inclusions, supplements, gym hours, weather and visas before booking.",
+  "map": {
+    "center": [
+      23.7,
+      120.9
+    ],
+    "zoom": 7
+  },
+  "bases": [
+    {
+      "id": "taipei",
+      "name": "Taipei",
+      "nights": 13,
+      "dates": "20 Dec–2 Jan",
+      "lat": 25.048,
+      "lon": 121.517,
+      "drive": "Arrive Taoyuan → ~45–75 min",
+      "mood": "Culture and unforgettable NYE",
+      "benefit": "Metro access, night markets, city views and nearby mountain day trips.",
+      "hotels": [
+        {
+          "name": "Just Sleep Ximending",
+          "nightPLN": 490,
+          "reason": "Central, contemporary rooms and excellent metro convenience; NYE nights may cost much more.",
+          "url": "https://www.justsleep.com.tw/ximending/en/",
+          "photo": "https://images.trvl-media.com/lodging/2000000/1190000/1187600/1187561/36eeb77b.jpg",
+          "photoSource": "https://www.justsleep.com.tw/ximending/en/",
+          "status": "Planning price only; confirm actual dates, room and board."
+        },
+        {
+          "name": "The Grand Hotel Taipei",
+          "nightPLN": 900,
+          "reason": "Iconic palace architecture and pool, but the official NYE fireworks-view two-night package previously cost about 3,230 zł for two — do not assume normal nightly rates.",
+          "url": "https://www.grand-hotel.org/EN/official/room.aspx?gh=TP",
+          "photo": "https://s3-ap-southeast-2.amazonaws.com/daeweb/images/destination/the_grand_hotel_taiwan.jpg",
+          "photoSource": "https://www.grand-hotel.org/EN/official/room.aspx?gh=TP",
+          "status": "Planning price only; confirm actual dates, room and board."
+        }
+      ]
+    },
+    {
+      "id": "chiayi",
+      "name": "Chiayi / Alishan",
+      "nights": 5,
+      "dates": "2–7 Jan",
+      "lat": 23.481,
+      "lon": 120.45,
+      "drive": "Taipei → HSR+taxi 2½–3½ h",
+      "mood": "Rural forest railways and sunrise",
+      "benefit": "Reasonable value hotel in Chiayi, but ~2h drive to Alishan; one overnight up the mountain would be easier.",
+      "hotels": [
+        {
+          "name": "Chiayi Look Hotel",
+          "nightPLN": 310,
+          "reason": "Practical city base, not luxury. Use the saved hotel budget for an early private mountain driver.",
+          "url": "https://www.booking.com/searchresults.html?ss=Chiayi+Look+Hotel",
+          "photo": "https://images.trvl-media.com/lodging/18000000/17120000/17111400/17111309/82c253ab.jpg",
+          "photoSource": "https://www.booking.com/searchresults.html?ss=Chiayi+Look+Hotel",
+          "status": "Planning price only; confirm actual dates, room and board."
+        },
+        {
+          "name": "Alishan Hotel",
+          "nightPLN": 720,
+          "reason": "Much closer to the sunrise railway and giant cypresses, but significantly above budget.",
+          "url": "https://www.alishanhouse.com.tw/en/",
+          "photo": "https://cdn.fontrip.com/fontour/file/show/e8L31/1024.jpg",
+          "photoSource": "https://www.alishanhouse.com.tw/en/",
+          "status": "Planning price only; confirm actual dates, room and board."
+        }
+      ]
+    },
+    {
+      "id": "kaohsiung",
+      "name": "Kaohsiung",
+      "nights": 6,
+      "dates": "7–13 Jan",
+      "lat": 22.612,
+      "lon": 120.305,
+      "drive": "Chiayi → HSR ~1½–2 h",
+      "mood": "Livable sunny city base",
+      "benefit": "Good heavy-lifting gym, city restaurants, cycling and island ferries.",
+      "hotels": [
+        {
+          "name": "HOTEL COZZI Zhongshan",
+          "nightPLN": 478,
+          "reason": "Earlier rate estimate for two. Modern city views beside Sanduo MRT, but no pool.",
+          "url": "https://www.hotelcozzi.com/en/cozzi/zhongshan",
+          "photo": "https://images.trvl-media.com/lodging/13000000/12720000/12714000/12713948/417ac9fb.jpg",
+          "photoSource": "https://www.hotelcozzi.com/en/cozzi/zhongshan",
+          "status": "Planning price only; confirm actual dates, room and board."
+        },
+        {
+          "name": "City Suites Kaohsiung Chenai",
+          "nightPLN": 340,
+          "reason": "Less premium room finish but attractive harbour access and more spending room for activities.",
+          "url": "https://www.citysuites.com.tw/",
+          "photo": "https://images.trvl-media.com/lodging/15000000/14480000/14471800/14471756/aa590441.jpg",
+          "photoSource": "https://www.citysuites.com.tw/",
+          "status": "Planning price only; confirm actual dates, room and board."
+        }
+      ]
+    },
+    {
+      "id": "kenting",
+      "name": "Kenting / Hengchun",
+      "nights": 7,
+      "dates": "13–20 Jan",
+      "lat": 21.954,
+      "lon": 120.797,
+      "drive": "Kaohsiung → 2–3 h car/bus",
+      "mood": "Ocean and laid-back final week",
+      "benefit": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "hotels": [
+        {
+          "name": "4 Sisters Villa",
+          "nightPLN": 440,
+          "reason": "Beautiful architecture near Sail Rock, but no pool and significant gym commute to Hengchun.",
+          "url": "https://www.4sistersvilla.com/",
+          "photo": "https://webbox.imgix.net/images/ypfxtauayulfiaxy/b6df7ca5-8119-4097-b86d-e1f77f08d68b.jpg?auto=format%2Ccompress&crop=entropy&fit=crop",
+          "photoSource": "https://www.4sistersvilla.com/",
+          "status": "Planning price only; confirm actual dates, room and board."
+        },
+        {
+          "name": "Kenting Amanda Hotel",
+          "nightPLN": 420,
+          "reason": "Decorative Moorish-style resort with a pool, inland from the beach. Only good if transport to town is straightforward.",
+          "url": "https://www.amanda-hotel.com.tw/",
+          "photo": "https://images.trvl-media.com/lodging/9000000/8280000/8276100/8276074/f23e11ae.jpg",
+          "photoSource": "https://www.amanda-hotel.com.tw/",
+          "status": "Planning price only; confirm actual dates, room and board."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "taipei101",
+      "name": "Taipei 101 New Year's Eve fireworks",
+      "base": "Taipei",
+      "priority": "Must do",
+      "fit": "After work (tight)",
+      "duration": "15–30 minutes fireworks",
+      "travel": "Walk to selected viewpoint",
+      "distance": "Crowds, road closures",
+      "pricePLN": 0,
+      "why": "Taiwan's great NYE spectacle: fireworks exploding from the 101 skyscraper.",
+      "shot": "Frame your silhouettes against the skyline.",
+      "downside": "Full calls end at 23:15. Require a walkable prechosen vantage point or arrange early leave; no claim of a hotel room view.",
+      "photo": "https://s3-ap-southeast-2.amazonaws.com/daeweb/images/destination/the_grand_hotel_taiwan.jpg",
+      "source": "https://www.taipei-101.com.tw/en/",
+      "selected": true,
+      "photoSource": "https://www.taipei-101.com.tw/en/"
+    },
+    {
+      "id": "jiufen",
+      "name": "Jiufen lantern alleys",
+      "base": "Taipei",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "3–5 h",
+      "travel": "~1–1½ h each way",
+      "distance": "Stepped lanes",
+      "pricePLN": 120,
+      "why": "Steep red lantern lanes, mountain tea houses and the coast beyond. Best at twilight.",
+      "shot": "Film walking through lanterns then reveal the coastline.",
+      "downside": "Very busy at holiday times, not a practical full after-work trip.",
+      "photo": "https://offloadmedia.feverup.com/secretsingapore.co/wp-content/uploads/2022/01/24182752/instagrammable-places-Asia.jpg",
+      "source": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002091",
+      "selected": true,
+      "photoSource": "https://secretsingapore.co/unusual-instagrammable-places-asia/"
+    },
+    {
+      "id": "shifen",
+      "name": "Shifen waterfall and sky lantern",
+      "base": "Taipei",
+      "priority": "Great value",
+      "fit": "Weekend",
+      "duration": "3 h",
+      "travel": "~1–1½ h each way",
+      "distance": "Railway and waterfall",
+      "pricePLN": 180,
+      "why": "A broad waterfall and the old railway village — more variety than another café.",
+      "shot": "Capture the waterfall from the public observation deck; lanterns are optional.",
+      "downside": "Lanterns create litter and fire risk; prefer watching rather than releasing.",
+      "photo": "https://res.klook.com/image/upload/c_fill,w_1000,h_700/activities/xfzzvag10ho2ti9tuqcp.jpg",
+      "source": "https://eng.taiwan.net.tw/",
+      "selected": true,
+      "photoSource": "https://eng.taiwan.net.tw/"
+    },
+    {
+      "id": "yangming",
+      "name": "Yangmingshan volcanic valley and hot springs",
+      "base": "Taipei",
+      "priority": "Great value",
+      "fit": "Weekend",
+      "duration": "4–5 h",
+      "travel": "~40–70 min each way",
+      "distance": "2–5 km walking",
+      "pricePLN": 160,
+      "why": "Steaming volcanic terrain just outside a huge modern city.",
+      "shot": "Steam drifting across green hills.",
+      "downside": "Some trails and hot springs close after bad weather. Check notices.",
+      "photo": "https://images.unsplash.com/photo-1559060017-445fb9722f1e?w=1200",
+      "source": "https://www.ymsnp.gov.tw/main_en/",
+      "selected": true,
+      "photoSource": "https://www.ymsnp.gov.tw/main_en/"
+    },
+    {
+      "id": "maokong",
+      "name": "Maokong gondola & tea terraces",
+      "base": "Taipei",
+      "priority": "Lifestyle",
+      "fit": "Before work",
+      "duration": "2–3 h",
+      "travel": "Metro + cable car ~45–60 min",
+      "distance": "Tea paths",
+      "pricePLN": 110,
+      "why": "A pleasant low-cost view of the mountains and Taipei skyline.",
+      "shot": "Cable car above the lush slopes.",
+      "downside": "Closed in high wind; timetable must fit the calls.",
+      "photo": "https://www.travel.taipei/image/62653/1024x768",
+      "source": "https://english.gondola.taipei/",
+      "selected": true,
+      "photoSource": "https://english.gondola.taipei/"
+    },
+    {
+      "id": "alishan",
+      "name": "Alishan sunrise railway & giant trees",
+      "base": "Chiayi / Alishan",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "5–7 h",
+      "travel": "~1½–2½ h each way from Chiayi",
+      "distance": "Forest boardwalk 3–5 km",
+      "pricePLN": 430,
+      "why": "Ride a historic red train to the sunrise viewpoints, then walk among enormous cypress trees.",
+      "shot": "Red train beside forest mist and a sea of clouds.",
+      "downside": "The Zhushan sunrise timetable is published the previous afternoon; train departure is never assumed in advance.",
+      "photo": "https://cdn.fontrip.com/fontour/file/show/e8L31/1024.jpg",
+      "source": "https://www.ali-nsa.net/en/traffic/transport",
+      "selected": true,
+      "photoSource": "https://www.ali-nsa.net/en/traffic/transport"
+    },
+    {
+      "id": "sunmoon",
+      "name": "Sun Moon Lake cycling & boat",
+      "base": "Chiayi / Alishan",
+      "priority": "Optional",
+      "fit": "Weekend",
+      "duration": "5–6 h",
+      "travel": "~1½–2 h each way",
+      "distance": "Cycling 10–20 km",
+      "pricePLN": 300,
+      "why": "Beautiful mountain lakeside ride, but geography makes it a full day.",
+      "shot": "A quiet lake horizon with bicycles in the foreground.",
+      "downside": "Swap with the forest railway only if you have enough time.",
+      "photo": "https://www.northwest.com.tw/travel/images/travel/9605da509d5ad677a6fe08e50ecc4cab.jpg",
+      "source": "https://www.sunmoonlake.gov.tw/en/",
+      "selected": true,
+      "photoSource": "https://www.sunmoonlake.gov.tw/en/"
+    },
+    {
+      "id": "love-river",
+      "name": "Kaohsiung harbour, Love River and Pier-2",
+      "base": "Kaohsiung",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "3 h",
+      "travel": "10–25 min metro",
+      "distance": "2–4 km walk",
+      "pricePLN": 120,
+      "why": "Public art and harbour ferries at an excellent daily-life price.",
+      "shot": "Harbour panorama with city skyline.",
+      "downside": "Summer-like swims are not guaranteed in January.",
+      "photo": "https://images.trvl-media.com/lodging/13000000/12720000/12714000/12713948/417ac9fb.jpg",
+      "source": "https://eng.taiwan.net.tw/",
+      "selected": true,
+      "photoSource": "https://eng.taiwan.net.tw/"
+    },
+    {
+      "id": "cijin",
+      "name": "Cijin Island ferry & beach",
+      "base": "Kaohsiung",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "3–4 h",
+      "travel": "~20–40 min each way",
+      "distance": "2–5 km walking",
+      "pricePLN": 100,
+      "why": "The simplest sunny coast outing from the city: ferry, seafood stalls and long beach.",
+      "shot": "Ferry bow with harbour skyline.",
+      "downside": "Waves and winter wind can limit swimming.",
+      "photo": "https://www.northwest.com.tw/travel/images/travel/9605da509d5ad677a6fe08e50ecc4cab.jpg",
+      "source": "https://khh.travel/en/",
+      "selected": true,
+      "photoSource": "https://khh.travel/en/"
+    },
+    {
+      "id": "kenting-reef",
+      "name": "Kenting National Park coastal cliffs",
+      "base": "Kenting / Hengchun",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "2–4 h",
+      "travel": "~15–35 min each way",
+      "distance": "2–4 km walk",
+      "pricePLN": 80,
+      "why": "Coral-limestone cliffs, turquoise bays and palm-lined quiet roads.",
+      "shot": "Coastline from a cliff-top viewpoint.",
+      "downside": "Strong winds and rough winter water.",
+      "photo": "https://webbox.imgix.net/images/ypfxtauayulfiaxy/b6df7ca5-8119-4097-b86d-e1f77f08d68b.jpg?auto=format%2Ccompress&crop=entropy&fit=crop",
+      "source": "https://www.ktnp.gov.tw/",
+      "selected": true,
+      "photoSource": "https://www.ktnp.gov.tw/"
+    },
+    {
+      "id": "xiaoliuqiu",
+      "name": "Xiaoliuqiu sea turtles",
+      "base": "Kenting / Hengchun",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "5–7 h including ferry",
+      "travel": "~1½–2 h to Donggang port + boat",
+      "distance": "Guided reef snorkel",
+      "pricePLN": 650,
+      "why": "Wild green sea turtles around coral reefs can be a genuine top-1% experience.",
+      "shot": "Underwater silhouette of a turtle at a respectful distance.",
+      "downside": "Ferry crossings and sea state depend on weather; no guaranteed sightings, no touching.",
+      "photo": "https://res.klook.com/images/fl_lossy.progressive%2Cq_65/c_fill%2Cw_1295%2Ch_970/w_80%2Cx_15%2Cy_15%2Cg_south_west%2Cl_Klook_water_br_trans_yhcmh3/activities/asxstgtcqftxrxnp6ck8/Pingtung%3AExperi%C3%AAnciademergulhocomsnorkeldoSrCaranguejoemXiaoliuqiu%28incluifotos%29.jpg",
+      "source": "https://www.dbnsa.gov.tw/",
+      "selected": true,
+      "photoSource": "https://www.klook.com/pt-PT/activity/92559-snorkeling-experience-at-lambai-island-by-mr-crabs-conoe/"
+    },
+    {
+      "id": "underwater",
+      "name": "Sleep at an aquarium overnight",
+      "base": "Kenting / Hengchun",
+      "priority": "Optional",
+      "fit": "Weekend",
+      "duration": "Overnight",
+      "travel": "~15–30 min",
+      "distance": "Aquarium visit",
+      "pricePLN": 840,
+      "why": "Highly unusual couple experience among marine life, when a real overnight programme is running.",
+      "shot": "Tunnel with fish overhead.",
+      "downside": "Special programme dates and prices unverified; do not assume regular admission grants a sleepover.",
+      "photo": "https://res.klook.com/image/upload/activities/hhfegkswmcyetvtblxby.jpg",
+      "source": "https://www.nmmba.gov.tw/Default.aspx?Lang=2",
+      "selected": false,
+      "photoSource": "https://www.nmmba.gov.tw/Default.aspx?Lang=2"
+    }
+  ],
+  "days": [
+    {
+      "date": "20 Dec",
+      "weekday": "Sun",
+      "title": "Arrive Taipei and set up work",
+      "type": "Transfer",
+      "time": "Airport to hotel",
+      "summary": "Metro, SIM and desk test",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "No calls"
+    },
+    {
+      "date": "21 Dec",
+      "weekday": "Mon",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "22 Dec",
+      "weekday": "Tue",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "23 Dec",
+      "weekday": "Wed",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "24 Dec",
+      "weekday": "Thu",
+      "title": "Christmas lantern lanes",
+      "type": "Before work",
+      "time": "Morning exploring",
+      "summary": "Taipei cafés, gym and night market",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "25 Dec",
+      "weekday": "Fri",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "26 Dec",
+      "weekday": "Sat",
+      "title": "Jiufen & Shifen full day",
+      "type": "Weekend",
+      "time": "08:00–20:00",
+      "summary": "Full-day northeast Taiwan loop",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [
+        "jiufen",
+        "shifen"
+      ],
+      "work": "No calls"
+    },
+    {
+      "date": "27 Dec",
+      "weekday": "Sun",
+      "title": "Yangmingshan and hot spring",
+      "type": "Weekend",
+      "time": "08:00–17:00",
+      "summary": "Volcanic scenery and soak",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [
+        "yangming"
+      ],
+      "work": "No calls"
+    },
+    {
+      "date": "28 Dec",
+      "weekday": "Mon",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "29 Dec",
+      "weekday": "Tue",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "30 Dec",
+      "weekday": "Wed",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "31 Dec",
+      "weekday": "Thu",
+      "title": "Taipei 101 fireworks at midnight",
+      "type": "After work",
+      "time": "23:15 calls finish; 00:00 fireworks",
+      "summary": "Walkable NYE viewpoint required",
+      "detail": "Choose a viewing point within walking distance of work or take an hour or two off. Do not expect to commute across Taipei in 45 minutes.",
+      "activities": [
+        "taipei101"
+      ],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "1 Jan",
+      "weekday": "Fri",
+      "title": "Slow morning after NYE",
+      "type": "Before work",
+      "time": "Late breakfast",
+      "summary": "Rest, gym and work",
+      "detail": "Metro access, night markets, city views and nearby mountain day trips.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "2 Jan",
+      "weekday": "Sat",
+      "title": "Taipei to Chiayi",
+      "type": "Transfer",
+      "time": "Morning HSR",
+      "summary": "Check hotel and plan forest train",
+      "detail": "Reasonable value hotel in Chiayi, but ~2h drive to Alishan; one overnight up the mountain would be easier.",
+      "activities": [],
+      "work": "No calls"
+    },
+    {
+      "date": "3 Jan",
+      "weekday": "Sun",
+      "title": "Alishan dawn train and forest",
+      "type": "Weekend",
+      "time": "04:00–15:00",
+      "summary": "Red forest train and giant trees",
+      "detail": "Reasonable value hotel in Chiayi, but ~2h drive to Alishan; one overnight up the mountain would be easier.",
+      "activities": [
+        "alishan"
+      ],
+      "work": "No calls"
+    },
+    {
+      "date": "4 Jan",
+      "weekday": "Mon",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Reasonable value hotel in Chiayi, but ~2h drive to Alishan; one overnight up the mountain would be easier.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "5 Jan",
+      "weekday": "Tue",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Reasonable value hotel in Chiayi, but ~2h drive to Alishan; one overnight up the mountain would be easier.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "6 Jan",
+      "weekday": "Wed",
+      "title": "Optional Sun Moon Lake day trip",
+      "type": "Before work",
+      "time": "Requires time off",
+      "summary": "Consider a holiday half-day instead",
+      "detail": "Reasonable value hotel in Chiayi, but ~2h drive to Alishan; one overnight up the mountain would be easier.",
+      "activities": [
+        "sunmoon"
+      ],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "7 Jan",
+      "weekday": "Thu",
+      "title": "Chiayi to Kaohsiung",
+      "type": "Transfer",
+      "time": "Morning train",
+      "summary": "Settle in near MRT and gym",
+      "detail": "Good heavy-lifting gym, city restaurants, cycling and island ferries.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "8 Jan",
+      "weekday": "Fri",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Good heavy-lifting gym, city restaurants, cycling and island ferries.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "9 Jan",
+      "weekday": "Sat",
+      "title": "Kaohsiung ferry and Pier-2",
+      "type": "Weekend",
+      "time": "09:00–19:00",
+      "summary": "Sunny harbour day",
+      "detail": "Good heavy-lifting gym, city restaurants, cycling and island ferries.",
+      "activities": [
+        "cijin",
+        "love-river"
+      ],
+      "work": "No calls"
+    },
+    {
+      "date": "10 Jan",
+      "weekday": "Sun",
+      "title": "A full day to explore",
+      "type": "Weekend",
+      "time": "Flexible full day",
+      "summary": "No work scheduled",
+      "detail": "Good heavy-lifting gym, city restaurants, cycling and island ferries.",
+      "activities": [],
+      "work": "No calls"
+    },
+    {
+      "date": "11 Jan",
+      "weekday": "Mon",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Good heavy-lifting gym, city restaurants, cycling and island ferries.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "12 Jan",
+      "weekday": "Tue",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Good heavy-lifting gym, city restaurants, cycling and island ferries.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "13 Jan",
+      "weekday": "Wed",
+      "title": "Kaohsiung to Kenting",
+      "type": "Transfer",
+      "time": "Morning bus or car",
+      "summary": "Sea-view accommodation, gym commute",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "14 Jan",
+      "weekday": "Thu",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "15 Jan",
+      "weekday": "Fri",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "16 Jan",
+      "weekday": "Sat",
+      "title": "Xiaoliuqiu snorkel with turtles",
+      "type": "Weekend",
+      "time": "07:00–18:00",
+      "summary": "Full-day ferry and reef",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [
+        "xiaoliuqiu"
+      ],
+      "work": "No calls"
+    },
+    {
+      "date": "17 Jan",
+      "weekday": "Sun",
+      "title": "Kenting beaches and coastal cliffs",
+      "type": "Weekend",
+      "time": "Flexible full day",
+      "summary": "Photogenic coast",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [
+        "kenting-reef"
+      ],
+      "work": "No calls"
+    },
+    {
+      "date": "18 Jan",
+      "weekday": "Mon",
+      "title": "Gym, pool and a short outing",
+      "type": "Before work",
+      "time": "07:30–12:30",
+      "summary": "Breakfast, fitness, then time for calls",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "19 Jan",
+      "weekday": "Tue",
+      "title": "Final workday and pack",
+      "type": "Before work",
+      "time": "Morning gym; calls in evening",
+      "summary": "Return transport prep",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [],
+      "work": "Protect your work block"
+    },
+    {
+      "date": "20 Jan",
+      "weekday": "Wed",
+      "title": "Fly home (flight times unconfirmed)",
+      "type": "Transfer",
+      "time": "07:30–12:30",
+      "summary": "Do not infer exact flights from Sri Lanka ticket",
+      "detail": "Beaches and sea turtle excursions; the proper gyms require Hengchun transport.",
+      "activities": [],
+      "work": "Protect your work block"
+    }
+  ],
+  "gyms": [
+    {
+      "name": "Sanchong National Sports Center",
+      "location": "Taipei",
+      "lat": 25.063,
+      "lon": 121.49,
+      "roadKm": 2,
+      "travel": "10–15 min metro or 20 min walk",
+      "costPLN": 25,
+      "equipment": "Municipal free weights and machines; NT$50/person/hour reported.",
+      "caveat": "Check bench/rack availability and queueing; cheapest daily option.",
+      "source": "https://www.t-sports.ntpc.gov.tw/"
+    },
+    {
+      "name": "Knight Fitness",
+      "location": "Taipei",
+      "lat": 25.059,
+      "lon": 121.49,
+      "roadKm": 3,
+      "travel": "10–20 min MRT or walking",
+      "costPLN": 55,
+      "equipment": "Power racks and machines; NT$200–250 per visitor reported.",
+      "caveat": "Best premium heavy-lifting fallback if municipal gym lacks plates.",
+      "source": "https://www.knightfitnesstw.com/"
+    },
+    {
+      "name": "Chiayi city sports center",
+      "location": "Chiayi / Alishan",
+      "lat": 23.485,
+      "lon": 120.45,
+      "roadKm": 3,
+      "travel": "10–20 min",
+      "costPLN": 45,
+      "equipment": "Municipal gym equipment varies; inspect first.",
+      "caveat": "Gym plan should not dominate the forest railway days.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Chiayi+Gym"
+    },
+    {
+      "name": "Home Gym Studio",
+      "location": "Kaohsiung",
+      "lat": 22.627,
+      "lon": 120.304,
+      "roadKm": 2,
+      "travel": "10–15 min by metro/foot",
+      "costPLN": 25,
+      "equipment": "NT$100/person open-ended reported, squat racks and dumbbells.",
+      "caveat": "Good price and location near central Kaohsiung.",
+      "source": "https://www.gymnomadtw.com/gym/HomeGym"
+    },
+    {
+      "name": "Seqalu Fitness",
+      "location": "Kenting / Hengchun",
+      "lat": 22.002,
+      "lon": 120.745,
+      "roadKm": 16,
+      "travel": "30–45 min each way; public bus or scooter",
+      "costPLN": 57,
+      "equipment": "Dumbbells up to ~45kg, free weights.",
+      "caveat": "Commute from beach villa is the drawback; includes estimated return bus fare.",
+      "source": "https://www.dailysweat.co/zh-hant/taiwan/kenting/seqalu-fitness-c8c0ff"
+    }
+  ]
+}

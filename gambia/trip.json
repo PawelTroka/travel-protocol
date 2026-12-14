@@ -1,0 +1,461 @@
+{
+  "slug": "gambia",
+  "name": "Gambia + Senegal",
+  "country": "Gambia",
+  "dateStart": "2026-12-18",
+  "dateEnd": "2027-01-02",
+  "dateLabel": "18 Dec 2026–2 Jan 2027 · 15-night tour/resort example",
+  "kind": "agency",
+  "workLabel": "Organised package · full time off",
+  "budget": {
+    "packagePLN": 16484,
+    "foodPLN": 1700,
+    "transportPLN": 800,
+    "gymPLN": 150,
+    "visaPLN": 350,
+    "insurancePLN": 700,
+    "dataPLN": 170,
+    "otherPLN": 700,
+    "reserve": 8,
+    "notes": "16,484 zł for two is the earlier combined tour-plus-African-Princess package benchmark, not a reverified live booking. Senegal tour transport and listed hotels are assumed in package. Extra excursion day trips, drinks and compulsory festive gala fees should be checked."
+  },
+  "hero": {
+    "photo": "https://assets.serenity.co.uk/72000-72999/72854/996x492.jpg",
+    "alt": "African Princess beachfront with swimming pools",
+    "source": "https://www.gambia.co.uk/african-princess-beach-hotel"
+  },
+  "tagline": "A real cultural road trip through Senegal followed by a beachfront resort with swim-up pools and a nearby gym.",
+  "routeNote": "An operator-controlled 7-night Senegal road circuit followed by 8 nights at South Kotu. Dates, overnight stops and hotels depend on the exact selected Rainbow itinerary.",
+  "lifestyle": "The main photographic value is traditional fishing markets, river and mangrove landscapes, baobabs, and a quieter Gambia beachfront. Tour week is not a normal gym/lifestyle routine.",
+  "title": "The best week away from the laptop.",
+  "gymHeadline": "Resort gym + one good independent gym",
+  "costConclusion": "The package includes flights, accommodation and the board stated in the actual offer. Confirm excursion inclusions and supplements before booking.",
+  "disclaimer": "Agency offers are earlier price snapshots, not confirmed availability. Different agency programmes may have different dates and included excursions. Check exact travel days, gala supplements, park fees and permits.",
+  "map": {
+    "center": [
+      13.6,
+      -16.3
+    ],
+    "zoom": 8
+  },
+  "bases": [
+    {
+      "id": "senegal",
+      "name": "Senegal guided circuit",
+      "nights": 7,
+      "dates": "18–25 Dec",
+      "lat": 14.38,
+      "lon": -16.27,
+      "drive": "Tour-coach transport in package",
+      "mood": "Baobabs, estuaries and villages",
+      "benefit": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "hotels": [
+        {
+          "name": "Included tour accommodation",
+          "nightPLN": 0,
+          "reason": "Basic-to-comfortable overnight hotels depend on the exact operator programme. Already included in the agency package.",
+          "url": "https://r.pl/gambia",
+          "photo": "https://www.nomade-aventure.com/Content/Images/ImgProduits/SEN/11925/796981_QuatreTiers.ori.jpg",
+          "photoSource": "https://r.pl/gambia",
+          "packagePLN": 16484,
+          "status": "7 tour nights and road transport included in the earlier combined quote; confirm exact itinerary."
+        }
+      ]
+    },
+    {
+      "id": "kotu",
+      "name": "South Kotu, Gambia",
+      "nights": 8,
+      "dates": "25 Dec–2 Jan",
+      "lat": 13.47,
+      "lon": -16.717,
+      "drive": "Resort transfer from tour",
+      "mood": "Swim-up rooms and beach sunsets",
+      "benefit": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "hotels": [
+        {
+          "name": "African Princess Beach Hotel",
+          "nightPLN": 1098.9333333333334,
+          "reason": "A good value combined tour-and-resort booking. Request ground-floor swim-up room supplement if desirable.",
+          "url": "https://www.gambia.co.uk/african-princess-beach-hotel",
+          "photo": "https://assets.serenity.co.uk/72000-72999/72854/996x492.jpg",
+          "photoSource": "https://www.gambia.co.uk/african-princess-beach-hotel",
+          "packagePLN": 16484,
+          "status": "The 16,484 zł package covers tour + resort for two; room category requires verification."
+        },
+        {
+          "name": "Alternative tour/resort room upgrade",
+          "nightPLN": 1253.3333333333333,
+          "reason": "Illustrative package budget for an upgraded swim-up room; no matching 2026 quote established.",
+          "url": "https://r.pl/gambia",
+          "photo": "https://assets.serenity.co.uk/72000-72999/72854/996x492.jpg",
+          "photoSource": "https://r.pl/gambia",
+          "packagePLN": 18800,
+          "status": "Planning only; matching agency package not verified for these dates."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "saloum",
+      "name": "Sine-Saloum mangrove pirogue",
+      "base": "Senegal guided circuit",
+      "priority": "Must do",
+      "fit": "Full day",
+      "duration": "2–3 h on boat",
+      "travel": "Tour-day dependent",
+      "distance": "Mangrove estuary",
+      "pricePLN": 280,
+      "why": "A wooden pirogue through channels, shore birds and fishing villages.",
+      "shot": "River reflections and boat bow framed by mangroves.",
+      "downside": "Exact stop depends on the operator's confirmed coach itinerary.",
+      "photo": "https://statics.fairmoove.fr/cdn-cgi/image/format%3Dauto%2Cwidth%3D1900%2Cquality%3D75/https%3A/fairmoove-media-storage.s3.eu-west-3.amazonaws.com/photo/blog/inspirations/en-pirogue-au-sine-saloum.webp",
+      "source": "https://www.nomade-aventure.com/",
+      "selected": true,
+      "photoSource": "https://www.fairmoove.fr/blog/inspirations/en-pirogue-au-sine-saloum"
+    },
+    {
+      "id": "fathala",
+      "name": "Fathala Wildlife Reserve safari",
+      "base": "Senegal guided circuit",
+      "priority": "Must do",
+      "fit": "Full day",
+      "duration": "2–4 h",
+      "travel": "Tour location dependent",
+      "distance": "Savanna tracks",
+      "pricePLN": 480,
+      "why": "A guided drive with antelope, giraffes and forest-edge savanna. Adds real wildlife to the cultural trip.",
+      "shot": "Giraffes in open woodland from a ranger vehicle.",
+      "downside": "Choose normal wildlife drive. Skip captive 'lion walk' encounters because of animal-welfare concerns.",
+      "photo": "https://static.wixstatic.com/media/9c7cbb_82dfbe8761a54c419a44286f7950da33~mv2_d_5184_3456_s_4_2.jpg/v1/fill/w_1000%2Ch_667%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/9c7cbb_82dfbe8761a54c419a44286f7950da33~mv2_d_5184_3456_s_4_2.jpg",
+      "source": "https://www.fathala.com/",
+      "selected": true,
+      "photoSource": "https://www.isytravelyogi.com/post/2018/04/10/fathala-reservat-auf-safaritour-in-senegal"
+    },
+    {
+      "id": "baobabs",
+      "name": "Senegal baobab landscapes",
+      "base": "Senegal guided circuit",
+      "priority": "Great value",
+      "fit": "Transfer",
+      "duration": "1–2 h photo stops",
+      "travel": "Operator route",
+      "distance": "Countryside",
+      "pricePLN": 0,
+      "why": "Huge baobab trees and colourful village markets between stops.",
+      "shot": "A person dwarfed by a baobab trunk.",
+      "downside": "Photograph people only with consent; route is indicative.",
+      "photo": "https://www.nomade-aventure.com/Content/Images/ImgProduits/SEN/11925/796981_QuatreTiers.ori.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Senegal+baobab+landscape",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Senegal+baobab+landscape"
+    },
+    {
+      "id": "tanji",
+      "name": "Tanji fishing beach at sunset",
+      "base": "South Kotu, Gambia",
+      "priority": "Must do",
+      "fit": "Before work",
+      "duration": "1½–2 h",
+      "travel": "30–40 min by car",
+      "distance": "Working fishing harbour",
+      "pricePLN": 100,
+      "why": "A uniquely colourful fishing settlement with traditional boats, drying racks and an intense evening market.",
+      "shot": "Blue-painted pirogues with fishermen coming in at sunset.",
+      "downside": "Busy work environment. Obtain permission for identifiable portraits and keep valuables secure.",
+      "photo": "https://dialogue.earth/content/uploads/2024/06/Pescadores-playa-Tanji_Gambia_Anna_Stowe-Travel_Alamy_2A75NXW.jpg",
+      "source": "https://www.gambia.co.uk/",
+      "selected": true,
+      "photoSource": "https://dialogue.earth/es/oceanos/dia-mundial-oceanos-animales-costumbres-comunidades/"
+    },
+    {
+      "id": "bijilo",
+      "name": "Bijilo Forest Park monkeys",
+      "base": "South Kotu, Gambia",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "1–2 h",
+      "travel": "10–20 min",
+      "distance": "Forest paths",
+      "pricePLN": 80,
+      "why": "A small forest outing within easy reach of the beach hotel.",
+      "shot": "Sunlit trails and green canopy.",
+      "downside": "Wild monkeys should not be fed or approached.",
+      "photo": "https://assets.serenity.co.uk/72000-72999/72854/996x492.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Bijilo+Forest+Park+Gambia",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Bijilo+Forest+Park+Gambia"
+    },
+    {
+      "id": "makasutu",
+      "name": "Makasutu mangrove canoe",
+      "base": "South Kotu, Gambia",
+      "priority": "Great value",
+      "fit": "Full day",
+      "duration": "4–5 h",
+      "travel": "~45–70 min",
+      "distance": "Forest and creek",
+      "pricePLN": 380,
+      "why": "A guided forest-and-creek canoe trip, excellent photography without a second long road tour.",
+      "shot": "Canoe silhouette under overhanging mangroves.",
+      "downside": "Transfer and guide cost are only budget estimates; confirm directly.",
+      "photo": "https://www.nomade-aventure.com/Content/Images/ImgProduits/SEN/11925/796981_QuatreTiers.ori.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Makasutu+Culture+Forest+Gambia",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Makasutu+Culture+Forest+Gambia"
+    },
+    {
+      "id": "pool",
+      "name": "African Princess swim-up pool mornings",
+      "base": "South Kotu, Gambia",
+      "priority": "Lifestyle",
+      "fit": "Before work",
+      "duration": "1–2 h",
+      "travel": "On-site",
+      "distance": "Beachfront gardens",
+      "pricePLN": 0,
+      "why": "Resort pools curve between buildings and lead toward the Atlantic.",
+      "shot": "Couple portrait on the ground-floor swim-up terrace.",
+      "downside": "Direct pool access ONLY with booked ground-floor category, not ordinary upstairs room.",
+      "photo": "https://assets.serenity.co.uk/72000-72999/72854/996x492.jpg",
+      "source": "https://www.gambia.co.uk/african-princess-beach-hotel",
+      "selected": true,
+      "photoSource": "https://www.gambia.co.uk/african-princess-beach-hotel"
+    },
+    {
+      "id": "nye",
+      "name": "South Kotu New Year's Eve gala",
+      "base": "South Kotu, Gambia",
+      "priority": "Optional",
+      "fit": "After work",
+      "duration": "Evening",
+      "travel": "On-site",
+      "distance": "Resort party",
+      "pricePLN": 0,
+      "why": "Potentially a pleasant resort night near the pool and beach.",
+      "shot": "A quiet midnight photograph at the ocean.",
+      "downside": "No verified headliner, fireworks or included festive dinner; request specific programme and supplements.",
+      "photo": "https://assets.serenity.co.uk/72000-72999/72854/996x492.jpg",
+      "source": "https://www.gambia.co.uk/african-princess-beach-hotel",
+      "selected": false,
+      "photoSource": "https://www.gambia.co.uk/african-princess-beach-hotel"
+    }
+  ],
+  "days": [
+    {
+      "date": "18 Dec",
+      "weekday": "Fri",
+      "title": "Fly from Poland / Senegal tour begins",
+      "type": "Transfer",
+      "time": "Flexible",
+      "summary": "Confirm actual Rainbow departure",
+      "detail": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "19 Dec",
+      "weekday": "Sat",
+      "title": "Senegal coastal road trip",
+      "type": "Weekend",
+      "time": "Flexible",
+      "summary": "Baobabs, architecture and markets",
+      "detail": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "activities": [
+        "baobabs"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "20 Dec",
+      "weekday": "Sun",
+      "title": "Sine-Saloum pirogue",
+      "type": "Weekend",
+      "time": "Flexible",
+      "summary": "Mangroves and shore birds",
+      "detail": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "activities": [
+        "saloum"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "21 Dec",
+      "weekday": "Mon",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "22 Dec",
+      "weekday": "Tue",
+      "title": "Fathala wildlife ranger drive",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Savanna and guided wildlife",
+      "detail": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "activities": [
+        "fathala"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "23 Dec",
+      "weekday": "Wed",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "24 Dec",
+      "weekday": "Thu",
+      "title": "Christmas on tour",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Hotel and tour dinner; verify itinerary",
+      "detail": "Exploring with a guide, changing hotels frequently; no assumption of daily gym.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "25 Dec",
+      "weekday": "Fri",
+      "title": "Transfer to South Kotu resort",
+      "type": "Transfer",
+      "time": "Flexible",
+      "summary": "African Princess check-in and beach",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "26 Dec",
+      "weekday": "Sat",
+      "title": "Gym, pool and a new view",
+      "type": "Weekend",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "27 Dec",
+      "weekday": "Sun",
+      "title": "Bijilo Forest Reserve",
+      "type": "Weekend",
+      "time": "Flexible",
+      "summary": "Easy morning forest walk",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [
+        "bijilo"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "28 Dec",
+      "weekday": "Mon",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "29 Dec",
+      "weekday": "Tue",
+      "title": "Tanji fishing village sunset",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Colourful working waterfront",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [
+        "tanji"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "30 Dec",
+      "weekday": "Wed",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "31 Dec",
+      "weekday": "Thu",
+      "title": "Hotel NYE gala — details unconfirmed",
+      "type": "After work",
+      "time": "Flexible",
+      "summary": "Verify fireworks, dinner and price",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [
+        "nye"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "1 Jan",
+      "weekday": "Fri",
+      "title": "Relax on the Atlantic coast",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Slow pool morning",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "2 Jan",
+      "weekday": "Sat",
+      "title": "Fly home / end of package",
+      "type": "Transfer",
+      "time": "Flexible",
+      "summary": "Confirm included airport transfer and time",
+      "detail": "The better lifestyle week: free-form pools, ocean-front walks, Fitness Garage nearby.",
+      "activities": [],
+      "work": "Time off work"
+    }
+  ],
+  "gyms": [
+    {
+      "name": "Fitness Garage Gambia",
+      "location": "Kololi / South Kotu",
+      "lat": 13.47,
+      "lon": -16.72,
+      "roadKm": 0.5,
+      "travel": "5–10 min walk from African Princess",
+      "costPLN": 127,
+      "equipment": "Free weights, racks and machines. Reported GMD200/person drop-in; roughly 21 zł for two.",
+      "caveat": "Good value during resort week. Confirm weekday opening; Sundays listed closed.",
+      "source": "https://fitnessgaragegm.com/"
+    },
+    {
+      "name": "Tour hotels · improvised workouts",
+      "location": "Senegal guided circuit",
+      "lat": 14.38,
+      "lon": -16.27,
+      "roadKm": 0,
+      "travel": "Depends on overnight hotel",
+      "costPLN": 0,
+      "equipment": "Bodyweight/hotel treadmills, serious plates not assumed.",
+      "caveat": "The road-tour week is effectively a deload. Exact overnights must be read from agency itinerary.",
+      "source": "https://r.pl/gambia"
+    }
+  ]
+}

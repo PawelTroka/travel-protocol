@@ -1,0 +1,1301 @@
+{
+  "slug": "sri-lanka",
+  "name": "Sri Lanka",
+  "country": "Sri Lanka",
+  "title": "Adventure, not just resort days.",
+  "tagline": "Pilgrimage at dawn, an actual train over Nine Arch Bridge, Yala wildlife, ancient cities and an incredible ocean New Year's Eve — without paying luxury prices every night.",
+  "dateLabel": "19 Dec 2026–20 Jan 2027",
+  "dateStart": "2026-12-20",
+  "dateEnd": "2027-01-20",
+  "kind": "self",
+  "workLabel": "Remote work · 14:45–20:45 local (10:15–16:15 Poland), Monday–Friday",
+  "gymHeadline": "Coast + Colombo are easiest",
+  "lifestyle": "Morning hikes, gym, a swim and early lunch. More rustic facilities in Yala, Ella and Hatton.",
+  "hero": {
+    "photo": "assets/hill-ninearch.webp",
+    "alt": "Nine Arch Bridge in Ella",
+    "source": "https://lifetoreset.wordpress.com/2019/03/29/demodara-nine-arch-bridge-sri-lanka/"
+  },
+  "map": {
+    "center": [
+      7.4,
+      80.58
+    ],
+    "zoom": 8
+  },
+  "routeNote": "Seven real bases for 31 nights. More geographically spread out, but still six transfers. Workday transfers must arrive before 14:45; ask hotels for early room/desk access.",
+  "critical": "These are hotel spending targets, NOT quotes for the exact Christmas dates. In particular, work Wi-Fi at Yala, Ella, Hatton and Sigiriya is unverified. The Sri Pada climb is 7–9 hours plus local transport and Sunday is reserved for recovery. The transfer from Hatton on Tuesday is an early start. IMPORTANT 14 Dec 2026: heavy rainfall, flood and landslide advisories affect central and southern districts; road, railway and waterfall access can change. Check DMC, rail operator and local park status before booking activities or non-refundable transfers.",
+  "disclaimer": "Sri Lanka tourist status does not by itself establish the right to work remotely. Check the appropriate permission for both travellers and a stay covering 20 Dec–20 Jan, including the late-night departure. Dates, itineraries, park access and prices are provisional. As of 14 December 2026, recent heavy rainfall and landslide/flood warnings may disrupt mountain roads and trains. Weather-unsafe hikes, waterfall abseiling and rail travel must be replanned.",
+  "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
+  "costConclusion": "An affordable-luxury target, not a held booking. The lower room allowance is paired with more meaningful nature and heritage experiences.",
+  "budget": {
+    "flightPLN": 9396,
+    "foodPLN": 4500,
+    "transportPLN": 6300,
+    "gymPLN": 850,
+    "visaPLN": 4133,
+    "insurancePLN": 900,
+    "dataPLN": 280,
+    "otherPLN": 1100,
+    "reserve": 8,
+    "notes": "Hotel budgets are targets, not verified Christmas inventory. 4–6 hours of private car travel on some transfer days may affect productivity. Visa reserve assumes two potential US$500 remote-work applications and is not an approval or guarantee. Weather disruption can require additional nights and transfers; hold refundable rates. Current alerts: https://www.gov.uk/foreign-travel-advice/sri-lanka and https://www.dmc.gov.lk/ .",
+    "itemDetails": [
+      {
+        "name": "Airfares",
+        "note": "9,396 zł for two — supplied screenshot; upgrade charges need confirmation."
+      },
+      {
+        "name": "Intercity & airport cars",
+        "note": "~5,200 zł of transport envelope: CMB↔hotels, Unawatuna→Yala→Weligama→Ella→Hatton→Sigiriya→Colombo."
+      },
+      {
+        "name": "Local road rides",
+        "note": "~1,100 zł allowance for tuk-tuks, beach and park pickups; safari park jeep is inside selected safari fee."
+      },
+      {
+        "name": "Food and cafes",
+        "note": "4,500 zł for two across 31 nights (~145 zł/day), including breakfasts not in the hotel rate."
+      },
+      {
+        "name": "SIM, laundry, health cover",
+        "note": "Separate allowances for two mobile data networks, laundry, insurance, tips and card/ATM costs."
+      },
+      {
+        "name": "Remote-work permission reserve",
+        "note": "Provisional US$500/person × 2; official eligibility, fees and timing must be checked."
+      }
+    ]
+  },
+  "bases": [
+    {
+      "id": "unawatuna",
+      "name": "Unawatuna",
+      "nights": 6,
+      "dates": "20–26 Dec",
+      "lat": 6.01,
+      "lon": 80.25,
+      "drive": "Airport → 2½–3 h",
+      "mood": "Tropical bungalow and beach mornings",
+      "benefit": "Galle Fort, lagoon kayaking, palm beaches; easy gym. Original Seraya is inland, so compare the sea-facing alternative.",
+      "hotels": [
+        {
+          "name": "Seraya Retreat",
+          "nightPLN": 410,
+          "reason": "Our value target for a six-night stay. Pool-view A-frame and lush atmosphere. About 2 km inland from the beach.",
+          "url": "https://www.expedia.com/Unawatuna-Hotels-Seraya-Retreat.h138722693.Hotel-Information?chkin=2026-12-20&chkout=2027-01-02&startDate=2026-12-20&endDate=2027-01-02&adults=2&rooms=1",
+          "photo": "assets/hotel-ser0.webp",
+          "photoSource": "https://www.expedia.com/Unawatuna-Hotels-Seraya-Retreat.h138722693.Hotel-Information?chkin=2026-12-20&chkout=2027-01-02&startDate=2026-12-20&endDate=2027-01-02&adults=2&rooms=1",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "Thaproban Pavilion Waves",
+          "nightPLN": 500,
+          "reason": "More convenient beach access, two pools and a desk in the room. Reported free-Wi-Fi score is only 6/10, so test before relying on it.",
+          "url": "https://www.booking.com/hotel/lk/thaproban-pavilion-waves.html",
+          "photo": "https://thaprobanpavilionwaves.com/assets/images/blog2/thaproban-pavilion-waves.webp",
+          "photoSource": "https://thaprobanpavilionwaves.com/blogs/unawatuna-beach-wedding",
+          "status": "Target nightly budget, not checked for the exact dates"
+        }
+      ]
+    },
+    {
+      "id": "yala",
+      "name": "Yala / Tissamaharama",
+      "nights": 2,
+      "dates": "26–28 Dec",
+      "lat": 6.28,
+      "lon": 81.29,
+      "drive": "Unawatuna → 3½–4½ h",
+      "mood": "A short wild stay",
+      "benefit": "Weekend dawn and sunset safaris, rather than a rushed trip from the coast.",
+      "hotels": [
+        {
+          "name": "Kithala Resort · Tissamaharama",
+          "nightPLN": 420,
+          "reason": "Pool and open surroundings near Yala gate. Use this base for early safaris; exact room offer and internet remain unverified.",
+          "url": "https://www.booking.com/searchresults.html?ss=Kithala+Resort+Tissamaharama&checkin=2026-12-26&checkout=2026-12-28&group_adults=2",
+          "photo": "https://d29swe08scwiei.cloudfront.net/sites/11/2026/05/kithala-resort-new-gall-feat-16.jpg",
+          "photoSource": "https://www.themacollection.com/kithala-resort/",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "EKHO Safari Tissa",
+          "nightPLN": 520,
+          "reason": "Better lakeside-resort feel, but only if a real two-night Christmas quote warrants paying more.",
+          "url": "https://www.booking.com/searchresults.html?ss=Ekho+Safari+Tissa&checkin=2026-12-26&checkout=2026-12-28&group_adults=2",
+          "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/a7/03/44/ekho-safari.jpg",
+          "photoSource": "https://www.booking.com/searchresults.html?ss=Ekho+Safari+Tissa&checkin=2026-12-26&checkout=2026-12-28&group_adults=2",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "Gaga Bees Yala eco-chalet",
+          "nightPLN": 460,
+          "reason": "Distinctive earthen/timber chalets and pool beside rice fields, rated 8.8/10 by guests, but room Wi-Fi is weak (6.0/10). Good for safari weekend; verify in-room internet if working.",
+          "status": "Comparison target, not a quoted 26–28 Dec room",
+          "url": "https://www.booking.com/hotel/lk/gaga-bees-yala.html",
+          "photo": "https://www.srilankatailormade.com/wp-content/uploads/2025/02/Gaga-Bees-Yala-4.jpg",
+          "photoSource": "https://www.srilankatailormade.com/hotels/gaga-bees-yala/"
+        }
+      ]
+    },
+    {
+      "id": "weligama",
+      "name": "Weligama / Mirissa",
+      "nights": 5,
+      "dates": "28 Dec–2 Jan",
+      "lat": 5.97,
+      "lon": 80.44,
+      "drive": "Yala → 3–4 h",
+      "mood": "Beachfront for the biggest night",
+      "benefit": "Surf and swim every morning; stay within easy reach of KAI on 31 Dec.",
+      "hotels": [
+        {
+          "name": "The Surfer Beach Camp",
+          "nightPLN": 420,
+          "reason": "Directly on Weligama Bay, pool and included surf activities in some packages. Private room and a workable desk must be confirmed.",
+          "url": "https://www.thesurferweligama.com/en/beach-camp",
+          "photo": "https://www.triptipedia.com/tip/img/AZGyp525a.jpg",
+          "photoSource": "https://www.triptipedia.com/tour/Qbyd5Ez/the-surfer-beach-camp-weligama-shared-room",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "Vrihee Resort",
+          "nightPLN": 530,
+          "reason": "Stronger minimalist tropical architecture, garden pool and better-design rooms, but roughly an 18-minute walk to the beach.",
+          "url": "https://www.booking.com/hotel/lk/vrihee-resort.html",
+          "photo": "https://images.trvl-media.com/lodging/126000000/125440000/125437800/125437750/709b89bf.jpg",
+          "photoSource": "https://www.booking.com/hotel/lk/vrihee-resort.html",
+          "status": "Target nightly budget, not checked for the exact dates"
+        }
+      ]
+    },
+    {
+      "id": "ella",
+      "name": "Ella",
+      "nights": 6,
+      "dates": "2–8 Jan",
+      "lat": 6.866,
+      "lon": 81.048,
+      "drive": "Weligama → 4½–5½ h",
+      "mood": "Mountains, railway and waterfalls",
+      "benefit": "Use one weekend for Horton Plains, then short hikes and a train ride on work mornings.",
+      "hotels": [
+        {
+          "name": "Leisure Dream Inn",
+          "nightPLN": 300,
+          "reason": "Already shortlisted at about 298 zł/night for the old week. Mountain-view breakfast terrace but no pool.",
+          "url": "https://www.booking.com/searchresults.html?ss=Leisure+Dream+Inn+Ella&checkin=2027-01-02&checkout=2027-01-08&group_adults=2",
+          "photo": "assets/hotel-ella0.webp",
+          "photoSource": "https://www.booking.com/searchresults.html?ss=Leisure+Dream+Inn+Ella&checkin=2027-01-02&checkout=2027-01-08&group_adults=2",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "Gaga Bees Ella · eco wooden chalet",
+          "nightPLN": 455,
+          "reason": "28 m² wooden chalet, natural materials and a lush jungle pool; rated about 8.5/10 by guests. Lovely affordable-luxury fit, but the exact 2–8 Jan rate and reliable desk/Wi-Fi are NOT established.",
+          "url": "https://www.booking.com/hotel/lk/gaga-bees-ella-eco-boutique.html",
+          "status": "Approximate general-season market rate, holiday availability unverified",
+          "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/577369397.jpg?k=d2515cffc5e5d9e4bf9bd533e2985ae0fa52b2bdfa8d9607627fe29f16810fe6&o=",
+          "photoSource": "https://www.booking.com/hotel/lk/gaga-bees-ella-eco-boutique.html"
+        }
+      ]
+    },
+    {
+      "id": "hatton",
+      "name": "Hatton / Adam's Peak",
+      "nights": 4,
+      "dates": "8–12 Jan",
+      "lat": 6.894,
+      "lon": 80.602,
+      "drive": "Ella → 4–5½ h",
+      "mood": "Tea-estate escape and Sri Pada",
+      "benefit": "A recovery day after the 1–2am pilgrimage start. Better to sleep in Hatton than attempt the climb from Kandy.",
+      "hotels": [
+        {
+          "name": "Tea Hills Bungalow · Hatton",
+          "nightPLN": 310,
+          "reason": "Tea-country terrace, desk, balcony and a good couple-location score. Fan-cooled with Wi-Fi reported mainly in public areas; require room verification.",
+          "url": "https://www.booking.com/hotel/lk/tea-hills-bungalow.html",
+          "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/129303197.jpg?k=5f5be1c1d578e107b7ced9a5cbdbedfcb8c9df13fa2d8c1c8314bac074f4025f&o=",
+          "photoSource": "https://www.booking.com/hotel/lk/tea-hills-bungalow.html",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "Grand Argyle Resort · Hatton",
+          "nightPLN": 450,
+          "reason": "Potentially more comfortable pool-and-garden style, but don't treat it as available without a quote for 8–12 January.",
+          "url": "https://www.booking.com/searchresults.html?ss=Grand+Argyle+Resort+Hatton&checkin=2027-01-08&checkout=2027-01-12&group_adults=2",
+          "photo": "https://images.trvl-media.com/lodging/90000000/89760000/89751700/89751656/9461ea69.jpg",
+          "photoSource": "https://www.booking.com/searchresults.html?ss=Grand+Argyle+Resort+Hatton&checkin=2027-01-08&checkout=2027-01-12&group_adults=2",
+          "status": "Target nightly budget, not checked for the exact dates"
+        }
+      ]
+    },
+    {
+      "id": "sigiriya",
+      "name": "Sigiriya / Habarana",
+      "nights": 5,
+      "dates": "12–17 Jan",
+      "lat": 7.959,
+      "lon": 80.759,
+      "drive": "Hatton → 4½–6½ h via Kandy",
+      "mood": "Ancient kingdoms and forest pools",
+      "benefit": "Polonnaruwa on Saturday; Sigiriya fortress, Dambulla, balloon option on weekday mornings.",
+      "hotels": [
+        {
+          "name": "Kassapa Lions Rock Resort",
+          "nightPLN": 360,
+          "reason": "Pool near the Cultural Triangle and usually a value alternative to bigger jungle resorts. Confirm internet and your assigned room.",
+          "url": "https://www.booking.com/searchresults.html?ss=Kassapa+Lions+Rock+Sigiriya&checkin=2027-01-12&checkout=2027-01-17&group_adults=2",
+          "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/693155456.jpg?k=223121b0dcd4afacc8f99a8b8039a9a6283adb2b074f56130a3e7b9c7d57defc&o=",
+          "photoSource": "https://www.booking.com/hotel/lk/kassapa-lions-rock.html",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "Sigiriya Village",
+          "nightPLN": 650,
+          "reason": "More character and views, but the prior four-night quote cost about 651 zł/night and may not suit affordable luxury.",
+          "url": "https://www.expedia.com/Sigiriya-Hotels-Sigiriya-Village.h4031520.Hotel-Information?chkin=2027-01-12&chkout=2027-01-17&adults=2&rooms=1",
+          "photo": "assets/hotel-sv0.webp",
+          "photoSource": "https://www.expedia.com/Sigiriya-Hotels-Sigiriya-Village.h4031520.Hotel-Information?chkin=2027-01-12&chkout=2027-01-17&adults=2&rooms=1",
+          "status": "Target nightly budget, not checked for the exact dates"
+        }
+      ]
+    },
+    {
+      "id": "colombo",
+      "name": "Colombo",
+      "nights": 3,
+      "dates": "17–20 Jan",
+      "lat": 6.897,
+      "lon": 79.854,
+      "drive": "Sigiriya → 4–5½ h",
+      "mood": "A comfortable finish",
+      "benefit": "Pool, gym, rooftop photography and a private workspace until 20:50 on 19 Jan.",
+      "hotels": [
+        {
+          "name": "Marino Beach Colombo",
+          "nightPLN": 420,
+          "reason": "Best daily routine: rooftop infinity pool and onsite gym. Night of 19 Jan included for the late airport run.",
+          "url": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-17&chkout=2027-01-20&adults=2&rooms=1",
+          "photo": "assets/hotel-col0.webp",
+          "photoSource": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information?chkin=2027-01-17&chkout=2027-01-20&adults=2&rooms=1",
+          "status": "Target nightly budget, not checked for the exact dates"
+        },
+        {
+          "name": "Granbell Hotel Colombo",
+          "nightPLN": 440,
+          "reason": "Another rooftop-pool candidate, potentially a strong balance of design and value; check work Wi-Fi and holiday quote.",
+          "url": "https://www.booking.com/searchresults.html?ss=Granbell+Hotel+Colombo&checkin=2027-01-17&checkout=2027-01-20&group_adults=2",
+          "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/08/18/19/rooftop-infinity-pool.jpg",
+          "photoSource": "https://www.booking.com/searchresults.html?ss=Granbell+Hotel+Colombo&checkin=2027-01-17&checkout=2027-01-20&group_adults=2",
+          "status": "Target nightly budget, not checked for the exact dates"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "yala",
+      "name": "Yala: private dawn safari",
+      "base": "Yala / Tissamaharama",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "3–4 h in the park",
+      "travel": "20–45 min from Tissa lodge",
+      "distance": "Jeep route inside park",
+      "pricePLN": 665,
+      "why": "Better than trying to see Sri Lanka's wildlife on a rushed long drive. A private guide gives more time for elephants and possible leopard sightings.",
+      "shot": "Safari jeep silhouette against a sunrise watering hole.",
+      "downside": "Half-day all-in for 2 was US$160.86; sightings are never guaranteed; confirm the gate and park status. Recheck 14 Dec flood/rain advisories, access and road/rail operating status (https://www.gov.uk/foreign-travel-advice/sri-lanka).",
+      "photo": "https://www.pelago.com/img/products/LK-Sri%20Lanka/leopard-safari-tour-in-yala-national-park/b7fb560e-9a3b-494d-b0b3-5d1a682d9670_leopard-safari-tour-in-yala-national-park.jpg",
+      "source": "https://safa.lk/guides/yala-safari-cost",
+      "selected": true,
+      "photoSource": "https://www.pelago.com/en/activity/p6eag4pu4-leopard-safari-tour-in-yala-national-park-yala-national-park/",
+      "lat": 6.362,
+      "lon": 81.513
+    },
+    {
+      "id": "sripada",
+      "name": "Sri Pada / Adam's Peak sunrise",
+      "base": "Hatton / Adam's Peak",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "7–9 h walking",
+      "travel": "60–100 min to Nallathanniya trailhead",
+      "distance": "~14 km return, 5,000+ steps",
+      "pricePLN": 0,
+      "why": "A real overnight pilgrimage: climb in darkness, join pilgrims, see sunrise and the triangular mountain shadow if clear.",
+      "shot": "Ribbons of lights ascending the mountain at night, then the shadow at dawn.",
+      "downside": "Start walking around 01:00–02:00 Sunday 10 Jan. Saturday night driver and Sunday recovery are essential. Donations/tea extra. Pilgrimage weekends can be crowded; allow longer than seven hours if the summit queue is slow and confirm route reopening after severe rain. Recheck 14 Dec flood/rain advisories, access and road/rail operating status (https://www.gov.uk/foreign-travel-advice/sri-lanka).",
+      "photo": "https://www.directtriphub.com/static/images/circuits/296/ascension-d-adam-s-peak-et-immersion-sri-lankaise-trek-plantations-et-littoral/ascension-d-adam-s-peak-et-immersion-sri-lankaise-trek-plantations-et-littoral_1.jpg",
+      "source": "https://sarisaralanka.com/journal/adams-peak-sri-pada-pilgrim-season-2026-27/",
+      "selected": true,
+      "photoSource": "https://sarisaralanka.com/journal/adams-peak-sri-pada-pilgrim-season-2026-27/",
+      "lat": 6.81,
+      "lon": 80.5
+    },
+    {
+      "id": "horton",
+      "name": "Horton Plains / World's End",
+      "base": "Ella",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "3½–5 h hiking",
+      "travel": "~1½–2½ h each way by car",
+      "distance": "~9.5 km loop",
+      "pricePLN": 470,
+      "why": "An entirely different landscape: cloud forest, high plateau, the sheer World's End viewpoint and Baker's Falls. Leave before dawn for views before clouds.",
+      "shot": "Two of you at the viewpoint railing with clouds moving across the valley.",
+      "downside": "Park fee and car are variable; 470 zł is a provisional admission/guide allowance for two, not a quoted package. Never approach the unguarded edge. Keep back from the sheer cliff edge and do not take photographs by climbing outside marked barriers. Recheck 14 Dec flood/rain advisories, access and road/rail operating status (https://www.gov.uk/foreign-travel-advice/sri-lanka).",
+      "photo": "https://www.worldatlas.com/r/w1200/upload/a1/9c/28/world-s-end-sri-lanka.jpg",
+      "source": "https://www.dwc.gov.lk/?page_id=544",
+      "selected": true,
+      "photoSource": "https://www.worldatlas.com/articles/ecological-regions-of-sri-lanka.html",
+      "lat": 6.808,
+      "lon": 80.802
+    },
+    {
+      "id": "train",
+      "name": "Ride the train OVER Nine Arch Bridge",
+      "base": "Ella",
+      "priority": "Must do",
+      "fit": "Before work",
+      "duration": "Train segment + 1h viewpoints",
+      "travel": "Demodara → Ella; station drop-off ~20–30 min",
+      "distance": "Choose train that crosses the bridge",
+      "pricePLN": 70,
+      "why": "Actually travel across the arches aboard a blue train, then walk to a hillside café to photograph the next train.",
+      "shot": "Film from an open window only when safely seated; frame a second train from the viewpoint.",
+      "downside": "Verify an operating train via Sri Lanka Railways. Train seats or station closures are not guaranteed; reserve when eligible. Recheck 14 Dec flood/rain advisories, access and road/rail operating status (https://www.gov.uk/foreign-travel-advice/sri-lanka).",
+      "photo": "assets/hill-ninearch.webp",
+      "source": "https://seatreservation.railway.gov.lk/mtktwebslr/faq",
+      "selected": true,
+      "photoSource": "https://seatreservation.railway.gov.lk/mtktwebslr/faq",
+      "lat": 6.8768,
+      "lon": 81.0608
+    },
+    {
+      "id": "polonnaruwa",
+      "name": "Ancient City of Polonnaruwa",
+      "base": "Sigiriya / Habarana",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "3–4 h cycling/tuk-tuk",
+      "travel": "~1–1½ h each way",
+      "distance": "Site spans several kilometres",
+      "pricePLN": 248,
+      "why": "Breathtaking scale: the Royal Palace complex, Quadrangle and stone-carved Gal Vihara. A bicycle or tuk-tuk lets you cover the ruins quickly.",
+      "shot": "Shoot long avenues of stone columns and temple geometry; dress appropriately at Buddha statues.",
+      "downside": "Official tickets US$30 per adult; includes admission only, not a private driver or bicycle. This is correctly allocated to SATURDAY 16 JAN because the round-trip journey, ruins and heat exceed your before-work window. Recheck 14 Dec flood/rain advisories, access and road/rail operating status (https://www.gov.uk/foreign-travel-advice/sri-lanka).",
+      "photo": "https://images.ctfassets.net/rc3dlxapnu6k/4A42upCMzfmtdjHz0jz8yl/75e4384bce184d6304dc5866798cefcd/Sri_Lanka_Ruinen_von_Polonnaruwa_Vatadage.jpg?fl=progressive&fm=jpg&h=1193&q=50&w=2121",
+      "source": "https://ccf.gov.lk/is/index.php",
+      "selected": true,
+      "photoSource": "https://ccf.gov.lk/is/index.php",
+      "lat": 7.94,
+      "lon": 81
+    },
+    {
+      "id": "abseil",
+      "name": "Pallewela waterfall abseiling",
+      "base": "Ella",
+      "priority": "Must do",
+      "fit": "Before work — tight",
+      "duration": "~2–4 h including briefing",
+      "travel": "Operator location / transfer ~1–1½ h",
+      "distance": "~26 m guided waterfall descent",
+      "pricePLN": 248,
+      "why": "Properly supervised rope descent down a flowing waterfall, much more unusual than a routine viewpoint or zipline.",
+      "shot": "Ask for a photographer on dry ground, not a handheld camera on rope.",
+      "downside": "US$30/person standard; forward-facing alternative US$40/person. Weather/water flow, insurance and route length determine if you can be back by work; reserve a leave buffer. Booking the waterfall descent on a Wednesday may require a partial workday off — confirm exact pickup, harness safety and total duration. Recheck 14 Dec flood/rain advisories, access and road/rail operating status (https://www.gov.uk/foreign-travel-advice/sri-lanka).",
+      "photo": "https://bookings.ravanaadventurepark.com/public/storage/files/1751525901/486740644_18004330109742510_5164922806589190653_n.jpg",
+      "source": "https://www.ravanaadventurepark.com/",
+      "selected": true,
+      "photoSource": "https://www.ravanaadventurepark.com/",
+      "lat": 6.85,
+      "lon": 81.05
+    },
+    {
+      "id": "nye",
+      "name": "KAI Weligama beachfront NYE",
+      "base": "Weligama / Mirissa",
+      "priority": "Must do",
+      "fit": "After work",
+      "duration": "22:00–03:00",
+      "travel": "10–25 min each way from Weligama",
+      "distance": "Beach club",
+      "pricePLN": 498,
+      "why": "Four DJs, poolside dancing and midnight fireworks. Staying in Weligama makes your return far easier than from Unawatuna.",
+      "shot": "Capture both of you against the fireworks and the pool reflection.",
+      "downside": "Entry for two LKR 40,000; food/drinks and short return transport separately in budget. Confirm admission after 22:00.",
+      "photo": "assets/ny-kai-poster.webp",
+      "source": "https://discoverkai.com/events/nye-pool-party-2026/",
+      "selected": true,
+      "photoSource": "https://discoverkai.com/events/nye-pool-party-2026/",
+      "lat": 5.974,
+      "lon": 80.438
+    },
+    {
+      "id": "sigiriya",
+      "name": "Climb Sigiriya Lion Rock",
+      "base": "Sigiriya / Habarana",
+      "priority": "Must do",
+      "fit": "Before work",
+      "duration": "2½–3 h",
+      "travel": "10–20 min each way",
+      "distance": "Stairs to summit",
+      "pricePLN": 289,
+      "why": "Walk up an actual ancient rock fortress above jungle and water gardens. Extremely memorable even without a balloon.",
+      "shot": "Align the symmetric water gardens and stairs under the rock for wide framing.",
+      "downside": "Official US$35 adult; tickets for two ~US$70. Some frescoes have strict photography rules.",
+      "photo": "assets/tri-lion.webp",
+      "source": "https://ccf.gov.lk/is/index.php",
+      "selected": true,
+      "photoSource": "https://ccf.gov.lk/is/index.php",
+      "lat": 7.957,
+      "lon": 80.76
+    },
+    {
+      "id": "pidurangala",
+      "name": "Pidurangala sunrise viewpoint",
+      "base": "Sigiriya / Habarana",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "2 h",
+      "travel": "10–20 min each way",
+      "distance": "Steep last boulder scramble",
+      "pricePLN": 25,
+      "why": "The best cost-to-photograph ratio in the Cultural Triangle: the full Sigiriya profile across forest at sunrise.",
+      "shot": "Keep yourselves small in the frame and make the giant rock the focal point.",
+      "downside": "Temple dress code; scrambling is slippery after rain. A good alternative to expensive balloon shots.",
+      "photo": "assets/tri-pidu.webp",
+      "source": "https://sigiriyalionrock.org/pidurangala/",
+      "selected": true,
+      "photoSource": "https://sigiriyalionrock.org/pidurangala/",
+      "lat": 7.968,
+      "lon": 80.763
+    },
+    {
+      "id": "dambulla",
+      "name": "Dambulla cave temples",
+      "base": "Sigiriya / Habarana",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "1½–2 h",
+      "travel": "30–50 min each way",
+      "distance": "Climb to cave complex",
+      "pricePLN": 100,
+      "why": "Five richly painted caves and ancient Buddha statues; a high-value cultural stop.",
+      "shot": "Wide painted ceiling shot where permitted, without flash.",
+      "downside": "Some operators charge a separate entrance; carry modest clothing and correct tickets.",
+      "photo": "assets/tri-dambulla.webp",
+      "source": "https://www.srilanka.travel/attractions/dambulla-cavetemple",
+      "selected": true,
+      "photoSource": "https://www.srilanka.travel/attractions/dambulla-cavetemple",
+      "lat": 7.856,
+      "lon": 80.648
+    },
+    {
+      "id": "galle",
+      "name": "Galle Fort and lighthouse",
+      "base": "Unawatuna",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "1½–2 h",
+      "travel": "15–25 min each way",
+      "distance": "2–3 km walk",
+      "pricePLN": 0,
+      "why": "Beautiful old streets at sunrise, colonial façades and the fort ramparts without a costly tour.",
+      "shot": "A couple walking under arched doorways, lighthouse framed by palms.",
+      "downside": "Museums, cafés and private photography are extra.",
+      "photo": "assets/coast-galle.webp",
+      "source": "https://galleheritage.gov.lk/",
+      "selected": true,
+      "photoSource": "https://galleheritage.gov.lk/",
+      "lat": 6.0266,
+      "lon": 80.217
+    },
+    {
+      "id": "surf",
+      "name": "Weligama surf lesson",
+      "base": "Weligama / Mirissa",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "1½–2 h",
+      "travel": "Walk from beachfront option",
+      "distance": "Beach",
+      "pricePLN": 220,
+      "why": "Fun shared morning with actual progress shots rather than spending all day at a hotel pool.",
+      "shot": "Film each other's first successful ride from shore.",
+      "downside": "Budget for two lessons; camp stays sometimes include lessons, so remove if already included.",
+      "photo": "assets/coast-weligama.webp",
+      "source": "https://www.thesurferweligama.com/en/beach-camp",
+      "selected": true,
+      "photoSource": "https://www.thesurferweligama.com/en/beach-camp",
+      "lat": 5.971,
+      "lon": 80.436
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle Beach, Mirissa and Secret Beach",
+      "base": "Weligama / Mirissa",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "2–3 h",
+      "travel": "15–30 min each way",
+      "distance": "2–4 km walk",
+      "pricePLN": 0,
+      "why": "Photogenic coastal headlands and simple beach time for almost no admission fee.",
+      "shot": "Coconut Tree Hill at dawn, then Secret Beach with open sky and rock textures.",
+      "downside": "Wild turtles aren't guaranteed. Do not touch or chase wildlife.",
+      "photo": "assets/coast-mirissa.webp",
+      "source": "https://www.google.com/maps/search/?api=1&query=Turtle+Beach+Mirissa+Sri+Lanka",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Turtle+Beach+Mirissa+Sri+Lanka",
+      "lat": 5.938,
+      "lon": 80.463
+    },
+    {
+      "id": "tea",
+      "name": "Tea estates in Hatton",
+      "base": "Hatton / Adam's Peak",
+      "priority": "Lifestyle",
+      "fit": "Before work",
+      "duration": "1½–2 h",
+      "travel": "10–30 min from hotel",
+      "distance": "Tea paths",
+      "pricePLN": 0,
+      "why": "Slow mornings and photographs among real tea plantations before the demanding overnight climb.",
+      "shot": "Wide shot of the green contours with a small person walking the path.",
+      "downside": "Private tea factory tour may require a separate fee and advance permission.",
+      "photo": "assets/hill-acres.webp",
+      "source": "https://www.google.com/maps/search/?api=1&query=Hatton+Tea+Estate+Sri+Lanka",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Hatton+Tea+Estate+Sri+Lanka",
+      "lat": 6.895,
+      "lon": 80.59
+    },
+    {
+      "id": "balloon",
+      "name": "Sigiriya sunrise balloon",
+      "base": "Sigiriya / Habarana",
+      "priority": "Optional",
+      "fit": "Before work",
+      "duration": "~3 h including pickup",
+      "travel": "Meet operator near Kandalama",
+      "distance": "Weather-dependent flight",
+      "pricePLN": 2066,
+      "why": "Aerial sunrise experience but expensive compared with Pidurangala.",
+      "shot": "Balloon shadow over paddies.",
+      "downside": "Operator weather cancellations and exact availability.",
+      "photo": "assets/tri-balloon.webp",
+      "source": "https://www.srilankaballoon.com/hot-air-ballooning-sri-lanka/",
+      "selected": false,
+      "photoSource": "https://www.srilankaballoon.com/hot-air-ballooning-sri-lanka/",
+      "lat": 7.87,
+      "lon": 80.66
+    },
+    {
+      "id": "diyaluma",
+      "name": "Diyaluma Falls upper pools",
+      "base": "Ella",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "6–8 h including hikes and drive",
+      "travel": "~1½–2 h each way",
+      "distance": "Cliff paths",
+      "pricePLN": 250,
+      "why": "Raw rock shapes and extraordinary valley views; worth a separate leave day.",
+      "shot": "Photograph natural pools from dry rock.",
+      "downside": "Unsafe near cliff edges in rain; no cliff-edge swimming.",
+      "photo": "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dcenter%2Cquality%3D60%2Cwidth%3D450%2Cheight%3D450%2Cdpr%3D2/tour_img/5ccc25bfb1ef4.jpeg",
+      "source": "https://www.erlebensrilanka.com/en/destinations/diyaluma-srilanka",
+      "selected": false,
+      "photoSource": "https://www.getyourguide.com/colombo-l112/diyaluma-falls-full-day-tour-with-lunch-t241422/",
+      "lat": 6.728,
+      "lon": 81.035
+    },
+    {
+      "id": "hiriketiya",
+      "name": "Hiriketiya Beach and surf cove",
+      "base": "Yala / Tissamaharama",
+      "priority": "Optional",
+      "fit": "Transfer",
+      "duration": "1½–2 h",
+      "travel": "South-coast → Yala detour",
+      "distance": "~1 km walk",
+      "pricePLN": 0,
+      "why": "Horseshoe surf bay and cafés, a lovely lunch stop if not rushed.",
+      "shot": "Wide cliff-to-bay shot.",
+      "downside": "Only if the transfer day is not squeezed.",
+      "photo": "https://wanderon-images.gumlet.io/blogs/new/2024/05/hirketiya.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Hiriketiya+Beach+Sri+Lanka",
+      "selected": false,
+      "photoSource": "https://wanderon.in/blogs/hiriketiya-beach-in-sri-lanka",
+      "lat": 5.962,
+      "lon": 80.706
+    },
+    {
+      "id": "lipton",
+      "name": "Lipton's Seat, Haputale",
+      "base": "Ella",
+      "priority": "Optional",
+      "fit": "Before work — early",
+      "duration": "2–3 h",
+      "travel": "~1½ h each way",
+      "distance": "Tea estate access",
+      "pricePLN": 100,
+      "why": "Tea-ridge panorama and vintage plantation history in clear morning weather.",
+      "shot": "Silhouette on a tea ridge.",
+      "downside": "Long early drive; better paired with a Haputale overnight.",
+      "photo": "assets/hill-acres.webp",
+      "source": "https://www.google.com/maps/search/?api=1&query=Liptons+Seat+Haputale",
+      "selected": false,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Liptons+Seat+Haputale",
+      "lat": 6.769,
+      "lon": 81.029
+    },
+    {
+      "id": "anuradhapura",
+      "name": "Ancient Anuradhapura",
+      "base": "Sigiriya / Habarana",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "5–7 h",
+      "travel": "~1½–2 h each way",
+      "distance": "Spread-out sacred ruins",
+      "pricePLN": 248,
+      "why": "Sacred stupas and trees on an immense scale; cultural peak but not a quick detour.",
+      "shot": "White stupas and long avenue.",
+      "downside": "Add an overnight or devote a weekend; NOT a drive-by en route to Colombo.",
+      "photo": "https://eupolisz.hu/thumb/thumb.php?img=utak%2Fsri_lanka%2Fmmdji0028.jpg&max=1200",
+      "source": "https://ccf.gov.lk/is/index.php",
+      "selected": false,
+      "photoSource": "https://eupolisz.hu/sri_lanka",
+      "lat": 8.34,
+      "lon": 80.4
+    },
+    {
+      "id": "sinharaja",
+      "name": "Sinharaja Rainforest guided walk",
+      "base": "Unawatuna",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "4–5 h walking",
+      "travel": "~2–3 h each way",
+      "distance": "Rainforest trails",
+      "pricePLN": 350,
+      "why": "Dense mossy forest and endemic birds, distinct from dry-zone safaris.",
+      "shot": "Rainforest stream and giant tree trunks.",
+      "downside": "Rain, leeches and substantial round-trip travel.",
+      "photo": "https://www.besttime2travel.com/sites/default/files/styles/width_1000px/public/inline-images/Sinharaja%20Trail-403.JPG?itok=KWGuTbc4",
+      "source": "https://www.google.com/maps/search/?api=1&query=Sinharaja+Forest+Reserve",
+      "selected": false,
+      "photoSource": "https://www.besttime2travel.com/sinharaja",
+      "lat": 6.41,
+      "lon": 80.49
+    },
+    {
+      "id": "knuckles",
+      "name": "Knuckles Mountain Range trek",
+      "base": "Hatton / Adam's Peak",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "6–8 h trekking",
+      "travel": "~2½–3½ h each way",
+      "distance": "Steep cloud forest",
+      "pricePLN": 450,
+      "why": "World-class mountain hiking, but geographically belongs with Kandy/Matale.",
+      "shot": "Cloud-wrapped peaks and narrow green valleys.",
+      "downside": "Would require changing base or using leave time; incompatible with Sri Pada recovery.",
+      "photo": "assets/hill-ellarock.webp",
+      "source": "https://www.google.com/maps/search/?api=1&query=Knuckles+Mountain+Range",
+      "selected": false,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Knuckles+Mountain+Range",
+      "lat": 7.39,
+      "lon": 80.76
+    },
+    {
+      "id": "kalpitiya",
+      "name": "Kalpitiya dolphin boat",
+      "base": "Colombo",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "2–3 h on boat",
+      "travel": "~3–4 h each way",
+      "distance": "Coastal boat trip",
+      "pricePLN": 550,
+      "why": "Wild dolphins sometimes gather offshore; best on a Kalpitiya stop.",
+      "shot": "Wide water shot when dolphins surface.",
+      "downside": "Too far from Colombo for a relaxed morning; extra hotel night required.",
+      "photo": "https://www.pelago.com/img/products/LK-Sri%20Lanka/dolphin-watching-boat-tour-in-kalpitiya/b980c3a1-1408-45a3-a5fe-80c2055bd1f9_dolphin-watching-boat-tour-in-kalpitiya.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Kalpitiya+Dolphin+Watching",
+      "selected": false,
+      "photoSource": "https://www.pelago.com/en-US/activity/pm277cjl1-dolphin-watching-boat-tour-in-kalpitiya-kalpitiya/",
+      "lat": 8.26,
+      "lon": 79.77
+    },
+    {
+      "id": "catamaran",
+      "name": "Mirissa catamaran day cruise",
+      "base": "Weligama / Mirissa",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "7 h on boat",
+      "travel": "20–40 min each way",
+      "distance": "At sea",
+      "pricePLN": 1281,
+      "why": "Beautiful on calm water but a major cost; much can be replaced by beaches.",
+      "shot": "Sails, netting and sunrise over the water.",
+      "downside": "Wildlife and sea conditions uncertain; lower-cost Mirissa beaches win for value.",
+      "photo": "assets/coast-sailday.webp",
+      "source": "https://saillanka.lk/journeys/mirissa-shared-seacat-journey",
+      "selected": false,
+      "photoSource": "https://saillanka.lk/journeys/mirissa-shared-seacat-journey",
+      "lat": 5.946,
+      "lon": 80.45
+    },
+    {
+      "id": "palm",
+      "name": "PALM designer pool pass",
+      "base": "Unawatuna",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "5–6 h",
+      "travel": "40–55 min each way",
+      "distance": "19 km each way",
+      "pricePLN": 174,
+      "why": "Very attractive design, but hotels already have pools.",
+      "shot": "Palm reflections in a pool.",
+      "downside": "Food credit can cover a meal; a long ride just for photos isn't essential.",
+      "photo": "assets/coast-palm.webp",
+      "source": "https://www.palmhotelsrilanka.com/eat-drink",
+      "selected": false,
+      "photoSource": "https://www.palmhotelsrilanka.com/eat-drink",
+      "lat": 5.989,
+      "lon": 80.382
+    },
+    {
+      "id": "littleadam",
+      "name": "Little Adam's Peak",
+      "base": "Ella",
+      "priority": "Optional",
+      "fit": "Before work",
+      "duration": "1½–2 h",
+      "travel": "10–20 min each way",
+      "distance": "~2 km hike",
+      "pricePLN": 0,
+      "why": "Easy beautiful ridge, but less distinctive than the real Adam's Peak.",
+      "shot": "Tea fields and green ridge.",
+      "downside": "Keep as a recovery/rain backup.",
+      "photo": "assets/hill-littleadam.webp",
+      "source": "https://www.google.com/maps/search/?api=1&query=Little+Adams+Peak+Ella",
+      "selected": false,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Little+Adams+Peak+Ella",
+      "lat": 6.863,
+      "lon": 81.064
+    },
+    {
+      "id": "acres",
+      "name": "98 Acres terrace visit",
+      "base": "Ella",
+      "priority": "Optional",
+      "fit": "Before work",
+      "duration": "1 h",
+      "travel": "15–25 min each way",
+      "distance": "Restaurant terrace",
+      "pricePLN": 120,
+      "why": "Fine view but unessential when already hiking.",
+      "shot": "Tea cup with Ella Gap behind.",
+      "downside": "Food spend optional and can duplicate breakfast.",
+      "photo": "assets/hill-acres.webp",
+      "source": "https://www.resort98acres.com/dining/98-restaurant-bar/",
+      "selected": false,
+      "photoSource": "https://www.resort98acres.com/dining/98-restaurant-bar/",
+      "lat": 6.862,
+      "lon": 81.06
+    },
+    {
+      "id": "virticle",
+      "name": "Virticle rooftop dining",
+      "base": "Colombo",
+      "priority": "Optional",
+      "fit": "After work",
+      "duration": "1–2 h",
+      "travel": "15–25 min each way",
+      "distance": "City rooftop",
+      "pricePLN": 220,
+      "why": "Good skyline photography, but you're not travelling for premium dinners.",
+      "shot": "City lights reflected in a railing.",
+      "downside": "Use the included hotel roof instead.",
+      "photo": "assets/city-virticle.webp",
+      "source": "https://www.virticlebyjetwing.com/bar",
+      "selected": false,
+      "photoSource": "https://www.virticlebyjetwing.com/bar",
+      "lat": 6.914,
+      "lon": 79.866
+    },
+    {
+      "id": "rockdinner",
+      "name": "Dinner among the rocks",
+      "base": "Unawatuna",
+      "priority": "Optional",
+      "fit": "After work",
+      "duration": "2 h",
+      "travel": "25–40 min each way",
+      "distance": "Jetwing Lighthouse boulders",
+      "pricePLN": 842,
+      "why": "Romantic but expensive for what you mainly want — a view.",
+      "shot": "Ocean rocks at blue hour.",
+      "downside": "LKR 67,604 before tax for two; cheaper alternative is seaside sunset and a normal restaurant.",
+      "photo": "assets/extra-dining2.webp",
+      "source": "https://vouchers.jetwinghotels.com/product/seafood-bbq-dinner-among-the-rocks-for-two/",
+      "selected": false,
+      "photoSource": "https://vouchers.jetwinghotels.com/product/seafood-bbq-dinner-among-the-rocks-for-two/",
+      "lat": 6.03,
+      "lon": 80.207
+    }
+  ],
+  "days": [
+    {
+      "date": "20 Dec",
+      "weekday": "Sun",
+      "title": "Land in Colombo · south-coast check-in",
+      "type": "Transfer",
+      "time": "13:45 landing; car after bags",
+      "summary": "Airport to Unawatuna, 2½–3 h",
+      "detail": "Test room Wi-Fi, pool and gym access. No work.",
+      "activities": []
+    },
+    {
+      "date": "21 Dec",
+      "weekday": "Mon",
+      "title": "Galle Fort before work",
+      "type": "Before work",
+      "time": "06:30–10:00",
+      "summary": "Fort ramparts and gym before 14:45",
+      "detail": "Get used to the early rhythm.",
+      "activities": [
+        "galle"
+      ]
+    },
+    {
+      "date": "22 Dec",
+      "weekday": "Tue",
+      "title": "Koggala Lake kayak",
+      "type": "Before work",
+      "time": "07:00–10:30",
+      "summary": "Lagoon and mangroves, then calls",
+      "detail": "Booking and pickup confirm locally.",
+      "activities": []
+    },
+    {
+      "date": "23 Dec",
+      "weekday": "Wed",
+      "title": "Beach sunrise and gym",
+      "type": "Before work",
+      "time": "07:00–11:30",
+      "summary": "Enjoy the south coast",
+      "detail": "Sri Pada pilgrimage season opens today.",
+      "activities": []
+    },
+    {
+      "date": "24 Dec",
+      "weekday": "Thu",
+      "title": "Christmas Eve by the sea",
+      "type": "Before work",
+      "time": "07:00–11:00",
+      "summary": "Ocean walk; work normally",
+      "detail": "Dinner/party after calls optional.",
+      "activities": []
+    },
+    {
+      "date": "25 Dec",
+      "weekday": "Fri",
+      "title": "Slow Christmas Day",
+      "type": "Before work",
+      "time": "08:00–11:00",
+      "summary": "Swim and train; work normally",
+      "detail": "Do not plan a long drive.",
+      "activities": []
+    },
+    {
+      "date": "26 Dec",
+      "weekday": "Sat",
+      "title": "Drive to Yala",
+      "type": "Transfer",
+      "time": "~08:00–13:00",
+      "summary": "3½–4½ h car; optional Hiriketiya",
+      "detail": "If the bay stop runs long, skip the sunset game drive.",
+      "activities": [
+        "hiriketiya"
+      ]
+    },
+    {
+      "date": "27 Dec",
+      "weekday": "Sun",
+      "title": "Yala private dawn safari",
+      "type": "Weekend",
+      "time": "05:30–10:30",
+      "summary": "Half-day jeep and full afternoon recovery",
+      "detail": "Safari tickets and vehicle must be included in the quote.",
+      "activities": [
+        "yala"
+      ]
+    },
+    {
+      "date": "28 Dec",
+      "weekday": "Mon",
+      "title": "Yala → Weligama",
+      "type": "Transfer",
+      "time": "06:30–12:30",
+      "summary": "3–4 h private car; before afternoon calls",
+      "detail": "Arrive early enough for Wi-Fi and desk check.",
+      "activities": []
+    },
+    {
+      "date": "29 Dec",
+      "weekday": "Tue",
+      "title": "Surf lesson in the morning",
+      "type": "Before work",
+      "time": "08:00–10:30",
+      "summary": "Sand-bottom bay and gym",
+      "detail": "Choose lessons included at your surf hotel if possible.",
+      "activities": [
+        "surf"
+      ]
+    },
+    {
+      "date": "30 Dec",
+      "weekday": "Wed",
+      "title": "Mirissa beach exploration",
+      "type": "Before work",
+      "time": "06:15–10:30",
+      "summary": "Turtle Beach, Coconut Tree Hill, Secret Beach",
+      "detail": "Wildlife sightings are never guaranteed.",
+      "activities": [
+        "turtle"
+      ]
+    },
+    {
+      "date": "31 Dec",
+      "weekday": "Thu",
+      "title": "KAI New Year's Eve",
+      "type": "After work",
+      "time": "20:45 finish → 22:00 entry → 03:00 close",
+      "summary": "Beachfront DJs, fireworks and short return ride",
+      "detail": "Confirm late admission and 03:05 pickup before paying.",
+      "activities": [
+        "nye"
+      ]
+    },
+    {
+      "date": "1 Jan",
+      "weekday": "Fri",
+      "title": "Recovery by the pool",
+      "type": "Before work",
+      "time": "No scheduled morning",
+      "summary": "Sleep after NYE and work normally",
+      "detail": "Don't promise an early start.",
+      "activities": []
+    },
+    {
+      "date": "2 Jan",
+      "weekday": "Sat",
+      "title": "Weligama → Ella",
+      "type": "Transfer",
+      "time": "07:00–13:00",
+      "summary": "4½–5½ h private car",
+      "detail": "Sunset among the mountains. Book a room with desk and backup internet.",
+      "activities": []
+    },
+    {
+      "date": "3 Jan",
+      "weekday": "Sun",
+      "title": "Horton Plains / World's End",
+      "type": "Weekend",
+      "time": "04:45–14:00",
+      "summary": "Early complete loop from Ella",
+      "detail": "Depart before dawn to beat cloud cover.",
+      "activities": [
+        "horton"
+      ]
+    },
+    {
+      "date": "4 Jan",
+      "weekday": "Mon",
+      "title": "RIDE over Nine Arch Bridge",
+      "type": "Before work",
+      "time": "06:30–12:00",
+      "summary": "Choose a Demodara → Ella train that actually crosses the bridge",
+      "detail": "Verify timetables and reservations; no assumed train departure time.",
+      "activities": [
+        "train"
+      ]
+    },
+    {
+      "date": "5 Jan",
+      "weekday": "Tue",
+      "title": "Tea estates or Lipton's Seat",
+      "type": "Before work",
+      "time": "05:30–12:30 if clear",
+      "summary": "Optional Haputale outing; slow day otherwise",
+      "detail": "No obligation to take a long drive.",
+      "activities": [
+        "lipton"
+      ]
+    },
+    {
+      "date": "6 Jan",
+      "weekday": "Wed",
+      "title": "Guided waterfall descent",
+      "type": "Before work",
+      "time": "06:00–14:15, tight",
+      "summary": "Ravana Adventure Park abseiling",
+      "detail": "Reserve half-day leave if operator cannot guarantee return by calls.",
+      "activities": [
+        "abseil"
+      ]
+    },
+    {
+      "date": "7 Jan",
+      "weekday": "Thu",
+      "title": "Ella rest, optional Diyaluma",
+      "type": "Before work",
+      "time": "07:00–11:00 or all day",
+      "summary": "If taking leave, do Diyaluma; otherwise pool/walk",
+      "detail": "Diyaluma cannot comfortably fit before the afternoon work block.",
+      "activities": [
+        "diyaluma"
+      ]
+    },
+    {
+      "date": "8 Jan",
+      "weekday": "Fri",
+      "title": "Ella → Hatton tea-country",
+      "type": "Transfer",
+      "time": "06:00–12:45",
+      "summary": "4–5½ h private car before calls",
+      "detail": "Wi-Fi at Tea Hills must be checked; public-area Wi-Fi isn't enough.",
+      "activities": []
+    },
+    {
+      "date": "9 Jan",
+      "weekday": "Sat",
+      "title": "Relax before midnight pilgrimage",
+      "type": "Weekend",
+      "time": "Morning flexible",
+      "summary": "Pool, tea-estate photos, early dinner, rest",
+      "detail": "Sleep in the evening, night car to Nallathanniya.",
+      "activities": [
+        "tea"
+      ]
+    },
+    {
+      "date": "10 Jan",
+      "weekday": "Sun",
+      "title": "Sri Pada sunrise pilgrimage",
+      "type": "Weekend",
+      "time": "01:00–10:30 climb/descent",
+      "summary": "Start from Nallathanniya; return for recovery",
+      "detail": "No other scheduled activities.",
+      "activities": [
+        "sripada"
+      ]
+    },
+    {
+      "date": "11 Jan",
+      "weekday": "Mon",
+      "title": "Recover by the tea hills",
+      "type": "Before work",
+      "time": "Slow morning",
+      "summary": "Rest and remote work; no transfer",
+      "detail": "Allow 24 h after the long climb.",
+      "activities": []
+    },
+    {
+      "date": "12 Jan",
+      "weekday": "Tue",
+      "title": "Hatton → Sigiriya",
+      "type": "Transfer",
+      "time": "05:30–13:30",
+      "summary": "4½–6½ h private car before work",
+      "detail": "Very early start and a prearranged desk. No Knuckles trek.",
+      "activities": []
+    },
+    {
+      "date": "13 Jan",
+      "weekday": "Wed",
+      "title": "Climb Sigiriya fortress",
+      "type": "Before work",
+      "time": "06:15–10:00",
+      "summary": "Early climb, avoid midday heat",
+      "detail": "Leave an afternoon break before work.",
+      "activities": [
+        "sigiriya"
+      ]
+    },
+    {
+      "date": "14 Jan",
+      "weekday": "Thu",
+      "title": "Dambulla cave temples",
+      "type": "Before work",
+      "time": "07:00–11:30",
+      "summary": "Temple complex plus free time",
+      "detail": "Short day allows a swim and gym.",
+      "activities": [
+        "dambulla"
+      ]
+    },
+    {
+      "date": "15 Jan",
+      "weekday": "Fri",
+      "title": "Pidurangala sunrise viewpoint",
+      "type": "Before work",
+      "time": "05:15–09:00",
+      "summary": "Sunrise and full Sigiriya profile",
+      "detail": "Optional balloon on a substitute morning.",
+      "activities": [
+        "pidurangala"
+      ]
+    },
+    {
+      "date": "16 Jan",
+      "weekday": "Sat",
+      "title": "Polonnaruwa ancient city",
+      "type": "Weekend",
+      "time": "06:30–16:30",
+      "summary": "Palace ruins, Vatadage, Gal Vihara",
+      "detail": "Full-day trip, not compatible with a full workday.",
+      "activities": [
+        "polonnaruwa"
+      ]
+    },
+    {
+      "date": "17 Jan",
+      "weekday": "Sun",
+      "title": "Sigiriya → Colombo",
+      "type": "Transfer",
+      "time": "08:00–15:00",
+      "summary": "4–5½ h private car; optional lake viewpoint",
+      "detail": "Keep the evening free.",
+      "activities": []
+    },
+    {
+      "date": "18 Jan",
+      "weekday": "Mon",
+      "title": "Colombo rooftop and fort",
+      "type": "Before work",
+      "time": "07:30–11:30",
+      "summary": "Pettah exterior streets + hotel gym",
+      "detail": "Return before calls.",
+      "activities": []
+    },
+    {
+      "date": "19 Jan",
+      "weekday": "Tue",
+      "title": "Keep the room, work and fly",
+      "type": "After work",
+      "time": "20:50 car after calls",
+      "summary": "Check out late evening, arrive airport around 22:00",
+      "detail": "Last paid hotel night protects workspace until departure.",
+      "activities": []
+    },
+    {
+      "date": "20 Jan",
+      "weekday": "Wed",
+      "title": "CMB 02:40 → GDN 12:15",
+      "type": "Transfer",
+      "time": "02:40 departure",
+      "summary": "Return via Dubai",
+      "detail": "Assumes original fare itinerary; reconfirm flights.",
+      "activities": []
+    }
+  ],
+  "gyms": [
+    {
+      "name": "Friends & Fitness",
+      "location": "Unawatuna",
+      "lat": 6.0224,
+      "lon": 80.2474,
+      "roadKm": 1.2,
+      "travel": "5–10 min tuk-tuk / 15–20 min walk",
+      "costPLN": 25,
+      "equipment": "Proper free weights, barbells, benches, cables and machines (confirm plates and rack on arrival).",
+      "caveat": "9+ visits are economical if you're close enough to walk. No air conditioning.",
+      "source": "https://gymnavigator.com/gyms/199785/gym-friends-and-fitness-sports-club/"
+    },
+    {
+      "name": "Hotel gym / rest",
+      "location": "Yala / Tissamaharama",
+      "lat": 6.28,
+      "lon": 81.29,
+      "roadKm": 0,
+      "travel": "At hotel or no gym",
+      "costPLN": 0,
+      "equipment": "Light training/rest day. No heavy equipment assumed.",
+      "caveat": "Safari mornings should not be sacrificed for a distant gym.",
+      "source": "https://www.booking.com/searchresults.html?ss=Tissamaharama+hotels+gym"
+    },
+    {
+      "name": "Anytime Fitzone",
+      "location": "Weligama",
+      "lat": 5.972,
+      "lon": 80.428,
+      "roadKm": 1.8,
+      "travel": "10–15 min tuk-tuk",
+      "costPLN": 26,
+      "equipment": "Free weights and machines; reported visitor daily/weekly rates.",
+      "caveat": "Train before midday. Actual equipment and single-entry costs need confirmation.",
+      "source": "https://www.dailysweat.co/sri-lanka/weligama/anytime-fitzone-supplements-2eac6d"
+    },
+    {
+      "name": "Teshal Gym",
+      "location": "Ella / Bandarawela",
+      "lat": 6.828,
+      "lon": 80.99,
+      "roadKm": 16,
+      "travel": "25–40 min each way",
+      "costPLN": 64,
+      "equipment": "Better-documented free weights than most Ella guesthouse gyms.",
+      "caveat": "Long gym commute. Use two serious sessions and simpler hotel workouts.",
+      "source": "https://www.dailysweat.co/sri-lanka/ella"
+    },
+    {
+      "name": "Hotel fitness / Hatton alternative",
+      "location": "Hatton / Adam's Peak",
+      "lat": 6.891,
+      "lon": 80.598,
+      "roadKm": 0,
+      "travel": "At lodging or short local drive",
+      "costPLN": 0,
+      "equipment": "Light bodyweight or recovery training; no serious free-weight setup verified.",
+      "caveat": "Adam's Peak requires recovery, not another heavy lifting day.",
+      "source": "https://www.booking.com/hotel/lk/tea-hills-bungalow.html"
+    },
+    {
+      "name": "Royal Fitness / Sri Gym",
+      "location": "Sigiriya / Habarana",
+      "lat": 7.96,
+      "lon": 80.76,
+      "roadKm": 8,
+      "travel": "15–30 min each way",
+      "costPLN": 65,
+      "equipment": "Independent strength option; price and opening need direct confirmation.",
+      "caveat": "No assumption of a commercial gym inside the jungle resort.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Royal+Fitness+Sigiriya"
+    },
+    {
+      "name": "Marino Beach hotel gym",
+      "location": "Colombo",
+      "lat": 6.895,
+      "lon": 79.855,
+      "roadKm": 0,
+      "travel": "On-site",
+      "costPLN": 0,
+      "equipment": "Hotel fitness centre with machine/free-weight options; lighter than dedicated bodybuilding studio.",
+      "caveat": "Included for hotel guests; ask about peak hours and plates.",
+      "source": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information"
+    }
+  ]
+}

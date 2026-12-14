@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<script>
+(function privateTripInput() {
+  "use strict";
+  const keys = ["hourlyRateEur", "weeklyHours", "lossPercent"];
+  let pending = null;
+  const number = (raw, maximum, allowZero = false) => {
+    if (typeof raw !== "string" || !/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw.trim())) return null;
+    const value = Number(raw);
+    return Number.isFinite(value) && (allowZero ? value >= 0 : value > 0) && value <= maximum ? value : null;
+  };
+  const exposeInput = () => Object.defineProperty(window, "takePrivateTripInput", {
+    configurable: true,
+    value() {
+      const result = pending;
+      pending = null;
+      delete window.takePrivateTripInput;
+      return result;
+    }
+  });
+  const captureInput = () => { try {
+    const url = new URL(window.location.href);
+    const query = url.searchParams;
+    const fragment = new URLSearchParams(url.hash.slice(1));
+    const cleanQuery = keys.some(key => query.has(key));
+    const cleanFragment = keys.some(key => fragment.has(key));
+    if (!cleanQuery && !cleanFragment) return false;
+    const read = key => {
+      const source = fragment.has(key) ? fragment : query;
+      return source.getAll(key).length === 1 ? source.get(key) : null;
+    };
+    const hourlyRateEur = number(read("hourlyRateEur"), Number.MAX_SAFE_INTEGER);
+    const weeklyHours = number(read("weeklyHours"), 168);
+    const lossPercent = number(read("lossPercent"), 100, true);
+    keys.forEach(key => { query.delete(key); fragment.delete(key); });
+    if (cleanFragment) url.hash = fragment.toString();
+    window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    pending = hourlyRateEur !== null ? { hourlyRateEur, weeklyHours, lossPercent } : null;
+    exposeInput();
+    return true;
+  } catch {
+    pending = null;
+    return false;
+  }};
+  captureInput();
+  // Migrate only this guide's saved, non-financial selections.
+  for (const slug of ["sri-lanka", "taiwan", "kenya", "gambia", "zanzibar", "cabo-verde"]) {
+    try {
+      const key = "travel-protocol-" + slug + "-2026";
+      const raw = localStorage.getItem(key);
+      if (!raw) continue;
+      const state = JSON.parse(raw);
+      const selected = Object.fromEntries(Object.entries(state?.selected || {}).filter(([, value]) => typeof value === "boolean"));
+      const hotels = Object.fromEntries(Object.entries(state?.hotels || {}).filter(([, value]) => /^(?:0|[1-9]\d*)$/.test(String(value))));
+      localStorage.setItem(key, JSON.stringify({ selected, hotels, valueMode: state?.valueMode !== false }));
+    } catch { /* Storage is optional. */ }
+  }
+  window.addEventListener("hashchange", () => {
+    if (captureInput()) window.dispatchEvent(new Event("travel-private-input"));
+  });
+  const clearPending = () => { pending = null; delete window.takePrivateTripInput; };
+  window.addEventListener("pagehide", clearPending);
+  window.addEventListener("pageshow", event => { if (event.persisted) clearPending(); });
+})();
+</script>
+<script>(function () { function discardPrivateInput() { if (typeof window.takePrivateTripInput === "function") window.takePrivateTripInput(); } window.addEventListener("travel-private-input", discardPrivateInput); discardPrivateInput(); })();</script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#113f39">
+  <meta name="description" content="Sri Lanka for two, 19 December to 20 January. A photo itinerary with work-friendly mornings, five stays, serious gyms, New Year’s Eve and a complete adjustable budget.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sri Lanka for two · Travel Protocol</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/DMSans-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the guide</a>
+  <header class="masthead">
+    <a class="brand" href="#overview"><svg viewBox="0 0 42 38" aria-hidden="true"><path d="M3 23h36M11 23a10 10 0 0 1 20 0M21 3v5M7 9l4 4M35 9l-4 4M2 15l4 2M40 15l-4 2M4 29q4-3 8 0t8 0 8 0 8 0M8 35q4-3 8 0t8 0 8 0"/></svg><span>TRAVEL PROTOCOL<small>Sri Lanka for two</small></span></a>
+    <a class="prep" href="../">Packing checklist <span aria-hidden="true">↗</span></a>
+  </header>
+  <div class="hero" id="hero">
+    <div class="hero-copy"><span class="eyebrow">19 DEC 2026 — 20 JAN 2027</span><h1>A month<br> in Sri Lanka.</h1><p>Ocean mornings, jungle pools and the highlands.<br> Space to work. Time for the extraordinary.</p><div class="hero-actions"><a class="button light" href="#days">Explore the days <span>↘</span></a><a href="#party">New Year’s Eve <span>↗</span></a></div></div>
+    <button class="hero-img" data-photo="hotel/ser0" data-label="Seraya Retreat · your longest stay" aria-label="Enlarge Seraya Retreat photograph"><img src="assets/hotel-ser0.webp" alt="Illuminated timber bungalows and pool in the tropical gardens at Seraya Retreat" fetchpriority="high"><span>13 nights in a jungle retreat <b>↗</b></span></button>
+    <div class="hero-side"><button data-photo="hill/ravanapool" data-label="Ravana Pool Club · Ella" aria-label="Enlarge mountain pool photograph"><img src="assets/hill-ravanapool.webp" alt="A mountain-facing swimming pool in Ella"><span>Ella, above the valley</span></button><button data-photo="coast/sailday" data-label="Sail Lanka · Mirissa" aria-label="Enlarge Mirissa sailing photograph"><img src="assets/coast-sailday.webp" alt="Sail Lanka catamaran off the south coast"><span>A Saturday under sail</span></button></div>
+  </div>
+  <nav class="main-nav" aria-label="Guide sections" id="nav"><a href="#overview">Overview</a><a href="#days">Days</a><a href="#experiences">Experiences</a><a href="#stays">Stays</a><a href="#gyms">Gyms</a><a href="#party">NYE</a><a href="#map">Map</a><a href="#budget">Budget</a></nav>
+  <main id="content" tabindex="-1"><div class="loading">Opening your trip guide…</div></main>
+  <footer><div><strong>Made for a good month, every day.</strong><p>Planning prices for two. Bookings, availability and room internet need confirmation.</p><p><a href="#sources">Photo credits & sources</a> · <a href="README.md">Read as Markdown</a> · <a href="../">Preparation checklist</a></p></div><div><button class="text-button" id="export">Export choices</button><button class="text-button" id="print">Print this view</button><p>Your selections stay in this browser.</p></div></footer>
+  <dialog id="lightbox" aria-label="Full photograph"><div class="light-top"><span id="light-title"></span><button aria-label="Close photograph" id="close-light">✕</button></div><div class="light-image"><img id="light-image" alt=""></div><p id="light-credit"></p></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p>This guide needs JavaScript. <a href="README.md">Read the itinerary and budget in Markdown.</a></p></noscript>
+</body>
+</html>

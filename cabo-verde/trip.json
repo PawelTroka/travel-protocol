@@ -1,0 +1,473 @@
+{
+  "slug": "cabo-verde",
+  "name": "Cabo Verde",
+  "country": "Cape Verde",
+  "dateStart": "2026-12-21",
+  "dateEnd": "2027-01-05",
+  "dateLabel": "21 Dec 2026–5 Jan 2027 · 14 resort nights",
+  "kind": "agency",
+  "workLabel": "Organised beach holiday · full time off",
+  "budget": {
+    "packagePLN": 19658,
+    "foodPLN": 250,
+    "transportPLN": 1250,
+    "gymPLN": 270,
+    "visaPLN": 150,
+    "insurancePLN": 650,
+    "dataPLN": 150,
+    "otherPLN": 650,
+    "reserve": 8,
+    "notes": "Oásis Belorizonte and Royal Horizon Ponta Sino are earlier all-inclusive package quotes for two; no current booking confirmation. The yacht/Boa Vista desert experience is OPTIONAL because it adds 6,000+ PLN and duplicates 2–3 nights of paid Sal hotel."
+  },
+  "hero": {
+    "photo": "https://images.neckermann.be/o35V73QjFTRdnVqrnCH6xKl8SqyyXJRqC39krw0xvcQ/resize%3Afit%3A1600%3A0%3A0%3A0/aW1hZ2VzLXR3ZC13aGl0ZWxhYmVsLXByZC9jb3JlbmRvbi9hSFIwY0hNNkx5OXBiV0ZuWlhNdFkyUnVMbU52Y21WdVpHOXVjbVZ6YjNWeVkyVnpMbU52YlM5TU1VVTVOelEyUVRGWE1UWXdNRWd4TURZMkxtcHdaejkyUFRJMU1UQXlNekUyTlRVeE9B.webp",
+    "alt": "Royal Horizon pool on Sal island",
+    "source": "https://neckermann.be/fr/vacances/cap-vert/cap-vert/santa-maria/royal-horizons-ponta-sino--901227"
+  },
+  "tagline": "White-sand beaches, winter kitesurfing, volcanic salt lakes and an optional overnight in an Atlantic desert.",
+  "routeNote": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+  "lifestyle": "Less vegetation than Sri Lanka or Zanzibar. December is sunny and windy rather than consistently hot/tropical; ocean swimming can feel cooler.",
+  "title": "The ocean is the experience.",
+  "gymHeadline": "Move the hotel to make training easy",
+  "costConclusion": "The package includes flights, accommodation and the board stated in the actual offer. Confirm excursion inclusions and supplements before booking.",
+  "disclaimer": "Agency offers are earlier price snapshots, not confirmed 2026–27 holiday availability. Alternate hotels may have DIFFERENT travel dates/board and cannot be freely swapped without an actual agency package quote.",
+  "map": {
+    "center": [
+      16.67,
+      -22.93
+    ],
+    "zoom": 10
+  },
+  "bases": [
+    {
+      "id": "sal",
+      "name": "Sal / Santa Maria",
+      "nights": 14,
+      "dates": "21 Dec–5 Jan package · 14 nights",
+      "lat": 16.597,
+      "lon": -22.906,
+      "drive": "Flight to Sal; resort transfer",
+      "mood": "Beaches, kite lessons and easy hotel life",
+      "benefit": "Two gym choices within walking distance of Santa Maria hotels. Optional inter-island expedition.",
+      "hotels": [
+        {
+          "name": "Oásis Atlântico Belorizonte",
+          "nightPLN": 1404.142857142857,
+          "reason": "Excellent Santa Maria location and beachfront; bungalows can be dated, but great value for an all-inclusive package.",
+          "url": "https://www.itaka.pl/wczasy/wyspy-zielonego-przyladka/sal/hotel-oasis-atlantico-belorizonte,SIDOASB/",
+          "photo": "https://vacances.b-cdn.net/media/images/Oasis_Belorizonte_Cap-Vert_-_presentation.png",
+          "photoSource": "https://www.itaka.pl/wczasy/wyspy-zielonego-przyladka/sal/hotel-oasis-atlantico-belorizonte,SIDOASB/",
+          "packagePLN": 19658,
+          "status": "Earlier 21 Dec–5 Jan, 14-night all-inclusive from Warsaw for two."
+        },
+        {
+          "name": "Royal Horizon Ponta Sino",
+          "nightPLN": 1689.857142857143,
+          "reason": "Significantly better contemporary rooms and pools, but 4,000 PLN premium for the same holiday length.",
+          "url": "https://www.itaka.pl/wczasy/wyspy-zielonego-przyladka/sal/hotel-royal-horizon-ponta-sino,SIDROYA/",
+          "photo": "https://images.neckermann.be/o35V73QjFTRdnVqrnCH6xKl8SqyyXJRqC39krw0xvcQ/resize%3Afit%3A1600%3A0%3A0%3A0/aW1hZ2VzLXR3ZC13aGl0ZWxhYmVsLXByZC9jb3JlbmRvbi9hSFIwY0hNNkx5OXBiV0ZuWlhNdFkyUnVMbU52Y21WdVpHOXVjbVZ6YjNWeVkyVnpMbU52YlM5TU1VVTVOelEyUVRGWE1UWXdNRWd4TURZMkxtcHdaejkyUFRJMU1UQXlNekUyTlRVeE9B.webp",
+          "photoSource": "https://www.itaka.pl/wczasy/wyspy-zielonego-przyladka/sal/hotel-royal-horizon-ponta-sino,SIDROYA/",
+          "packagePLN": 23658,
+          "status": "Earlier 21 Dec–5 Jan all-inclusive package for two; currently unverified."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "pedra",
+      "name": "Float inside Pedra de Lume volcanic crater",
+      "base": "Sal / Santa Maria",
+      "priority": "Must do",
+      "fit": "Before work",
+      "duration": "1–2 h",
+      "travel": "25–35 min each way",
+      "distance": "Volcanic crater",
+      "pricePLN": 120,
+      "why": "Float effortlessly in a highly saline crater lake, a surreal contrast to the beach.",
+      "shot": "Salt flats and the circular extinct crater.",
+      "downside": "Rinse off after, avoid getting saline water in eyes; admission may vary.",
+      "photo": "https://images.myguide-cdn.com/capeverde/activities/sal-island-private-shark-watching-floating-experience/large/sal-island-private-shark-watching-floating-experience-7290520.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Pedra+de+Lume+Cabo+Verde",
+      "selected": true,
+      "photoSource": "https://www.myguidecapeverde.com/experiences/sal-island-private-shark-watching-floating-experience"
+    },
+    {
+      "id": "buracona",
+      "name": "Buracona Blue Eye volcanic opening",
+      "base": "Sal / Santa Maria",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "1–2 h",
+      "travel": "25–40 min each way",
+      "distance": "Rock coast",
+      "pricePLN": 110,
+      "why": "In the right sunlight the water creates a bright blue optical effect inside volcanic rock.",
+      "shot": "A bright blue oval inside dark volcanic formations.",
+      "downside": "Light conditions are essential; don't promise the effect at all hours.",
+      "photo": "https://images.musement.com/cover/0158/17/thumb_15716813_cover_header.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Buracona+Blue+Eye+Sal",
+      "selected": true,
+      "photoSource": "https://www.tui.co.uk/things-to-do/sal/private-postcards-of-sal-island-tour-with-local-lunch-2-161698/"
+    },
+    {
+      "id": "sharkbay",
+      "name": "Observe juvenile lemon sharks in shallow water",
+      "base": "Sal / Santa Maria",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "1 h",
+      "travel": "20–35 min each way",
+      "distance": "Shallow coastal reef",
+      "pricePLN": 160,
+      "why": "Guided shallow-water view of juvenile sharks without a dive boat.",
+      "shot": "Little fins passing through transparent water.",
+      "downside": "Don't touch wildlife or enter in rough surf; guide and footwear mandatory.",
+      "photo": "https://www.thetripverdict.com/uploads/2026/06/shark-bay-cabo-verde-lemon-sharks-shallow.webp",
+      "source": "https://www.google.com/maps/search/?api=1&query=Shark+Bay+Sal+Cabo+Verde",
+      "selected": true,
+      "photoSource": "https://www.thetripverdict.com/shark-bay-cabo-verde"
+    },
+    {
+      "id": "kite",
+      "name": "Kitesurfing lesson on Kite Beach",
+      "base": "Sal / Santa Maria",
+      "priority": "Must do",
+      "fit": "Before work",
+      "duration": "2–3 h",
+      "travel": "10–20 min each way",
+      "distance": "Beach training",
+      "pricePLN": 620,
+      "why": "For an athletic couple, learning to ride with strong winter trade winds gives better stories than another pool afternoon.",
+      "shot": "Show day-one struggle then an actual kite-assisted ride.",
+      "downside": "Wind strength can be too high for beginners; pick a certified instructor and check rescue support.",
+      "photo": "https://cdn.windyapp.co/reports/2022-05-24/preview_image_9faeee8bb004feb9_img628d171b80fd77.26940769.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Kite+Beach+Sal+Cabo+Verde",
+      "selected": true,
+      "photoSource": "https://windy.app/forecast2/spot/375560/Kite%2BBeach%2BSal%2Bisland/statistics"
+    },
+    {
+      "id": "santamaria",
+      "name": "Santa Maria pier and ocean sunrise",
+      "base": "Sal / Santa Maria",
+      "priority": "Lifestyle",
+      "fit": "Before work",
+      "duration": "1–2 h",
+      "travel": "Walk from hotel",
+      "distance": "Beach and pier",
+      "pricePLN": 0,
+      "why": "The easy-value everyday outing: bright fishing boats, ocean swimmers and relaxed cafés.",
+      "shot": "A colourful boat against white sand at sunrise.",
+      "downside": "Avoid approaching the pier in heavy Atlantic swell.",
+      "photo": "https://vacances.b-cdn.net/media/images/Oasis_Belorizonte_Cap-Vert_-_presentation.png",
+      "source": "https://www.google.com/maps/search/?api=1&query=Santa+Maria+Pier+Sal",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Santa+Maria+Pier+Sal"
+    },
+    {
+      "id": "boa-yacht",
+      "name": "Private sailing yacht from Sal to Boa Vista",
+      "base": "Sal / Santa Maria",
+      "priority": "Optional splurge",
+      "fit": "Full day",
+      "duration": "2–3 days including overnight",
+      "travel": "5 h outward, ~10 h return under varying conditions",
+      "distance": "Open Atlantic crossing",
+      "pricePLN": 4600,
+      "why": "The route is far more distinctive than an ordinary tourist boat: live aboard with a skipper and explore a second island.",
+      "shot": "Yacht silhouette against pale desert beaches.",
+      "downside": "Three days × €350 charter; fuel, mooring, food and wind delays EXTRA. Risk of serious seasickness. Must coordinate with desert operator.",
+      "photo": "https://www.bartsboekje.com/wp-content/uploads/2025/10/unnamed-6.jpg",
+      "source": "https://backloopsailing.com/en/sail-to-boa-vista/",
+      "selected": false,
+      "photoSource": "https://backloopsailing.com/en/sail-to-boa-vista/"
+    },
+    {
+      "id": "boa-desert",
+      "name": "Sleep in Boa Vista's Viana Desert dunes",
+      "base": "Sal / Santa Maria",
+      "priority": "Optional splurge",
+      "fit": "Full day",
+      "duration": "Overnight desert camp",
+      "travel": "Sea crossing or inter-island flight required",
+      "distance": "Sand dunes and camp",
+      "pricePLN": 1650,
+      "why": "Night-sky astronomy, traditional dinner, campfire and sleeping in pale Atlantic desert dunes.",
+      "shot": "Milky Way above tents and dunes.",
+      "downside": "Published €190/person camp offer; the inter-island transfer costs MUCH more and is separately priced. Weather and moonlight matter.",
+      "photo": "https://images.musement.com/cover/0165/43/thumb_16442479_cover_header.jpg?auto=format&dpr=1&fit=crop&h=400&q=50&w=1024",
+      "source": "https://www.boavistaofficial.com/excursions/stargazing-and-camping-in-the-viana-desert/",
+      "selected": false,
+      "photoSource": "https://www.boavistaofficial.com/excursions/stargazing-and-camping-in-the-viana-desert/"
+    },
+    {
+      "id": "sal-stargaze",
+      "name": "Sal stargazing tour instead of island-hopping",
+      "base": "Sal / Santa Maria",
+      "priority": "Great value",
+      "fit": "After work",
+      "duration": "2–3 h",
+      "travel": "20–35 min each way",
+      "distance": "Clear desert sky",
+      "pricePLN": 280,
+      "why": "Much more affordable night-sky photos on the same island, without cancelling hotel days.",
+      "shot": "Silhouette against dune horizon and star field.",
+      "downside": "Wind and cloud cover can hide stars; moon phase affects darkness.",
+      "photo": "https://images.musement.com/cover/0165/43/thumb_16442479_cover_header.jpg?auto=format&dpr=1&fit=crop&h=400&q=50&w=1024",
+      "source": "https://www.google.com/maps/search/?api=1&query=Stargazing+Sal+Cape+Verde",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Stargazing+Sal+Cape+Verde"
+    },
+    {
+      "id": "nye",
+      "name": "Santa Maria resort NYE event",
+      "base": "Sal / Santa Maria",
+      "priority": "Optional",
+      "fit": "After work",
+      "duration": "Evening",
+      "travel": "At hotel or in Santa Maria",
+      "distance": "Resort entertainment",
+      "pricePLN": 0,
+      "why": "Warm weather and oceanfront dancing without leaving the beach strip.",
+      "shot": "Palms and lights against the ocean.",
+      "downside": "No specific NYE DJ lineup or fireworks verified; confirm operator festive programme and mandatory gala.",
+      "photo": "https://images.neckermann.be/o35V73QjFTRdnVqrnCH6xKl8SqyyXJRqC39krw0xvcQ/resize%3Afit%3A1600%3A0%3A0%3A0/aW1hZ2VzLXR3ZC13aGl0ZWxhYmVsLXByZC9jb3JlbmRvbi9hSFIwY0hNNkx5OXBiV0ZuWlhNdFkyUnVMbU52Y21WdVpHOXVjbVZ6YjNWeVkyVnpMbU52YlM5TU1VVTVOelEyUVRGWE1UWXdNRWd4TURZMkxtcHdaejkyUFRJMU1UQXlNekUyTlRVeE9B.webp",
+      "source": "https://www.itaka.pl/",
+      "selected": false,
+      "photoSource": "https://www.itaka.pl/"
+    }
+  ],
+  "days": [
+    {
+      "date": "21 Dec",
+      "weekday": "Mon",
+      "title": "Warsaw departure / arrive Sal",
+      "type": "Transfer",
+      "time": "Flexible (on leave)",
+      "summary": "Exact flight time must be reconfirmed",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "22 Dec",
+      "weekday": "Tue",
+      "title": "Gym, long swim and sunset",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Pool, sea and tropical lifestyle",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "23 Dec",
+      "weekday": "Wed",
+      "title": "Gym, long swim and sunset",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Pool, sea and tropical lifestyle",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "24 Dec",
+      "weekday": "Thu",
+      "title": "Volcanic salt crater",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Float inside Pedra de Lume",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "pedra"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "25 Dec",
+      "weekday": "Fri",
+      "title": "Christmas at the beach",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Windy sea, gym and dinner",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "26 Dec",
+      "weekday": "Sat",
+      "title": "Kitesurf on Kite Beach",
+      "type": "Weekend",
+      "time": "Flexible (on leave)",
+      "summary": "Proper coached ocean sport",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "kite"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "27 Dec",
+      "weekday": "Sun",
+      "title": "Buracona Blue Eye & Shark Bay",
+      "type": "Weekend",
+      "time": "Flexible (on leave)",
+      "summary": "Volcanic coast and wildlife",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "buracona",
+        "sharkbay"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "28 Dec",
+      "weekday": "Mon",
+      "title": "Gym, long swim and sunset",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Pool, sea and tropical lifestyle",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "29 Dec",
+      "weekday": "Tue",
+      "title": "Optional yacht crossing to Boa Vista",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Three-day commitment if chosen",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "boa-yacht"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "30 Dec",
+      "weekday": "Wed",
+      "title": "Optional sleep in Viana dunes",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Requires sea/air transport",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "boa-desert"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "31 Dec",
+      "weekday": "Thu",
+      "title": "Island NYE night",
+      "type": "After work",
+      "time": "Flexible (on leave)",
+      "summary": "Confirm actual festive programme",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "nye"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "1 Jan",
+      "weekday": "Fri",
+      "title": "A long beach morning",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Relax after midnight",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "2 Jan",
+      "weekday": "Sat",
+      "title": "Sal night sky with astronomer",
+      "type": "Weekend",
+      "time": "Flexible (on leave)",
+      "summary": "Affordable alternative to yacht crossing",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "sal-stargaze"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "3 Jan",
+      "weekday": "Sun",
+      "title": "Santa Maria pier and beach",
+      "type": "Weekend",
+      "time": "Flexible (on leave)",
+      "summary": "Calm final weekend",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [
+        "santamaria"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "4 Jan",
+      "weekday": "Mon",
+      "title": "Gym, long swim and sunset",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Pool, sea and tropical lifestyle",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "5 Jan",
+      "weekday": "Tue",
+      "title": "Flight home",
+      "type": "Transfer",
+      "time": "Flexible (on leave)",
+      "summary": "No exact departure time assumed",
+      "detail": "Sal is compact and suits low-stress gym-plus-beach days. Boa Vista is a genuinely unusual 2–3-day expedition and should be treated as an optional trip, not a casual excursion.",
+      "activities": [],
+      "work": "Time off work"
+    }
+  ],
+  "gyms": [
+    {
+      "name": "Sal Fitness",
+      "location": "Santa Maria, Sal",
+      "lat": 16.598,
+      "lon": -22.904,
+      "roadKm": 0.5,
+      "travel": "3–7 min walking from Belorizonte",
+      "costPLN": 269,
+      "equipment": "Reported €15/person/week × 2 persons × 2 weeks. More basic plates.",
+      "caveat": "Best walkability; check rack/weight capacity first.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Sal+Fitness+Santa+Maria"
+    },
+    {
+      "name": "TS Sports Gym",
+      "location": "Santa Maria, Sal",
+      "lat": 16.604,
+      "lon": -22.906,
+      "roadKm": 1.6,
+      "travel": "15–20 min walking",
+      "costPLN": 537,
+      "equipment": "Dumbbells up to 45kg, squat rack, bench and free weights. Reported €30/person/week.",
+      "caveat": "Stronger heavy-lifting setup, no air-conditioning; go in the morning.",
+      "source": "https://saldestiny.com/listing/ts-sports-gym-santa-maria-sal/"
+    },
+    {
+      "name": "Royal Horizon hotel gym",
+      "location": "Royal Horizon Ponta Sino, Sal",
+      "lat": 16.589,
+      "lon": -22.909,
+      "roadKm": 0,
+      "travel": "Inside the resort",
+      "costPLN": 0,
+      "equipment": "Benches, resistance machines and some dumbbells included.",
+      "caveat": "Limited heavy free weights; check whether 140kg bench training is actually possible.",
+      "source": "https://www.royalhorizonpontasino.com/services-activites/sports/"
+    }
+  ]
+}

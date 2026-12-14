@@ -1,0 +1,450 @@
+{
+  "slug": "kenya",
+  "name": "Kenya",
+  "country": "Kenya",
+  "dateStart": "2026-12-23",
+  "dateEnd": "2027-01-07",
+  "dateLabel": "23 Dec 2026–7 Jan 2027 · about 14 resort nights",
+  "kind": "agency",
+  "workLabel": "Organised package · full time off",
+  "budget": {
+    "packagePLN": 19770,
+    "foodPLN": 450,
+    "transportPLN": 900,
+    "gymPLN": 254,
+    "visaPLN": 500,
+    "insurancePLN": 700,
+    "dataPLN": 180,
+    "otherPLN": 650,
+    "reserve": 8,
+    "notes": "Neptune Gdańsk all-inclusive ~19,770 zł for two is the earlier package benchmark for 23 Dec–7 Jan; flights and meals included. Tour/transfer taxes, mandatory Christmas/NYE gala fees, park charges and room upgrade may differ. Add the separate Tsavo overnight safari only if operator includes all park transfers and permits."
+  },
+  "hero": {
+    "photo": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/11/5c/fd/84.jpg",
+    "alt": "Wildlife safari in Kenya",
+    "source": "https://www.tripadvisor.com/Attraction_Products-g294210-Kenya.html"
+  },
+  "tagline": "Private safari with elephants and big cats, then tropical pool mornings on the coast. Don't spend premium hotel money if the wildlife experience is the reason to go.",
+  "routeNote": "One single all-inclusive resort base in Bamburi, with a special two-night Tsavo safari excursion. Check whether the package has an additional safari overlap or cancellation penalty.",
+  "lifestyle": "Safari and the beach are excellent. Less independent exploring than Asia. User prefers full time off on the agency holiday.",
+  "title": "The best week away from the laptop.",
+  "gymHeadline": "Resort gym + one good independent gym",
+  "costConclusion": "The package includes flights, accommodation and the board stated in the actual offer. Confirm excursion inclusions and supplements before booking.",
+  "disclaimer": "Agency offers are earlier price snapshots, not confirmed availability. Different agency programmes may have different dates and included excursions. Check exact travel days, gala supplements, park fees and permits.",
+  "map": {
+    "center": [
+      -3.85,
+      39.65
+    ],
+    "zoom": 8
+  },
+  "bases": [
+    {
+      "id": "bamburi",
+      "name": "Bamburi Beach / Mombasa",
+      "nights": 14,
+      "dates": "23 Dec–7 Jan package · 14 hotel nights",
+      "lat": -4.01,
+      "lon": 39.724,
+      "drive": "GDN charter / transfer time depends on itinerary",
+      "mood": "Beachfront palms & easy gym",
+      "benefit": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "hotels": [
+        {
+          "name": "Neptune Beach Resort",
+          "nightPLN": 1412.142857142857,
+          "reason": "Earlier quoted complete Gdańsk all-inclusive package. Garden-view standard room is less special; request Superior Oceanfront.",
+          "url": "https://www.wakacje.pl/oferty/kenia/wybrzeze-mombasy/mombasa/neptune-beach-resort-181465.html",
+          "photo": "https://grafiki.r.pl/hotel/173/wakacje-i-wczasy-w-hotelu-neptune-beach-resort-181042.jpg?crop=2304%2C1536%2C0%2C37&height=384&width=576",
+          "photoSource": "https://www.wakacje.pl/oferty/kenia/wybrzeze-mombasy/mombasa/neptune-beach-resort-181465.html",
+          "packagePLN": 19770,
+          "status": "Earlier 23 Dec–7 Jan package benchmark for two; not reconfirmed at checkout."
+        },
+        {
+          "name": "Voyager Beach Resort",
+          "nightPLN": 1750,
+          "reason": "More varied pool terraces and activities. 24,500 zł is a comparison budget, NOT an available agency quote.",
+          "url": "https://www.voyagerbeachresort.com/",
+          "photo": "https://www.voyagerbeachresort.com/wp-content/uploads/2023/11/Swimming-Pool-Voyager-Beach-Resort-Mombasa.jpg",
+          "photoSource": "https://www.voyagerbeachresort.com/",
+          "packagePLN": 24500,
+          "status": "Planning only; matching agency package not verified for these dates."
+        },
+        {
+          "name": "PrideInn Paradise Beach Resort",
+          "nightPLN": 1928.5714285714287,
+          "reason": "Larger contemporary waterside resort, suitable if you prioritize premium hotel facilities. Price is a placeholder.",
+          "url": "https://www.prideinn.co.ke/prideinn-paradise-beach-resort/",
+          "photo": "https://www.prideinn.co.ke/wp-content/uploads/2024/01/prideinn-paradise-beach-resort-main.jpg",
+          "photoSource": "https://www.prideinn.co.ke/prideinn-paradise-beach-resort/",
+          "packagePLN": 27000,
+          "status": "Planning only; matching agency package not verified for these dates."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "saltlick",
+      "name": "Salt Lick + Tsavo overnight safari",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Must do",
+      "fit": "Weekend",
+      "duration": "2 days / 1–2 nights",
+      "travel": "3–5 h road each way",
+      "distance": "Tsavo West & Taita Hills",
+      "pricePLN": 4500,
+      "why": "An extraordinary wildlife lodge raised above a watering hole; elephant stories from sunrise to after dark.",
+      "shot": "View from the lodge deck as animals approach the water.",
+      "downside": "Budget is a planning package for two, not a confirmed lodge/jeep/fees offer. Ask for the exact inclusions and photo stop rules.",
+      "photo": "https://i0.wp.com/pdtoursandsafaris.com/wp-content/uploads/2023/08/Salt-Lick-Safari-Lodge-1200-%C3%97-750-px.jpg?resize=1000%2C565&ssl=1",
+      "source": "https://saltlicksafarilodge.com/",
+      "selected": true,
+      "photoSource": "https://pdtoursandsafaris.com/attractions/taita-hills-wildlife-sanctuary/"
+    },
+    {
+      "id": "tsavo",
+      "name": "Tsavo East red elephants",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Optional",
+      "fit": "Full day",
+      "duration": "10–12 h",
+      "travel": "2½–3½ h each way",
+      "distance": "Game tracks",
+      "pricePLN": 1900,
+      "why": "Red-dust elephants, wide savanna and baobab-like landscapes — a strong alternative safari.",
+      "shot": "Dusty elephant silhouette in soft light.",
+      "downside": "Do not double-pay for safari if Salt Lick is already included; choose one major wildlife expedition.",
+      "photo": "https://wild-wings-safaris.com/uploads/files/red_elephants_tsavo.jpg",
+      "source": "https://www.kws.go.ke/tsavo-east-national-park",
+      "selected": false,
+      "photoSource": "https://www.kws.go.ke/tsavo-east-national-park"
+    },
+    {
+      "id": "haller",
+      "name": "Haller Park giraffes and nature",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "2–3 h",
+      "travel": "10–20 min by car",
+      "distance": "Short nature trails",
+      "pricePLN": 180,
+      "why": "A simple wildlife outing close to the hotel and easy to pair with a gym morning.",
+      "shot": "Giraffe profile behind sunlit trees.",
+      "downside": "Animals are managed/captive; this is not a substitute for a wild safari.",
+      "photo": "https://www.hallerpark.com/wp-content/uploads/2020/08/Giraffe-at-Haller-Park.jpg",
+      "source": "https://www.hallerpark.com/",
+      "selected": true,
+      "photoSource": "https://www.hallerpark.com/"
+    },
+    {
+      "id": "watamu",
+      "name": "Watamu coral reefs & snorkeling",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Must do",
+      "fit": "Full day",
+      "duration": "2–4 h in the water/boat",
+      "travel": "2–2½ h road each way",
+      "distance": "Marine Park",
+      "pricePLN": 680,
+      "why": "Marine colour, reef boats and sheltered swimming. A very different day from the safari.",
+      "shot": "Cyan water through a glass-bottom boat window.",
+      "downside": "Trips depend on tides and wind; reef access regulations apply.",
+      "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/3c/8a/f2/watamu-marine-park-per.jpg?h=400&s=1&w=700",
+      "source": "https://www.kws.go.ke/watamu-marine-national-park",
+      "selected": true,
+      "photoSource": "https://www.tripadvisor.in/Attraction_Review-g661279-d472324-Reviews-Watamu_National_Marine_Park-Watamu_Coast_Province.html"
+    },
+    {
+      "id": "diani",
+      "name": "Diani Beach for a day",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Great value",
+      "fit": "Full day",
+      "duration": "3–5 h beach",
+      "travel": "1½–2½ h each way",
+      "distance": "White-sand beach",
+      "pricePLN": 220,
+      "why": "One of the most picturesque swimming coasts. Nice change from a resort pool.",
+      "shot": "Long uninterrupted beach and palm silhouettes.",
+      "downside": "Road and ferry congestion can make it a long day; private transfer extra.",
+      "photo": "https://www.africainclusive.com/wp-content/uploads/2024/01/diani-beach-sea-lodge.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Diani+Beach+Kenya",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Diani+Beach+Kenya"
+    },
+    {
+      "id": "oldtown",
+      "name": "Mombasa Old Town & Fort Jesus",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "2–3 h",
+      "travel": "30–50 min each way",
+      "distance": "Old streets",
+      "pricePLN": 130,
+      "why": "Carved wooden doors, Swahili stone architecture and a waterfront fort.",
+      "shot": "Geometric door frames and narrow streets.",
+      "downside": "Keep valuables secure and use a local guide rather than walking alone at night.",
+      "photo": "https://www.museums.or.ke/wp-content/uploads/2020/06/Fort-Jesus.jpg",
+      "source": "https://museums.or.ke/fort-jesus/",
+      "selected": true,
+      "photoSource": "https://museums.or.ke/fort-jesus/"
+    },
+    {
+      "id": "bamburi",
+      "name": "Bamburi palms and sunrise pool",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Lifestyle",
+      "fit": "Before work",
+      "duration": "1–2 h",
+      "travel": "At the hotel",
+      "distance": "Beachfront",
+      "pricePLN": 0,
+      "why": "The high-value everyday routine: palms, breakfast, swimming and gym a few minutes away.",
+      "shot": "Palm reflections in a resort pool before breakfast.",
+      "downside": "Beach swimming conditions vary with tides and currents.",
+      "photo": "https://grafiki.r.pl/hotel/173/wakacje-i-wczasy-w-hotelu-neptune-beach-resort-181042.jpg?crop=2304%2C1536%2C0%2C37&height=384&width=576",
+      "source": "https://www.neptunehotels.com/neptune-beach-resort/",
+      "selected": true,
+      "photoSource": "https://www.neptunehotels.com/neptune-beach-resort/"
+    },
+    {
+      "id": "nye",
+      "name": "Resort New Year's Eve — confirm gala",
+      "base": "Bamburi Beach / Mombasa",
+      "priority": "Optional",
+      "fit": "After work",
+      "duration": "Evening",
+      "travel": "At resort or taxi",
+      "distance": "Hotel event",
+      "pricePLN": 0,
+      "why": "Dancing and a romantic beach countdown could be fun with the right programme.",
+      "shot": "Hotel pool lights and beach lanterns.",
+      "downside": "NO verified DJ lineup or fireworks for the date; request written programme and compulsory gala supplement before choosing the package.",
+      "photo": "https://grafiki.r.pl/hotel/173/wakacje-i-wczasy-w-hotelu-neptune-beach-resort-181042.jpg?crop=2304%2C1536%2C0%2C37&height=384&width=576",
+      "source": "https://www.neptunehotels.com/neptune-beach-resort/",
+      "selected": false,
+      "photoSource": "https://www.neptunehotels.com/neptune-beach-resort/"
+    }
+  ],
+  "days": [
+    {
+      "date": "23 Dec",
+      "weekday": "Wed",
+      "title": "Gdańsk flight / hotel transfer",
+      "type": "Transfer",
+      "time": "Flexible",
+      "summary": "Exact charter timings to verify",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "24 Dec",
+      "weekday": "Thu",
+      "title": "Beachfront Christmas",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Palms, resort swim and Morris Gym",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "25 Dec",
+      "weekday": "Fri",
+      "title": "Christmas break by the ocean",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, weights and romantic dinner",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "26 Dec",
+      "weekday": "Sat",
+      "title": "Leave for Tsavo safari lodge",
+      "type": "Weekend",
+      "time": "Early departure",
+      "summary": "A full wildlife day, overnight lodge",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [
+        "saltlick"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "27 Dec",
+      "weekday": "Sun",
+      "title": "Safari sunrise and return",
+      "type": "Weekend",
+      "time": "Dawn jeep; sunset at coast",
+      "summary": "Elephants, landscapes and a lodge breakfast",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [
+        "saltlick"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "28 Dec",
+      "weekday": "Mon",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "29 Dec",
+      "weekday": "Tue",
+      "title": "Mombasa Old Town and Fort Jesus",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Culture before beach",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [
+        "oldtown"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "30 Dec",
+      "weekday": "Wed",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "31 Dec",
+      "weekday": "Thu",
+      "title": "Resort New Year's Eve",
+      "type": "After work",
+      "time": "Flexible",
+      "summary": "Request confirmed gala programme",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [
+        "nye"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "1 Jan",
+      "weekday": "Fri",
+      "title": "Relax after midnight",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "No early excursions",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "2 Jan",
+      "weekday": "Sat",
+      "title": "Watamu coral marine park",
+      "type": "Weekend",
+      "time": "Flexible",
+      "summary": "Full-day boat and reefs",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [
+        "watamu"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "3 Jan",
+      "weekday": "Sun",
+      "title": "Diani Beach",
+      "type": "Weekend",
+      "time": "Flexible",
+      "summary": "White sand and a long day",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [
+        "diani"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "4 Jan",
+      "weekday": "Mon",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "5 Jan",
+      "weekday": "Tue",
+      "title": "Haller Park near resort",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Close-to-base wildlife",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [
+        "haller"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "6 Jan",
+      "weekday": "Wed",
+      "title": "Gym, pool and a new view",
+      "type": "Before work",
+      "time": "Flexible",
+      "summary": "Beach, training and relaxed exploration",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "7 Jan",
+      "weekday": "Thu",
+      "title": "Transfer to airport / fly home",
+      "type": "Transfer",
+      "time": "Flexible",
+      "summary": "Exact charter flight times must be checked",
+      "detail": "A pool morning, gym a short walk away, private safari on the weekend and relaxed beaches.",
+      "activities": [],
+      "work": "Time off work"
+    }
+  ],
+  "gyms": [
+    {
+      "name": "Morris Gym Shanzu",
+      "location": "Bamburi Beach / Mombasa",
+      "lat": -3.999,
+      "lon": 39.72,
+      "roadKm": 1.1,
+      "travel": "5–10 min walk from Neptune",
+      "costPLN": 254,
+      "equipment": "Proper strength equipment and cardio. KES 4,000/person for two weeks published.",
+      "caveat": "Excellent daily access for a short package holiday. Compare plate/rack inventory on arrival.",
+      "source": "https://www.morrisgym.com/memberships"
+    },
+    {
+      "name": "Nyali CrossFit",
+      "location": "Nyali / Mombasa",
+      "lat": -4.038,
+      "lon": 39.702,
+      "roadKm": 9,
+      "travel": "20–40 min each way",
+      "costPLN": 108,
+      "equipment": "Functional/strength equipment, drop-ins and classes.",
+      "caveat": "Much more expensive when you add a taxi; use a session only if convenient.",
+      "source": "https://nyalicrossfitgym.com/pricing"
+    }
+  ]
+}

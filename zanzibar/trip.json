@@ -1,0 +1,515 @@
+{
+  "slug": "zanzibar",
+  "name": "Zanzibar",
+  "country": "Tanzania",
+  "dateStart": "2026-12-23",
+  "dateEnd": "2027-01-07",
+  "dateLabel": "23 Dec 2026–7 Jan 2027 · 13 hotel nights + flight days",
+  "kind": "agency",
+  "workLabel": "Organised beach holiday · full time off",
+  "budget": {
+    "packagePLN": 20472,
+    "foodPLN": 4300,
+    "transportPLN": 2400,
+    "gymPLN": 1400,
+    "visaPLN": 600,
+    "insurancePLN": 750,
+    "dataPLN": 200,
+    "otherPLN": 900,
+    "reserve": 8,
+    "notes": "Bella Vista 13-night breakfast-only package 20,472 zł is an earlier quotation for two, not a held booking. Sultan Sands 14-night all-inclusive quote was 36,345 zł from a DIFFERENT departure airport; dates, meals and durations aren't identical. If you switch to an all-inclusive hotel, remove most food allowance. Kiwengwa gym and Kendwa beach make better daily bases."
+  },
+  "hero": {
+    "photo": "https://photos.thalasso-to.com/153012/Sultan-Sands-Island-Safari-2N-Zanzibar-Ovoyages02.jpg",
+    "alt": "Sultan Sands tropical swimming pool with palm trees",
+    "source": "https://www.ovoyages.com/voyages-tanzanie/vacances-zanzibar/oclub-experience-sultan-sands-island-resort-spa-4-sup-safari-2-nuits-144481"
+  },
+  "tagline": "Skydive onto a white beach, sleep on a protected island, fly to a mainland safari — then come back for a sunset swim.",
+  "routeNote": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+  "lifestyle": "Tides change the east/south coast swimming experience. The shallow northwest coast around Kendwa has easier sunset-oriented beach life.",
+  "title": "The ocean is the experience.",
+  "gymHeadline": "Move the hotel to make training easy",
+  "costConclusion": "The package includes flights, accommodation and the board stated in the actual offer. Confirm excursion inclusions and supplements before booking.",
+  "disclaimer": "Agency offers are earlier price snapshots, not confirmed 2026–27 holiday availability. Alternate hotels may have DIFFERENT travel dates/board and cannot be freely swapped without an actual agency package quote.",
+  "map": {
+    "center": [
+      -6.1,
+      39.4
+    ],
+    "zoom": 9
+  },
+  "bases": [
+    {
+      "id": "zanzibar",
+      "name": "Zanzibar Island",
+      "nights": 13,
+      "dates": "23 Dec–7 Jan package · 13 hotel nights",
+      "lat": -6.45,
+      "lon": 39.47,
+      "drive": "Flight to Zanzibar; resort transfer depends on operator",
+      "mood": "Sun, turquoise water and tropical palms",
+      "benefit": "One organised hotel base with independent adventures; changing it requires a different actual package.",
+      "hotels": [
+        {
+          "name": "Bella Vista Resort · Kizimkazi",
+          "nightPLN": 1574.7692307692307,
+          "reason": "Cheapest earlier package with breakfast, but southern location, simpler rooms and 40-minute gym commute. Not my first recommendation.",
+          "url": "https://www.wakacje.pl/oferty/tanzania/zanzibar/bella-vista-resort-zanzibar-1128833.html",
+          "photo": "https://rw-joinup.bluevendo.com/images/bv/hotel/2006/f192df7b29407529be99b0c1ffd42029_1.jpg",
+          "photoSource": "https://www.wakacje.pl/oferty/tanzania/zanzibar/bella-vista-resort-zanzibar-1128833.html",
+          "packagePLN": 20472,
+          "status": "Earlier 23 Dec–7 Jan, 13-night B&B package for two; not reconfirmed.",
+          "board": "Breakfast only",
+          "foodPLN": 4300,
+          "gymPLN": 1400,
+          "lat": -6.45,
+          "lon": 39.47
+        },
+        {
+          "name": "Sultan Sands Island Resort · Kiwengwa",
+          "nightPLN": 2596.0714285714284,
+          "reason": "Superb tropical palms, beach and pool; walkable Fit Pit gym. But much higher-priced all-inclusive package, 14 nights with different airport and dates.",
+          "url": "https://r.pl/zanzibar-wczasy/sultan-sands-island-resort",
+          "photo": "https://photos.thalasso-to.com/153012/Sultan-Sands-Island-Safari-2N-Zanzibar-Ovoyages02.jpg",
+          "photoSource": "https://r.pl/zanzibar-wczasy/sultan-sands-island-resort",
+          "packagePLN": 36345,
+          "status": "Earlier 14-night all-inclusive package from Poznań, not a like-for-like replacement.",
+          "board": "All-inclusive",
+          "foodPLN": 650,
+          "gymPLN": 413,
+          "lat": -5.99,
+          "lon": 39.38
+        },
+        {
+          "name": "Kiwengwa beachfront value hotel · target",
+          "nightPLN": 2000,
+          "reason": "Illustrative target for a gym-accessible beachfront hotel with pool and breakfast. No matching Polish agency offer verified yet; don't treat as purchasable.",
+          "url": "https://www.wakacje.pl/lastminute/zanzibar/",
+          "photo": "https://photos.thalasso-to.com/153012/Sultan-Sands-Island-Safari-2N-Zanzibar-Ovoyages02.jpg",
+          "photoSource": "https://www.wakacje.pl/lastminute/zanzibar/",
+          "packagePLN": 26000,
+          "status": "Budget target only — hotel and offer to be selected.",
+          "board": "Breakfast only · unverified package",
+          "foodPLN": 3900,
+          "gymPLN": 550,
+          "lat": -5.99,
+          "lon": 39.38
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "skydiving",
+      "name": "Skydive and land on Kendwa Beach",
+      "base": "Zanzibar Island",
+      "priority": "Must do",
+      "fit": "Full day",
+      "duration": "~2–3 h with briefing",
+      "travel": "45–120 min drive depending on hotel",
+      "distance": "Beach landing",
+      "pricePLN": 3678,
+      "why": "A genuinely cinematic tandem jump over the Indian Ocean, with an edited 30s social-media clip.",
+      "shot": "A wide shot of turquoise sea from the jump, then landing together on sand.",
+      "downside": "Two tandem jumps and media-package price approximate; check eligible weight, weather and operator certificates.",
+      "photo": "https://rickshawtravels.com/gallery_images/Tanzania/Zanzibar/SkydiveZnz/skydive_kendwa2.jpg",
+      "source": "https://skydive-zanzibar.com/faqs/",
+      "selected": true,
+      "photoSource": "https://www.rickshawtravels.com/leisure/viewpackage/Blue-Bay-Beach-Resort---Spa/16"
+    },
+    {
+      "id": "chumbe",
+      "name": "Overnight on protected Chumbe Island",
+      "base": "Zanzibar Island",
+      "priority": "Optional splurge",
+      "fit": "Weekend",
+      "duration": "One night / two days",
+      "travel": "Boat transfer from Zanzibar's west side",
+      "distance": "Coral reef and forest",
+      "pricePLN": 2314,
+      "why": "Only seven eco-bungalows; reef snorkeling, historic lighthouse and night walks for coconut crabs. This is more unusual than another five-star resort.",
+      "shot": "Open tropical eco-bungalow with canopy and Indian Ocean view.",
+      "downside": "Night included in price, but you still pay for your original resort. Holiday dates can have minimum-night requirements; confirm 3 January or later.",
+      "photo": "https://www.myboutiquehotel.com/photos/127763/chumbe-island-coral-park-tz-014-29355-2220x1400.jpg",
+      "source": "https://chumbeisland.com/accommodation/",
+      "selected": false,
+      "photoSource": "https://www.myboutiquehotel.com/en/boutique-hotels-mbweni/chumbe-island-coral-park.html"
+    },
+    {
+      "id": "nyerere",
+      "name": "Fly-in mainland Nyerere safari",
+      "base": "Zanzibar Island",
+      "priority": "Must do",
+      "fit": "Full day",
+      "duration": "~12–13 h",
+      "travel": "Airport flights included",
+      "distance": "6+ h game drive",
+      "pricePLN": 3785,
+      "why": "Depart an island resort and spend the day looking for elephants, lions, giraffes and hippos in mainland Africa.",
+      "shot": "Small plane over the Rufiji floodplain, then a jeep at a watering hole.",
+      "downside": "Very early pickup; weather and aviation safety, individual operator terms, and wildlife sightings all need checking.",
+      "photo": "https://www.nyererenationalpark.net/images/gaming-nyerere.jpg",
+      "source": "https://zanzibarairporttransfer.com/tours/selous-nyerere-day-safari",
+      "selected": true,
+      "photoSource": "https://www.nyererenationalpark.net/how-safe-is-nyerere-park-tanzania.php"
+    },
+    {
+      "id": "horses",
+      "name": "Swim with horses in Kendwa",
+      "base": "Zanzibar Island",
+      "priority": "Optional",
+      "fit": "Before work",
+      "duration": "30 min in water",
+      "travel": "Up to 2 h drive from Kizimkazi",
+      "distance": "Shallow beach",
+      "pricePLN": 537,
+      "why": "Unique couple photograph riding into turquoise water at high tide.",
+      "shot": "Horses and riders against the open Indian Ocean horizon.",
+      "downside": "30 minutes, high tide, weight limit 85kg, riders must swim. Confirm horse welfare and safety.",
+      "photo": "https://res.klook.com/image/upload/activities/hhfegkswmcyetvtblxby.jpg",
+      "source": "https://www.zanzibarhorseclub.com/rides/30-min-swim-with-the-horses-kendwa",
+      "selected": false,
+      "photoSource": "https://www.zanzibarhorseclub.com/rides/30-min-swim-with-the-horses-kendwa"
+    },
+    {
+      "id": "mnemba",
+      "name": "Mnemba-area guided reef snorkeling",
+      "base": "Zanzibar Island",
+      "priority": "Great value",
+      "fit": "Full day",
+      "duration": "2–3 h at sea",
+      "travel": "30–100 min depending on resort",
+      "distance": "Boat + reef",
+      "pricePLN": 450,
+      "why": "Excellent tropical underwater colours for a fraction of the mainland safari.",
+      "shot": "Wide underwater shot of coral and fish, no touching.",
+      "downside": "Avoid boats that harass dolphins and respect marine protected zones; permits may be extra.",
+      "photo": "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D375%2Cheight%3D320%2Cdpr%3D2/tour_img/b4397cdbc3319d88e032e4d3ec3d82d1b2222f8ac995ab355a93a2ebe3b989c0.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Mnemba+Atoll+Zanzibar",
+      "selected": true,
+      "photoSource": "https://www.getyourguide.com/en-gb/matemwe-l188106/zanzibar-mnemba-island-snorkeling-and-dolphins-tour-t934740/"
+    },
+    {
+      "id": "kendwa",
+      "name": "Kendwa Beach sunset",
+      "base": "Zanzibar Island",
+      "priority": "Must do",
+      "fit": "Before work",
+      "duration": "2–3 h beach",
+      "travel": "1½–2 h from Bella Vista; near northern hotels",
+      "distance": "Beachfront",
+      "pricePLN": 100,
+      "why": "A stunning easy-swimming beach, sunset light, long reflections and a chilled beach bar.",
+      "shot": "Couple walking along west-facing sand as the sky changes colour.",
+      "downside": "Long return ride if booked at Bella Vista. Don't pretend this is a nearby everyday beach.",
+      "photo": "https://photos.thalasso-to.com/153012/Sultan-Sands-Island-Safari-2N-Zanzibar-Ovoyages02.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Kendwa+Beach+Zanzibar",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Kendwa+Beach+Zanzibar"
+    },
+    {
+      "id": "stone",
+      "name": "Stone Town rooftop & old streets",
+      "base": "Zanzibar Island",
+      "priority": "Great value",
+      "fit": "Full day",
+      "duration": "3–5 h",
+      "travel": "40–80 min from resort",
+      "distance": "Old town 3–4km walk",
+      "pricePLN": 200,
+      "why": "Carved wooden doors, spice alleys, waterfront, lively market. A whole different texture from the pool.",
+      "shot": "Shoot a traditional doorway then the sunset waterfront.",
+      "downside": "Street photography should respect privacy and avoid identifiable photos without consent.",
+      "photo": "https://www.tanzaniatourism.com/images/uploads/Zanzibar_Chumbe_Island_02.jpg",
+      "source": "https://whc.unesco.org/en/list/173/",
+      "selected": true,
+      "photoSource": "https://whc.unesco.org/en/list/173/"
+    },
+    {
+      "id": "paje",
+      "name": "Paje kite lesson and beach day",
+      "base": "Zanzibar Island",
+      "priority": "Great value",
+      "fit": "Full day",
+      "duration": "2–4 h",
+      "travel": "30–55 min from Kizimkazi",
+      "distance": "Beach and surf",
+      "pricePLN": 500,
+      "why": "A new skill, a beautiful windy coastal landscape and more memorable clips than just sunloungers.",
+      "shot": "A training kite over pale sand and bright shallows.",
+      "downside": "Wind and tide dependent. Lesson price is an estimate, equipment and insurance may cost extra.",
+      "photo": "https://res.klook.com/image/upload/activities/hhfegkswmcyetvtblxby.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Paje+Kitesurf+Zanzibar",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Paje+Kitesurf+Zanzibar"
+    },
+    {
+      "id": "jozani",
+      "name": "Jozani red-colobus forest",
+      "base": "Zanzibar Island",
+      "priority": "Great value",
+      "fit": "Before work",
+      "duration": "2 h",
+      "travel": "25–50 min from Kizimkazi",
+      "distance": "Forest path",
+      "pricePLN": 250,
+      "why": "Endemic red colobus monkeys in a small rainforest, easy to combine with a beach.",
+      "shot": "Long-lens portrait of colobus in foliage.",
+      "downside": "Keep distance, do not feed wildlife, and use official guides.",
+      "photo": "https://www.tanzaniatourism.com/images/uploads/Zanzibar_Chumbe_Island_02.jpg",
+      "source": "https://www.google.com/maps/search/?api=1&query=Jozani+Forest+Zanzibar",
+      "selected": true,
+      "photoSource": "https://www.google.com/maps/search/?api=1&query=Jozani+Forest+Zanzibar"
+    },
+    {
+      "id": "nye",
+      "name": "Zanzibar beachfront NYE gala",
+      "base": "Zanzibar Island",
+      "priority": "Optional",
+      "fit": "After work",
+      "duration": "Evening",
+      "travel": "At package resort or taxi",
+      "distance": "Hotel party",
+      "pricePLN": 0,
+      "why": "A tropical midnight on the sand can be magical.",
+      "shot": "Palm reflections and midnight beach.",
+      "downside": "No verified specific Dec31 event or headliner; check mandatory gala cost, official schedule and driving before relying on one.",
+      "photo": "https://photos.thalasso-to.com/153012/Sultan-Sands-Island-Safari-2N-Zanzibar-Ovoyages02.jpg",
+      "source": "https://www.wakacje.pl/lastminute/zanzibar/",
+      "selected": false,
+      "photoSource": "https://www.wakacje.pl/lastminute/zanzibar/"
+    }
+  ],
+  "days": [
+    {
+      "date": "23 Dec",
+      "weekday": "Wed",
+      "title": "Fly towards Zanzibar",
+      "type": "Transfer",
+      "time": "Flexible (on leave)",
+      "summary": "Package travel day; check airport and connection",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "24 Dec",
+      "weekday": "Thu",
+      "title": "Land and settle in",
+      "type": "Transfer",
+      "time": "Flexible (on leave)",
+      "summary": "Resort pool and internet-free holiday",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "25 Dec",
+      "weekday": "Fri",
+      "title": "Christmas on the Indian Ocean",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Tropical beach and shared dinner",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "26 Dec",
+      "weekday": "Sat",
+      "title": "Skydive on Kendwa Beach",
+      "type": "Weekend",
+      "time": "Reserve a morning with weather backup",
+      "summary": "Indian Ocean aerial views",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "skydiving"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "27 Dec",
+      "weekday": "Sun",
+      "title": "Kendwa sunset and snorkeling",
+      "type": "Weekend",
+      "time": "Flexible (on leave)",
+      "summary": "Tropical beach and photography",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "kendwa"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "28 Dec",
+      "weekday": "Mon",
+      "title": "Gym, long swim and sunset",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Pool, sea and tropical lifestyle",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "29 Dec",
+      "weekday": "Tue",
+      "title": "Jozani colobus forest",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Endemic wildlife near the southern coast",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "jozani"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "30 Dec",
+      "weekday": "Wed",
+      "title": "Gym, long swim and sunset",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Pool, sea and tropical lifestyle",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "31 Dec",
+      "weekday": "Thu",
+      "title": "New Year's Eve hotel gala",
+      "type": "After work",
+      "time": "Flexible (on leave)",
+      "summary": "Ask operator for a confirmed programme",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "nye"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "1 Jan",
+      "weekday": "Fri",
+      "title": "Recovery and slow beach morning",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Pool, swimming and gym",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "2 Jan",
+      "weekday": "Sat",
+      "title": "Nyerere fly-in safari",
+      "type": "Weekend",
+      "time": "About 05:15–18:30",
+      "summary": "Full-day mainland wildlife",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "nyerere"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "3 Jan",
+      "weekday": "Sun",
+      "title": "Chumbe Island optional overnight",
+      "type": "Weekend",
+      "time": "Flexible (on leave)",
+      "summary": "Conservation reef and eco-bungalow",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "chumbe"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "4 Jan",
+      "weekday": "Mon",
+      "title": "Stone Town cultural outing",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "History, doors and spice lanes",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "stone"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "5 Jan",
+      "weekday": "Tue",
+      "title": "Paje kite lesson",
+      "type": "Before work",
+      "time": "Flexible (on leave)",
+      "summary": "Turquoise water and new skill",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [
+        "paje"
+      ],
+      "work": "Time off work"
+    },
+    {
+      "date": "6 Jan",
+      "weekday": "Wed",
+      "title": "Final beach day / airport transfer",
+      "type": "Transfer",
+      "time": "Flexible (on leave)",
+      "summary": "Check scheduled package flight",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    },
+    {
+      "date": "7 Jan",
+      "weekday": "Thu",
+      "title": "Return to Poland",
+      "type": "Transfer",
+      "time": "Flexible (on leave)",
+      "summary": "No invented flight time",
+      "detail": "The low-price agency quote is in southern Kizimkazi and needs long drives to the best gyms. Choose northwest Kendwa for easy sunsets or Kiwengwa for Fit Pit and pool resorts if a matching offer appears.",
+      "activities": [],
+      "work": "Time off work"
+    }
+  ],
+  "gyms": [
+    {
+      "name": "Fit Pit Zanzibar",
+      "location": "Kiwengwa",
+      "lat": -5.99,
+      "lon": 39.382,
+      "roadKm": 1.3,
+      "travel": "15–25 min walk from Sultan Sands",
+      "costPLN": 413,
+      "equipment": "Officially advertises 50kg dumbbells, racks, cable station, air conditioning; two-week pass USD 50 each.",
+      "caveat": "Top convenience if changing hotel to Kiwengwa. Far from the cheap southern package.",
+      "source": "https://fitpitznz.com/join"
+    },
+    {
+      "name": "The Beach Gym Zanzibar",
+      "location": "Kendwa",
+      "lat": -5.77,
+      "lon": 39.296,
+      "roadKm": 1,
+      "travel": "Walk from Kendwa hotels",
+      "costPLN": 496,
+      "equipment": "Beachfront free weights and functional equipment; USD 30/person/week reported.",
+      "caveat": "Excellent Instagram factor, but location doesn't suit a Kizimkazi hotel.",
+      "source": "https://thebeachgymzanzibar.com/"
+    },
+    {
+      "name": "Jumbo Gym & Fitness",
+      "location": "Paje",
+      "lat": -6.264,
+      "lon": 39.535,
+      "roadKm": 25,
+      "travel": "35–45 min each way from Bella Vista",
+      "costPLN": 2770,
+      "equipment": "Small independent strength gym, LKR not; local TZS10k/visitor reported.",
+      "caveat": "Gym passes cheap, PRIVATE TAXI RETURN adds approximately 246 PLN each visit. This is why the cheap south-coast hotel is less convenient.",
+      "source": "https://www.dailysweat.co/tanzania/zanzibar-city/jumbo-gym-fitness-caf0ba"
+    }
+  ]
+}

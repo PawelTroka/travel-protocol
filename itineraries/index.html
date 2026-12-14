@@ -1,0 +1,78 @@
+<!doctype html><html lang="en">
+<head><meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<script>
+(function privateTripInput() {
+  "use strict";
+  const keys = ["hourlyRateEur", "weeklyHours", "lossPercent"];
+  let pending = null;
+  const number = (raw, maximum, allowZero = false) => {
+    if (typeof raw !== "string" || !/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw.trim())) return null;
+    const value = Number(raw);
+    return Number.isFinite(value) && (allowZero ? value >= 0 : value > 0) && value <= maximum ? value : null;
+  };
+  const exposeInput = () => Object.defineProperty(window, "takePrivateTripInput", {
+    configurable: true,
+    value() {
+      const result = pending;
+      pending = null;
+      delete window.takePrivateTripInput;
+      return result;
+    }
+  });
+  const captureInput = () => { try {
+    const url = new URL(window.location.href);
+    const query = url.searchParams;
+    const fragment = new URLSearchParams(url.hash.slice(1));
+    const cleanQuery = keys.some(key => query.has(key));
+    const cleanFragment = keys.some(key => fragment.has(key));
+    if (!cleanQuery && !cleanFragment) return false;
+    const read = key => {
+      const source = fragment.has(key) ? fragment : query;
+      return source.getAll(key).length === 1 ? source.get(key) : null;
+    };
+    const hourlyRateEur = number(read("hourlyRateEur"), Number.MAX_SAFE_INTEGER);
+    const weeklyHours = number(read("weeklyHours"), 168);
+    const lossPercent = number(read("lossPercent"), 100, true);
+    keys.forEach(key => { query.delete(key); fragment.delete(key); });
+    if (cleanFragment) url.hash = fragment.toString();
+    window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    pending = hourlyRateEur !== null ? { hourlyRateEur, weeklyHours, lossPercent } : null;
+    exposeInput();
+    return true;
+  } catch {
+    pending = null;
+    return false;
+  }};
+  captureInput();
+  // Migrate only this guide's saved, non-financial selections.
+  for (const slug of ["sri-lanka", "taiwan", "kenya", "gambia", "zanzibar", "cabo-verde"]) {
+    try {
+      const key = "travel-protocol-" + slug + "-2026";
+      const raw = localStorage.getItem(key);
+      if (!raw) continue;
+      const state = JSON.parse(raw);
+      const selected = Object.fromEntries(Object.entries(state?.selected || {}).filter(([, value]) => typeof value === "boolean"));
+      const hotels = Object.fromEntries(Object.entries(state?.hotels || {}).filter(([, value]) => /^(?:0|[1-9]\d*)$/.test(String(value))));
+      localStorage.setItem(key, JSON.stringify({ selected, hotels, valueMode: state?.valueMode !== false }));
+    } catch { /* Storage is optional. */ }
+  }
+  window.addEventListener("hashchange", () => {
+    if (captureInput()) window.dispatchEvent(new Event("travel-private-input"));
+  });
+  const clearPending = () => { pending = null; delete window.takePrivateTripInput; };
+  window.addEventListener("pagehide", clearPending);
+  window.addEventListener("pageshow", event => { if (event.persisted) clearPending(); });
+})();
+</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183c32"><title>Compare six destinations · Travel Protocol</title><script defer src="comparison.js?v=privacy-2"></script><link rel="stylesheet" href="site.css"><style>.head{background:#183c32;color:#fff;padding:56px clamp(22px,6vw,85px)}.head>div{max-width:1230px;margin:auto}.head h1{max-width:870px;margin:10px 0 22px}.head p{font-size:16px;max-width:850px;color:#d4e5da}.compare{max-width:1380px;margin:auto;padding:32px clamp(16px,4vw,60px)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.item{background:#fffdf6;border:1px solid #dce1d7;border-radius:8px;overflow:hidden;text-decoration:none}.item img{aspect-ratio:1.55}.item .detail{padding:18px}.item h3{margin:8px 0}.item p{min-height:44px;color:#4f665b;font-size:13px}.figures{display:flex;gap:12px;margin:17px 0}.figures>div{flex:1}.figures small,.figures strong{display:block}.figures strong{font-size:17px}.more{font-size:12px;color:#14634c;font-weight:800}.tablebox{overflow:auto;background:white;border:1px solid #dce1d7;border-radius:8px;margin:22px 0 38px}.tablebox table{width:100%;border-collapse:collapse;min-width:360px;font-size:13px}.tablebox th,.tablebox td{padding:14px 18px;border-bottom:1px solid #e8eee8;text-align:left}.tablebox th{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:#5a7165}.tablebox small{display:block}.topbar{display:flex;align-items:center;justify-content:space-between;padding:18px clamp(16px,4vw,60px)}.fine{font-size:12px;color:#566c63;line-height:1.6;margin:22px 0}@media(max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.cards{grid-template-columns:1fr}.head{padding:35px 20px}.head h1{font-size:42px}}</style>
+</head>
+<body>
+<div class="topbar"><a href="../">TRAVEL PROTOCOL / Packing</a><a href="../sri-lanka/">Sri Lanka guide →</a></div>
+<header class="head"><div><span class="eyebrow">CHRISTMAS 2026 · NEW YEAR 2027 · FOR TWO</span><h1>Six escapes. A winter to remember.</h1><p>Compare the experiences, hotel surroundings, daily routines and a full travel budget for two.</p></div>
+</header>
+<main class="compare"><span class="caps">THE TRIP BUDGETS</span><h2 style="margin:12px 0">Compare the complete travel budget</h2><p>Default planning scenarios for two people, including an 8% cash reserve. Open a destination to change hotels or activities.</p>
+<div class="tablebox"><table id="trip-comparison"><thead><tr><th>Destination</th><th>Cash spending for two</th></tr></thead><tbody><tr data-trip="gambia" data-cash="24164" data-start="2026-12-18" data-end="2027-01-02"><td><a href="../gambia/">Gambia + Senegal</a><small>15 nights · organised leave</small></td><td>24 164 zł</td></tr><tr data-trip="cabo-verde" data-cash="26263" data-start="2026-12-21" data-end="2027-01-05"><td><a href="../cabo-verde/">Cabo Verde</a><small>14 resort nights · organised leave</small></td><td>26 263 zł</td></tr><tr data-trip="kenya" data-cash="31443" data-start="2026-12-23" data-end="2027-01-07"><td><a href="../kenya/">Kenya</a><small>14 resort nights · organised leave</small></td><td>31 443 zł</td></tr><tr data-trip="taiwan" data-cash="41653" data-start="2026-12-20" data-end="2027-01-20"><td><a href="../taiwan/">Taiwan</a><small>31 nights · remote work</small></td><td>41 653 zł</td></tr><tr data-trip="zanzibar" data-cash="43184" data-start="2026-12-23" data-end="2027-01-07"><td><a href="../zanzibar/">Zanzibar</a><small>13 resort nights · organised leave</small></td><td>43 184 zł</td></tr><tr data-trip="sri-lanka" data-cash="45135" data-start="2026-12-20" data-end="2027-01-20"><td><a href="../sri-lanka/">Sri Lanka</a><small>31 nights · remote work</small></td><td>45 135 zł</td></tr></tbody></table></div><span class="caps">THE VISUAL SHORTLIST</span><h2 style="margin:10px 0 20px">Choose by experiences, not just price</h2>
+<div class="cards"><a class="item" href="../gambia/"><img loading="lazy" src="https://assets.serenity.co.uk/72000-72999/72854/996x492.jpg" alt="Gambia + Senegal destination landscape"><div class="detail"><span class="overline">15 nights · organised leave</span><h3>Gambia + Senegal</h3><p>Mangrove pirogue · Fathala · swim-up resort</p><div class="figures"><div><small>Travel + stays + activities</small><strong>24 164 zł</strong></div></div><span class="more">Open hotel, gym, map & daily guide →</span></div></a><a class="item" href="../cabo-verde/"><img loading="lazy" src="https://images.neckermann.be/o35V73QjFTRdnVqrnCH6xKl8SqyyXJRqC39krw0xvcQ/resize%3Afit%3A1600%3A0%3A0%3A0/aW1hZ2VzLXR3ZC13aGl0ZWxhYmVsLXByZC9jb3JlbmRvbi9hSFIwY0hNNkx5OXBiV0ZuWlhNdFkyUnVMbU52Y21WdVpHOXVjbVZ6YjNWeVkyVnpMbU52YlM5TU1VVTVOelEyUVRGWE1UWXdNRWd4TURZMkxtcHdaejkyUFRJMU1UQXlNekUyTlRVeE9B.webp" alt="Cabo Verde destination landscape"><div class="detail"><span class="overline">14 resort nights · organised leave</span><h3>Cabo Verde</h3><p>Sailing · dune camping · winter kitesurfing</p><div class="figures"><div><small>Travel + stays + activities</small><strong>26 263 zł</strong></div></div><span class="more">Open hotel, gym, map & daily guide →</span></div></a><a class="item" href="../kenya/"><img loading="lazy" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/11/5c/fd/84.jpg" alt="Kenya destination landscape"><div class="detail"><span class="overline">14 resort nights · organised leave</span><h3>Kenya</h3><p>Tsavo wildlife · overnight lodge · beach</p><div class="figures"><div><small>Travel + stays + activities</small><strong>31 443 zł</strong></div></div><span class="more">Open hotel, gym, map & daily guide →</span></div></a><a class="item" href="../taiwan/"><img loading="lazy" src="https://cdn.fontrip.com/fontour/file/show/e8L31/1024.jpg" alt="Taiwan destination landscape"><div class="detail"><span class="overline">31 nights · remote work</span><h3>Taiwan</h3><p>Alishan train · Taipei 101 · sea turtles</p><div class="figures"><div><small>Travel + stays + activities</small><strong>41 653 zł</strong></div></div><span class="more">Open hotel, gym, map & daily guide →</span></div></a><a class="item" href="../zanzibar/"><img loading="lazy" src="https://photos.thalasso-to.com/153012/Sultan-Sands-Island-Safari-2N-Zanzibar-Ovoyages02.jpg" alt="Zanzibar destination landscape"><div class="detail"><span class="overline">13 resort nights · organised leave</span><h3>Zanzibar</h3><p>Skydive · conservation island · fly-in safari</p><div class="figures"><div><small>Travel + stays + activities</small><strong>43 184 zł</strong></div></div><span class="more">Open hotel, gym, map & daily guide →</span></div></a><a class="item" href="../sri-lanka/"><img loading="lazy" src="../sri-lanka/assets/hill-ninearch.webp" alt="Sri Lanka destination landscape"><div class="detail"><span class="overline">31 nights · remote work</span><h3>Sri Lanka</h3><p>Adam's Peak · Yala · Horton Plains · Nine Arch</p><div class="figures"><div><small>Travel + stays + activities</small><strong>45 135 zł</strong></div></div><span class="more">Open hotel, gym, map & daily guide →</span></div></a></div>
+<div class="panel" style="margin-top:30px"><h3>How to use the guides</h3><p>Open any destination for the hotel shortlist, local gym options with distances and fees, a map, daily schedule and attractions. Change your hotel or remove an optional experience to recalculate its budget.</p><p><strong>Price accuracy:</strong> The agency packages are earlier quotes, while new self-booked hotel prices are targets, not confirmed holiday availability. For Zanzibar, the compared hotels have different trip lengths and airports. Verify entry/work permissions, cancellation terms and special NYE gala charges before buying.</p></div><p class="fine">Converted at approximately €1 = 4.35 zł and US$1 = 4.1325 zł for planning. Source photos and individual price links appear in each destination guide. The original Sri Lanka site is preserved <a href="../sri-lanka/previous.html">here</a>.</p>
+</main>
+</body></html>
