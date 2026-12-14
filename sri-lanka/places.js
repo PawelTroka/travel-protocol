@@ -1,5 +1,6 @@
 /* The route lines are schematic. Directions links open a road-routing service. */
 let active = null;
+let tileServiceUnavailable = false;
 const BASES = ['Unawatuna', 'Ella', 'Kandy', 'Sigiriya', 'Colombo'];
 const AIRPORT = {name: 'Bandaranaike International Airport (CMB)', lat: 7.1802, lon: 79.8842};
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -159,7 +160,19 @@ export function attachMap(D,opts={}) {
     try {
       map=L.map(container,{scrollWheelZoom:false,zoomControl:true}).setView([7.24,80.67],8);
       pointLayer=L.layerGroup().addTo(map); routeLayer=L.layerGroup().addTo(map);
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).on('tileerror',()=>{notice.hidden=false;}).addTo(map);
+      const unavailable='Background map tiles are unavailable. Pins, the place list and directions links still work. Reload the page to retry.';
+      if(tileServiceUnavailable){notice.textContent=unavailable;notice.hidden=false;}
+      else {
+        let tileErrors=0;
+        // Only the website origin is sent to the tile service; paths and URL parameters stay private.
+        const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,referrerPolicy:'origin',updateWhenIdle:true,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'});
+        tiles.on('tileload',()=>{tileErrors=0;}).on('tileerror',event=>{
+          if(tileServiceUnavailable)return;
+          if(event.tile)event.tile.style.visibility='hidden';
+          notice.hidden=false;
+          if(++tileErrors>=3){tileServiceUnavailable=true;tiles.off('tileerror');tiles.remove();notice.textContent=unavailable;}
+        }).addTo(map);
+      }
     } catch { if(map) map.remove(); map=null; }
   }
   if(!map) {

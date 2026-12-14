@@ -1,4 +1,4 @@
-import {renderMap,attachMap,destroyMap} from './places.js';
+import {renderMap,attachMap,destroyMap} from './places.js?v=20261214-map-fix';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='sri-lanka-2026-v3';
