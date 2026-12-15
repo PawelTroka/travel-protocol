@@ -87,7 +87,7 @@ Localhost offers beach access and a pool at a much lower observed price, but has
 
 **[Localhost Weligama](https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN)** — **Observed 2 735 zł for this stay**, about 210 zł/night. [Search these exact dates](https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN).
 
-Listing states pool, AC, private bathroom, work desk, free Wi-Fi; Weligama Beach 300 metres / four-minute walk. No Booking.com reviews; four external reviews. No independent official site found. Internet speed and practical desk/chair not verified. Listed check-in ends 18:00, so arrival after the afternoon CMB landing needs confirmation.
+A low-cost pool stay about 300 metres from Weligama Beach, with AC and a listed room desk. It has no Booking.com reviews and only four external reviews, so confirm the exact room and internet before booking. Check-in is listed only until 18:00; arrange a later arrival after the afternoon flight.
 
 Room: Double Room for two adults Work: Room desk and free Wi-Fi listed; connection speed, chair and evening call noise require confirmation. Board: Breakfast extra.
 
@@ -97,7 +97,7 @@ Observed on public Booking.com for 20 Dec–2 Jan, two adults, 13 nights, on 15 
 
 **[Bela Ahangama](https://belaahangama.com/)** — **Observed 5 460 zł for this stay**, about 420 zł/night. [Search these exact dates](https://www.booking.com/hotel/lk/bela-ahangama-ahangama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN).
 
-Pool, AC, desk. Official website states Starlink across property and dedicated workspace/cafe seating. Quiet inland paddy-field location. Official website estimates 5-10 minutes to surf by road and 15-20 minutes to Weligama; not a walk-to-beach hotel. Two Booking.com reviews when checked. No measured connection test or room-specific call-noise check.
+A small tropical retreat with a pool overlooking paddy fields, breakfast and advertised Starlink. The setting is more distinctive, but it is inland: the hotel estimates 5–10 minutes by road to nearby surf and 15–20 minutes to Weligama. Two Booking.com reviews when checked; room internet and evening noise remain untested.
 
 Room: Deluxe Double Room for two adults Work: Official Starlink and dedicated workspace; room desk listed. Not an independent speed or call-quality test. Board: Breakfast included.
 
@@ -105,21 +105,21 @@ Observed on public Booking.com for 20 Dec–2 Jan, two adults, 13 nights, on 15 
 
 5,460 zł total for 13 nights including the displayed taxes. No prepayment; pay at property; first-night cancellation penalty. One room displayed at this price.
 
-### Yala / Tissamaharama · 2–3 Jan · 1 nights
+### Yala / Tissamaharama · 2–3 Jan · 1 night
 
 **[Kithala Resort](https://www.themacollection.com/kithala-resort/accommodation/deluxe-room/)** — **350 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=Kithala+Resort+Sri+Lanka&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0).
 
-Retain as value-first one-night safari stop: real paddy-field views, pool and documented workspace. Inland safari base. Simpler and less polished than high-end safari lodges. Some rooms/bathrooms may feel dated.
+A practical one-night safari base with a pool and paddy-field views. The 30 m² Deluxe room has a documented writing desk. Choose it for the setting and easy overnight stop; rooms are simpler than the more expensive safari lodges.
 
-Room: Deluxe 30 m², king or twin, balcony. Work: Writing desk explicitly official. Official in-room Wi-Fi; untested. Board: Confirm the selected rate’s meal plan.
+Room: Deluxe 30 m², king or twin, balcony. Work: Official room details list a writing desk and free Wi-Fi; connection performance is untested. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
 **[Chaarya Resort & Spa](https://chaaryaresorts.com/accommodation-in-chaarya-resort-and-spa.php)** — **450 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=Chaarya+Resort+%26+Spa+Sri+Lanka&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0).
 
-Meaningful alternative for more tropical landscaping and a larger chalet, pool and gym. Inland Tissamaharama safari base. Choose chalet if price difference small; plain Deluxe room is less of an upgrade. No Jan 2–3 price/availability obtained.
+Tropical gardens, a pool and larger chalets make this a useful upgrade for the safari night. Compare the 40.9 m² Deluxe Chalet with the smaller standard Deluxe room before judging the price difference.
 
-Room: Deluxe Chalet 40.9 m²; standard Deluxe room 30.9 m². Work: Not explicitly confirmed. Official room Wi-Fi. Board: Confirm the selected rate’s meal plan.
+Room: Deluxe Chalet 40.9 m²; standard Deluxe room 30.9 m². Work: Room Wi-Fi is listed; a usable desk and connection quality still need confirmation. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
@@ -127,9 +127,9 @@ No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed P
 
 **[Misty Villas](https://www.booking.com/hotel/lk/misty-villas.html)** — **Observed 1 500 zł for this stay**, about 500 zł/night. [Search these exact dates](https://www.booking.com/hotel/lk/misty-villas.html?checkin=2027-01-03&checkout=2027-01-06&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN).
 
-Outdoor swimming pool. Rathnagiri Estate, Idamegama; around 2 km by road from central Ella and about 5–8 min by tuk-tuk in guest reports. Live Booking page. Small 15 m² room; do not imply two full workstations.
+A pool stay outside central Ella, roughly 2 km by road or 5–8 minutes by tuk-tuk in guest reports. The quoted room has AC and a desk, but at 15 m² it is compact for two people with laptops. Breakfast is included.
 
-Room: Superior Triple Room for 2 adults · 15 m² · 1 double + 1 single Work: Detailed room modal explicitly lists desk, seating area, AC, soundproofing and free Wi-Fi. Guest Wi-Fi subscore 10/10 is not a speed test or uptime guarantee; backup mobile data and exact-room call test still needed. Board: Breakfast included.
+Room: Superior Triple Room for 2 adults · 15 m² · 1 double + 1 single Work: The quoted room lists a desk, seating, AC, soundproofing and free Wi-Fi. Its guest Wi-Fi rating is not a speed or uptime test. The small room is not suitable for assuming two full workstations. Board: Breakfast included.
 
 Observed on public Booking.com on 15 Dec 2026 for these exact dates and two adults. Inclusive search total shown; no room held.
 
@@ -139,17 +139,17 @@ Observed on public Booking.com on 15 Dec 2026 for these exact dates and two adul
 
 **[Araliya Red](https://www.araliyaresorts.com/araliya-red/)** — **400 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=Araliya+Red+Sri+Lanka&checkin=2027-01-06&checkout=2027-01-08&group_adults=2&no_rooms=1&group_children=0).
 
-Facilities-first highland option: heated pool and gym, with useful room size; less boutique character. Highland town. Large modern hotel rather than tea-estate retreat. No live Jan 6–8 quote; service/maintenance reviews mixed.
+A larger modern hotel with a heated indoor pool, fitness facilities and 34 m² Deluxe rooms. It offers more facilities than boutique character. Confirm the selected room’s heating, desk and final price.
 
-Room: Deluxe Double 34 m² for two. Work: Needs room-specific verification. Listed; performance untested. Board: Confirm the selected rate’s meal plan.
+Room: Deluxe Double 34 m² for two. Work: Wi-Fi is listed. Confirm a usable desk and test the connection in the selected room. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
 **[Jetwing St Andrews](https://www.jetwinghotels.com/jetwingstandrews/facilities/)** — **500 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=Jetwing+St+Andrews+Sri+Lanka&checkin=2027-01-06&checkout=2027-01-08&group_adults=2&no_rooms=1&group_children=0).
 
-Heritage gardens, fireplaces and character; better sense of place than a large modern hotel. Highland town. Choose for heritage atmosphere, not pool facilities. Do not pay for large attic family room solely for two adults.
+A heritage hotel with gardens and fireplaces, offering a stronger sense of place than a large modern hotel. Choose it for the atmosphere; a pool is not part of this comparison. Confirm heating and desk furniture in the quoted room category.
 
-Room: Superior or Heritage Superior for two; confirm heating and desk in selected category. Work: Agoda lists desk; room-specific confirmation advised. Official free Wi-Fi; heated room category evidence. Board: Confirm the selected rate’s meal plan.
+Room: Superior or Heritage Superior for two; confirm heating and desk in selected category. Work: Desk furniture depends on the room category. Free Wi-Fi is listed; confirm heating and a quiet workspace. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
@@ -157,17 +157,17 @@ No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed P
 
 **[The Farm Resorts](https://thefarmresorts.com/room/)** — **400 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=The+Farm+Resorts+Sri+Lanka&checkin=2027-01-08&checkout=2027-01-11&group_adults=2&no_rooms=1&group_children=0).
 
-Lake-facing chalets offer a clearer scenic upgrade than another generic Hatton room. Castlereagh reservoir / Dickoya. Choose for lake setting; not a substitute for Argyle’s pool/gym. More isolated; dining and transfers need planning.
+Lake-facing chalets beside Castlereagh Reservoir make the setting the main attraction. It is relatively isolated, so meals and local transfers need planning. A pool or gym is not assumed.
 
-Room: Choose lake-view chalet; verify exact room furniture. Work: Not verified. Listed, but performance untested. Board: Confirm the selected rate’s meal plan.
+Room: Choose lake-view chalet; verify exact room furniture. Work: Wi-Fi is listed; the exact room desk, chair and connection quality need confirmation. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
 **[The Argyle Luxury Boutique](https://theargyle.lk/amenities)** — **500 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=The+Argyle+Luxury+Boutique+Sri+Lanka&checkin=2027-01-08&checkout=2027-01-11&group_adults=2&no_rooms=1&group_children=0).
 
-Best pool-led tea-country upgrade: heated outdoor pool, gym, mountain scenery and more substantial rooms. Hill-country base. This is The Argyle, distinct from Grand Argyle. Could exceed target; get real quote before replacing cheaper option.
+A heated outdoor pool, gym and tea-country views make this the stronger facilities upgrade in Hatton. This is The Argyle, a different property from Grand Argyle. A dated offer is still needed; it may exceed the allowance.
 
-Room: Bruce Super Deluxe 378 ft² with balcony/terrace; upper level has Adam’s Peak views; Wallace Deluxe queen 327 ft². Work: Not listed in retrieved official amenities. Official free Wi-Fi; Booking Wi-Fi score 9.2. Board: Confirm the selected rate’s meal plan.
+Room: Bruce Super Deluxe 378 ft² with balcony/terrace; upper level has Adam’s Peak views; Wallace Deluxe queen 327 ft². Work: Free Wi-Fi is listed; the exact room desk and connection quality need confirmation. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
@@ -175,9 +175,9 @@ No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed P
 
 **[Sigiriya Summer Resort](https://www.booking.com/hotel/lk/sigiriya-summer-resort-and-restaurant.html)** — **Observed 1 599 zł for this stay**, about 228 zł/night. [Search these exact dates](https://www.booking.com/hotel/lk/sigiriya-summer-resort-and-restaurant.html?checkin=2027-01-11&checkout=2027-01-18&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN).
 
-Year-round outdoor swimming pool; small/plunge pool is listed.. Near HNB ATM on Sigiriya Road; central and walkable to eateries, listing ~1.6 km from Sigiriya Rock. Live Booking page 60 reviews; web-crawled page shows61. Modest guesthouse-style resort; do not imply large luxury property.
+A modest, central guesthouse-style resort with a small outdoor pool. Restaurants are nearby and the listing places Sigiriya Rock about 1.6 km away. The quoted 20 m² room has AC, a desk and breakfast; 60 Booking.com reviews were visible when checked.
 
-Room: Deluxe Double Room for 2 adults · 20 m² · 1 king Work: Detailed room modal explicitly lists desk, seating area, dining table, AC, soundproofing and free Wi-Fi. No Wi-Fi speed measurement or guest Wi-Fi subscore visible; reliability needs confirming for calls. Board: Breakfast included.
+Room: Deluxe Double Room for 2 adults · 20 m² · 1 king Work: The quoted room lists a desk, dining table, seating, AC, soundproofing and free Wi-Fi. No measured connection speed or uptime evidence was available. Board: Breakfast included.
 
 Observed on public Booking.com on 15 Dec 2026 for these exact dates and two adults. Inclusive search total shown; no room held.
 
@@ -185,37 +185,37 @@ Observed on public Booking.com on 15 Dec 2026 for these exact dates and two adul
 
 **[Sigiriya Cashew Palace Resort](https://www.booking.com/hotel/lk/sigiriya-cashew-p-r-syjyry.html)** — **Observed 2 010 zł for this stay**, about 287 zł/night. [Search these exact dates](https://www.booking.com/hotel/lk/sigiriya-cashew-p-r-syjyry.html?checkin=2027-01-11&checkout=2027-01-18&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN).
 
-Swimming pool; listing labels it indoor, although gallery shows open-air-looking pool. Avoid claiming exact pool type.. Digampathaha/Kimbissa, outside central Sigiriya; search says4.9km from centre, property attraction distance~11km to rock. Driver/tuk-tuk needed. Live Booking page; more established review sample than Summer.
+A larger 25 m² room and a pool in an outlying garden setting. The location needs more tuk-tuk rides than central Sigiriya, and breakfast is extra. It had 147 Booking.com reviews when checked; a room desk remains unverified.
 
-Room: Deluxe Double Room for 2 adults · 25 m² · 1 king Work: Room has AC, free Wi-Fi, balcony and seating/dining options. Guest Wi-Fi subscore8.1/10; desk in selected room NOT independently verified. Not a call-quality guarantee. Board: Breakfast extra.
+Room: Deluxe Double Room for 2 adults · 25 m² · 1 king Work: AC and free Wi-Fi are listed, with seating and dining options. A desk in the selected room is unverified. The guest Wi-Fi rating is not a call-quality guarantee. Board: Breakfast extra.
 
 Observed on public Booking.com on 15 Dec 2026 for these exact dates and two adults. Inclusive search total shown; no room held.
 
-2,010 zł for 7 nights, displayed including taxes. Free cancellation before10 January2027; no prepayment, pay at property. Check-in14:00–23:30, checkout12:00. Accepted payment methods shown cash. The room table and inclusive search use different tax presentations; reconfirm the final payable total before reserving.
+2,010 zł for 7 nights, displayed including taxes. Free cancellation before 10 January 2027; no prepayment; pay at property in cash. Check-in 14:00–23:30, checkout by 12:00. The room table and inclusive search present taxes differently; reconfirm the final payable total before reserving.
 
 ### Colombo · 18–20 Jan · 2 nights
 
 **[Marino Beach Colombo](https://www.marinobeach.com/rooms.php)** — **420 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=Marino+Beach+Colombo+Sri+Lanka&checkin=2027-01-18&checkout=2027-01-20&group_adults=2&no_rooms=1&group_children=0).
 
-Retain: already a convincing pool/gym/value choice rather than replacing it for novelty. Urban seafront; beach lounge access is off-site, not direct sandy beach. No Jan 18–20 live quote yet. Do not describe as a conventional beach resort.
+A rooftop pool, gym and ocean views make this a useful city finish. It is an urban seafront hotel; its beach lounge is off-site. Keep the final night’s room for work, a shower and the late airport departure.
 
-Room: Choose room by final view and desk photos; room-specific desk not yet verified. Work: Needs selected-room photo verification. Listed, performance untested. Board: Confirm the selected rate’s meal plan.
+Room: Choose room by final view and desk photos; room-specific desk not yet verified. Work: Wi-Fi is listed; confirm the selected room has a suitable desk and a quiet connection for calls. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
 **[Granbell Hotel Colombo](https://granbellhotel.lk/accommodation/superior-room/)** — **440 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=Granbell+Hotel+Colombo+Sri+Lanka&checkin=2027-01-18&checkout=2027-01-20&group_adults=2&no_rooms=1&group_children=0).
 
-Design-led alternative with Japanese-influenced interiors, sea views and rooftop facilities. Urban oceanfront; not sandy-beach holiday base. Design appeal does not prove a good desk setup. Compare tax-inclusive rate with Marino.
+Japanese-influenced interiors, ocean views and rooftop facilities make this a design alternative to Marino. It is a city hotel, not a sandy-beach base. Compare the tax-inclusive price and exact room desk setup.
 
-Room: Superior 27.54 m²; two adults; Deluxe View Bath 31.96 m². Work: No dedicated desk in retrieved official room amenities. Official complimentary Wi-Fi marketed for work; not an independent speed test. Board: Confirm the selected rate’s meal plan.
+Room: Superior 27.54 m²; two adults; Deluxe View Bath 31.96 m². Work: Free Wi-Fi is advertised for work; a dedicated desk in the selected room still needs confirmation. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
 **[Cinnamon Red Colombo](https://www.cinnamonhotels.com/cinnamon-red-colombo)** — **350 zł/night planning allowance**; not a quote. [Search these exact dates](https://www.booking.com/searchresults.html?ss=Cinnamon+Red+Colombo+Sri+Lanka&checkin=2027-01-18&checkout=2027-01-20&group_adults=2&no_rooms=1&group_children=0).
 
-Work-practical value option with proper workspace plus rooftop pool and gym. Central city; not beach. More business-hotel than tropical resort. Choose when cheaper than Marino/Granbell or desk is decisive.
+A central city hotel with a documented laptop workspace, rooftop pool and gym. Choose it when the desk setup or final price is better than Marino or Granbell; the atmosphere is more business hotel than tropical retreat.
 
-Room: Standard approximately 26 m² with laptop-friendly workspace and soundproofing. Work: Official blog explicitly describes laptop-friendly workspace. Official Wi-Fi, performance not tested. Board: Confirm the selected rate’s meal plan.
+Room: Standard approximately 26 m² with laptop-friendly workspace and soundproofing. Work: The hotel describes a laptop-friendly workspace and Wi-Fi; connection performance is untested. Board: Confirm the selected rate’s meal plan.
 
 No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.
 
