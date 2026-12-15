@@ -4,7 +4,7 @@
 
 **[Open the Sri Lanka trip website](https://paweltroka.github.io/travel-protocol/sri-lanka/)** — a photo itinerary with daily plans, hotel comparisons, gyms, interactive maps, New Year’s Eve and a complete editable budget for two.
 
-[Read the itinerary in Markdown](sri-lanka/README.md) · [Hotel comparison](https://paweltroka.github.io/travel-protocol/sri-lanka/#stays) · [Map](https://paweltroka.github.io/travel-protocol/sri-lanka/#map) · [Budget](https://paweltroka.github.io/travel-protocol/sri-lanka/#budget)
+[Read the itinerary in Markdown](sri-lanka/README.md) · [Hotel comparison](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotels) · [Map](https://paweltroka.github.io/travel-protocol/sri-lanka/#route) · [Budget](https://paweltroka.github.io/travel-protocol/sri-lanka/#budget)
 
 ## Prepare for the trip
 
