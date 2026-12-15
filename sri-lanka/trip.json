@@ -27,7 +27,7 @@
   "critical": "No rooms or experiences are held. Confirm the 27 December coast–Yala–Ella transfer, luggage arrangements and late Ella check-in. The 2 January train needs operating-service and seat confirmation. Confirm an early room and tested Friday workspace at Nallathanniya on 8 January; Saturday is reserved for recovery after Adam’s Peak.",
   "disclaimer": "Research reviewed 15 December 2026. Hotel inventory, rail services, park access and weather remain date-dependent. Times and road distances are planning ranges, not live routing. Entry permission must cover the entire stay through the 20 January departure; tourist permission does not itself establish permission to work remotely.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
-  "costConclusion": "The six-hotel budget uses a 500 zł nightly coastal allowance and 400 zł nightly allowances for the extended Ella and Nuwara Eliya stays. Those revised dates have no confirmed hotel quotes. The earlier six-night coastal offers do not cover the seven-night first stay. Transport remains an allowance until a combined safari-transfer quote replaces the overlapping road and safari allocations.",
+  "costConclusion": "The six-hotel budget retains a 500 zł nightly coastal allowance and 400 zł nightly allowances for the extended Ella and Nuwara Eliya stays. Full-week coastal alternatives are now quoted separately but remain unselected; Ella and Nuwara need fresh six-night quotes. Transport remains an allowance until a combined safari-transfer quote replaces the overlapping road and safari allocations.",
   "budget": {
     "flightPLN": 9396,
     "foodPLN": 4500,
@@ -82,7 +82,7 @@
       "lon": 80.429,
       "drive": "CMB → about 3–4 h after airport exit",
       "mood": "Coastal base · hotel pending",
-      "benefit": "One hotel for all seven nights, 20–27 December. Weligama / Gurubebila is the provisional area for surf, Mirissa and the Saturday Galle/Dalawella outing. Choose the exact room and area before booking transfers. Earlier six-night Galle/Tangalle offers do not fit these dates; no one-night filler hotel is planned.",
+      "benefit": "One hotel for all seven nights, 20–27 December. Weligama / Gurubebila is the provisional activity base. The new first-hotel comparison has full-week rooms in Hikkaduwa, Kathaluwa and Dalawella; select the room and area before changing local outings or booking transfers.",
       "hotels": [
         {
           "id": "coast-unselected",
@@ -92,8 +92,8 @@
           "quoteVerified": false,
           "url": "#first-hotel",
           "board": "Room-only preferred; breakfast not used",
-          "reason": "A seven-night coastal hotel is still to be selected. Prioritise a spacious room, a good balcony and beach access within the agreed budget; the earlier six-night offers are comparisons only.",
-          "status": "500 zł × seven nights is an allowance only. It is not a hotel offer, availability claim or the price of either six-night alternative.",
+          "reason": "A seven-night coastal hotel is still to be selected. Compare the new full-week rooms and their actual photographs above; none is yet approved for both room quality and reliable work.",
+          "status": "500 zł × seven nights is an allowance only. The new dated room offers are compared separately; no hotel has been selected.",
           "badge": "Unselected · allowance only"
         }
       ]
@@ -2049,246 +2049,279 @@
     {
       "name": "Golden Pearl · Superior Double",
       "dates": "20–26 Dec · six nights",
-      "result": "Unrestricted direct offer US$672.60 including displayed tax, breakfast bundled but unused. The tempting US$285.04 rate is restricted to Sri Lankan NIC / resident-visa holders and is excluded. Six nights only; Superior has garden view and a conflicting published size. This six-night offer does not cover the approved 20–27 December first stay.",
+      "result": "Withdrawn from the first-hotel shortlist: the observed offer covered only six nights, had a garden view and did not meet the revised room brief.",
       "url": "https://goldenpearl.lk/reservation/"
+    },
+    {
+      "name": "Mandala Beach · Double Sea View",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "3,603 zł displayed including taxes for two; 32 m², ocean balcony and outdoor bath. No indoor desk established; in-room work reliability unverified. Free cancellation shown to 20 December; cash only.",
+      "url": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Liya Beach · Deluxe Side Sea View",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "2,865 zł displayed including taxes for two, loyalty rate. Only 23 m²; AC, balcony and desk listed. Non-refundable, pay property; work setup unverified.",
+      "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Sayura · Ocean View Super Deluxe",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "4,334 zł displayed including taxes for two, loyalty rate. 37 m², sea balcony and desk listed; older room finish. Non-refundable.",
+      "url": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "The Blue Water · Deluxe Sea View",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "6,556 zł displayed including taxes for two, room only, loyalty rate: about 937 zł/night. Above the 650 zł ceiling; excluded from the shortlist.",
+      "url": "https://www.booking.com/hotel/lk/the-blue-water.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Avani Kalutara · Superior Ocean View",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "6,685 zł displayed including taxes for two, loyalty rate: about 955 zł/night. Above the ceiling; excluded. A west-coast move would also change the first-week outings.",
+      "url": "https://www.booking.com/hotel/lk/kani-lanka-resort-and-spa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Sunset Cove · King Room with Balcony",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "Availability found on recheck; displayed total about 4,272 zł. Exact available category has no established size, sea view or desk and Wi-Fi review score 6.3. Excluded as an insufficient room-quality upgrade.",
+      "url": "https://www.booking.com/hotel/lk/sunset-cove.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Lihinya Beach Villa",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "All three categories unavailable on the checked channel. The official site only offers an enquiry form.",
+      "url": "https://www.booking.com/hotel/lk/lihinya-beach-villa-ahangama.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Hikka House",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "Official foreign-visitor booking engine returned no full-week availability.",
+      "url": "https://www.themacollection.com/hikka-house/accommodation/deluxe-double-sea-view/"
+    },
+    {
+      "name": "Garton’s Cape",
+      "dates": "20–27 Dec · 7 nights",
+      "result": "No full-week inventory on Booking or the official engine; the offered shorter stay does not fit the route.",
+      "url": "https://gartonscape.com/booking/"
     }
   ],
   "activitiesNote": "Selected activities contribute to the cash budget. Optional checkboxes do not move hotels or rewrite the calendar; a long outing replaces that day’s default. Yala is a stop during the 27 December transfer to Ella, not an overnight base. Overnight route alternatives are listed separately and are excluded from the default budget.",
   "firstStay": {
-    "title": "First hotel · space, beach and value",
-    "intro": "Book one room for the full 20–27 December coastal week. Compare the actual room, view and complete dated price. The earlier six-night Golden Pearl and Oceanfront offers end on 26 December and do not fit the approved route; keep them as room/value comparisons while seeking seven-night availability.",
+    "title": "First hotel · three full-week rooms to compare",
+    "intro": "20–27 December 2026 · two adults · one room. These new options were displayed for all seven nights. Compare the bedroom as well as the view: none yet clears both the room-quality and work-setup requirements. The first hotel remains undecided.",
     "budgetLabel": "Target: 300–500 zł per room / night.",
-    "budgetRule": "Up to 650 zł only for a clear upgrade. Prefer room only. Bundled breakfast is unused and adds no value; take it only when that rate is cheaper overall. Pools are optional.",
-    "status": "No room is booked or held. Confirm the allocated room/view, final taxes and Christmas charges, internet and payment terms before paying. Kingfisher is a direct-quote lead, not a dated available offer.",
-    "budgetNote": "The approved first stay is seven nights, 20–27 December, with a 3,500 zł coastal allowance. Neither earlier six-night offer covers it. A suitable full-week quote is still needed; no extra coastal hotel or Tissa night has been inserted to fill the gap. A changed coastal area also needs matching local outings and pickup timing.",
+    "budgetRule": "Up to 650 zł only for a clear upgrade. Breakfast adds no value. A photogenic pool is a bonus; the actual room, balcony and beach access matter more.",
+    "status": "Live room-table prices observed on 15 December, including displayed taxes and fees. No room is held. Final charges, allocated room and work suitability still need confirmation.",
+    "budgetNote": "The seven-night coastal budget is still an allowance. Observed room totals: Liya 2,865 zł; Mandala 3,603 zł; Sayura 4,334 zł. These comparison cards do not select a hotel or change the route. Choosing Hikkaduwa, Kathaluwa or Dalawella requires matching local outings and the 27 December Yala pickup. No extra hotel move is added.",
     "hotels": [
       {
-        "id": "golden-pearl-superior",
-        "name": "Golden Pearl Tangalle Beach",
-        "area": "Tangalle · Medaketiya Beach",
         "checkIn": "2026-12-20",
-        "checkOut": "2026-12-26",
-        "dateLabel": "20–26 December 2026",
-        "nights": 6,
-        "room": "Superior Double · garden-view terrace",
-        "totalPLN": 2792.2989000000002,
-        "nightlyPLN": 465.38315,
-        "approximatePLN": true,
-        "status": "Earlier six-night offer · dates do not cover the approved stay",
-        "priceNote": "US$570 room + US$102.60 government tax = US$672.60 total / US$112.10 nightly. Approximately 2,792.30 zł at the 15 December NBP midpoint of 4.1515 PLN/USD. Card conversion can differ. The cheaper resident-only rate is excluded.",
-        "summary": "A conventional beach hotel with an attractive pool and an advertised gym. The actual Superior room photographs show AC, a substantial indoor desk and a backed chair. This is the lower-cost resort-style option; the quoted room has a garden-view terrace, not a sea-view balcony.",
-        "facts": [
-          {
-            "label": "Exact room",
-            "value": "Superior Double with AC, private bathroom and garden-view terrace. The live engine lists 41 m², while the older room webpage says about 20 m². Confirm the allocated room’s floor area; the photographs shown are the actual Superior category."
-          },
-          {
-            "label": "Beach / pool / gym",
-            "value": "Direct beachfront hotel with an outdoor pool and photographed onsite gym. This is a normal beach-hotel pool, not an infinity pool. Tangalle’s sea can be rough; calm swimming is not guaranteed."
-          },
-          {
-            "label": "Work",
-            "value": "A substantial indoor desk and upholstered backed chair are visible. In-room Wi-Fi and soundproof walls are advertised; room internet, power backup and actual evening noise remain untested."
-          },
-          {
-            "label": "Board / best price",
-            "value": "Breakfast is bundled in the cheaper unrestricted Best Deal rate and receives no added value. The room-only alternative displayed US$885 total, so paying extra to remove unused breakfast would cost more."
-          },
-          {
-            "label": "Payment / cancellation",
-            "value": "No prepayment displayed. Free cancellation until 19 December 2026 at 14:00 Sri Lanka time; after that, the displayed cancellation charge is the first night."
-          },
-          {
-            "label": "Festive charges",
-            "value": "The selected-rate and extra-services summaries retained US$672.60 and showed no mandatory Christmas gala charge. Confirm there is no further compulsory supplement."
-          },
-          {
-            "label": "Area / dates",
-            "value": "Six nights ending Saturday 26 December; the full 20–27 week was unavailable in the checked engine. This offer does not cover the approved first stay. Tangalle supports its beaches, Hiriketiya and nearby nature; Galle/Weligama are not convenient everyday outings."
-          }
-        ],
-        "checks": [
-          "Confirm the exact allocated Superior room and floor area: the booking engine and older static webpage disagree (41 m² versus about 20 m²).",
-          "Recheck 20–26 December 2026, two adults, Superior Double Room, unrestricted Best Deal: Bed and Breakfast. Do not select the Sri Lankan resident-only or signup-only discount.",
-          "Confirm the final total, absence of compulsory Christmas supplements, cancellation cutoff and no-prepayment terms before booking.",
-          "Ask for the room internet upload/download test, current backup power, gym availability and Christmas-event noise.",
-          "Obtain one room for the full 20–27 December stay before booking. If seven nights remain unavailable, choose another suitable full-week hotel; do not insert an extra Tissa or coastal night to complete this six-night offer."
-        ],
-        "quoteUrl": "https://goldenpearl.lk/reservation/",
-        "quoteAction": "View the earlier six-night offer",
-        "officialUrl": "https://goldenpearl.lk/rooms/superior-double-room-2/",
-        "photoSource": "https://goldenpearl.lk/reservation/?room-type=5012118",
-        "photoNote": "Actual Superior room category and official property pool photo. No sold-out sea-view room is used to illustrate this offer.",
-        "photos": [
-          {
-            "url": "https://cdn.behopenapi.com/resource/thumb/1200x700/rt/5012272/638269916996996024-d4468400-1423-4d2c-8862-6ca4ac0e65ea",
-            "alt": "Golden Pearl Superior Double with indoor desk, backed chair and garden terrace curtains",
-            "label": "Actual Superior Double · garden-view category"
-          },
-          {
-            "url": "https://goldenpearl.lk/wp-content/uploads/2023/11/pool1.jpg",
-            "alt": "Golden Pearl outdoor pool with loungers, tropical garden and sea beyond",
-            "label": "Beachfront hotel pool · official property photograph"
-          }
-        ],
-        "sources": [
-          {
-            "label": "Official booking engine",
-            "url": "https://goldenpearl.lk/reservation/"
-          },
-          {
-            "label": "Room webpage / size discrepancy",
-            "url": "https://goldenpearl.lk/rooms/superior-double-room-2/"
-          },
-          {
-            "label": "Facilities and location",
-            "url": "https://goldenpearl.lk/"
-          },
-          {
-            "label": "NBP currency midpoint",
-            "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
-          }
-        ]
-      },
-      {
-        "id": "oceanfront-galle",
-        "name": "Oceanfront Condos Galle",
-        "area": "Dadalla · Galle",
-        "checkIn": "2026-12-20",
-        "checkOut": "2026-12-26",
-        "dateLabel": "20–26 December 2026",
-        "nights": 6,
-        "room": "One Bedroom Cozy Suite · 65 m²",
-        "totalPLN": 3742.45,
-        "nightlyPLN": 623.7416666666667,
-        "approximatePLN": true,
-        "status": "Earlier six-night room-only offer · seven-night quote needed",
-        "priceNote": "Original quote LKR 300,000 for six nights / LKR 50,000 nightly. The engine displayed 3,742.45 zł; card conversion can differ. The final summary added no tax or gala line, but explicit all-tax and Christmas confirmation remains outstanding.",
-        "summary": "A much larger modern apartment: separate bedroom and living area, full kitchen, furnished balcony and an indoor dining table. The beachfront complex has a pool and gym. Choose it for space and Galle-area access; a direct front-facing sea view is not guaranteed by this rate.",
-        "facts": [
-          {
-            "label": "Exact room",
-            "value": "65 m² One Bedroom Cozy Suite, king bed, AC, separate living room, kitchen, balcony and washing machine listed in the actual booking category."
-          },
-          {
-            "label": "View",
-            "value": "Sea and partial sea views are listed. Front versus side sea view is only a preference and is explicitly not guaranteed. Obtain photos and written confirmation of the allocated apartment."
-          },
-          {
-            "label": "Work",
-            "value": "An indoor dining table with backed chairs is visible in the selected-category gallery. In-room Wi-Fi is advertised; speed, upload, power backup and noise are untested."
-          },
-          {
-            "label": "Beach / pool / gym",
-            "value": "Direct beachfront access, freshwater pool and gym advertised by the operator. Beach access does not establish safe swimming conditions."
-          },
-          {
-            "label": "Board",
-            "value": "Room only. No meals added and no breakfast cost or benefit assumed."
-          },
-          {
-            "label": "Payment",
-            "value": "25% card prepayment: LKR 75,000. Cancellation forfeits the prepayment, not automatically the full stay. Remaining payment deadline needs confirmation."
-          },
-          {
-            "label": "Dates",
-            "value": "Six nights only, checking out by 10:00 on Saturday 26 December. The one-bedroom category was sold out for 20–27 December in the checked engine. The full-week same-apartment request remains unconfirmed; this offer does not cover the approved route."
-          }
-        ],
-        "checks": [
-          "Confirm a suitable allocated balcony view in writing before prepayment; the engine does not guarantee view preferences.",
-          "Confirm LKR 300,000 is the final amount including every tax, service charge and compulsory Christmas charge, and confirm the remaining payment deadline.",
-          "Confirm room internet, power backup, quiet, pool/gym access and housekeeping for the selected apartment.",
-          "Recheck Galle, 20–26 December 2026, two adults, One Bedroom Cozy Suite, Room Only. The optional signup discount is not assumed.",
-          "The generic one-bedroom webpage contains conflicting room descriptions. This card uses the actual 65 m² booking category and its own gallery.",
-          "Confirm one apartment for all seven nights, 20–27 December, before booking for the approved route. The six-night offer is comparison evidence only; no extra hotel night is added to bridge its date gap."
-        ],
-        "quoteUrl": "https://www.oceanfrontcondos.lk/booking",
-        "quoteAction": "View the earlier six-night offer",
-        "officialUrl": "https://www.oceanfrontcondos.lk/galle/",
-        "photoSource": "https://www.oceanfrontcondos.lk/booking",
-        "photoNote": "Actual One Bedroom Cozy Suite category photos. The photographed interior does not guarantee a particular balcony outlook.",
-        "photos": [
-          {
-            "url": "https://cdn.behopenapi.com/resource/images/rt/5026466/638656980493835093-c7aa7ce3-2ca4-4f1f-b776-a0c4f7510aca",
-            "alt": "One Bedroom Cozy Suite living room, dining table with backed chairs and balcony",
-            "label": "Actual 65 m² category · living and dining space"
-          },
-          {
-            "url": "https://cdn.behopenapi.com/resource/thumb/1400x800/rt/5026466/638656983041797237-6179c170-6425-4267-a8cd-4948894290cb",
-            "alt": "One Bedroom Cozy Suite bedroom",
-            "label": "Separate bedroom · selected room category"
-          }
-        ],
-        "sources": [
-          {
-            "label": "Official booking engine",
-            "url": "https://www.oceanfrontcondos.lk/booking"
-          },
-          {
-            "label": "Pool, gym and beachfront",
-            "url": "https://www.oceanfrontcondos.lk/galle/facilities/"
-          }
-        ]
-      },
-      {
-        "id": "kingfisher-new-wing",
-        "name": "Kingfisher · New Wing",
-        "area": "Unawatuna Beach",
-        "dateLabel": "Target 20–27 December 2026",
+        "checkOut": "2026-12-27",
+        "dateLabel": "20–27 December 2026",
         "nights": 7,
-        "pricePending": true,
-        "status": "Room-only quote needed · availability unconfirmed",
-        "priceNote": "Published November–April tariff: US$160/night with breakfast, about 664 zł at the NBP midpoint of 4.1515 PLN/USD on 15 December. This is not a dated offer; taxes and Christmas supplements are unstated. Room-only rates are explicitly available on request, with no discount amount promised.",
-        "summary": "The new-wing photographs show a brighter, more polished room and a private balcony overlooking Unawatuna Bay. It is a useful direct-quote lead because room-only pricing is available. The exact size and available room must be confirmed.",
+        "approximatePLN": true,
+        "id": "mandala-sea-view",
+        "name": "Mandala Beach Hikkaduwa",
+        "area": "Hikkaduwa · Wewala beachfront",
+        "room": "Double Room with Sea View · 32 m²",
+        "totalPLN": 3603,
+        "nightlyPLN": 514.7142857142857,
+        "status": "Best new balcony find · indoor work setup unconfirmed",
+        "priceNote": "Displayed 3,603 zł including taxes and fees for two, seven nights. Public USD breakdown: US$735 + 18% VAT = US$867.30. Pay at the property; PLN is indicative. Breakfast is bundled and adds no value.",
+        "summary": "The ocean-facing balcony and outdoor soaking bath are the attraction. The actual bedroom is simple, with white furniture and a cement floor. Consider it for the view; room finish and workspace are compromises.",
         "facts": [
           {
-            "label": "Room",
-            "value": "Request New Wing Deluxe Sea View specifically. King bed, AC, desk, backed chair and balcony shown/listed. New-wing floor area is unpublished; the older building’s 27 m² figure must not be assigned to this room."
+            "label": "Actual room",
+            "value": "32 m², king bed, AC and sea-view balcony. Both photographs belong to the available Double Room with Sea View category."
           },
           {
-            "label": "Beach",
-            "value": "Direct Unawatuna beach setting with a sea-facing balcony in the official category photographs. Confirm the exact allocated view."
+            "label": "Beach / photos",
+            "value": "Direct beachfront with a reef surf break outside. The balcony bath is photogenic; the frontage is not a sheltered swimming lagoon. Confirm the elevated room shown in the gallery."
           },
           {
-            "label": "Board",
-            "value": "Room-only quote needed; no room-only amount or date availability is yet confirmed."
+            "label": "Work",
+            "value": "No proper indoor desk or backed work chair was shown or listed. The balcony has a small table and two chairs. In-room Wi-Fi performance, power backup and evening music remain unverified."
           },
           {
-            "label": "Remaining decision",
-            "value": "Need the dated total, all taxes and festive charges, room availability, current allocated-room photos, noise/internet and payment/cancellation terms."
+            "label": "Terms",
+            "value": "Free cancellation shown until 20 December; no prepayment. Cash only. No compulsory Christmas supplement appeared, but the final total and cancellation time zone need confirmation."
+          },
+          {
+            "label": "Area fit",
+            "value": "This would make Hikkaduwa the first base: local beach/surf mornings and a Galle/Dalawella Saturday. Mirissa becomes a longer outing and the Yala transfer needs an earlier pickup."
           }
         ],
         "checks": [
-          "The seasonal US$160 tariff includes unused breakfast and does not establish a bookable room for these dates.",
-          "Use the New Building reservations contact from the official contact page; the old hotel listing is a different inventory.",
-          "Compare only once a room-only total and allocated sea-view room are confirmed."
+          "Obtain a photo of a usable indoor table and backed chair, an internet test from the allocated room during the work period, and confirmation of backup power and music/noise.",
+          "Confirm the exact upper-floor balcony room and outdoor bath. The older official description says ground floor, while the available category gallery shows elevated balconies.",
+          "The observed cancellation cutoff was 20 December 2026 at 17:59. Confirm the time zone, cash payment currency, full tax-inclusive amount and any Christmas supplement before booking.",
+          "The new Booking listing has no review score yet. Older independent reviews concern the established property, not necessarily this allocated room. Nothing is reserved."
         ],
-        "quoteUrl": "https://www.kingfisherunawatuna.com/book",
-        "quoteAction": "Published tariff / request availability",
-        "officialUrl": "https://www.kingfisherunawatuna.com/accommodations",
-        "photoSource": "https://www.kingfisherunawatuna.com/accommodations",
-        "photoNote": "Official new-wing category photographs; not a promise of the allocated room.",
+        "quoteUrl": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+        "quoteAction": "Recheck the seven-night room",
+        "officialUrl": "https://mandalabeach.lk/room-detail.php",
+        "photoSource": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+        "photoNote": "Exact Double Room with Sea View category: full bedroom and balcony. Allocation still needs confirmation.",
         "photos": [
           {
-            "url": "https://www.kingfisherunawatuna.com/assets/images/accommodation/a.jpg",
-            "alt": "Kingfisher room with balcony, white bedding, blue accents and backed desk chair",
-            "label": "Official new-wing room photograph"
+            "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/940794168.jpg?k=ff1191630f68921b4725cf139e8a96f07604892ac14e56147f5c1a7e470abed6&o=",
+            "alt": "Mandala sea-view double bedroom with white furniture, patterned bedding and cement floor",
+            "label": "Actual bedroom · simple finish, no visible indoor desk"
           },
           {
-            "url": "https://www.kingfisherunawatuna.com/assets/images/accommodation/e.jpg",
-            "alt": "Furnished private balcony overlooking Unawatuna Bay",
-            "label": "Sea-view balcony · allocation to confirm"
+            "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/940793712.jpg?k=cd40db68dbdba75eeef24684bfcb47ac6a96d8fa5f654684e6ac960f100cde5c&o=",
+            "alt": "Mandala ocean-facing balcony with an outdoor round bath and two wooden chairs",
+            "label": "Actual category · ocean balcony and outdoor soaking bath"
           }
         ],
         "sources": [
           {
-            "label": "Seasonal tariff and room-only policy",
-            "url": "https://www.kingfisherunawatuna.com/book"
+            "label": "Dated room and terms",
+            "url": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
           },
           {
-            "label": "New-wing reservations contact",
-            "url": "https://www.kingfisherunawatuna.com/contact"
+            "label": "Official room facilities",
+            "url": "https://mandalabeach.lk/room-detail.php"
+          }
+        ]
+      },
+      {
+        "checkIn": "2026-12-20",
+        "checkOut": "2026-12-27",
+        "dateLabel": "20–27 December 2026",
+        "nights": 7,
+        "approximatePLN": true,
+        "id": "liya-side-sea-view",
+        "name": "Liya Beach Ahangama",
+        "area": "Kathaluwa · near Ahangama / Kabalana",
+        "room": "Deluxe Double Room with Side Sea View · 23 m²",
+        "totalPLN": 2865,
+        "nightlyPLN": 409.2857142857143,
+        "status": "Lower-cost beachfront option · compact room",
+        "priceNote": "Displayed 2,865 zł including taxes and fees for two, seven nights, with the available loyalty discount. Pay at the property in USD; PLN is indicative. Breakfast is bundled and adds no value.",
+        "summary": "A bright room with AC, a balcony and side sea view, plus a small pool facing the beach. The actual quoted room is only 23 m². This is the lower-cost compromise, not a spacious suite or a large resort.",
+        "facts": [
+          {
+            "label": "Actual room",
+            "value": "Deluxe Double with Side Sea View, 23 m², one king bed, AC, balcony and private bathroom. Do not substitute the hotel’s larger front-facing rooms when comparing this price."
+          },
+          {
+            "label": "Beach / pool",
+            "value": "Direct Kathaluwa beachfront with an outdoor pool. Near Kabalana; Ahangama restaurants and Weligama/Mirissa need local transport. Side sea view is the offered category."
+          },
+          {
+            "label": "Work / quality",
+            "value": "Desk and Wi-Fi are listed, but the usable table surface, backed chair, room connection and road noise need confirmation. The live overall Booking score was 7.9/10 from 66 reviews."
+          },
+          {
+            "label": "Terms",
+            "value": "Non-refundable, no prepayment needed, pay at the property. Check the final allocated room, tax-inclusive amount and any Christmas charge before committing."
+          },
+          {
+            "label": "Area fit",
+            "value": "The closest of these three options to the provisional south-coast activity plan. Use local Kabalana/Ahangama mornings and group the Mirissa outing; recalculate travel from the actual hotel."
+          }
+        ],
+        "checks": [
+          "Confirm the exact Side Sea View room and balcony. The gallery labels the shown bedroom with this category; the room’s 23 m² size remains the relevant limit.",
+          "Ask for the actual desk/chair photo, a room internet test and power-backup information. Generic free Wi-Fi is not evidence that work calls will be reliable.",
+          "The observed total uses a loyalty rate, so another session can show a different price. Verify two adults, seven nights, all taxes and festive charges. This rate is non-refundable.",
+          "No room-only rate was displayed. Breakfast receives no value in the comparison. Nothing is reserved."
+        ],
+        "quoteUrl": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+        "quoteAction": "Recheck the seven-night room",
+        "officialUrl": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html",
+        "photoSource": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+        "photoNote": "Bedroom labelled Deluxe Double Room with Side Sea View in the live gallery; second image shows the property pool.",
+        "photos": [
+          {
+            "url": "https://xx.bstatic.com/xdata/images/hotel/max1024/783011095.jpg?k=38d20f462ac3bd181858b57b92d032abbddc7db87b1d43a4f32843d68cb879c3&o=",
+            "alt": "Liya available side-sea-view category with white bed, blue accents and balcony doors",
+            "label": "Actual available category · 23 m² side sea view"
+          },
+          {
+            "url": "https://xx.bstatic.com/xdata/images/hotel/max1024/783011129.jpg?k=55af597250fd8639129bd6459b7655153a4cead7b58c871a87df213ac10756a5&o=",
+            "alt": "Liya small outdoor pool beside the beach and palm trees",
+            "label": "Property pool and beach · not a private room pool"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Dated room, reviews and terms",
+            "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+          }
+        ]
+      },
+      {
+        "checkIn": "2026-12-20",
+        "checkOut": "2026-12-27",
+        "dateLabel": "20–27 December 2026",
+        "nights": 7,
+        "approximatePLN": true,
+        "id": "sayura-ocean-super-deluxe",
+        "name": "Sayura Beach Hotel",
+        "area": "Dalawella · Unawatuna",
+        "room": "Ocean View Super Deluxe · 37 m²",
+        "totalPLN": 4334,
+        "nightlyPLN": 619.1428571428571,
+        "status": "Larger conventional room · strong view, older finish",
+        "priceNote": "Displayed 4,334 zł including taxes and fees for two, seven nights, with the available loyalty discount. Pay at the property in USD; PLN is indicative. Breakfast is bundled and adds no value.",
+        "summary": "A 37 m² king room with a real sea-facing balcony, AC and a listed desk, directly on Dalawella Beach. The room is more conventional and dated than the resort upgrade being sought; the view and location are its strongest features.",
+        "facts": [
+          {
+            "label": "Actual room",
+            "value": "Ocean View Super Deluxe, 37 m², one king bed, AC, private balcony and sea view."
+          },
+          {
+            "label": "Beach / pool",
+            "value": "Direct Dalawella beach access, near the reef and turtle-viewing area; swimming conditions vary. The shared partly covered pool is functional, not a signature infinity-pool attraction."
+          },
+          {
+            "label": "Work / quality",
+            "value": "Desk, Wi-Fi and soundproofing are listed. Confirm the allocated room’s chair, upload speed, backup power and quiet. The live Booking score was 8.0/10 from 267 reviews."
+          },
+          {
+            "label": "Terms",
+            "value": "Non-refundable, no prepayment needed, pay at the property. Confirm the complete amount, Christmas charges and assigned upper-floor sea view."
+          },
+          {
+            "label": "Area fit",
+            "value": "Best for Dalawella, Unawatuna and Galle mornings. Weligama/Mirissa would be a planned longer outing, with the first-week activity schedule adjusted to this base."
+          }
+        ],
+        "checks": [
+          "The recommended two-adult rate displayed 4,334 zł for seven nights. Recheck occupancy and the final total before booking.",
+          "Request current room and desk/chair photos, a room internet test, power-backup information and the exact balcony/floor allocation.",
+          "The old Expedia channel did not accept reservations, but the live Booking search did show this seven-night room. Availability is channel-specific and can change.",
+          "This is a non-refundable loyalty rate. Confirm the full charge including any festive supplement. No room-only rate was displayed and nothing is reserved."
+        ],
+        "quoteUrl": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+        "quoteAction": "Recheck the seven-night room",
+        "officialUrl": "https://www.sayurabeachhotel.com/Ocean%20View%20Super%20Double.php",
+        "photoSource": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+        "photoNote": "Both images are from the quoted Ocean View Super Deluxe category.",
+        "photos": [
+          {
+            "url": "https://xx.bstatic.com/xdata/images/hotel/max500/80229482.jpg?k=a5c8eb67228d00bb7f06900efb95ea4d5678507053b67ebe10561dbd24261dfd&o=",
+            "alt": "Sayura Ocean View Super Deluxe bedroom with wooden furniture and armchair",
+            "label": "Actual 37 m² room · conventional, older styling"
+          },
+          {
+            "url": "https://xx.bstatic.com/xdata/images/hotel/max500/80229405.jpg?k=1f3d515185c001f455207e0bcd9fba05245ab3bc7251874763e4be143ae29f0e&o=",
+            "alt": "Sayura sea-facing balcony with outdoor furniture above Dalawella Beach",
+            "label": "Actual room category · sea-facing balcony"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Dated room and terms",
+            "url": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+          },
+          {
+            "label": "Official room facilities",
+            "url": "https://www.sayurabeachhotel.com/Ocean%20View%20Super%20Double.php"
           }
         ]
       }
@@ -2333,22 +2366,22 @@
         "detail": "No hotel move today. Rest after the safari-transfer day, check the work setup and keep any outing nearby."
       }
     ],
-    "daysNote": "The first-week calendar now follows the approved seven-night coastal stay. Galle/Unawatuna or Tangalle would change the local activity mix and transfer pickup time; a hotel offer for only six nights is not silently extended or patched with another hotel.",
+    "daysNote": "The calendar below still uses Weligama/Gurubebila as its provisional activity base. These three room alternatives would require a local itinerary adjustment after selection. Keep the 20–27 December stay in one hotel.",
     "sources": [
       {
-        "label": "Tangalle beach hotel",
-        "url": "https://goldenpearl.lk/"
+        "label": "Mandala room",
+        "url": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
       },
       {
-        "label": "Galle apartment",
-        "url": "https://www.oceanfrontcondos.lk/galle/"
+        "label": "Liya room",
+        "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
       },
       {
-        "label": "Kingfisher rooms",
-        "url": "https://www.kingfisherunawatuna.com/accommodations"
+        "label": "Sayura room",
+        "url": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
       }
     ],
-    "budgetTitle": "Seven-night first stay · hotel quote still needed"
+    "budgetTitle": "First hotel undecided · 3,500 zł allowance retained"
   },
   "hotelPrinciples": [
     {
