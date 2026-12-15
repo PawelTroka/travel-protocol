@@ -10,7 +10,7 @@ The coast ends on 27 December and New Year’s Eve is in Ella. The scenic train,
 
 | Stay / check-out | Area | Nights | Why stay here |
 | --- | --- | ---: | --- |
-| 20 Dec–27 Dec | **Weligama / Gurubebila** | 7 | Choose one base for seven nights in Weligama town or nearby Gurubebila. The first gives easy bay/town access; the second has a surf-village feel. Mirissa, Koggala and the Galle day fit without another hotel move. |
+| 20 Dec–27 Dec | **Weligama / Gurubebila** | 7 | Weligama remains the provisional area for the original seven-night calendar. The new six-night Galle and Tangalle candidates below require a Saturday 26 December move and an extra night near Yala. Choose the exact room and area before booking transfers. |
 | 27 Dec–28 Dec | **Tissamaharama / Yala** | 1 | Drive east on Sunday morning, take an afternoon safari, sleep locally and continue to Ella early Monday. |
 | 28 Dec–2 Jan | **Ella** | 5 | Five nights through New Year in one mountain-view room. Nine Arch Bridge and Little Adam’s Peak get separate mornings; the party needs no intercity move. Use road access for the late return and train-day pickup. |
 | 2 Jan–6 Jan | **Nuwara Eliya / Lake Gregory** | 4 | Four nights in the town / Lake Gregory area. Arrive by scenic train on Saturday, hike Horton Plains on Sunday and use two work mornings for tea landscapes and the town. Premier Villa is a town option, not directly beside the lake. |
@@ -37,30 +37,37 @@ Arrange food and a return car/tuk-tuk separately. The [venue](https://www.ravana
 
 The editable budget includes a **500 zł extra evening allowance for two**, not a quoted all-inclusive NYE package. Ordinary meals and local transport have separate budget lines. Old articles quoting LKR 5,000 describe 31 December 2025, so those prices and inclusions are excluded.
 
-## First hotel · a real value comparison
+## First hotel · space, beach and value
 
-**Target 300–500 zł per room night for two; up to 650 zł only for a clear upgrade.** A pool is optional. Room quality, views, beach access, quiet and a usable work setup come first. A striking infinity or rooftop pool can add photographic value.
+**Target 300–500 zł per room night for two; up to 650 zł only for a clear upgrade.** Prefer a spacious, well-finished sea-view room or a polished beach resort. A pool is optional. No breakfast is planned or paid extra for; a cheaper rate that happens to include breakfast remains valid.
 
-| Property · 20–27 December, seven nights | Public observed / calculated price | What makes it worth considering | Remaining decision |
+| Property / actual dates | Observed price for two | Room / setting | Important limits |
 | --- | ---: | --- | --- |
-| **[Lion’s Rest](https://letsbook.me/booking/lionsrest?checkin=2026-12-20&checkout=2026-12-27&adults=2&children=0)** · Gurubebila | **3,731.33 zł total / 533.05 zł nightly**, breakfast, displayed taxes and Christmas Eve dinner for two | Four-poster room, tropical setting, beach across the village green, writing desk, backed chair, advertised fibre and generator | Actual room connection, noise, chair comfort and conflicting payment deadlines. Inside the published 100% room cancellation window. |
-| **[Temple Tree](https://www.booking.com/hotel/lk/temple-tree.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN)** · Weligama | Room **1,598 zł + 1% city tax ≈ 1,613.98 zł / 230.57 zł nightly**. With optional breakfast for two: **≈2,201.98 zł / 314.57 zł nightly** | Wood-and-green interiors, covered garden terrace, AC and a short beach walk reported by guests | Compact **14 m²** room. Terrace table and two backed chairs photographed, but a full indoor desk is not established. |
+| **[Golden Pearl Tangalle Beach](https://goldenpearl.lk/reservation/)** · **20–26 Dec, six nights** | **US$672.60 including displayed government tax ≈2,792.30 zł total / 465.38 zł nightly** | Superior Double, garden terrace, AC, indoor desk and backed chair; beachfront pool and advertised gym | Engine lists **41 m²**, older room page says **~20 m²**: confirm exact size. No sea-view room promised. Free cancellation until **19 Dec 14:00 Sri Lanka**, then first-night charge; no prepayment displayed. |
+| **[Oceanfront Condos Galle](https://www.oceanfrontcondos.lk/booking)** · **20–26 Dec, six nights** | **LKR300,000; engine display ≈3,742.45 zł total / 623.74 zł nightly**, room only | **65 m² One Bedroom Cozy Suite**, separate living room, kitchen, dining table/backed chairs, balcony; beachfront, pool and gym | Front versus side sea view is not guaranteed. **25% prepayment**, forfeited on cancellation; remaining payment deadline, explicit all-tax and Christmas confirmation outstanding. |
+| **[Kingfisher New Wing](https://www.kingfisherunawatuna.com/book)** · target **20–27 Dec** | **Room-only quote needed; no dated availability confirmed** | New-wing sea-view balcony and polished room photographs; desk and AC listed | Seasonal breakfast tariff **US$160/night (~664 zł)** is only a reference. Room-only rates are offered on request; discount, taxes, Christmas charges and actual room size remain unknown. |
 
-Lion’s Rest remains the overall comparison lead, with an enquiry already sent. Its official-engine quote uses the public XMAS10 promotion. The engine says 20% now and balance at check-in; the hotel policy says balance 30 days before arrival. Resolve the conflict before payment. [Room and desk](https://lions-rest.com/lions-rest-weligama-double-room-pool-view.html) · [Fibre and generator claims](https://lions-rest.com/hotel-faqs-in-weligama.html) · [Refund policy](https://lions-rest.com/refund-policy.html).
+Golden Pearl’s unrestricted breakfast-inclusive deal is cheaper than its displayed US$885 room-only alternative. Breakfast has zero added value. Its much lower US$285.04 resident-only rate is ineligible for this tourist comparison. The displayed US$672.60 total did not add a compulsory Christmas gala; confirm no later supplement.
 
-Temple Tree is the meaningful saving if its room works for you. Breakfast is separately displayed at 42 zł per person per night: 588 zł for both across seven nights. The breakfast comparison is calculated from rounded room/tax/meal prices, not a held package. It saves about **1,529 zł against Lion’s Rest before the Christmas-dinner difference**. Free cancellation is displayed before 17 December, then a full-stay penalty; full prepayment may be charged before arrival, and house rules list cash only. No compulsory festive charge was displayed, but the property has not confirmed one way or the other.
+Oceanfront’s amount is a six-night quote verified in the final guest-details summary; no extra tax or gala line appeared, but that is not an explicit guarantee of every possible charge. Select **Galle →20–26 December2026 →2 adults →One Bedroom Cozy Suite →Room Only**. Do not extrapolate its six-night rate to seven nights: the one-bedroom category was sold out for20–27 December.
 
-A high guest Wi-Fi rating is not a room speed test. Before choosing either hotel, verify the exact indoor work position, upload/latency at call times, current power backup, quiet, late arrival and gym route. No room is held. Gurubebila’s reef surf setting does not establish easy swimming; Weligama Bay outings remain available.
+**Room photos:** [Golden Pearl exact Superior](https://cdn.behopenapi.com/resource/thumb/1200x700/rt/5012272/638269916996996024-d4468400-1423-4d2c-8862-6ca4ac0e65ea) · [Oceanfront exact living/dining space](https://cdn.behopenapi.com/resource/images/rt/5026466/638656980493835093-c7aa7ce3-2ca4-4f1f-b776-a0c4f7510aca) · [Kingfisher new-wing balcony](https://www.kingfisherunawatuna.com/assets/images/accommodation/e.jpg). Exact allocation, internet and backup power remain to confirm.
+
+**Route implication:** Either six-night offer means **coast20–26 Dec →Tissa26–28 Dec →Ella28 Dec**, with the move on Saturday and safari on Sunday. The extra26 December Tissa night is unquoted. Galle supports Fort/Unawatuna/Dalawella outings; Tangalle supports its beaches/Hiriketiya/nearby nature. Galle and Weligama are not everyday outings from Tangalle.
+
+**Current status:** Lion’s Rest and Temple Tree are withdrawn from the recommendation shortlist. The main calendar still uses the provisional seven-night Weligama area; its first hotel is now an explicit **500 zł/night allowance**, not a selected or bookable property. The six-night alternatives are display-only until a consistent first-week area/calendar and transfer budget are chosen. No hotel is held or booked.
+
+USD conversions use the [NBP midpoint for15 December2026](https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/), **1USD=4.1515PLN**. Oceanfront’s PLN amount is the booking engine’s own display conversion. Actual payment conversion can differ.
 
 ## Hotels for the full route
 
-Prices below follow the revised dates. Observed offers and calculations are distinguished from allowances. An allowance is a spending target, not a claim that the named hotel is available at that price. Breakfast inclusions, refund terms and room category are shown in the interactive cards.
+Prices below follow the revised dates. Observed offers and calculations are distinguished from allowances. An allowance is a spending target, not a claim that the named hotel is available at that price. Meal inclusions are recorded factually; breakfast has no value for this trip. Refund terms and exact room categories are shown in the interactive cards.
 
 | Area / dates | Current comparison lead | Room-night amount for two | Evidence and trade-off |
 | --- | --- | ---: | --- |
-| Weligama / Gurubebila · 20 Dec–27 Dec | [Lion’s Rest](https://letsbook.me/booking/lionsrest?checkin=2026-12-20&checkout=2026-12-27&adults=2&children=0) | **533 zł** · Observed / calculated dated price | A small tropical village stay with a four-poster bed, writing desk and beach across the village green. The pool is a pleasant extra; the published fibre connection, generator and actual desk are the main reasons to compare it. Official unlimited fibre and generator claims. Room photograph shows a small desk and a padded chair with a backrest. Actual call quality and evening pool/restaurant noise remain untested. |
+| Weligama / Gurubebila · 20 Dec–27 Dec | [Coastal hotel · not yet selected](#first-hotel) | **500 zł** · Planning allowance · unquoted | The previous Lion’s Rest and Temple Tree recommendations have been withdrawn from the shortlist. This is a spending allowance while the larger-room alternatives are checked.  |
 | Tissamaharama / Yala · 27 Dec–28 Dec | [Kithala Resort](https://www.booking.com/searchresults.html?ss=Kithala+Resort+Sri+Lanka&checkin=2026-12-27&checkout=2026-12-28&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **350 zł** · Planning allowance · unquoted | A practical one-night safari base with a pool and paddy-field views. The 30 m² Deluxe room has a documented writing desk. Choose it for the setting and easy overnight stop; rooms are simpler than the more expensive safari lodges. Official room details list a writing desk and free Wi-Fi; connection performance is untested. |
-| Ella · 28 Dec–2 Jan | [Su Casa Ella](https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-28&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **392 zł** · Observed / calculated dated price | The mountain balcony, larger room and rooftop breakfast terrace earn the stay. The exact room photo shows a rectangular table with two backed wooden chairs. No pool is needed to make this a better fit than the previous 15 m² pool-room candidate. Desk and dining table listed; table and two backed chairs visible in the selected room gallery. Table dimensions, sockets, room internet, power backup and call-period noise need confirmation. Fan listed; AC is not established. |
+| Ella · 28 Dec–2 Jan | [Su Casa Ella](https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-28&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **392 zł** · Observed / calculated dated price | The mountain balcony, larger room and rooftop terrace earn the stay. The exact room photo shows a rectangular table with two backed wooden chairs. No pool is needed to make this a better fit than the previous 15 m² pool-room candidate. Desk and dining table listed; table and two backed chairs visible in the selected room gallery. Table dimensions, sockets, room internet, power backup and call-period noise need confirmation. Fan listed; AC is not established. |
 | Nuwara Eliya / Lake Gregory · 2 Jan–6 Jan | [Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-06&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **401 zł** · Observed / calculated dated price | A spacious heated room with a balcony and mountain/town views, close to the town’s restaurants. The room and setting earn the price; a pool is not needed. It is a town base, with a separate drive to Lake Gregory. Exact-room photo shows a narrow console/worktop and one backed wooden armchair. Free Wi-Fi is listed, with guest subscore 7.5. Confirm usable surface dimensions, a second chair if needed, room internet and quiet before choosing it. |
 | Dickoya / Castlereagh Reservoir · 6 Jan–8 Jan | [Tea Hills Lake](https://www.agoda.com/tea-hills-lake/hotel/hatton-lk.html?checkin=2027-01-06&los=2&rooms=1&adults=2) | **628 zł** · Observed / calculated dated price | A lake-view room and balcony in the Castlereagh tea-country setting are the reason to spend above the preferred range. It fits below the 650 zł ceiling and replaces the over-budget Farm Resorts quote. A pool is not assumed. Desk listed for the King room. Internet evidence conflicts: Agoda marks in-room Wi-Fi unavailable while other listings show it; recent reviews mention connectivity issues. Room-level speed, mobile signal and backup power must be confirmed. This is not yet a work-approved stay. |
 | Nallathanniya / Adam’s Peak · 8 Jan–10 Jan | [Hugging Clouds](https://www.booking.com/searchresults.html?ss=Hugging+Clouds+Sri+Lanka&checkin=2027-01-08&checkout=2027-01-10&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **250 zł** · Planning allowance · unquoted | A modest mountain-view guesthouse near the climb approach. The value is proximity and a retained recovery room, rather than resort facilities. A pool is unnecessary for this stop. Wi-Fi is listed, but no usable room desk, upload speed or quiet Friday workspace has been verified. This is a location candidate, not an approved work base. |
@@ -75,20 +82,20 @@ The [interactive hotel section](https://paweltroka.github.io/travel-protocol/sri
 | --- | --- | --- | --- |
 | **20 Dec · Sun** | Weligama / Gurubebila | Arrival → Weligama / Gurubebila | Afternoon arrival; evening hotel check-in |
 | **21 Dec · Mon** | Weligama / Gurubebila | Local beach and work setup | Local morning; workspace ready before lunch |
-| **22 Dec · Tue** | Weligama / Gurubebila | Mirissa viewpoints and breakfast | ~07:00–11:30 including travel |
+| **22 Dec · Tue** | Weligama / Gurubebila | Mirissa viewpoints and beaches | ~07:00–11:30 including travel |
 | **23 Dec · Wed** | Weligama / Gurubebila | Weligama surf morning | ~07:30–10:30 |
 | **24 Dec · Thu** | Weligama / Gurubebila | Koggala lagoon or a flexible beach morning | ~07:00–11:30 |
-| **25 Dec · Fri** | Weligama / Gurubebila | Christmas breakfast, beach and training | Morning flexible |
+| **25 Dec · Fri** | Weligama / Gurubebila | Christmas beach morning and training | Morning flexible |
 | **26 Dec · Sat** | Weligama / Gurubebila | Dalawella → Galle Fort at sunset | Full day, with beach and meal breaks |
 | **27 Dec · Sun** | Tissamaharama / Yala | Coast → Tissa · afternoon Yala safari | ~08:00 transfer; ~13:30 pickup; afternoon safari |
 | **28 Dec · Mon** | Ella | Early Tissa → Ella transfer | ~07:30–11:00/11:30; workspace by 12:45 |
 | **29 Dec · Tue** | Ella | Nine Arch Bridge viewpoints | ~06:30–10:30 |
-| **30 Dec · Wed** | Ella | Little Adam’s Peak and a terrace breakfast | ~06:30–11:30 |
+| **30 Dec · Wed** | Ella | Little Adam’s Peak and terrace views | ~06:30–11:30 |
 | **31 Dec · Thu** | Ella | New Year’s Eve · Lost Horizon in Ella | Work 14:45–20:45; proposed party arrival ~21:15 |
 | **1 Jan · Fri** | Ella | Slow New Year morning | Morning flexible |
 | **2 Jan · Sat** | Nuwara Eliya / Lake Gregory | Scenic train → Nanu Oya / Nuwara Eliya | Around 4 h door to door if on time; weekend buffer |
 | **3 Jan · Sun** | Nuwara Eliya / Lake Gregory | Horton Plains / World’s End | ~05:00 departure; full morning plus road travel |
-| **4 Jan · Mon** | Nuwara Eliya / Lake Gregory | Tea country and a slow breakfast | ~07:30–11:30 |
+| **4 Jan · Mon** | Nuwara Eliya / Lake Gregory | Tea country and lake views | ~07:30–11:30 |
 | **5 Jan · Tue** | Nuwara Eliya / Lake Gregory | Edinburgh / Nanu Oya or Lake Gregory | ~08:00–11:30 |
 | **6 Jan · Wed** | Dickoya / Castlereagh Reservoir | Nuwara Eliya → Castlereagh / Dickoya | ~08:00–11:30 |
 | **7 Jan · Thu** | Dickoya / Castlereagh Reservoir | Reservoir views and tea paths | ~07:30–11:00 |
@@ -172,13 +179,13 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 
 ## Budget for two
 
-**Current default total: approximately 45 488 zł**, including 8% reserve. This mixes dated hotel offers with explicitly unquoted allowances. It is not a bookable package or payment request.
+**Current default total: approximately 45 238 zł**, including 8% reserve. This mixes dated hotel offers with explicitly unquoted allowances. It is not a bookable package or payment request.
 
 | Category | Amount for two |
 | --- | ---: |
 | Carried-forward flights | 9 396 zł |
-| 31 room nights | 12 262 zł |
-| Meals outside included board | 4 500 zł |
+| 31 room nights | 12 031 zł |
+| Lunch, dinner, snacks and drinks | 4 500 zł |
 | Transfers, train / road fallback and local transport | 5 500 zł |
 | Gyms and rides | 850 zł |
 | Entry / work-permission reserve, not a confirmed compulsory fee | 4 133 zł |
@@ -186,12 +193,12 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 | Mobile data | 280 zł |
 | Laundry, tips and minor costs | 1 100 zł |
 | Selected experiences, including the NYE allowance | 3 197 zł |
-| 8% reserve | 3 369 zł |
+| 8% reserve | 3 351 zł |
 
-The first hotel is counted once. Temple Tree’s optional breakfast belongs to the existing meals allowance when its room-only price is selected. Rail and station transfers sit in transport; the scenic-transfer activity adds no duplicate fare. Safari jeeps are inside the safari activity allowances. The 19 January room is deliberately retained for work and the late airport departure.
+The first coast stay is a seven-night planning allowance, counted once. The new six-night candidates are not extended or added to it. The meals allowance covers lunch, dinner, snacks and drinks; no breakfast is planned. Rail and station transfers sit in transport; the scenic-transfer activity adds no duplicate fare. Safari jeeps are inside the safari activity allowances. The 19 January room is deliberately retained for work and the late airport departure.
 
 ## Sources and booking status
 
 Hotel and event checks were made on 15 December 2026 for the stated dates, two adults and one room. No hotel, train, safari or NYE ticket has been reserved by this update. Inventory and prices can change. Direct hotel sources, actual room photographs, availability checks, route references and price evidence are linked beside the relevant item on the site.
 
-The area/date plan is the booking framework. The remaining items to settle are the first hotel’s work and payment details, late NYE entry, the train and room-level internet at subsequent stays.
+The first coastal area and dates remain provisional until a suitable exact hotel room is selected. The remaining items include room allocation, late NYE entry, the train and room-level internet at subsequent stays.
