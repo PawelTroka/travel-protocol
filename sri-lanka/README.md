@@ -4,13 +4,62 @@
 
 19 December 2026–20 January 2027 · Arrival 20 December · 31 paid hotel nights · Updated 15 December 2026.
 
+## First hotel · choose the arrival stay first
+
+**Target: 300–500 zł per room per night for two. Up to 650 zł only for a clear upgrade.** Both current candidates sit above the target. Confirm the remaining room and payment details before booking; no room is held.
+
+| Property / actual dates | Complete observed stay cost | Work and everyday fit | What remains unresolved |
+| --- | ---: | --- | --- |
+| **[Lion’s Rest](https://letsbook.me/booking/lionsrest?checkin=2026-12-20&checkout=2026-12-27&adults=2&children=0)** · Gurubebila / Weligama · **20–27 Dec, 7 nights** | **3,731.33 zł total · 533.05 zł/night** | Ground Floor Double with Pool View, AC, a real writing desk and a chair with a backrest; small tropical pool setting, beach across the village green. | Payment deadline conflict, actual room internet/calls, chair comfort, pool/banquet noise, late arrival and gym route. |
+| **[Joe’s Resort Unawatuna](https://www.expedia.com/Unawatuna-Hotels-Joes-Resort-Unawatuna.h11487108.Hotel-Information?chkin=2026-12-20&chkout=2026-12-24&rm1=a2)** · **20–24 Dec, 4 nights** | **US$497 including taxes · approximately 2,085 zł total / 521 zł/night** at US$1 = 4.195 zł | Direct beach, rooftop infinity pool and easy Galle/Dalawella outings; Deluxe Queen room is about 14 m² with a narrow vanity-style table. | Comfortable work positions, room internet, late arrival and the next hotel/workspace on 24 December. No six-night Expedia room was available when checked. |
+
+### Lion’s Rest · stronger published work evidence, still conditional
+
+The seven-night official-engine quote uses the publicly advertised **XMAS10** code and includes breakfast, displayed taxes and the **24 December dinner for both**. It matches the published Christmas seven-night minimum. The engine requests 20% now and the balance at check-in, while the hotel policy says the balance is due 30 days before arrival. Resolve that conflict before payment. The stated cancellation policy puts this arrival inside the 100% room-value penalty window; do not treat it as refundable. Dinner refund terms and card settlement/FX were not verified.
+
+The hotel advertises unlimited fibre internet throughout and a generator. Actual room-category photographs show a small writing desk with a padded metal chair, not an ergonomic office chair. Upload speed, call quality, six-hour comfort and evening quiet remain untested. The ground-floor room faces the shared pool; Christmas Eve banquet timing, sound and dinner after the 20:45 work finish need confirmation. The nearby reef surf breaks do not establish easy or safe swimming.
+
+Fitness First and Anytime Fitzone in central Weligama are named gym options, with a tuk-tuk journey to check from the exact property. Do not imply an onsite gym or a verified walkable full weights room.
+
+The separate **20–26 December six-night quote is 3,274.06 zł total / 545.68 zł per night**, including breakfast, taxes and Christmas dinner for both. It conflicts with the published seven-night minimum and is retained only as an unresolved shorter alternative. The official engine returned Sold Out for every room category on a separate full 20 December–2 January search. A seven-night booking cannot be assumed extendable; the remaining six coastal nights need another offer.
+
+[Official room and desk details](https://lions-rest.com/lions-rest-weligama-double-room-pool-view.html) · [Fibre / generator claims](https://lions-rest.com/hotel-faqs-in-weligama.html) · [Refund policy](https://lions-rest.com/refund-policy.html) · [Six-night date check](https://letsbook.me/booking/lionsrest?checkin=2026-12-20&checkout=2026-12-26&adults=2&children=0) · [Nearby surf breaks](https://surfsouthsrilanka.com/gurubebila/) · [Weligama gym evidence](https://www.dailysweat.co/sri-lanka/weligama/fitness-first-air-conditioning-gym-weligama-897e37)
+
+### Joe’s Resort · a refundable four-night fallback
+
+The selected Expedia offer is a **Deluxe Room with one Queen Bed**, approximately **14 m²**, with breakfast and displayed taxes included. The official generic room description differs, so the selected offer governs. The displayed cancellation terms give a full refund **before 17 December 2026 at 18:00 Sri Lanka time**, then no refund; recheck the selected rate’s terms before payment.
+
+The beachfront position and rooftop pool suit a gentle arrival, but the photos do not establish a comfortable six-hour workspace. AC, Wi-Fi and a desk are listed; measured room internet and a suitable chair are not verified. **Checkout is Thursday 24 December:** the next hotel and workspace before 14:45 must be arranged before choosing this four-night option. This is not a Christmas-stay quote, and no continuation is held.
+
+Unawatuna Fitness Center on the A2 is a nearby town option. Published Mon–Sat hours are 05:00–22:00; confirm the exact hotel journey and visitor rate. [NBP conversion reference](https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-c/) · [Official hotel facilities](https://www.joesresorts.com/joes-resorts-unawatuna) · [Local gym evidence](https://www.localgymsandfitness.com/LK/Galle/827798557271495/Unawatuna-Fitness-Center).
+
+### 20–26 December · an easy first week
+
+Work remains **14:45–20:45 Monday–Friday**, including 22–25 December unless leave changes. Aim to be back at the hotel by **12:45**. All journey times below are estimates.
+
+| Date | Plan | How the first hotel changes it |
+| --- | --- | --- |
+| **20 Dec · Sun** | Airport, nearby dinner and rest. Landing is planned for 13:45; allow 90–120 minutes for airport formalities, then around 2½–3¾ hours by car. | Expect evening check-in. Confirm late arrival; no promised sunset outing or swim. |
+| **21 Dec · Mon** | Stay local: breakfast, beach walk or pool, then test the room and mobile-data backup. | Use the actual call positions before the first work block. |
+| **22 Dec · Tue** | Galle Fort: ramparts, old streets and breakfast/coffee. | Unawatuna: about 20–30 minutes each way. Gurubebila: about 50–70 minutes, longer from eastern Weligama; leave around 07:00 and start back by 11:15. |
+| **23 Dec · Wed** | Unduvap Full Moon Poya Day: pool and a quiet, flexible local morning. | Gym, restaurant and class hours can change. Krozz Fit in Ahangama explicitly closes on Poya. Work is still assumed. |
+| **24 Dec · Thu** | Dalawella/Wijaya lagoon morning or hotel checkout. | Lion’s Rest: roughly 35–55 minutes each way to Dalawella, returning by 12:45. Joe’s: checkout takes priority; a next hotel/workspace is not yet verified. |
+| **25 Dec · Fri** | Local Christmas breakfast, beach or pool, then work. | Lion’s included festive dinner is on 24 December; timing and noise still need confirmation. |
+| **26 Dec · Sat** | Mirissa: early Coconut Tree Hill, one relaxed beach/café stop, or a planned local move. | About 25–40 minutes each way from Gurubebila; 60–90 minutes from Unawatuna. Lion’s seven-night quote runs through 27 December. |
+
+Wild turtles are a possible bonus, not a guarantee. Do not feed, touch or chase them. Check current sea conditions locally; use the hotel pool when unsuitable. Coconut Tree Hill is a viewpoint, not a verified swimming location. [Galle heritage](https://whc.unesco.org/en/list/451) · [Wijaya Beach](https://wijayabeach.com/) · [Official 2026 calendar](https://www.cbsl.gov.lk/en/node/19362) · [Swimming advice](https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security).
+
+The later coastal calendar remains provisional. The seven-night Lion’s option needs a 27 December continuation; Joe’s needs one on 24 December. Surf and the Koggala lagoon outing are retained on flexible later coast mornings, 28 and 29 December, rather than crowding the first workdays.
+
+**Separate from the month budget:** the four- and seven-night quotes above have not been added, substituted or extended to 13 nights. Localhost and Bela remain provisional prior comparisons below. The remaining coastal dates need their own quote before the month total can represent a chosen hotel plan.
+
 ## Recommended route
 
-31 nights, seven bases and six moves. Stay on the coast through New Year, continue east to Yala, then travel north through the hills. Nuwara Eliya replaces excess nights elsewhere; the route no longer doubles back from Yala to Weligama. Two coastal properties returned full-stay price leads. If inventory changes, a nearby hotel split adds a check-in rather than another cross-country detour.
+31 nights and seven route bases, with the first coastal hotel still undecided. Stay on the coast through New Year, continue east to Yala, then travel north through the hills. The original 13-night coastal prices remain provisional comparisons; a shorter first stay needs a separately quoted continuation and may add a local hotel move.
 
 | Stay | Base | Nights | Why it earns the stop |
 | --- | --- | ---: | --- |
-| 20 Dec–2 Jan | South coast · Ahangama / Weligama | 13 | Localhost is the lower-cost walk-to-beach lead, subject to confirming its room internet and arrival after 18:00. Bela offers stronger published work facilities and a more distinctive pool setting, but it is inland. The same 13-night coastal base works with either; local outing times depend on the booked hotel. |
+| 20 Dec–2 Jan | South coast · Ahangama / Weligama | 13 | Localhost and Bela are provisional prior comparisons for the full coastal block. The current arrival shortlist is Lion’s Rest for seven nights or Joe’s Resort for four. Neither is selected or ready for payment; the remaining coast dates and any local hotel move need separate confirmation. |
 | 2–3 Jan | Yala / Tissamaharama | 1 | Arrive Saturday, swim and sleep early. Sunday dawn safari, shower/lunch, then continue to Ella. No weekday internet dependency at this stop. |
 | 3–6 Jan | Ella | 3 | Nine Arch Bridge and Little Adam’s Peak fit two work mornings. Misty Villas has a dated pool-room offer, AC and a listed desk, but its 15 m² room is compact. The scenic train is the onward transfer. |
 | 6–8 Jan | Nuwara Eliya / Nanu Oya | 2 | Two nights make Horton Plains much more practical than a round trip from Ella. Nanu Oya is the station for Nuwara Eliya; allow a separate 20–40 minute hotel transfer. |
@@ -79,11 +128,11 @@ Use cars for the time-sensitive transfers and the train for the scenic stretch w
 
 ## Hotels and price evidence
 
-The coastal, Ella and Sigiriya choices have observed offers for the exact stays. Other inland and Colombo PLN figures remain spending allowances. Compare the complete total, tax, breakfast and festive dinners; no room is held.
+The first-stay shortlist above covers only its stated four or seven nights. The original 13-night coastal offers below remain provisional prior comparisons in the month budget. Ella and Sigiriya have observed dated offers; other inland and Colombo figures are allowances. No room is held.
 
-Localhost offers beach access and a pool at a much lower observed price, but has little review history. Bela has a more distinctive retreat setting and advertised Starlink, with a real beach-drive tradeoff. Prioritise a confirmed desk, connection test and late arrival before committing to either. Inland, pay for the view and useful facilities rather than the luxury label.
+Localhost and Bela are retained to explain the earlier 13-night coastal budget, not as the chosen arrival hotel. Do not extend the new short-stay quotes or combine both sets of hotel costs. Quote the remaining coastal dates after choosing the first hotel. Inland, compare the exact room, useful facilities and complete price.
 
-### South coast · Ahangama / Weligama · 20 Dec–2 Jan · 13 nights
+### Provisional prior comparison · South coast · 20 Dec–2 Jan · 13 nights
 
 **[Localhost Weligama](https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN)** — **Observed 2 735 zł for this stay**, about 210 zł/night. [Search these exact dates](https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN).
 
@@ -228,8 +277,9 @@ No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed P
 | [Misty Villas](https://www.booking.com/hotel/lk/misty-villas.html?checkin=2027-01-03&checkout=2027-01-06&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) · 2027-01-03–2027-01-06 · two adults | 1,500 zł inclusive public search total displayed. Free cancellation before 18:00 on 3 January 2027; no prepayment, pay at property. Live Booking page. Small 15 m² room; do not imply two full workstations. |
 | [Bela Ahangama](https://www.booking.com/hotel/lk/bela-ahangama-ahangama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) · 20 Dec 2026–2 Jan 2027 · 13 nights · two adults | 5,460 zł inclusive search total displayed. No prepayment; pay at property; first-night cancellation penalty. One room displayed at this price. Quiet inland paddy-field location. Official website estimates 5-10 minutes to surf by road and 15-20 minutes to Weligama; not a walk-to-beach hotel. Two Booking.com reviews when checked. No measured connection test or room-specific call-noise check. |
 | [Localhost Weligama](https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) · 20 Dec 2026–2 Jan 2027 · 13 nights · two adults | 2,735 zł inclusive search total displayed. Free cancellation before 18:00 on 20 December 2026; no prepayment; pay at property; no credit card needed. No Booking.com reviews; four external reviews. No independent official site found. Internet speed and practical desk/chair not verified. Listed check-in ends 18:00, so arrival after the afternoon CMB landing needs confirmation. |
-| [Insight Resort](https://reservations.insightresortsrilanka.com/rooms?pr=3&ci=20-12-2026&co=02-01-2027&promo=&islocal=0) · 20 Dec–2 Jan; also 20–27 Dec and 27 Dec–2 Jan | Official engine returned no rooms for each tested range. No full-stay price obtained. |
-| [The Nuga House](https://thenugahouse.holidayfuture.com/search?start=2026-12-20&end=2027-01-02&numberOfGuests=2) · 20 Dec–2 Jan; also 20–27 Dec and 27 Dec–2 Jan | Direct engine returned no results for each tested range. No price obtained. |
+| [Insight Resort · Premium double](https://reservations.insightresortsrilanka.com/) · 20–24 Dec and 20–26 Dec 2026 · two adults | Official engine showed Premium double with breakfast at US$228 per night for two in both short-stay windows. The US$171 headline was for single occupancy, so it is not the couple’s room price. Outside the 650 zł nightly ceiling before any further supplements; not shortlisted. |
+| [The Nuga House · Double Deluxe](https://thenugahouse.holidayfuture.com/listings/574333) · 20 December 2026 arrival · requested first stay | The official linked Double Deluxe calendar had 20 December disabled, so this room could not be selected for the arrival date. No arrival-stay quote was obtained. This does not establish that every room at the property is unavailable. |
+| [Lum Residence](https://lumresidence.com/booking?hotel_id=502887) · 20–26 Dec 2026; 22 December calendar check | The official engine returned no availability for 20–26 December. Its calendar also marked all rooms unavailable on 22 December, which blocks the requested four-night 20–24 December stay too. No suitable arrival quote was obtained. |
 | [Parangi Weligama Bay](https://booking.themacollection.com/en/parangiweligamabay/pricelist/offers/743249/?check-in=2026-12-20&check-out=2027-01-02&r1_adults=2&currency=USD) · 20 Dec–2 Jan and shorter festive blocks | No complete stay offer; short calendar prices were materially above the 300–500 zł target. Removed from the value choices. The Stay 7 / Pay 5 headline did not establish a deal for these dates. |
 | [Weligama Bay Resort](https://www.weligamabayresort.com/accommodation/prices) · Published 23 Dec 2026–3 Jan 2027 tariff | US$350 per Superior room night, plus mandatory US$70 per adult for each Christmas/NYE dinner. A published tariff, not an available offer. Outside the requested value range. |
 | [Hide Ella](https://www.hideella.com/) · 3–6 Jan 2027 | Official booking engine returned no accommodation for the selected dates. Removed from current value choices. |
@@ -318,7 +368,7 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 
 ## Default planning budget for two
 
-**41 990 zł**, including an 8% reserve. This mixes observed coastal, Ella and Sigiriya prices with allowances elsewhere; it is not a complete bookable package.
+**41 990 zł**, including an 8% reserve, remains the unchanged prior comparison. Its 13-night coastal hotel allowance is provisional; the new first-stay quotes are separate and have not changed this total. It is not a complete bookable package.
 
 | Item | PLN |
 | --- | ---: |
@@ -335,7 +385,7 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 | Planning reserve | 3 110 |
 | Total | 41 990 |
 
-The coastal, Ella and Sigiriya choices use observed date-specific prices; other room figures are spending allowances. No offer is held. Transport includes the train or its road fallback, station taxis, Horton Plains car, pilgrimage driver and local outings. The 4,133 zł permission reserve is retained conservatively, not presented as a compulsory confirmed charge for both travellers. Match each person’s actual entry/work status and the full stay before booking. Optional route alternatives have extra lodging/transport costs and are excluded from the default total.
+The coastal prices remain provisional prior 13-night comparisons. Ella and Sigiriya use observed date-specific prices; other room figures are spending allowances. The four-/seven-night first-stay quotes are not counted or extrapolated here. No offer is held. Transport includes the train or its road fallback, station taxis, Horton Plains car, pilgrimage driver and local outings. The 4,133 zł permission reserve is retained conservatively, not presented as a compulsory confirmed charge for both travellers. Match each person’s actual entry/work status and the full stay before booking. Optional route alternatives have extra lodging/transport costs and are excluded from the default total.
 
 - **Airfares:** 9,396 zł for two, carried forward from the supplied fare screenshot; current inventory and extras need confirmation.
 - **Main transfers and airport cars:** ~3,500 zł within transport: CMB→coast→Tissa→Ella; Nuwara Eliya→Hatton→Sigiriya→Colombo→CMB. Planning allowance, not a driver quote.

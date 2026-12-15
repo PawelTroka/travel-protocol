@@ -23,7 +23,7 @@
     ],
     "zoom": 8
   },
-  "routeNote": "31 nights, seven bases and six moves. Stay on the coast through New Year, continue east to Yala, then travel north through the hills. Nuwara Eliya replaces excess nights elsewhere; the route no longer doubles back from Yala to Weligama. Two coastal properties returned full-stay price leads. If inventory changes, a nearby hotel split adds a check-in rather than another cross-country detour.",
+  "routeNote": "31 nights and seven route bases, with the first coastal hotel still undecided. Stay on the coast through New Year, continue east to Yala, then travel north through the hills. The original 13-night coastal prices remain provisional comparisons; a shorter first stay needs a separately quoted continuation and may add a local hotel move.",
   "critical": "Dated offers are shown where checked; the other room figures remain allowances. No rooms are held. The 6 January train needs a confirmed early service and reserved seats, with an early car alternative. The 11 January Hatton–Sigiriya drive needs a 05:30–06:00 departure and a confirmed workspace; add no sightseeing detour.",
   "disclaimer": "Research reviewed 15 December 2026. Hotel inventory, rail services, park access and weather remain date-dependent. Times and road distances are planning ranges, not live routing. Entry permission must cover the entire stay through the 20 January departure; tourist permission does not itself establish permission to work remotely.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
@@ -77,8 +77,8 @@
       "lat": 5.974,
       "lon": 80.435,
       "drive": "CMB → 2½–3½ h by car",
-      "mood": "Walk to the beach, or choose a quiet pool retreat",
-      "benefit": "Localhost is the lower-cost walk-to-beach lead, subject to confirming its room internet and arrival after 18:00. Bela offers stronger published work facilities and a more distinctive pool setting, but it is inland. The same 13-night coastal base works with either; local outing times depend on the booked hotel.",
+      "mood": "13-night prior comparison · first hotel undecided",
+      "benefit": "Localhost and Bela are provisional prior comparisons for the full coastal block. The current arrival shortlist is Lion’s Rest for seven nights or Joe’s Resort for four. Neither is selected or ready for payment; the remaining coast dates and any local hotel move need separate confirmation.",
       "hotels": [
         {
           "id": "localhost",
@@ -92,10 +92,10 @@
           "board": "Breakfast extra",
           "url": "https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
           "datedUrl": "https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "status": "Observed on public Booking.com for 20 Dec–2 Jan, two adults, 13 nights, on 15 Dec 2026. Inclusive search total shown; not held and may change.",
+          "status": "Retained prior comparison; not the chosen first hotel. Observed on public Booking.com for 20 Dec–2 Jan, two adults, 13 nights, on 15 Dec 2026. Inclusive search total shown; not held and may change.",
           "reason": "A low-cost pool stay about 300 metres from Weligama Beach, with AC and a listed room desk. It has no Booking.com reviews and only four external reviews, so confirm the exact room and internet before booking. Check-in is listed only until 18:00; arrange a later arrival after the afternoon flight.",
           "workspace": "Room desk and free Wi-Fi listed; connection speed, chair and evening call noise require confirmation.",
-          "badge": "Live price · new listing, check work setup",
+          "badge": "Prior 13-night comparison · provisional",
           "rateEvidence": "2,735 zł total for 13 nights including the displayed taxes. Free cancellation before 18:00 on 20 December 2026; no prepayment; pay at property; no credit card needed.",
           "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929590555.jpg?k=189929941ef532db451a02628be06887c95f711b50d34ad32887d08de5ea6e0f&o=",
           "photoSource": "https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
@@ -114,16 +114,17 @@
           "board": "Breakfast included",
           "url": "https://belaahangama.com/",
           "datedUrl": "https://www.booking.com/hotel/lk/bela-ahangama-ahangama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "status": "Observed on public Booking.com for 20 Dec–2 Jan, two adults, 13 nights, on 15 Dec 2026. Inclusive search total shown; not held and may change.",
+          "status": "Retained prior comparison; not the chosen first hotel. Observed on public Booking.com for 20 Dec–2 Jan, two adults, 13 nights, on 15 Dec 2026. Inclusive search total shown; not held and may change.",
           "reason": "A small tropical retreat with a pool overlooking paddy fields, breakfast and advertised Starlink. The setting is more distinctive, but it is inland: the hotel estimates 5–10 minutes by road to nearby surf and 15–20 minutes to Weligama. Two Booking.com reviews when checked; room internet and evening noise remain untested.",
           "workspace": "Official Starlink and dedicated workspace; room desk listed. Not an independent speed or call-quality test.",
-          "badge": "Live price · inland retreat",
+          "badge": "Prior 13-night comparison · provisional",
           "rateEvidence": "5,460 zł total for 13 nights including the displayed taxes. No prepayment; pay at property; first-night cancellation penalty. One room displayed at this price.",
           "photo": "https://belaahangama.com/assets/img/hero-coral-villa-pool-1600.webp?v=1796914420",
           "photoSource": "https://belaahangama.com/",
           "photoCredit": "Bela Ahangama · official photography"
         }
-      ]
+      ],
+      "provisionalComparison": true
     },
     {
       "id": "yala",
@@ -640,12 +641,12 @@
       "priority": "Great value",
       "fit": "Before work / weekend",
       "duration": "2–3 h",
-      "travel": "~40–70 min each way from the coastal hotel",
+      "travel": "~20–30 min from Unawatuna; ~50–80 min from Gurubebila/Weligama, each way",
       "distance": "2–3 km walk",
       "pricePLN": 0,
       "why": "Beautiful old streets at sunrise, colonial façades and the fort ramparts without a costly tour.",
       "shot": "A couple walking under arched doorways, lighthouse framed by palms.",
-      "downside": "Allow a longer drive from Weligama than from Ahangama. Cafés and museums are extra; use the 26 December weekend if you want to linger.",
+      "downside": "The 22 December morning plan leaves by 11:15 from Galle if staying farther east. Cafés and museums are extra. Use a later free coast day if you want to linger.",
       "photo": "assets/coast-galle.webp",
       "source": "https://galleheritage.gov.lk/",
       "selected": true,
@@ -678,14 +679,14 @@
       "name": "Turtle Beach, Mirissa and Secret Beach",
       "base": "South coast · Ahangama / Weligama",
       "priority": "Great value",
-      "fit": "Before work",
+      "fit": "Weekend / before work",
       "duration": "2–3 h",
-      "travel": "~20–45 min each way, depending on hotel",
+      "travel": "~25–40 min from Gurubebila; ~60–90 min from Unawatuna, each way",
       "distance": "2–4 km walk",
       "pricePLN": 0,
       "why": "Photogenic coastal headlands and simple beach time for almost no admission fee.",
       "shot": "Coconut Tree Hill at dawn, then Secret Beach with open sky and rock textures.",
-      "downside": "Wild turtles aren't guaranteed. Do not touch or chase wildlife.",
+      "downside": "Wild turtles are not guaranteed. Do not feed, touch or chase them. Check local sea conditions; Coconut Tree Hill is a viewpoint, not a verified swimming spot.",
       "photo": "assets/coast-mirissa.webp",
       "source": "https://www.google.com/maps/search/?api=1&query=Turtle+Beach+Mirissa+Sri+Lanka",
       "selected": true,
@@ -1164,69 +1165,67 @@
       "date": "20 Dec",
       "isoDate": "2026-12-20",
       "weekday": "Sunday",
-      "title": "Arrive → settle directly by the beach",
+      "title": "Arrive → first coastal hotel",
       "type": "Transfer",
-      "summary": "One coastal hotel for the next 13 nights.",
-      "detail": "Arrival at CMB planned for 13:45. Allow immigration, bags and 2½–3½ hours to Ahangama/Weligama. A simple dinner and an early night.",
+      "summary": "A four- or seven-night arrival stay is under review.",
+      "detail": "CMB arrival is planned for 13:45. Allow roughly 90–120 minutes for immigration, bags and practicalities, then about 2½–3¾ hours by car depending on the hotel. Plan a nearby dinner and rest; no arrival sunset outing.",
       "time": "Afternoon airport exit → evening check-in",
       "work": "Weekend / travel day",
-      "risk": "Localhost lists check-in ending at 18:00. Confirm later arrival before reserving; the airport transfer could put you beyond that window.",
+      "risk": "Confirm the actual hotel’s late-arrival arrangements. No first-stay booking or continuation is held.",
       "activities": []
     },
     {
       "date": "21 Dec",
       "isoDate": "2026-12-21",
       "weekday": "Monday",
-      "title": "Beach morning and work setup",
+      "title": "Local morning and room setup",
       "type": "Before work",
-      "summary": "Test the room before committing to a busy week.",
-      "detail": "Swim or walk, inspect the desk, run a video call and test a second mobile network. Keep the first work morning deliberately light.",
-      "time": "07:30–11:30 beach, breakfast and setup",
+      "summary": "Breakfast, pool or beach walk, then test the work setup.",
+      "detail": "Keep the first morning local. Check both work positions, room internet and a mobile-data backup, with enough time to change the setup before calls. Swim only where current local advice supports it.",
+      "time": "Morning flexible; room and work setup by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
+      "risk": "A listed desk or Wi-Fi does not establish a comfortable six-hour call setup.",
       "activities": []
     },
     {
       "date": "22 Dec",
       "isoDate": "2026-12-22",
       "weekday": "Tuesday",
-      "title": "Koggala lagoon morning",
+      "title": "Galle Fort before work",
       "type": "Before work",
-      "summary": "Short water outing, then lunch and work.",
-      "detail": "Use a roughly two-hour guided outing and return directly to the hotel. The activity allowance is counted separately from the local ride.",
-      "time": "~07:00–11:30",
+      "summary": "Old streets, ramparts and coffee in the morning.",
+      "detail": "From Unawatuna allow about 20–30 minutes each way; from Gurubebila roughly 50–70 minutes, longer from eastern Weligama. From the farther base leave around 07:00 and start back by 11:15. Keep the visit to the fort and breakfast, with hotel return by 12:45.",
+      "time": "~07:00–12:45, depending on first hotel",
       "work": "14:45–20:45 local",
-      "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
+      "risk": "Journey times are estimates. If traffic or weather removes the work buffer, keep the day local and use a later coast morning.",
       "activities": [
-        "koggala"
+        "galle"
       ]
     },
     {
       "date": "23 Dec",
       "isoDate": "2026-12-23",
       "weekday": "Wednesday",
-      "title": "First Weligama surf lesson",
+      "title": "Poya holiday · easy local morning",
       "type": "Before work",
-      "summary": "A shared beach experience with a relaxed afternoon.",
-      "detail": "Book a morning lesson suitable for beginners. From Ahangama allow a local ride; from Weligama choose a nearby operator.",
-      "time": "~07:30–11:30",
+      "summary": "Pool, breakfast and a flexible beach visit.",
+      "detail": "23 December is Unduvap Full Moon Poya Day. Gym, restaurant and class hours may change, so keep the morning local and optional. The usual work block remains protected.",
+      "time": "Local morning; hotel by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
-      "activities": [
-        "surf"
-      ]
+      "risk": "Confirm holiday hours. Krozz Fit in Ahangama explicitly closes on Poya days; do not assume normal gym service.",
+      "activities": []
     },
     {
       "date": "24 Dec",
       "isoDate": "2026-12-24",
       "weekday": "Thursday",
-      "title": "Christmas Eve · pool and beach",
+      "title": "Dalawella lagoon / Joe’s checkout",
       "type": "Before work",
-      "summary": "No hotel change and no long excursion.",
-      "detail": "Keep the morning easy, train if desired and confirm dinner arrangements. Christmas Eve retains the work block unless leave is arranged.",
-      "time": "Morning free; dinner after work",
+      "summary": "The plan depends on the first hotel.",
+      "detail": "At Joe’s Resort, the four-night quote ends today: prioritise the next hotel and a ready workspace before 14:45. From Lion’s Rest, a Dalawella/Wijaya morning can fit with an estimated 35–55 minutes each way, photos, brunch and suitable-condition swimming; return by 12:45. Lion’s included Christmas Eve dinner timing and noise still need confirmation.",
+      "time": "Morning outing or checkout; workspace by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
+      "risk": "No continuation after Joe’s is verified. Sea conditions and holiday traffic can change; use the pool or a shorter local morning if needed.",
       "activities": []
     },
     {
@@ -1235,39 +1234,39 @@
       "weekday": "Friday",
       "title": "Christmas Day · slow coastal morning",
       "type": "Before work",
-      "summary": "Use the hotel you chose for everyday life.",
-      "detail": "Breakfast, beach and pool. Check whether a compulsory hotel festive meal is already included before paying for another event.",
-      "time": "Morning flexible",
+      "summary": "Breakfast, beach or pool, then the usual work block.",
+      "detail": "Keep the morning local. The Lion’s Rest quote includes the 24 December dinner, not a second Christmas Day event. Work stays 14:45–20:45 unless leave is arranged.",
+      "time": "Morning flexible; hotel by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
+      "risk": "Holiday opening times and any additional festive meals require confirmation.",
       "activities": []
     },
     {
       "date": "26 Dec",
       "isoDate": "2026-12-26",
       "weekday": "Saturday",
-      "title": "Galle Fort + Unawatuna coast",
+      "title": "Mirissa day / planned local hotel move",
       "type": "Weekend",
-      "summary": "A proper outing without moving luggage.",
-      "detail": "Start with Galle Fort in softer light, then choose an Unawatuna/Dalawella beach stop. Return to the same hotel. This is the relaxed version of the former short pre-work Galle visit.",
-      "time": "~07:30–17:00, flexible",
+      "summary": "The first full day for coastal photos and an unhurried lunch.",
+      "detail": "If staying put, visit Coconut Tree Hill early and choose one beach or café stop. Estimate 25–40 minutes each way from Gurubebila, or 60–90 minutes from Unawatuna. The seven-night Lion’s Rest quote checks out on 27 December. If using another stay length, give the hotel move priority.",
+      "time": "Weekend; timing follows the chosen first stay",
       "work": "Weekend / travel day",
-      "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
+      "risk": "No sea-swimming guarantee or fixed sunset plan. Use the land approach to the viewpoint when the beach route is unsuitable.",
       "activities": [
-        "galle"
+        "turtle"
       ]
     },
     {
       "date": "27 Dec",
       "isoDate": "2026-12-27",
       "weekday": "Sunday",
-      "title": "Free coast day · one optional experience",
+      "title": "First-stay checkout / flexible coast day",
       "type": "Weekend",
-      "summary": "Choose sailing, a design-pool afternoon or simple beach time.",
-      "detail": "Keep a genuinely uncommitted day. A catamaran is optional and is not included in the default cash total. Avoid buying a long excursion just to fill the calendar.",
-      "time": "Flexible",
+      "summary": "Lion’s seven-night quote ends today; continuation is unquoted.",
+      "detail": "If choosing Lion’s Rest, arrange the remaining coastal nights and use this non-working day for a calm local move. If staying put elsewhere, keep one optional experience or a simple beach day. Sailing and a PALM pool visit remain optional.",
+      "time": "Flexible around a confirmed checkout/check-in",
       "work": "Weekend / travel day",
-      "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
+      "risk": "The later coast calendar stays provisional until the first hotel and continuation are chosen.",
       "activities": [
         "catamaran",
         "palm"
@@ -1277,28 +1276,30 @@
       "date": "28 Dec",
       "isoDate": "2026-12-28",
       "weekday": "Monday",
-      "title": "Gym and favourite beach",
+      "title": "Weligama surf lesson / gym morning",
       "type": "Before work",
-      "summary": "No Yala → coast backtracking.",
-      "detail": "Repeat the beach/café routine you enjoy. Use the saved moving day for swimming, photography and a comfortable work setup.",
+      "summary": "A flexible morning after settling into the next coast stay.",
+      "detail": "Keep the surf lesson as a later coast option, with a beginner-appropriate operator and suitable conditions. Otherwise use the nearest gym and repeat a favourite beach or breakfast. Allow the local ride from the actual hotel.",
       "time": "~07:30–12:00",
       "work": "14:45–20:45 local",
       "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
-      "activities": []
+      "activities": [
+        "surf"
+      ]
     },
     {
       "date": "29 Dec",
       "isoDate": "2026-12-29",
       "weekday": "Tuesday",
-      "title": "Mirissa headlands and beach",
+      "title": "Koggala lagoon morning",
       "type": "Before work",
-      "summary": "Coconut Tree Hill and a short beach stop.",
-      "detail": "Leave early, allow the drive from your selected hotel and choose two nearby stops rather than trying to cover every beach.",
-      "time": "~06:30–11:45",
+      "summary": "A short guided water outing if the chosen base makes it easy.",
+      "detail": "The earlier lagoon outing moves here provisionally. Choose a roughly two-hour guided trip and allow the hotel-specific journey, returning by 12:45. If conditions or travel do not fit, use the following flexible morning.",
+      "time": "~07:00–12:45, hotel-dependent",
       "work": "14:45–20:45 local",
       "risk": "Allow a weather/traffic buffer; return to a confirmed workspace before calls.",
       "activities": [
-        "turtle"
+        "koggala"
       ]
     },
     {
@@ -1740,8 +1741,8 @@
       "destination": false
     }
   ],
-  "hotelIntro": "The coastal, Ella and Sigiriya choices have observed offers for the exact stays. Other inland and Colombo PLN figures remain spending allowances. Compare the complete total, tax, breakfast and festive dinners; no room is held.",
-  "hotelNotes": "Localhost offers beach access and a pool at a much lower observed price, but has little review history. Bela has a more distinctive retreat setting and advertised Starlink, with a real beach-drive tradeoff. Prioritise a confirmed desk, connection test and late arrival before committing to either. Inland, pay for the view and useful facilities rather than the luxury label.",
+  "hotelIntro": "The first-stay shortlist above covers only its stated four or seven nights. The original 13-night coastal offers below remain provisional prior comparisons in the month budget. Ella and Sigiriya have observed dated offers; other inland and Colombo figures are allowances. No room is held.",
+  "hotelNotes": "Localhost and Bela are retained to explain the earlier 13-night coastal budget, not as the chosen arrival hotel. Do not extend the new short-stay quotes or combine both sets of hotel costs. Quote the remaining coastal dates after choosing the first hotel. Inland, compare the exact room, useful facilities and complete price.",
   "transport": {
     "intro": "Use cars for the time-sensitive transfers and the train for the scenic stretch where it genuinely moves you to the next base. These are planning ranges; hotel choice, traffic and service changes affect them.",
     "trainTitle": "6 January · Ella → Nanu Oya → Nuwara Eliya",
@@ -1968,16 +1969,28 @@
       "url": "https://www.booking.com/hotel/lk/localhost-weligama.html?checkin=2026-12-20&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
     },
     {
-      "name": "Insight Resort",
-      "dates": "20 Dec–2 Jan; also 20–27 Dec and 27 Dec–2 Jan",
-      "result": "Official engine returned no rooms for each tested range. No full-stay price obtained.",
-      "url": "https://reservations.insightresortsrilanka.com/rooms?pr=3&ci=20-12-2026&co=02-01-2027&promo=&islocal=0"
+      "name": "Lion’s Rest · full coastal stay",
+      "dates": "20 Dec 2026–2 Jan 2027 · 13 nights · two adults",
+      "result": "The official engine marked every room category Sold Out for the complete 13-night stay. The separate seven-night 20–27 December offer must not be extended to cover New Year without a new available offer.",
+      "url": "https://letsbook.me/booking/lionsrest?checkin=2026-12-20&checkout=2027-01-02&adults=2&children=0"
     },
     {
-      "name": "The Nuga House",
-      "dates": "20 Dec–2 Jan; also 20–27 Dec and 27 Dec–2 Jan",
-      "result": "Direct engine returned no results for each tested range. No price obtained.",
-      "url": "https://thenugahouse.holidayfuture.com/search?start=2026-12-20&end=2027-01-02&numberOfGuests=2"
+      "name": "Insight Resort · Premium double",
+      "dates": "20–24 Dec and 20–26 Dec 2026 · two adults",
+      "result": "Official engine showed Premium double with breakfast at US$228 per night for two in both short-stay windows. The US$171 headline was for single occupancy, so it is not the couple’s room price. Outside the 650 zł nightly ceiling before any further supplements; not shortlisted.",
+      "url": "https://reservations.insightresortsrilanka.com/"
+    },
+    {
+      "name": "The Nuga House · Double Deluxe",
+      "dates": "20 December 2026 arrival · requested first stay",
+      "result": "The official linked Double Deluxe calendar had 20 December disabled, so this room could not be selected for the arrival date. No arrival-stay quote was obtained. This does not establish that every room at the property is unavailable.",
+      "url": "https://thenugahouse.holidayfuture.com/listings/574333"
+    },
+    {
+      "name": "Lum Residence",
+      "dates": "20–26 Dec 2026; 22 December calendar check",
+      "result": "The official engine returned no availability for 20–26 December. Its calendar also marked all rooms unavailable on 22 December, which blocks the requested four-night 20–24 December stay too. No suitable arrival quote was obtained.",
+      "url": "https://lumresidence.com/booking?hotel_id=502887"
     },
     {
       "name": "Parangi Weligama Bay",
@@ -2028,5 +2041,252 @@
       "url": "https://www.booking.com/hotel/lk/chaaya-village-habarana.html?checkin=2027-01-11&checkout=2027-01-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=PLN"
     }
   ],
-  "activitiesNote": "Selected activities contribute to the cash budget. Optional checkboxes do not automatically move hotels or rewrite the calendar; a long outing replaces that day’s default. Overnight route alternatives are listed separately and are not added by the budget buttons."
+  "activitiesNote": "Selected activities contribute to the cash budget. Optional checkboxes do not automatically move hotels or rewrite the calendar; a long outing replaces that day’s default. Overnight route alternatives are listed separately and are not added by the budget buttons.",
+  "firstStay": {
+    "title": "Choose the first hotel",
+    "intro": "Two current arrival options, with the room, work setup and complete short-stay cost visible together. The coastal hotel for the rest of the trip is still undecided.",
+    "budgetLabel": "Target: 300–500 zł per room / night.",
+    "budgetRule": "Up to 650 zł only for a clear upgrade in the setting, room or everyday comfort.",
+    "status": "Both options sit above the target. Confirm the remaining room and payment details before booking; no room is held.",
+    "budgetNote": "The month total still uses the earlier 13-night Localhost/Bela comparison. It does not yet reflect a new first-hotel choice or the remaining coastal nights. Compare these four- and seven-night totals only for their stated dates.",
+    "hotels": [
+      {
+        "id": "lions-rest",
+        "name": "Lion’s Rest",
+        "area": "Gurubebila · west of Weligama",
+        "checkIn": "2026-12-20",
+        "checkOut": "2026-12-27",
+        "dateLabel": "20–27 December 2026",
+        "nights": 7,
+        "room": "Ground Floor Double with Pool View",
+        "totalPLN": 3731.33,
+        "nightlyPLN": 533.05,
+        "approximatePLN": false,
+        "status": "Stronger work candidate · non-refundable",
+        "priceNote": "Observed official-engine total with public XMAS10, breakfast, displayed taxes and the 24 December dinner for both. PLN display; card settlement and FX fees not verified.",
+        "summary": "An eight-room tropical hotel around a pool, facing a village green beside Coconut Beach. The desk and published connectivity make it a work candidate worth checking; evening quiet and six-hour chair comfort are still unproven.",
+        "facts": [
+          {
+            "label": "Room",
+            "value": "Ground-floor double with AC and pool view. A real writing desk and a chair with a backrest are visible; this is not an office chair."
+          },
+          {
+            "label": "Included",
+            "value": "Seven nights for two, breakfast, taxes and Christmas Eve dinner for both. Airport transfer is extra."
+          },
+          {
+            "label": "Booking terms",
+            "value": "Non-refundable for these dates. The engine says the balance is due at check-in; the written policy says 30 days before arrival. Confirm which applies."
+          },
+          {
+            "label": "Work",
+            "value": "The hotel advertises fibre internet throughout and a generator. No measured room speed, upload, call quality or afternoon/evening noise check."
+          },
+          {
+            "label": "Beach / pool",
+            "value": "Pool outside the room; a short walk across the village green to the beach. Nearby reef surf breaks do not establish easy swimming."
+          },
+          {
+            "label": "Gym",
+            "value": "Fitness First or Anytime Fitzone in central Weligama are tuk-tuk options. Exact hotel-to-gym route and current visitor fee still need confirmation."
+          }
+        ],
+        "checks": [
+          "The seven-night stay matches the published Christmas minimum. The engine requests 20% now and the balance at check-in, while the policy says the balance is due 30 days before arrival. Resolve the payment deadline before paying.",
+          "The stated cancellation terms put these arrival dates inside the 100% room-value penalty window. Do not treat the rate as refundable; the dinner’s separate refund terms were not verified.",
+          "Confirm calls from the exact pool-front room during 14:45–20:45, chair comfort, the Christmas Eve banquet noise and whether the included dinner can be served after work. Late arrival, beach conditions and the actual gym journey remain open.",
+          "The separate 20–26 December six-night quote is 3,274.06 zł total / 545.68 zł per night with the same inclusions. Its six-night checkout conflicts with the published seven-night minimum; it is not a cleared alternative.",
+          "A separate search for the full 20 December–2 January, 13-night coastal stay returned Sold Out for every room category. Do not assume the seven-night stay can be extended; the remaining six coastal nights need another confirmed offer."
+        ],
+        "quoteUrl": "https://letsbook.me/booking/lionsrest?checkin=2026-12-20&checkout=2026-12-27&adults=2&children=0",
+        "officialUrl": "https://lions-rest.com/lions-rest-weligama-double-room-pool-view.html",
+        "photoSource": "https://www.booking.com/hotel/lk/lion-s-rest.html",
+        "photoNote": "Actual property and room-category photography; confirm the allocated room.",
+        "photos": [
+          {
+            "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/594758478.jpg?k=7e989798e15bdd1970dcb3f18da3639caa92f555343ac99e6562f1318990abd0&o=",
+            "alt": "Lion’s Rest ground-floor rooms opening towards the shared pool",
+            "label": "Pool-facing rooms"
+          },
+          {
+            "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/943088286.jpg?k=6d999958bd657f445ed5da618067f55dba7277e7bcfc92591fc2052214f3e876&o=",
+            "alt": "Writing desk and padded metal chair in the Lion’s Rest pool-view room category",
+            "label": "Actual desk and chair"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Internet / generator claims",
+            "url": "https://lions-rest.com/hotel-faqs-in-weligama.html"
+          },
+          {
+            "label": "Refund policy",
+            "url": "https://lions-rest.com/refund-policy.html"
+          },
+          {
+            "label": "Six-night quote",
+            "url": "https://letsbook.me/booking/lionsrest?checkin=2026-12-20&checkout=2026-12-26&adults=2&children=0"
+          },
+          {
+            "label": "Local surf breaks",
+            "url": "https://surfsouthsrilanka.com/gurubebila/"
+          },
+          {
+            "label": "Weligama gym evidence",
+            "url": "https://www.dailysweat.co/sri-lanka/weligama/fitness-first-air-conditioning-gym-weligama-897e37"
+          }
+        ]
+      },
+      {
+        "id": "joes-unawatuna",
+        "name": "Joe’s Resort Unawatuna",
+        "area": "Unawatuna · beachfront",
+        "checkIn": "2026-12-20",
+        "checkOut": "2026-12-24",
+        "dateLabel": "20–24 December 2026",
+        "nights": 4,
+        "room": "Deluxe Room · Queen Bed",
+        "totalUSD": 497,
+        "totalPLN": 2084.915,
+        "nightlyPLN": 521.22875,
+        "approximatePLN": true,
+        "status": "Four-night fallback · work setup unverified",
+        "priceNote": "Observed US$497 for four nights including taxes and breakfast. PLN estimate at US$1 = 4.195 zł; card FX may differ. No six-night availability found on the checked Expedia dates.",
+        "summary": "A straightforward beachfront arrival with a rooftop pool and short access to Galle and Dalawella. The refundable four-night rate is useful, but the small Deluxe room and vanity-style desk make work comfort the main weakness.",
+        "facts": [
+          {
+            "label": "Room",
+            "value": "Selected Expedia offer: Deluxe Room, one Queen Bed, about 14 m². The official generic room description differs; use the offer-specific category."
+          },
+          {
+            "label": "Included",
+            "value": "Four nights for two, breakfast and displayed taxes. Checkout is 24 December, so this is not a Christmas-stay quote."
+          },
+          {
+            "label": "Booking terms",
+            "value": "Free cancellation before 17 December at 18:00 Sri Lanka time, then non-refundable. Checkout is Thursday 24 December; a next hotel and workspace are still needed."
+          },
+          {
+            "label": "Work",
+            "value": "AC, Wi-Fi and a desk are listed. Photos show a narrow vanity/table; a comfortable work chair, two useful work positions and measured room internet are unverified."
+          },
+          {
+            "label": "Beach / pool",
+            "value": "Direct Unawatuna beachfront and a rooftop infinity pool. Check actual sea conditions; the hotel pool is the dependable alternative."
+          },
+          {
+            "label": "Gym",
+            "value": "Unawatuna Fitness Center on the A2 is a local option. Published Mon–Sat hours are 05:00–22:00; exact ride and current pass price need confirmation."
+          }
+        ],
+        "checks": [
+          "The displayed rate is fully refundable before 17 December 2026 at 18:00 Sri Lanka time; the displayed terms then become non-refundable. Recheck the selected rate’s cancellation terms at checkout.",
+          "The four-night stay ends on Thursday 24 December. A next hotel and workspace before 14:45 must be arranged before choosing this option; no follow-on room has been verified.",
+          "Confirm the exact room desk and chair, internet during calls, noise and an evening arrival after the airport transfer. No six-night Expedia room was available for 20–26 December when checked."
+        ],
+        "quoteUrl": "https://www.expedia.com/Unawatuna-Hotels-Joes-Resort-Unawatuna.h11487108.Hotel-Information?chkin=2026-12-20&chkout=2026-12-24&rm1=a2",
+        "officialUrl": "https://www.joesresorts.com/joes-resorts-unawatuna",
+        "photoSource": "https://www.expedia.com/Unawatuna-Hotels-Joes-Resort-Unawatuna.h11487108.Hotel-Information?chkin=2026-12-20&chkout=2026-12-24&rm1=a2",
+        "photoNote": "Actual property and Deluxe-category listing photos; room allocation may differ.",
+        "photos": [
+          {
+            "url": "https://images.trvl-media.com/lodging/12000000/11490000/11487200/11487108/44cd1ba8.jpg?impolicy=resizecrop&rw=598&ra=fit",
+            "alt": "Joe’s Resort Unawatuna beachfront property",
+            "label": "Beachfront property"
+          },
+          {
+            "url": "https://images.trvl-media.com/lodging/12000000/11490000/11487200/11487108/7c50dfc1.jpg?impolicy=fcrop&w=1200&h=800",
+            "alt": "Deluxe room at Joe’s Resort Unawatuna showing the bed and vanity-style furniture",
+            "label": "Deluxe room"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Selected Expedia offer",
+            "url": "https://www.expedia.com/Unawatuna-Hotels-Joes-Resort-Unawatuna.h11487108.Hotel-Information?chkin=2026-12-20&chkout=2026-12-24&rm1=a2"
+          },
+          {
+            "label": "Hotel facilities",
+            "url": "https://www.joesresorts.com/joes-resorts-unawatuna"
+          },
+          {
+            "label": "Local gym evidence",
+            "url": "https://www.localgymsandfitness.com/LK/Galle/827798557271495/Unawatuna-Fitness-Center"
+          }
+        ]
+      }
+    ],
+    "daysTitle": "20–26 December · an easy first week",
+    "workNote": "Work remains 14:45–20:45 Monday–Friday, including Christmas unless leave changes. Aim to be back at the hotel by 12:45. All journey times are estimates; switch beach mornings with pool time when conditions are unsuitable.",
+    "days": [
+      {
+        "date": "20 Dec",
+        "weekday": "Sunday",
+        "title": "Airport → dinner → rest",
+        "detail": "Landing is planned for 13:45. Allow roughly 90–120 minutes for airport formalities, then about 2½–3¾ hours by car depending on the hotel. Plan an evening check-in and nearby dinner; no sunset outing."
+      },
+      {
+        "date": "21 Dec",
+        "weekday": "Monday",
+        "title": "Stay local and settle into work",
+        "detail": "Breakfast, a short beach walk or pool swim, and an unhurried room setup. Test the actual call positions and a mobile-data backup before the first work block."
+      },
+      {
+        "date": "22 Dec",
+        "weekday": "Tuesday",
+        "title": "Galle Fort in the morning",
+        "unawatuna": "Allow about 20–30 minutes each way. Walk the ramparts and old streets, then breakfast or coffee; return before lunch.",
+        "weligama": "Allow about 50–70 minutes each way from Gurubebila, longer from eastern Weligama. Leave around 07:00 and start back by 11:15."
+      },
+      {
+        "date": "23 Dec",
+        "weekday": "Wednesday",
+        "title": "Poya holiday · pool and a quiet local morning",
+        "detail": "23 December is Unduvap Full Moon Poya Day. Keep the morning flexible; gym, restaurant and class hours can change. Work still follows the usual schedule."
+      },
+      {
+        "date": "24 Dec",
+        "weekday": "Thursday",
+        "title": "Lagoon morning or hotel checkout",
+        "unawatuna": "Joe’s four-night quote ends today. Prioritise the next hotel and a ready workspace; add Dalawella only if the move is already comfortable.",
+        "weligama": "Visit Dalawella / Wijaya for photos, brunch and a swim only if locally advised conditions suit. Allow about 35–55 minutes each way from Gurubebila and return by 12:45."
+      },
+      {
+        "date": "25 Dec",
+        "weekday": "Friday",
+        "title": "Christmas breakfast, beach or pool, then work",
+        "detail": "Keep the morning local. Lion’s included festive dinner is on 24 December; its timing around calls needs confirmation. Do not assume a holiday means a day off."
+      },
+      {
+        "date": "26 Dec",
+        "weekday": "Saturday",
+        "title": "Mirissa day or a planned local move",
+        "unawatuna": "If still staying in this area, allow about 60–90 minutes each way to Mirissa. Choose Coconut Tree Hill and one relaxed beach or café stop.",
+        "weligama": "Allow roughly 25–40 minutes each way from Gurubebila. The seven-night Lion’s quote runs through 27 December, so Saturday can stay unhurried."
+      }
+    ],
+    "daysNote": "Wild turtles are a possible bonus, not a guaranteed encounter. Do not feed, touch or chase them. Check the sea locally before swimming. The remaining coastal calendar is provisional until the first stay and any hotel move are chosen.",
+    "sources": [
+      {
+        "label": "Galle Fort heritage",
+        "url": "https://whc.unesco.org/en/list/451"
+      },
+      {
+        "label": "Wijaya Beach",
+        "url": "https://wijayabeach.com/"
+      },
+      {
+        "label": "Official 2026 holidays",
+        "url": "https://www.cbsl.gov.lk/en/node/19362"
+      },
+      {
+        "label": "Swimming advice",
+        "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security"
+      },
+      {
+        "label": "PLN conversion reference",
+        "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-c/"
+      }
+    ]
+  }
 }
