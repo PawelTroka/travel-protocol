@@ -1,6 +1,6 @@
 # Sri Lanka for two
 
-**[Open the interactive guide](https://paweltroka.github.io/travel-protocol/sri-lanka/)** · [Bookings and next steps](https://paweltroka.github.io/travel-protocol/sri-lanka/#bookings) · [New Year’s Eve](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year) · [First hotel](https://paweltroka.github.io/travel-protocol/sri-lanka/#first-hotel) · [Compare destinations](https://paweltroka.github.io/travel-protocol/itineraries/)
+**[Open the interactive guide](https://paweltroka.github.io/travel-protocol/sri-lanka/)** · [Money and ATMs](https://paweltroka.github.io/travel-protocol/sri-lanka/#money) · [Bookings and next steps](https://paweltroka.github.io/travel-protocol/sri-lanka/#bookings) · [New Year’s Eve](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year) · [First hotel](https://paweltroka.github.io/travel-protocol/sri-lanka/#first-hotel) · [Compare destinations](https://paweltroka.github.io/travel-protocol/itineraries/)
 
 Updated 16 December 2026 · 19 December departure from Gdańsk · 20 January return · All times local.
 
@@ -22,6 +22,38 @@ Both entry approvals received. Check that the stay covers 20 January, day 32. Fo
 | Next · 27 Dec | [Close the private safari quote](https://paweltroka.github.io/travel-protocol/sri-lanka/#transport) | Safa reconfirmed US$294.86 for two and declined a lower price. Passara Road and Waterfall Road are included. Compare Ajith’s final price, safari duration and drop-off before committing. |
 | Before travel · check permissions | [Check both authorised exit dates](https://www.immigration.gov.lk/pages_e.php?id=45) | The return is on day 32. For standard 30-day tourist admission, arrange extensions early. The published fee for Polish passports is US$100 each. Separately verify permission for remote work. |
 | 2–20 Jan | [Secure the January bases](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-nuwara) | Start with six nights in Nuwara Eliya and Friday desk access at Nallathanniya. Then secure seven Sigiriya nights. Keep Colombo until 21:00 on 19 January. |
+
+## Money and ATMs
+
+[Open the ATM map](https://paweltroka.github.io/travel-protocol/sri-lanka/#money) · Checked 16 December 2026
+
+- **Before departure** — Take a physical debit card each, a separate backup from another bank and about €300 in emergency cash between two. No need to buy USD. Check PINs, enable withdrawals and check Profile → Your plan → Your limits → ATM withdrawals in Revolut.
+- **At the machine** — Use Revolut debit. Try People’s Bank or Bank of Ceylon first. Choose LKR and decline conversion. For a fee-free withdrawal, stay within the plan allowance and cancel if the ATM adds a fee. A 500 LKR fee on 50,000 LKR costs 1%.
+- **Polish Ultra limits** — Revolut waives its debit withdrawal fee up to 7,500 PLN per plan month. Check the reset date before January. Beyond the allowance the fee is 2% (minimum 5 PLN). Credit withdrawals cost 5.99% plus any applicable plan fees, with no interest-free period.
+- **Everyday spending** — Pay by card in LKR where there is no surcharge. Carry 10,000–20,000 LKR for two in small notes for rides, meals and tips. Add confirmed cash bills separately. Exchange spare euros only at a bank or authorised counter. Spend down rupees before departure.
+
+[Ultra fees](https://www.revolut.com/pl-PL/legal/ultra-fees/) · [Reset date](https://help.revolut.com/en-PL/help/card-payments-withdrawals/withdrawing-cash-issues/when-does-my-atm-withdrawal-limit-reset/) · [Credit interest](https://help.revolut.com/pl-PL/help/credit-products/credit-cards/credit-card-interest-and-fees/) · [People’s Bank locator](https://www.peoplesbank.lk/atm-locator/)
+
+Pins use published listings. Check access, card acceptance and fees on arrival. Amounts are suggested reserves for two, separate from the trip budget.
+
+| Stop | Directions | Cash plan |
+|---|---|---|
+| CMB arrivals | [People’s Bank](https://www.google.com/maps/dir/?api=1&destination=7.1743904,79.8874268) · [Listing](https://lk.near-place.com/peoples-bank-atm-katunayake) | Try 50,000 LKR. Follow the terminal ATM signs. If the car is confirmed at 19,500 LKR cash, that leaves 30,500 LKR. |
+| Kathaluwa / Ahangama | [People’s Bank](https://www.google.com/maps/dir/?api=1&destination=5.9725225,80.3642986) · [Listing](https://lk.near-place.com/peoples-bank-atm-ahangama/pl) | Top up in Ahangama before the 27 Dec safari transfer. Confirm the cash balance and currency with the driver. |
+| Weligama | [People’s Bank](https://www.google.com/maps/dir/?api=1&destination=5.9735582,80.4298234) · [Listing](https://lk.near-place.com/peoples-bank-atm-weligama) | Use on the surf day or on the way to Mirissa. |
+| Mirissa | [COM ATM](https://www.google.com/maps/dir/?api=1&destination=5.9484838,80.456527) · [Listing](https://lk.near-place.com/com-atm-mirissa) | Beach day backup. Check the fee first. |
+| Galle Fort | [Union Bank · Church Street](https://www.google.com/maps/dir/?api=1&destination=6.0244342,80.2180937) · [Listing](https://lk.near-place.com/union-bank-atm-church-street-galle) | Backup on the Saturday walk through the fort. |
+| Yala via Tissamaharama | [Bank of Ceylon](https://www.google.com/maps/dir/?api=1&destination=6.2773126,81.2870526) · [Listing](https://lk.near-place.com/boc-atm-tissamaharama) | Only if the driver passes through town. Bring cash before entering the park. |
+| Ella | [Bank of Ceylon](https://www.google.com/maps/dir/?api=1&destination=6.8733739,81.0488376) · [Listing](https://lk.near-place.com/atm-nearby-bank-of-ceylon-atm-ella) | Set aside the agreed ride home before the New Year’s Eve party. |
+| Nuwara Eliya | [Bank of Ceylon · General Hospital](https://www.google.com/maps/dir/?api=1&destination=6.9740331,80.7806667) · [Listing](https://lk.near-place.com/bank-of-ceylon-nuwara-eliya-general-hospital-atm-hospital-road-nuwara-eliya) | Withdraw in town before Horton Plains and again before leaving for Adam’s Peak. |
+| Hatton | [Bank of Ceylon](https://www.google.com/maps/dir/?api=1&destination=6.8908108,80.5993546) · [Listing](https://lk.near-place.com/boc-atm-hatton/de) | Top up here if the mountain transfer goes through Hatton. |
+| Nallathanniya | [HNB](https://www.google.com/maps/dir/?api=1&destination=6.8253536,80.522313) · [Listing](https://lk.near-place.com/hnb-atm-nallathanniya) | Village backup only. Bring enough for two nights and the climb. |
+| Dambulla | [Bank of Ceylon · Kandy–Jaffna Highway](https://www.google.com/maps/dir/?api=1&destination=7.8718057,80.6512007) · [Listing](https://lk.near-place.com/bank-of-ceylon-atm-kandy-jaffna-highway-dambulla/pl) | Use on the way to Sigiriya if passing through, or on the cave temple day. |
+| Sigiriya | [Bank of Ceylon · Sigiriya Rock](https://www.google.com/maps/dir/?api=1&destination=7.957472,80.7528338) · [Listing](https://lk.near-place.com/atm-nearby-bank-of-ceylon-sigiriya-rock-atm-sigiriya) | Use during the rock visit. Access may depend on site opening hours. |
+| Habarana | [HNB](https://www.google.com/maps/dir/?api=1&destination=8.0395835,80.7556476) · [Listing](https://lk.near-place.com/hnb-atm-habarana) | Backup if passing through for the elephant safari. |
+| Polonnaruwa | [Bank of Ceylon](https://www.google.com/maps/dir/?api=1&destination=7.9424701,81.0093641) · [Listing](https://lk.near-place.com/boc-atm-polonnaruwa/pl) | Saturday day trip backup. Carry small notes for local transport. |
+| Colombo 4 | [ATM and CDM · Galle Road](https://www.google.com/maps/dir/?api=1&destination=6.8934478,79.8553796) · [Listing](https://lk.near-place.com/atm-nearby-atm-and-cdm-galle-road-colombo) | Bambalapitiya backup near the Bank of Ceylon branch. |
+| Colombo · Galle Road | [People’s Bank · 88 Galle Road](https://www.google.com/maps/dir/?api=1&destination=6.8773648,79.8602739) · [Listing](https://lk.near-place.com/atm-nearby-peoples-bank-atm-88-galle-road-colombo) | Only withdraw the shortfall for meals and the final airport ride. |
 
 ## The areas and dates
 

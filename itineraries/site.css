@@ -57,3 +57,11 @@ main{max-width:1410px;padding:24px clamp(15px,3.8vw,60px) 80px;margin:auto}.sect
 .one-stay .first-hotel-card .first-hotel-status{background:#e2eee6;color:#184833}
 @media(max-width:900px){#bookings .pending-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:670px){#bookings .pending-items,#bookings .booked-items,.first-hotel-grid.one-stay{grid-template-columns:1fr}}
+
+#atm-tools{margin-bottom:10px;align-items:center;scroll-margin-top:94px}
+#atm-toggle[aria-pressed=true],.atm-icon{background:#243d82;color:white}
+.atm-icon{border:2px solid white;border-radius:6px;box-shadow:0 1px 5px #0005;font:bold 11px/20px sans-serif;text-align:center}
+.atm-row{display:grid;grid-template-columns:1fr 2fr 150px;align-items:center;gap:18px;border-top:1px solid var(--line);padding:16px 0;font-size:15px}
+.atm-row a,#money p a{font-size:13px;font-weight:700;color:#125a47;text-decoration:underline}
+.atm-row button{margin-bottom:6px}
+@media(max-width:720px){.atm-row{grid-template-columns:1fr;gap:6px}.atm-row br:last-of-type{display:none}.atm-row strong{display:block}.atm-row button{margin:0 12px 0 0}}

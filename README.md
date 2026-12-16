@@ -71,6 +71,11 @@ A phone with a flat battery or a delayed delivery should not strand either of yo
 
 ### Both phones and payments
 
+[🇱🇰 Sri Lanka · Money and ATM map](https://paweltroka.github.io/travel-protocol/sri-lanka/#money) · [Offline checklist and ATM list](sri-lanka/README.md#money-and-atms)
+
+- [ ] **Each** — Check the debit withdrawal allowance and reset date. Select local currency and decline conversion.
+- [ ] **Shared** — Confirm cash-only bills, carry small notes and top up before remote stops.
+
 - [ ] **Each** — Update early and restart. Back up photos, files and chats. Open a sample from the backup.
 - [ ] **Each** — Check screen lock, device finding and remote lock. Test recovery from a second device.
 - [ ] 🟠 **Each** — Test banking and email access without relying solely on one phone. Secure recovery options.

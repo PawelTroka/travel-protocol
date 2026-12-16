@@ -2817,5 +2817,161 @@
         "url": "#exp-ravana-morning"
       }
     ]
+  },
+  "money": {
+    "tips": [
+      [
+        "Before departure",
+        "Take a physical debit card each, a separate backup from another bank and about €300 in emergency cash between two. No need to buy USD. Check PINs, enable withdrawals and check Profile → Your plan → Your limits → ATM withdrawals in Revolut."
+      ],
+      [
+        "At the machine",
+        "Use Revolut debit. Try People’s Bank or Bank of Ceylon first. Choose LKR and decline conversion. For a fee-free withdrawal, stay within the plan allowance and cancel if the ATM adds a fee. A 500 LKR fee on 50,000 LKR costs 1%."
+      ],
+      [
+        "Polish Ultra limits",
+        "Revolut waives its debit withdrawal fee up to 7,500 PLN per plan month. Check the reset date before January. Beyond the allowance the fee is 2% (minimum 5 PLN). Credit withdrawals cost 5.99% plus any applicable plan fees, with no interest-free period."
+      ],
+      [
+        "Everyday spending",
+        "Pay by card in LKR where there is no surcharge. Carry 10,000–20,000 LKR for two in small notes for rides, meals and tips. Add confirmed cash bills separately. Exchange spare euros only at a bank or authorised counter. Spend down rupees before departure."
+      ]
+    ],
+    "refs": {
+      "Ultra fees": "https://www.revolut.com/pl-PL/legal/ultra-fees/",
+      "Reset date": "https://help.revolut.com/en-PL/help/card-payments-withdrawals/withdrawing-cash-issues/when-does-my-atm-withdrawal-limit-reset/",
+      "Credit interest": "https://help.revolut.com/pl-PL/help/credit-products/credit-cards/credit-card-interest-and-fees/",
+      "People’s Bank locator": "https://www.peoplesbank.lk/atm-locator/"
+    },
+    "atms": [
+      {
+        "area": "CMB arrivals",
+        "bank": "People’s Bank",
+        "lat": 7.1743904,
+        "lon": 79.8874268,
+        "note": "Try 50,000 LKR. Follow the terminal ATM signs. If the car is confirmed at 19,500 LKR cash, that leaves 30,500 LKR.",
+        "source": "https://lk.near-place.com/peoples-bank-atm-katunayake"
+      },
+      {
+        "area": "Kathaluwa / Ahangama",
+        "bank": "People’s Bank",
+        "lat": 5.9725225,
+        "lon": 80.3642986,
+        "note": "Top up in Ahangama before the 27 Dec safari transfer. Confirm the cash balance and currency with the driver.",
+        "source": "https://lk.near-place.com/peoples-bank-atm-ahangama/pl"
+      },
+      {
+        "area": "Weligama",
+        "bank": "People’s Bank",
+        "lat": 5.9735582,
+        "lon": 80.4298234,
+        "note": "Use on the surf day or on the way to Mirissa.",
+        "source": "https://lk.near-place.com/peoples-bank-atm-weligama"
+      },
+      {
+        "area": "Mirissa",
+        "bank": "COM ATM",
+        "lat": 5.9484838,
+        "lon": 80.456527,
+        "note": "Beach day backup. Check the fee first.",
+        "source": "https://lk.near-place.com/com-atm-mirissa"
+      },
+      {
+        "area": "Galle Fort",
+        "bank": "Union Bank · Church Street",
+        "lat": 6.0244342,
+        "lon": 80.2180937,
+        "note": "Backup on the Saturday walk through the fort.",
+        "source": "https://lk.near-place.com/union-bank-atm-church-street-galle"
+      },
+      {
+        "area": "Yala via Tissamaharama",
+        "bank": "Bank of Ceylon",
+        "lat": 6.2773126,
+        "lon": 81.2870526,
+        "note": "Only if the driver passes through town. Bring cash before entering the park.",
+        "source": "https://lk.near-place.com/boc-atm-tissamaharama"
+      },
+      {
+        "area": "Ella",
+        "bank": "Bank of Ceylon",
+        "lat": 6.8733739,
+        "lon": 81.0488376,
+        "note": "Set aside the agreed ride home before the New Year’s Eve party.",
+        "source": "https://lk.near-place.com/atm-nearby-bank-of-ceylon-atm-ella"
+      },
+      {
+        "area": "Nuwara Eliya",
+        "bank": "Bank of Ceylon · General Hospital",
+        "lat": 6.9740331,
+        "lon": 80.7806667,
+        "note": "Withdraw in town before Horton Plains and again before leaving for Adam’s Peak.",
+        "source": "https://lk.near-place.com/bank-of-ceylon-nuwara-eliya-general-hospital-atm-hospital-road-nuwara-eliya"
+      },
+      {
+        "area": "Hatton",
+        "bank": "Bank of Ceylon",
+        "lat": 6.8908108,
+        "lon": 80.5993546,
+        "note": "Top up here if the mountain transfer goes through Hatton.",
+        "source": "https://lk.near-place.com/boc-atm-hatton/de"
+      },
+      {
+        "area": "Nallathanniya",
+        "bank": "HNB",
+        "lat": 6.8253536,
+        "lon": 80.522313,
+        "note": "Village backup only. Bring enough for two nights and the climb.",
+        "source": "https://lk.near-place.com/hnb-atm-nallathanniya"
+      },
+      {
+        "area": "Dambulla",
+        "bank": "Bank of Ceylon · Kandy–Jaffna Highway",
+        "lat": 7.8718057,
+        "lon": 80.6512007,
+        "note": "Use on the way to Sigiriya if passing through, or on the cave temple day.",
+        "source": "https://lk.near-place.com/bank-of-ceylon-atm-kandy-jaffna-highway-dambulla/pl"
+      },
+      {
+        "area": "Sigiriya",
+        "bank": "Bank of Ceylon · Sigiriya Rock",
+        "lat": 7.957472,
+        "lon": 80.7528338,
+        "note": "Use during the rock visit. Access may depend on site opening hours.",
+        "source": "https://lk.near-place.com/atm-nearby-bank-of-ceylon-sigiriya-rock-atm-sigiriya"
+      },
+      {
+        "area": "Habarana",
+        "bank": "HNB",
+        "lat": 8.0395835,
+        "lon": 80.7556476,
+        "note": "Backup if passing through for the elephant safari.",
+        "source": "https://lk.near-place.com/hnb-atm-habarana"
+      },
+      {
+        "area": "Polonnaruwa",
+        "bank": "Bank of Ceylon",
+        "lat": 7.9424701,
+        "lon": 81.0093641,
+        "note": "Saturday day trip backup. Carry small notes for local transport.",
+        "source": "https://lk.near-place.com/boc-atm-polonnaruwa/pl"
+      },
+      {
+        "area": "Colombo 4",
+        "bank": "ATM and CDM · Galle Road",
+        "lat": 6.8934478,
+        "lon": 79.8553796,
+        "note": "Bambalapitiya backup near the Bank of Ceylon branch.",
+        "source": "https://lk.near-place.com/atm-nearby-atm-and-cdm-galle-road-colombo"
+      },
+      {
+        "area": "Colombo · Galle Road",
+        "bank": "People’s Bank · 88 Galle Road",
+        "lat": 6.8773648,
+        "lon": 79.8602739,
+        "note": "Only withdraw the shortfall for meals and the final airport ride.",
+        "source": "https://lk.near-place.com/atm-nearby-peoples-bank-atm-88-galle-road-colombo"
+      }
+    ]
   }
 }
