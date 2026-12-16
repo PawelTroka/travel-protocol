@@ -121,7 +121,7 @@
       "lon": 81.048,
       "drive": "Coast → Yala safari → Ella · one full Sunday",
       "mood": "Six nights for a mountain view and New Year in town",
-      "benefit": "Start with Rawana Den for town access or Solmira for the cabin. For a panoramic upgrade ask Hide Ella for a guaranteed Ella Gap room. Require an actual balcony video, a usable desk, evening check-in after Yala and a fixed-price ride home after midnight. Pass on compulsory dinners that clash with Ravana.",
+      "benefit": "Compare the view from the room and the view from the pool separately. The Pinnacle and Walaa Kulu are the first pool enquiries. Rawana Den and Solmira have observed six-night rates. Agree on evening arrival, an indoor desk and a reliable New Year return before committing.",
       "hotels": [
         {
           "id": "su-casa",
@@ -203,9 +203,9 @@
           "badge": "Best town option · flexible",
           "reason": "The deck looks across the hills above town. Ask for the highest unobstructed balcony. The Deluxe Balcony was sold out. This is the practical choice for late nights.",
           "workspace": "The Wi-Fi review score was 7/10. Get an in-room video-call test and have a hotspot ready.",
-          "locationNote": "Lizi Villa Road, above the main street. Confirm car access on arrival and a quiet room away from music.",
+          "locationNote": "Lizi Villa Road above the main street. Guests report steep access and some shared balconies. Verify the exact terrace, quiet and help with bags.",
           "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
-          "rateEvidence": "321 zł per night with free cancellation and payment at the hotel. Check the deadline. The 289 zł non-refundable rate saves just 192 zł across six nights.",
+          "rateEvidence": "321 zł per night, payment at the hotel, no card needed. Free cancellation before 26 December. A late cancellation or no-show costs 50% of the stay. Verify the cutoff time. The non-refundable rate saves just 192 zł over six nights.",
           "photo": "https://pix8.agoda.net/hotelImages/59247919/0/e119ec81d5c7781364648d2b39f339df.jpg?ce=2&s=800x",
           "photoAlt": "Hotel terrace facing the hills above Ella. Check the assigned room separately.",
           "photoCredit": "Ella Rawana Den Hotel · property gallery via Agoda · room assignment may vary",
@@ -289,8 +289,8 @@
         6
       ],
       "upgrade": {
-        "title": "Hide Ella · the panoramic upgrade to pursue",
-        "detail": "Ask for an Ella Gap-facing Deluxe Double in writing. Some Deluxe rooms face forest. Compare the Premium Deluxe with its extra-large balcony, loungers and outdoor hot tub. Ask for a single six-night price including taxes and any compulsory New Year dinner. Aim for 3,000 zł total. Stretch to 3,900 zł only with a guaranteed view, desk, reliable internet and late access. Availability and price remain unconfirmed.",
+        "title": "Hide Ella · prioritise the view from the room",
+        "detail": "Asked for the Premium Deluxe with private hot tub and an alternative Deluxe with a guaranteed view across Ella Gap. Some Deluxe rooms face forest. Aim for 3,000 zł total, up to 3,900 zł only with a guaranteed panorama, desk, reliable internet and late access. Confirm any gala charge and cancellation terms in writing.",
         "url": "https://www.hideella.com/acommodations/deluxe-room/",
         "premium": "https://www.hideella.com/acommodations/premium-room/"
       }
@@ -1236,6 +1236,29 @@
       "priority": "Great value",
       "photo": "assets/coast-koggala.webp",
       "photoSource": "https://www.kkcollection.com/kahanda-kanda/experiences/koggala-lake-boat-trip"
+    },
+    {
+      "id": "ravana-morning",
+      "name": "Ravana Pool Club · morning swim",
+      "base": "Ella",
+      "priority": "Optional",
+      "fit": "Before work",
+      "duration": "30 Dec · 09:00–12:00",
+      "travel": "Continue from Little Adam’s Peak. Arrange the return in advance.",
+      "distance": "Main Pool Lounge · MPB-03",
+      "pricePLN": 250,
+      "priceLabel": "About 250 zł per bed · food credit included",
+      "why": "A way to enjoy a mountain infinity pool even with a simpler hotel. Use the food credit towards early lunch.",
+      "shot": "The infinity edge and the valley in morning light.",
+      "downside": "The live 30 December offer showed LKR 20,000 per bed for three hours, including LKR 10,000 in food and drink credit. Returnable towels and main pool access included. Swimwear required. Recheck the checkout total, rain terms and bed availability. This optional budget line includes the full charge. Reduce ordinary lunch spending by any credit actually used.",
+      "source": "https://book.ravanapoolclub.com/",
+      "photoSource": "https://book.ravanapoolclub.com/",
+      "photo": "https://bookings.ravanapoolclub.com/storage/area-seat-types/01HPGBQH7X8Z1P6ZN3V10FTG8D.jpg",
+      "photoAlt": "Main pool lounge at Ravana Pool Club in Ella",
+      "photoCredit": "Ravana Pool Club · official booking gallery",
+      "selected": false,
+      "lat": 6.8628,
+      "lon": 81.0625
     }
   ],
   "days": [
@@ -1247,7 +1270,7 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Sharjah → Colombo → Liya Beach",
       "type": "Transfer",
-      "summary": "Outbound flight and hotel confirmed. Airport car still needed.",
+      "summary": "Flight and hotel confirmed. Written confirmation of the airport car is pending.",
       "detail": "Connect in Sharjah at 06:10 for the 07:50 flight. Land at 13:45. Check both exit dates at immigration, collect bags and find the name board after customs. Contact the driver by 15:15 if on time, even if delayed in the terminal. Use the expressway. Check in and test the connection before dinner.",
       "time": "13:45 at CMB · target hotel arrival 17:30–19:00",
       "work": "Weekend / no planned work block",
@@ -1407,15 +1430,16 @@
       "weekday": "Wednesday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Little Adam’s Peak and optional zipline",
+      "title": "Little Adam’s Peak and a mountain swim",
       "type": "Before work",
-      "summary": "A short ridge walk from the right base.",
-      "detail": "Walk early for ridge views. Flying Ravana opens at 09:00. Choose the optional zipline or ask 98 Acres about terrace access, then return by lunch. Check prices separately.",
-      "time": "~06:30–11:30",
+      "summary": "A sunrise ridge walk followed by a pool morning or the zipline.",
+      "detail": "Aim for the trail by 06:30. If the hotel has a mountain pool, return there. Otherwise consider Ravana’s 09:00–12:00 Early Bird package. Use the food credit for an early lunch, then return by 12:45. Flying Ravana or a terrace stop can replace the swim.",
+      "time": "06:30 walk · optional 09:00–12:00 swim · back by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "risk": "Confirm a return driver and shower access before choosing the pool. If skies are clear on 29 December, consider swapping the ridge and bridge mornings. Recheck the pool date first.",
       "activities": [
         "littleadam",
+        "ravana-morning",
         "acres"
       ]
     },
@@ -2009,14 +2033,14 @@
     "decisions": [
       {
         "title": "Airport to Liya Beach",
-        "verdict": "First priority · confirm for 20 December",
-        "detail": "Fabloos advertises LKR 19,500 per sedan, about 243 zł. Two large bags, flight tracking, fuel, tolls and parking included. Ask for the Kathaluwa drop-off in writing. Cash after the ride. Free cancellation. No reservation confirmed. If unavailable, Ahangama Tours Taxi lists sedans from LKR 19,500. Avoid duplicate reservations.",
+        "verdict": "Requested · confirmation pending",
+        "detail": "Sedan requested for two at up to LKR 19,500 total, cash at Liya Beach. Includes the expressway, parking, fuel and flight tracking. Awaiting written confirmation of the car, price and pickup time. Keep the driver updated within 90 minutes of landing. If unavailable, Ahangama Tours Taxi lists sedans from LKR 19,500. Avoid duplicate reservations.",
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/"
       },
       {
         "title": "Yala on the way to Ella",
-        "verdict": "Quote received · awaiting best price",
-        "detail": "Safa quoted US$294.86 total for two in a private sedan with up to three bags. Private jeep and driver, Block I entry, taxes, water and tolls included. Cash at safari start, free cancellation up to 24 h before pickup. Ask who collects payment. Van US$344.86. No booking yet.",
+        "verdict": "Final price received · unbooked",
+        "detail": "Safa held the price at US$294.86 for two, including the car, private jeep, four hours in Block I, entry, taxes, water and tolls. Passara Road and Waterfall Road are included. Up to three bags. Pay cash at safari start, free cancellation until 24 hours before pickup. Check the last lane with the hotel.",
         "url": "https://safa.lk/transfers/ahangama-yala-ella"
       },
       {
@@ -2145,8 +2169,20 @@
     },
     {
       "name": "Ella Rawana Den Hotel",
-      "result": "Double Room with Balcony · 24 m² · queen · mountain view. 321 zł per night with free cancellation and payment at the hotel. Check the deadline. The 289 zł non-refundable rate saves just 192 zł across six nights.",
+      "result": "Double Room with Balcony · 24 m² · queen · mountain view. 321 zł per night, payment at the hotel, no card needed. Free cancellation before 26 December. A late cancellation or no-show costs 50% of the stay. Verify the cutoff time. The non-refundable rate saves just 192 zł over six nights.",
       "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Walaa Kulu",
+      "result": "Glass walls and a heated infinity edge overlooking the mountains. The property also sells whole-villa stays. Only consider a single suite or a two-person offer within budget. Check the return journey from the club. Quote pending.",
+      "url": "https://www.walaakulu.com/facilities/",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "The Pinnacle Ella",
+      "result": "Waterfall Road. The hotel gallery shows the pool looking straight down the valley. Request a high floor with the same view from bed, a clear balcony and confirmation that the pool is open. Quote pending.",
+      "url": "https://pinnacleella.com/gallery/",
       "dates": "27 Dec–2 Jan · six nights"
     },
     {
@@ -2193,8 +2229,8 @@
     },
     {
       "name": "Morning Dew Boutique Hotel",
-      "result": "US$3,456 for the six nights. Well above the room budget.",
-      "url": "https://www.booking.com/searchresults.html?ss=Morning+Dew+Boutique+Hotel+Ella&checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1",
+      "result": "The direct calendar now shows no rooms for the whole stay. Asked about rooms released by cancellations. An earlier third-party quote was US$3,456.",
+      "url": "https://morningdewboutiquehotel.com/contact",
       "dates": "27 Dec–2 Jan · six nights"
     },
     {
@@ -2593,6 +2629,10 @@
         "value": "Have dinner arranged separately. Late kitchen service at the venue is not confirmed."
       },
       {
+        "label": "Pool photos",
+        "value": "Take them on 30 December if the hotel lacks a good pool. The daytime package and the New Year ticket are separate."
+      },
+      {
         "label": "Getting back",
         "value": "Agree on a 00:45 pickup, a landmark and a 01:30 fallback with one driver in advance. Confirm room access at that hour."
       },
@@ -2601,7 +2641,7 @@
         "value": "500 zł extra evening allowance for two is included in selected activities. This is a planning amount for admission and extras, not a quoted all-inclusive package. Ordinary meals and local transport already have their own budget lines."
       }
     ],
-    "confirmation": "Before paying, check admission for two outside guests, wet-weather cover, last food orders, closing time and re-entry. Confirm the meeting point and the return driver. An enquiry about late admission is still open.",
+    "confirmation": "The venue has been asked for two outside admissions, a 17:00 arrival or written late access, inclusions, rain policy and a return driver at 00:45. The morning swim on 30 December is a separate option.",
     "sources": [
       {
         "label": "Official ticket calendar",
@@ -2669,29 +2709,29 @@
     "next": [
       {
         "when": "First · 20 Dec",
-        "title": "Secure the airport pickup",
-        "detail": "Fabloos advertises LKR 19,500 per sedan, about 243 zł. Two large bags, flight tracking, fuel, tolls and parking included. Ask for the Kathaluwa drop-off in writing. Cash after the ride. Free cancellation. No reservation confirmed.",
+        "title": "Confirm the requested airport car",
+        "detail": "Sedan requested for two at up to LKR 19,500 total, cash at Liya Beach. Includes the expressway, parking, fuel and flight tracking. Awaiting written confirmation of the car, price and pickup time. Keep the driver updated within 90 minutes of landing.",
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
         "action": "Fabloos rate and contact"
       },
       {
         "when": "Today · 27 Dec–2 Jan",
-        "title": "Keep one Ella room for six nights",
-        "detail": "Rawana Den 1,926 zł for town access or Solmira 2,740 zł for the cabin. Compare the views and cancellation deadlines. Ask Hide Ella for a guaranteed panorama before upgrading.",
-        "url": "#hotel-base-ella",
-        "action": "Compare the new rooms"
+        "title": "Compare the pool and bedroom views",
+        "detail": "Check The Pinnacle first for Ella Gap and Walaa Kulu for a heated pool. Compare final six-night quotes against a flexible room plus one morning at Ravana. Require the exact balcony view, desk and a ride home after midnight.",
+        "url": "#ella-pools",
+        "action": "See the pool options"
       },
       {
         "when": "Today · 31 Dec",
         "title": "Protect the sunset and countdown",
-        "detail": "Aim for the 17:00 opening at Ravana. Arrange an early finish or get written approval for late entry before paying. Two admissions about 250 zł. Agree on a return driver.",
+        "detail": "Ask for the 17:00 opening and a 00:45 ride home. Confirm the price, rain policy and correct ticket link. A late arrival after 21:00 still needs written approval. Admission and a daytime pool visit are priced separately.",
         "url": "#new-year",
         "action": "New Year’s Eve"
       },
       {
         "when": "Next · 27 Dec",
         "title": "Close the private safari quote",
-        "detail": "Safa offered US$294.86 for two including the transfers and four hours in Yala. A lower price has been requested. Compare the drive length, gate, bag storage and final drop-off.",
+        "detail": "Safa reconfirmed US$294.86 for two and declined a lower price. Passara Road and Waterfall Road are included. Compare Ajith’s final price, safari duration and drop-off before committing.",
         "url": "#transport",
         "action": "Safari and transport"
       },
@@ -2708,6 +2748,73 @@
         "detail": "Start with six nights in Nuwara Eliya and Friday desk access at Nallathanniya. Then secure seven Sigiriya nights. Keep Colombo until 21:00 on 19 January.",
         "url": "#hotel-base-nuwara",
         "action": "January rooms"
+      }
+    ]
+  },
+  "poolGuide": {
+    "title": "A mountain pool for New Year week",
+    "intro": "27 December – 2 January · Two adults, six nights, one room. No pool hotel has confirmed a rate yet. Compare the total after taxes, compulsory meals and the ride back after midnight.",
+    "cards": [
+      {
+        "name": "The Pinnacle Ella",
+        "tag": "First choice for Ella Gap",
+        "detail": "Waterfall Road. The hotel gallery shows the pool looking straight down the valley. Request a high floor with the same view from bed, a clear balcony and confirmation that the pool is open.",
+        "photo": "https://pinnacleella.com/wp-content/uploads/2024/12/gellary7.jpg",
+        "photoAlt": "View through Ella Gap above the pool at The Pinnacle",
+        "photoSource": "https://pinnacleella.com/gallery/",
+        "photoCredit": "The Pinnacle Ella · official gallery",
+        "url": "https://pinnacleella.com/gallery/",
+        "action": "See pool and room photos"
+      },
+      {
+        "name": "Walaa Kulu",
+        "tag": "Heated infinity pool",
+        "detail": "Glass walls and a heated infinity edge overlooking the mountains. The property also sells whole-villa stays. Only consider a single suite or a two-person offer within budget. Check the return journey from the club.",
+        "photo": "https://www.walaakulu.com/wp-content/uploads/2023/08/walaakulu-hero.jpg",
+        "photoAlt": "Glass villa and infinity pool at Walaa Kulu",
+        "photoSource": "https://www.walaakulu.com/gallery/",
+        "photoCredit": "Walaa Kulu · official gallery",
+        "url": "https://www.walaakulu.com/facilities/",
+        "action": "Check the heated pool"
+      },
+      {
+        "name": "One morning at Ravana",
+        "tag": "30 Dec · 09:00–12:00",
+        "detail": "The live 30 December offer showed LKR 20,000 per bed for three hours, including LKR 10,000 in food and drink credit. Returnable towels and main pool access included. Swimwear required. Recheck the checkout total, rain terms and bed availability.",
+        "photo": "https://bookings.ravanapoolclub.com/storage/area-seat-types/01HPGBQH7X8Z1P6ZN3V10FTG8D.jpg",
+        "photoAlt": "Main pool lounge at Ravana Pool Club in Ella",
+        "photoSource": "https://book.ravanapoolclub.com/",
+        "photoCredit": "Ravana Pool Club · official booking gallery",
+        "url": "https://book.ravanapoolclub.com/",
+        "action": "Check Main Pool Lounge · MPB-03"
+      }
+    ],
+    "note": "Rawana Den at 1,926 zł plus the optional pool morning at about 250 zł comes to 2,176 zł before meal credit. A hotel at 500 zł a night adds about 824 zł across the stay. Pay that premium only for a view worth enjoying every morning.",
+    "other": "Also requested direct prices from 98 Acres, Chill Ville, Hide Ella, Morning Dew, EKHO Ella, Hillcrest and Mayura. No hold or reservation. Morning Dew and 98 Acres showed no continuous stay in the checked direct calendars.",
+    "alternatives": [
+      {
+        "label": "98 Acres",
+        "url": "https://www.resort98acres.com/"
+      },
+      {
+        "label": "Chill Ville",
+        "url": "https://chillville.lk/"
+      },
+      {
+        "label": "Hide Ella",
+        "url": "https://www.hideella.com/acommodations/premium-room/"
+      },
+      {
+        "label": "Morning Dew",
+        "url": "https://morningdewboutiquehotel.com/"
+      },
+      {
+        "label": "Six-night prices",
+        "url": "#hotel-base-ella"
+      },
+      {
+        "label": "Optional pool budget",
+        "url": "#exp-ravana-morning"
       }
     ]
   }
