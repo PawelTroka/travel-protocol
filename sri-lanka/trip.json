@@ -2409,20 +2409,21 @@
         "date": "27 Dec · Sun",
         "leg": "Liya Beach → Yala safari → Ella",
         "mode": "Car or van + safari jeep + onward car",
-        "distance": "~250–300 km by road plus park tracks",
+        "distance": "Map estimate 233 km / 4 h 14 min driving to Dolape, excluding the jeep and stops",
         "time": "Proposed 03:30 → 06:00–10:00 safari → around 12:15 Ella",
-        "work": "Agree a pre-dawn key return at Liya, luggage and daylight handover to Dolape. For a single town stay consider 11:00 → 14:00–18:00 → 20:00–21:00 with late check-in.",
+        "work": "Agree a pre-dawn key return at Liya, luggage and daylight handover to Dolape. For a single town stay consider 11:00 → 14:00–18:00 → 20:00–21:00 with late check-in. Calculated road legs are about 132 km to Palatupana and 101 km onward to Dolape. Keep the provider's more conservative timings and confirm the actual last-lane pickup.",
         "baseId": "ella",
         "singleStay": {
           "time": "11:00 car → 14:00–18:00 safari → 20:00–21:00 Ella",
-          "work": "Verify the agreed evening arrival, last lane and delay plan with the hotel and driver."
+          "work": "Verify the agreed evening arrival, last lane and delay plan with the hotel and driver.",
+          "distance": "Approximate road distance depends on the selected town hotel"
         }
       },
       {
         "date": "30 Dec · Wed",
         "leg": "Dolape Villa → Rawana Den, Ella",
         "mode": "Prearranged car and luggage pickup",
-        "distance": "Route depends on the agreed meeting point",
+        "distance": "About 10.2 km / 16 min calculated driving. Allow 30–60 min with luggage and rough access.",
         "time": "Leave by 11:00 · check-in from 13:00",
         "work": "Split only. Secure a desk or café backup and complete a test call by 14:15. Allow 150 zł for additional transfers across the split.",
         "requiresSplit": "ella"
@@ -2431,7 +2432,7 @@
         "date": "2 Jan · Sat",
         "leg": "Ella → Upper Diyaluma if dry → Demodara → Nanu Oya → Nuwara Eliya",
         "mode": "Car, train and station taxi",
-        "distance": "2 h 39 min on the train plus taxis at both ends",
+        "distance": "2 h 39 min on the train plus taxis at both ends. Direct Rawana Den to Demodara station is about 6.7 km / 12 min driving. The waterfall detour adds separate driving and hiking time.",
         "time": "Dry plan 15:37–18:16 · direct morning option 09:37–12:16",
         "work": "Confirm the service, driver, luggage and hotel arrival on 1 January. If already on the road and running late, drive directly to the hotel."
       },
@@ -2608,7 +2609,7 @@
     {
       "name": "Dolape Villa · Suite",
       "dates": "27–30 Dec",
-      "result": "US$265, private hot tub, mountain balcony and shared pool. The Deluxe Triple was US$235. Require a daylight car handover.",
+      "result": "US$265, private hot tub, mountain balcony and shared pool. The Deluxe Triple was US$235. Require a daylight car handover. Rechecked on 17 December, US$265 still displayed with breakfast and refundable before 26 December.",
       "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
     },
     {
@@ -2620,7 +2621,7 @@
     {
       "name": "Ella Rawana Den · Deluxe Balcony",
       "dates": "30 Dec–2 Jan",
-      "result": "About 369 zł for three nights. No six-night stay in the latest search. Recheck the late gate and the work desk.",
+      "result": "About 369 zł for three nights. No six-night stay in the latest search. Recheck the late gate and the work desk. Rechecked 17 December: 123 zł/night for the last Deluxe Balcony, with taxes and breakfast.",
       "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
     },
     {
@@ -2634,6 +2635,18 @@
       "dates": "30 Dec–2 Jan",
       "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
       "result": "Double Room · 162 zł per night with breakfast and taxes. About 486 zł total. Pay from 25 December. Cancel free before 27 December, then full stay charged."
+    },
+    {
+      "name": "Te Dalu Resort & Spa",
+      "dates": "27–30 Dec and 30 Dec–2 Jan",
+      "result": "Modern mountain-view rooms and heated infinity pool. Agoda showed sold out for both three-night blocks on 17 December. Requested direct prices and cancellations. No confirmed offer.",
+      "url": "https://www.agoda.com/en-ie/te-dalu-resort-spa/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+    },
+    {
+      "name": "Wishing Tree Boutique Resort, Haputale",
+      "dates": "27–30 Dec",
+      "result": "Modern rooms with panoramic balconies and heated infinity pool. Hotels.com showed no rooms for these dates on 17 December. Requested a direct quote. A separate stay would move the Ella hikes and require revised transfers.",
+      "url": "https://www.hotels.com/ho4002783424/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
     },
     {
       "name": "Walaa Kulu",
@@ -3106,7 +3119,7 @@
       },
       {
         "label": "Getting back",
-        "value": "Ask a named driver to meet at an agreed landmark at 00:45 on 1 January, with a 01:30 fallback. Confirm after-midnight gate access and the final lane at the hotel."
+        "value": "Ask a named driver to meet at an agreed landmark at 00:45 on 1 January, with a 01:30 fallback. Confirm after-midnight gate access and the final lane at the hotel. The mapped road distance from Rawana Den to Ravana is about 2.4 km (5 min without stops). Allow 20–40 min for pickup, traffic, crowds and the hotel's steep final lane."
       },
       {
         "label": "Budget",
@@ -3148,10 +3161,10 @@
       ]
     }
   },
-  "checkDate": "15–16 December 2026",
+  "checkDate": "15–17 December 2026",
   "bookingPlan": {
     "title": "Bookings and next steps",
-    "asOf": "16 December 2026",
+    "asOf": "17 December 2026",
     "confirmed": [
       {
         "label": "19–20 Dec · outbound confirmed",
@@ -3272,8 +3285,8 @@
         "action": "Check all six nights"
       }
     ],
-    "note": "Both split rooms total about 1,473 zł, or 246 zł a night. Add 150 zł for unquoted hill transfers and 250 zł for two party tickets. That is about 1,873 zł before the safari, meals, drinks and ordinary rides. Compare final prices for two with any compulsory gala included. If Dolape falls through, keep Rawana Den and take Rock Side Inn for 27–30 December. Rooms total about 846 zł. Use the afternoon safari with evening access agreed. Move across town on 30 December after leaving bags with the hotel. If Rawana sells out, keep Dolape and use Rock Side for 30 December–2 January. Rooms total about 1,590 zł. Confirm the night gate in either case.",
-    "other": "Dewpoint showed no private-pool room for either three-night block. Direct requests include Dolape, Dewpoint, The Pinnacle and Walaa Kulu. A six-night Dolape suite was US$529, but returning along its last road after midnight is the drawback. Location pins are approximate. Use property pickup instructions.",
+    "note": "Both split rooms total about 1,473 zł, or 246 zł a night. Add 150 zł for unquoted hill transfers and 250 zł for two party tickets. That is about 1,873 zł before the safari, meals, drinks and ordinary rides. Compare final prices for two with any compulsory gala included. If Dolape falls through, keep Rawana Den and take Rock Side Inn for 27–30 December. Rooms total about 846 zł. Use the afternoon safari with evening access agreed. Move across town on 30 December after leaving bags with the hotel. If Rawana sells out, keep Dolape and use Rock Side for 30 December–2 January. Rooms total about 1,590 zł. Confirm the night gate in either case. Prioritise a refundable room for the party dates. Review the first stay by 23 December, before Rock Side's earlier cancellation cutoff, and keep only the bookings you intend to use.",
+    "other": "Dewpoint showed no private-pool room for either three-night block. Direct requests include Dolape, Dewpoint, The Pinnacle and Walaa Kulu. A six-night Dolape suite was US$529, but returning along its last road after midnight is the drawback. Location pins are approximate. Use property pickup instructions. Two more modern pool resorts were checked on 17 December. Te Dalu showed no rooms for either three-night block. Wishing Tree, near Haputale, had no rooms for 27–30 December. Both were asked about direct availability and discounts.",
     "alternatives": [
       {
         "label": "Rock Side · 27–30 Dec · 477 zł",
@@ -3298,6 +3311,14 @@
       {
         "label": "Walaa Kulu gallery",
         "url": "https://www.walaakulu.com/gallery/"
+      },
+      {
+        "label": "Te Dalu · 27–30 Dec",
+        "url": "https://www.agoda.com/en-ie/te-dalu-resort-spa/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+      },
+      {
+        "label": "Wishing Tree · 27–30 Dec",
+        "url": "https://www.hotels.com/ho4002783424/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
       },
       {
         "label": "Lost Horizon tickets",

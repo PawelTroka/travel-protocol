@@ -101,6 +101,8 @@ Both split rooms total about 1,473 zł, or 246 zł a night. Add 150 zł for unqu
 
 Dolape US$265 (about 1,104 zł) with free cancellation before 26 Dec. Rawana Den about 123 zł a night, payment from 27 Dec and free cancellation before 29 Dec. Recheck both before committing. A Deluxe Triple at Dolape was US$235 for three nights if the hot tub is dispensable. Dewpoint showed no private-pool room for either three-night block. Direct requests include Dolape, Dewpoint, The Pinnacle and Walaa Kulu. A six-night Dolape suite was US$529, but returning along its last road after midnight is the drawback. Location pins are approximate. Use property pickup instructions.
 
+**Rechecked 17 December.** Dolape remained US$265 and Rawana Den remained 123 zł/night, including the displayed breakfast and taxes. [Te Dalu](https://www.agoda.com/en-ie/te-dalu-resort-spa/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN) showed sold out for both halves of the week. [Wishing Tree Boutique Resort](https://www.hotels.com/ho4002783424/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2) near Haputale showed sold out for 27–30 December. Direct-rate enquiries are pending. Review the first stay by 23 December before the earlier Rock Side cancellation cutoff.
+
 If Dolape falls through, keep Rawana Den and take Rock Side Inn for 27–30 December. Rooms total about 846 zł. Use the afternoon safari with evening access agreed. Move across town on 30 December after leaving bags with the hotel. If Rawana sells out, keep Dolape and use Rock Side for 30 December–2 January. Rooms total about 1,590 zł. Confirm the night gate in either case.
 
 [Compare both routes on the map and in the budget](https://paweltroka.github.io/travel-protocol/sri-lanka/#ella-pools) · [Check Ravana daytime access](https://bookings.ravanapoolclub.com/) · [All hotel checks](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotels)
@@ -176,6 +178,8 @@ Normal evenings start at 20:45. On 31 December choose an earlier finish or secur
 [Hikkaduwa reef coast](https://ateasesrilanka.com/blog/snorkelling-in-hikkaduwa) · [Nilwella sandbar](https://www.nilwella.com/blue-beach-island) · [Kandy opening and entrance](https://sridaladamaligawa.lk/faq/) · [Sri Pada route](https://www.sripada.org/nallathanni_trail.htm)
 
 ## Transfers and Yala
+
+**Mapped road estimates for the split.** Liya to the Palatupana gate is about 132 km (1 h 56 min), then the gate to Dolape is around 101 km (2 h 18 min). These times exclude the safari, waiting and the rough last road. Keep the more conservative provider schedule. Dolape to Rawana Den is around 10.2 km (16 min), Rawana Den to Ravana around 2.4 km (5 min), and Rawana Den directly to Demodara station is around 6.7 km (12 min). Allow longer for luggage, road conditions and party traffic.
 
 Six areas and 31 nights. Combine the safari with Sunday’s journey inland. The split adds one short move on 30 December, with the scenic train on 2 January. Times are local planning ranges. Confirm the actual pickup pins before paying.
 
