@@ -3,8 +3,8 @@
   "name": "Sri Lanka",
   "country": "Sri Lanka",
   "title": "Beach life, wild elephants, tea-country trains.",
-  "tagline": "One settled beach week, New Year in Ella, a scenic train between bases, and six hotels for the whole trip.",
-  "dateLabel": "19 Dec 2026–20 Jan 2027",
+  "tagline": "The outbound flight and seven nights at Liya Beach are confirmed. Next up are Ella for New Year and the train into tea country.",
+  "dateLabel": "19 Dec 2026 · return date open",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
   "kind": "self",
@@ -23,13 +23,13 @@
     ],
     "zoom": 8
   },
-  "routeNote": "31 nights · six hotels · five hotel changes · 20 December–20 January. Stay on the coast through 27 December, then combine Yala with the Sunday transfer to Ella. Nuwara Eliya absorbs the separate Castlereagh stay. Only Friday 8 January is a weekday hotel change. The first coastal hotel and area remain provisional; choose one room for all seven nights.",
-  "critical": "No rooms or experiences are held. Confirm the 27 December coast–Yala–Ella transfer, luggage arrangements and late Ella check-in. The 2 January train needs operating-service and seat confirmation. Confirm an early room and tested Friday workspace at Nallathanniya on 8 January; Saturday is reserved for recovery after Adam’s Peak.",
-  "disclaimer": "Research reviewed 15 December 2026. Hotel inventory, rail services, park access and weather remain date-dependent. Times and road distances are planning ranges, not live routing. Entry permission must cover the entire stay through the 20 January departure; tourist permission does not itself establish permission to work remotely.",
+  "routeNote": "19 December departure · 20 December arrival. One of six hotels booked. The full route through 20 January models 31 nights and five hotel changes. The last two nights depend on the return flight and permitted stay.",
+  "critical": "Before departure, verify entry clearance for both travellers and a confirmed return ticket. Counting 20 December as day one, 18 January is day 30. A departure on 20 January needs longer permission. Settle the exit date before committing to the Colombo nights.",
+  "disclaimer": "Updated 16 December 2026. All times are local. Only the outbound flight and Liya Beach are marked booked. Prices for other rooms can change. Check road and park access, train operation and weather before each leg. Work blocks depend on permission for the activity. A tourist ETA alone does not authorise employment or self-employment.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
-  "costConclusion": "The six-hotel budget retains a 500 zł nightly coastal allowance and 400 zł nightly allowances for the extended Ella and Nuwara Eliya stays. Full-week coastal alternatives are now quoted separately but remain unselected; Ella and Nuwara need fresh six-night quotes. Transport remains an allowance until a combined safari-transfer quote replaces the overlapping road and safari allocations.",
+  "costConclusion": "The 31-night estimate includes a provisional return airfare and three Colombo nights. Replace both once the departure is settled. Room prices in PLN are rounded and can vary with exchange rates.",
   "budget": {
-    "flightPLN": 9396,
+    "flightPLN": 10400,
     "foodPLN": 4500,
     "transportPLN": 5500,
     "gymPLN": 850,
@@ -38,15 +38,15 @@
     "dataPLN": 280,
     "otherPLN": 1100,
     "reserve": 8,
-    "notes": "The budget follows 31 nights in six hotels. Ella and Nuwara Eliya each use a 400 zł nightly allowance for newly extended six-night stays; their old shorter offers are not treated as quotes for these dates. The seven-night coast uses a 500 zł nightly allowance. Transport remains 5,500 zł pending a combined safari-transfer quote. Yala’s 665 zł activity allocation covers only the safari/park portion; the coast-to-Ella road portion sits in transport. An all-in package replaces both overlapping amounts and is not added again. The permission reserve is carried forward, not a confirmed compulsory charge. No rooms, rail seats or NYE tickets are held.",
+    "notes": "The model covers 31 nights through 20 January, subject to return arrangements and entry permission. Liya is counted once. Ella and Nuwara Eliya use observed six-night offers. The remaining stays mix earlier offers and allowances. The transport allowance covers the road portion of the Yala transfer. The safari activity covers the jeep and park portion. Replace both components with a combined price when agreed.",
     "itemDetails": [
       {
         "name": "Airfares",
-        "note": "9,396 zł for two, carried forward from the supplied fare screenshot; current inventory and extras need confirmation."
+        "note": "Two adults. Rounded outbound budget 5,700 zł for the confirmed trip via Sharjah. The return allowance of 4,700 zł is half the previous round-trip estimate, rounded. Replace it with a ticket price."
       },
       {
         "name": "Main transfers and airport cars",
-        "note": "About 3,500 zł within transport: CMB→coast; coast→Yala→Ella on 27 December; Nuwara Eliya→Nallathanniya→Sigiriya→Colombo→CMB. The separate Tissa and Castlereagh hotel stops are removed. This remains a planning allowance until a driver quotes the revised route."
+        "note": "Roughly 3,500 zł within transport covers the ride to Liya, the road from Liya via Yala to Ella and the later long drives including CMB. The 19,500 LKR airport sedan example is within this allowance."
       },
       {
         "name": "Scenic rail / road fallback",
@@ -66,35 +66,47 @@
       },
       {
         "name": "Entry / work permission",
-        "note": "Conservative 4,133 zł allowance retained. Official Digital Nomad residence fee is US$500 per relevant applicant; that does not establish eligibility or that both travellers need it. Polish tourist ETA is listed free for 30 days, but this trip exceeds 30 days and remote-work permission is a separate issue."
+        "note": "The 4,133 zł is a contingency. Confirm the right permission for the length and purpose of the trip. The free 30-day tourist option for Polish nationals excludes employment and self-employment. A longer stay and permission to work are separate questions."
+      },
+      {
+        "name": "Insurance check",
+        "note": "Insurance was included with the outbound booking. Check dates, medical and activity cover before buying extra protection. Retain the allowance until the policy has been reviewed."
       }
-    ]
+    ],
+    "flightLabel": "Outbound flight + provisional return for two"
   },
   "bases": [
     {
       "id": "coast",
-      "name": "Weligama / Gurubebila",
+      "name": "Kathaluwa / Ahangama",
       "checkIn": "2026-12-20",
       "checkOut": "2026-12-27",
       "nights": 7,
       "dates": "20 Dec–27 Dec",
-      "lat": 5.974,
-      "lon": 80.429,
-      "drive": "CMB → about 3–4 h after airport exit",
-      "mood": "Coastal base · hotel pending",
-      "benefit": "One hotel for all seven nights, 20–27 December. Weligama / Gurubebila is the provisional activity base. The new first-hotel comparison has full-week rooms in Hikkaduwa, Kathaluwa and Dalawella; select the room and area before changing local outings or booking transfers.",
+      "lat": 5.981,
+      "lon": 80.3401,
+      "drive": "CMB → Liya · 2½–3 h by car after airport exit",
+      "mood": "Liya Beach · booked",
+      "benefit": "Stay at Liya for the full week. Kabalana and Koggala are the local mornings. Travel east for Mirissa and Weligama and west for Saturday in Dalawella and Galle.",
       "hotels": [
         {
-          "id": "coast-unselected",
-          "name": "Coastal hotel · not yet selected",
-          "nightPLN": 500,
-          "budgetOnly": true,
-          "quoteVerified": false,
-          "url": "#first-hotel",
-          "board": "Room-only preferred; breakfast not used",
-          "reason": "A seven-night coastal hotel is still to be selected. Compare the new full-week rooms and their actual photographs above; none is yet approved for both room quality and reliable work.",
-          "status": "500 zł × seven nights is an allowance only. The new dated room offers are compared separately; no hotel has been selected.",
-          "badge": "Unselected · allowance only"
+          "id": "liya-side-sea-view",
+          "name": "Liya Beach Ahangama",
+          "booked": true,
+          "nightPLN": 409,
+          "quoteTotalPLN": 2863,
+          "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html",
+          "roomType": "Deluxe Double Room with Side Sea View · 23 m²",
+          "board": "Breakfast included, no extra allowance",
+          "reason": "Galle Road, Kathaluwa, Ahangama. Use this same room for the whole beach week, including Saturday after Galle.",
+          "status": "Confirmed for 20–27 December. The PLN figure is approximate. Payment at the property in LKR.",
+          "badge": "Confirmed · 7 nights",
+          "workspace": "Test the room Wi-Fi, desk and a mobile hotspot on arrival. Café Ceylon in Kabalana offers a full-day backup.",
+          "locationNote": "Galle Road, Kathaluwa. The route pin is approximate. Use the property name and address for pickup.",
+          "photo": "https://xx.bstatic.com/xdata/images/hotel/max1024/783011129.jpg?k=55af597250fd8639129bd6459b7655153a4cead7b58c871a87df213ac10756a5&o=",
+          "photoAlt": "Liya small outdoor pool beside the beach and palm trees",
+          "photoCredit": "Liya Beach · property gallery",
+          "photoSource": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html"
         }
       ]
     },
@@ -114,23 +126,24 @@
         {
           "id": "su-casa",
           "name": "Su Casa Ella",
-          "nightPLN": 400,
-          "quoteVerified": false,
-          "budgetOnly": true,
+          "nightPLN": 305.1666666666667,
+          "quoteVerified": true,
+          "budgetOnly": false,
           "roomType": "Deluxe Double · 31 m² · queen bed · private mountain-view balcony",
-          "board": "Room-only preferred; revised dated rate and meal inclusions unquoted",
+          "board": "Room only. Skip the optional breakfast",
           "url": "https://www.booking.com/hotel/lk/su-casa-ella.pl.html",
           "datedUrl": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
           "reason": "The mountain balcony, larger room and rooftop terrace earn the stay. The exact room photo shows a rectangular table with two backed wooden chairs. No pool is needed to make this a better fit than the previous 15 m² pool-room candidate.",
           "workspace": "Desk and dining table listed; table and two backed chairs visible in the selected room gallery. Table dimensions, sockets, room internet, power backup and call-period noise need confirmation. Fan listed; AC is not established.",
-          "status": "No quote or availability has been verified for 27 Dec–2 Jan, 6 nights for two. The displayed amount is a planning allowance. Confirm one room for the entire stay and the applicable payment/cancellation terms.",
-          "badge": "Six nights · new quote required",
-          "rateEvidence": "Historical comparison only: the 15 December check covered 28 December–2 January, five nights, at a calculated 1,961.16 zł including 18% VAT and breakfast. It does not cover the added 27 December night or establish availability, taxes or cancellation terms for the six-night stay. The current 400 zł/night amount is an allowance, not an extrapolated quote.",
+          "status": "27 Dec–2 Jan, two adults. Free cancellation shown until 23:59 on 24 December. Payment to the property before arrival. Confirm payment timing and late check-in before reserving.",
+          "badge": "Available when checked · 16 Dec · unbooked",
+          "rateEvidence": "Six nights · 1,831 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Verify the total and cutoff time zone at checkout. No room held.",
           "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/726811732.jpg?k=831928f1e210595802348112b883b19badbc19ebb796e1f95841b07baaca1bdc&o=",
           "photoAlt": "Exact Deluxe Double room gallery: table with two backed chairs and room seating",
           "photoSource": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
           "photoCredit": "Su Casa Ella · exact Deluxe Double gallery via Booking.com",
-          "locationNote": "The OTA’s 450 m to centre is straight-line, not a walking route. Confirm the road approach and NYE car/tuk-tuk pickup; do not rely on a shortcut along railway tracks."
+          "locationNote": "The OTA’s 450 m to centre is straight-line, not a walking route. Confirm the road approach and NYE car/tuk-tuk pickup; do not rely on a shortcut along railway tracks.",
+          "quoteTotalPLN": 1831
         }
       ],
       "viaActivityIds": [
@@ -153,23 +166,24 @@
         {
           "id": "premier-villa",
           "name": "Premier Villa",
-          "nightPLN": 400,
-          "quoteVerified": false,
-          "budgetOnly": true,
+          "nightPLN": 246.66666666666666,
+          "quoteVerified": true,
+          "budgetOnly": false,
           "roomType": "Deluxe Double with Balcony · 37 m² · queen bed · heating",
-          "board": "Room-only preferred; revised dated rate and meal inclusions unquoted",
+          "board": "Breakfast bundled, no extra value assigned",
           "url": "https://www.booking.com/hotel/lk/premier-villa.en-gb.html",
           "datedUrl": "https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
           "reason": "A spacious heated room with a balcony and mountain/town views, close to the town’s restaurants. The room and setting earn the price; a pool is not needed. It is a town base, with a separate drive to Lake Gregory.",
           "workspace": "Exact-room photo shows a narrow console/worktop and one backed wooden armchair. Free Wi-Fi is listed, with guest subscore 7.5. Confirm usable surface dimensions, a second chair if needed, room internet and quiet before choosing it.",
           "locationNote": "Town-area property on Sir Jayathilake Mawatha. The host claims a five-minute walk to restaurants, not independently measured. Upper rooms require stairs; Lake Gregory road route and time are unverified.",
-          "status": "No quote or availability has been verified for 2 Jan–8 Jan, 6 nights for two. The displayed amount is a planning allowance. Confirm one room for the entire stay and the applicable payment/cancellation terms.",
-          "badge": "Six nights · new quote required",
-          "rateEvidence": "Historical comparison only: the 15 December public check covered 2–6 January, four nights, at 1,604.51 zł including displayed taxes and breakfast. It does not cover 6–8 January or establish availability, taxes or cancellation terms for the six-night stay. The current 400 zł/night amount is an allowance, not an extrapolated quote.",
+          "status": "2–8 Jan, two adults. Free cancellation shown until 23:59 on 29 December. No prepayment required. Pay at the property.",
+          "badge": "Available when checked · 16 Dec · unbooked",
+          "rateEvidence": "Six nights · 1,480 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Check the cancellation time zone, room heating, worktop and Wi-Fi.",
           "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933924930.jpg?k=ab9441c603ca46b4b2bdff60edb72e7d0839c245817a7958224674140fc1a547&o=",
           "photoAlt": "Premier Villa Deluxe Double showing its narrow worktop and backed armchair",
           "photoSource": "https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "photoCredit": "Premier Villa · exact room-category photograph via Booking.com"
+          "photoCredit": "Premier Villa · exact room-category photograph via Booking.com",
+          "quoteTotalPLN": 1480
         },
         {
           "id": "jetwing_st_andrews",
@@ -289,8 +303,8 @@
       "lat": 6.897,
       "lon": 79.854,
       "drive": "Sigiriya → about 4–5½ h on Sunday",
-      "mood": "Sunday arrival and two easy workdays",
-      "benefit": "Arrive on Sunday, enjoy two city mornings and nearby evening restaurants, then keep the Tuesday room until the airport car after work.",
+      "mood": "City finish · return date open",
+      "benefit": "Length depends on the return ticket and permitted stay. Keep three nights only for a 20 January departure with valid permission. For an 18 January departure, plan one night from 17 January and confirm late checkout or day use if needed.",
       "hotels": [
         {
           "id": "marino",
@@ -353,14 +367,14 @@
       "priority": "Must do",
       "fit": "Weekend transfer",
       "duration": "3–4 h in the park",
-      "travel": "Coastal hotel → park → Ella; set aside the full day",
+      "travel": "Liya Beach → Yala → Ella · full Sunday from around 11:30",
       "distance": "Road transfer plus jeep route inside the park",
       "pricePLN": 665,
       "why": "Keep the wildlife experience while combining it with the move inland. A private safari allows space for photography without adding a one-night hotel stop.",
       "shot": "Wildlife and the jeep in the late-afternoon landscape.",
       "downside": "Sunday 27 December, with an evening arrival in Ella. The 665 zł allowance covers the safari jeep and park portion for two; the road transfer is budgeted under Transport. A combined all-in quote replaces both overlapping amounts, rather than being added again. Confirm the gate, luggage, final drop-off and late hotel check-in; no booking or sighting is guaranteed.",
       "photo": "https://www.pelago.com/img/products/LK-Sri%20Lanka/leopard-safari-tour-in-yala-national-park/b7fb560e-9a3b-494d-b0b3-5d1a682d9670_leopard-safari-tour-in-yala-national-park.jpg",
-      "source": "https://safa.lk/guides/safari-from-mirissa-and-galle",
+      "source": "https://safa.lk/transfers/ahangama-yala-ella",
       "selected": true,
       "photoSource": "https://www.pelago.com/en/activity/p6eag4pu4-leopard-safari-tour-in-yala-national-park-yala-national-park/",
       "lat": 6.362,
@@ -551,11 +565,11 @@
     {
       "id": "galle",
       "name": "Galle Fort and lighthouse",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Great value",
       "fit": "Before work / weekend",
       "duration": "2–3 h",
-      "travel": "~20–30 min from Unawatuna; ~50–80 min from Gurubebila/Weligama, each way",
+      "travel": "Allow 35–60 min each way from Liya, longer with a Dalawella stop",
       "distance": "2–3 km walk",
       "pricePLN": 0,
       "why": "Beautiful old streets at sunrise, colonial façades and the fort ramparts without a costly tour.",
@@ -571,11 +585,11 @@
     {
       "id": "surf",
       "name": "Weligama surf lesson",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Great value",
       "fit": "Before work",
       "duration": "1½–2 h",
-      "travel": "On Weligama beach; ~20–35 min from Ahangama",
+      "travel": "Allow 25–45 min each way from Kathaluwa",
       "distance": "Beach",
       "pricePLN": 220,
       "why": "Fun shared morning with actual progress shots rather than spending all day at a hotel pool.",
@@ -591,11 +605,11 @@
     {
       "id": "turtle",
       "name": "Turtle Beach, Mirissa and Secret Beach",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Great value",
       "fit": "Weekend / before work",
       "duration": "2–3 h",
-      "travel": "~25–40 min from Gurubebila; ~60–90 min from Unawatuna, each way",
+      "travel": "Allow 40–65 min each way from Kathaluwa",
       "distance": "2–4 km walk",
       "pricePLN": 0,
       "why": "Photogenic coastal headlands and simple beach time for almost no admission fee.",
@@ -669,16 +683,16 @@
     {
       "id": "hiriketiya",
       "name": "Hiriketiya Beach and surf cove",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Optional",
       "fit": "Weekend · replace another coastal outing",
       "duration": "Allow a substantial coastal outing with travel",
-      "travel": "From the selected coastal hotel; exact journey to confirm",
+      "travel": "Long day trip from Kathaluwa. Get a road estimate before substituting this outing.",
       "distance": "~1 km walk",
       "pricePLN": 0,
       "why": "Horseshoe surf bay and cafés, a lovely lunch stop if not rushed.",
       "shot": "Wide cliff-to-bay shot.",
-      "downside": "An optional alternative for the coastal week, not a detour on the 27 December safari-transfer day. From Weligama it replaces part of the 26 December programme; a Tangalle hotel would require its own first-week activity plan.",
+      "downside": "A full alternative to the 26 December outing. Leave the 27 December safari transfer intact.",
       "photo": "https://wanderon-images.gumlet.io/blogs/new/2024/05/hirketiya.jpg",
       "source": "https://www.google.com/maps/search/?api=1&query=Hiriketiya+Beach+Sri+Lanka",
       "selected": false,
@@ -727,7 +741,7 @@
     {
       "id": "sinharaja",
       "name": "Sinharaja Rainforest guided walk",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Optional",
       "fit": "Full day",
       "duration": "4–5 h walking",
@@ -787,11 +801,11 @@
     {
       "id": "catamaran",
       "name": "Mirissa catamaran day cruise",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Optional",
       "fit": "Full day",
       "duration": "7 h on boat",
-      "travel": "20–40 min each way",
+      "travel": "Allow 40–65 min each way to Mirissa",
       "distance": "At sea",
       "pricePLN": 1281,
       "why": "Beautiful on calm water but a major cost; much can be replaced by beaches.",
@@ -807,11 +821,11 @@
     {
       "id": "palm",
       "name": "PALM designer pool pass",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Optional",
       "fit": "Before work / weekend",
       "duration": "2–4 h",
-      "travel": "~10–30 min each way from Ahangama/Weligama",
+      "travel": "Allow 15–30 min each way from Liya",
       "distance": "Local coastal outing",
       "pricePLN": 174,
       "why": "Very attractive design, but hotels already have pools.",
@@ -887,7 +901,7 @@
     {
       "id": "rockdinner",
       "name": "Dinner among the rocks",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "priority": "Optional",
       "fit": "After work",
       "duration": "2 h",
@@ -1056,10 +1070,10 @@
     {
       "id": "koggala",
       "name": "Koggala Lake kayak / lagoon outing",
-      "base": "Weligama / Gurubebila",
+      "base": "Kathaluwa / Ahangama",
       "fit": "Before work",
       "duration": "~2 h on water",
-      "travel": "~15–40 min each way from coastal hotel",
+      "travel": "Allow 10–25 min each way depending on the launch point",
       "distance": "Calm-water guided route",
       "pricePLN": 200,
       "why": "A mangrove-and-lagoon morning provides a different landscape without losing a full day to travel.",
@@ -1080,14 +1094,14 @@
       "isoDate": "2026-12-20",
       "weekday": "Sunday",
       "baseId": "coast",
-      "overnight": "Weligama / Gurubebila",
-      "title": "Arrival → Weligama / Gurubebila",
+      "overnight": "Liya Beach Ahangama · Kathaluwa",
+      "title": "Sharjah → Colombo → Liya Beach",
       "type": "Transfer",
-      "summary": "Beach base for the first seven nights.",
-      "detail": "Planned landing 13:45. Allow airport formalities and the coastal drive; check in, eat nearby and rest.",
-      "time": "Afternoon arrival; evening hotel check-in",
+      "summary": "Outbound flight and hotel confirmed. Airport car still needed.",
+      "detail": "Leave Gdańsk on 19 December at 20:50. Land in Sharjah at 06:10 and depart at 07:50. After the 13:45 Colombo arrival, allow for entry, bags and a local data connection. Take the expressway to Kathaluwa. Check in, test Wi-Fi and eat nearby.",
+      "time": "13:45 at CMB · target hotel arrival 17:30–19:00",
       "work": "Weekend / no planned work block",
-      "risk": "Flight and transfer times are planning assumptions. Arrange evening check-in.",
+      "risk": "Liya check-in closes at 22:00. Agree a delay plan with reception and a meeting point with the driver.",
       "activities": []
     },
     {
@@ -1095,14 +1109,14 @@
       "isoDate": "2026-12-21",
       "weekday": "Monday",
       "baseId": "coast",
-      "overnight": "Weligama / Gurubebila",
-      "title": "Local beach and work setup",
+      "overnight": "Liya Beach Ahangama · Kathaluwa",
+      "title": "Kathaluwa beach, PALM and a connection test",
       "type": "Before work",
-      "summary": "Start with the immediate neighbourhood.",
-      "detail": "Beach or pool, then test the room connection and mobile backup. Find the gym and confirm its hours.",
-      "time": "Local morning; workspace ready before lunch",
+      "summary": "Keep the first morning close to Liya.",
+      "detail": "Start on the beach by the hotel. Check PALM gym access for the week. Test an indoor call and hotspot before lunch. If needed, arrange a day pass and meeting pod at Café Ceylon in Kabalana.",
+      "time": "08:00–12:15 · ready by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "risk": "Buy coworking access during staffed hours. Confirm pod availability and backup power.",
       "activities": []
     },
     {
@@ -1110,12 +1124,12 @@
       "isoDate": "2026-12-22",
       "weekday": "Tuesday",
       "baseId": "coast",
-      "overnight": "Weligama / Gurubebila",
-      "title": "Mirissa viewpoints and beaches",
+      "overnight": "Liya Beach Ahangama · Kathaluwa",
+      "title": "Mirissa · Coconut Tree Hill and one beach",
       "type": "Before work",
-      "summary": "One focused coastal outing.",
-      "detail": "Coconut Tree Hill and one beach stop. Do not pack every Mirissa beach into the morning.",
-      "time": "~07:00–11:30 including travel",
+      "summary": "An early out-and-back from Kathaluwa.",
+      "detail": "Take a car east for Coconut Tree Hill, then pick one beach according to sea conditions. Leave Mirissa by 10:45 and have lunch near Liya.",
+      "time": "06:45–12:00 including travel",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
       "activities": [
@@ -1127,12 +1141,12 @@
       "isoDate": "2026-12-23",
       "weekday": "Wednesday",
       "baseId": "coast",
-      "overnight": "Weligama / Gurubebila",
+      "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Weligama surf morning",
       "type": "Before work",
-      "summary": "An easy local activity before calls.",
-      "detail": "Book a lesson suited to your level at Weligama Bay. This is Unduvap Poya; confirm class and gym hours.",
-      "time": "~07:30–10:30",
+      "summary": "One prearranged lesson at Weligama Bay.",
+      "detail": "Take a tuk-tuk or car from Liya. Aim for an 08:00 lesson, return to Kathaluwa for lunch. Confirm Poya-day hours and the surf conditions the evening before.",
+      "time": "07:00–11:30 including travel",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
       "activities": [
@@ -1144,12 +1158,12 @@
       "isoDate": "2026-12-24",
       "weekday": "Thursday",
       "baseId": "coast",
-      "overnight": "Weligama / Gurubebila",
-      "title": "Koggala lagoon or a flexible beach morning",
+      "overnight": "Liya Beach Ahangama · Kathaluwa",
+      "title": "Koggala Lake or the beach at Kabalana",
       "type": "Before work",
-      "summary": "A short outing with time to get back.",
-      "detail": "Choose an early guided lagoon trip only with a comfortable return before lunch. Otherwise stay local. Festive dinner timing depends on the selected hotel.",
-      "time": "~07:00–11:30",
+      "summary": "An easy morning west of the hotel.",
+      "detail": "Use an early guided lagoon trip with an agreed return. Switch to a local beach or the pool if weather or access is poor. Arrange a late dinner in advance for Christmas Eve.",
+      "time": "07:30–11:30",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
       "activities": [
@@ -1161,11 +1175,11 @@
       "isoDate": "2026-12-25",
       "weekday": "Friday",
       "baseId": "coast",
-      "overnight": "Weligama / Gurubebila",
+      "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Christmas beach morning and training",
       "type": "Before work",
-      "summary": "Keep the day relaxed.",
-      "detail": "Use the hotel and nearby beach. Work remains scheduled unless leave is arranged.",
+      "summary": "A short Christmas morning around Liya.",
+      "detail": "Beach and pool at Liya. Train only if the gym confirms Christmas opening. Keep lunch local and arrange dinner after 20:45.",
       "time": "Morning flexible",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
@@ -1176,12 +1190,12 @@
       "isoDate": "2026-12-26",
       "weekday": "Saturday",
       "baseId": "coast",
-      "overnight": "Weligama / Gurubebila",
+      "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Dalawella → Galle Fort at sunset",
       "type": "Weekend",
       "summary": "The substantial coastal sightseeing day.",
-      "detail": "Visit Dalawella / Wijaya in the morning, then Galle Fort later. Keep time for the ramparts around sunset and dinner before returning.",
-      "time": "Full day, with beach and meal breaks",
+      "detail": "Leave Liya for Dalawella or Wijaya in the morning. Continue west to Galle Fort for lunch, the lighthouse and sunset on the ramparts. Return to Liya after dinner and pack for the safari.",
+      "time": "Full Saturday · return to Liya after dinner",
       "work": "Weekend / no planned work block",
       "risk": "Allow a traffic/weather buffer. Keep meal and rest breaks in the day.",
       "activities": [
@@ -1194,13 +1208,13 @@
       "weekday": "Sunday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Coast → Yala safari → Ella",
+      "title": "Liya Beach → Yala safari → Ella",
       "type": "Transfer",
       "summary": "One full Sunday combines the safari and the hotel move.",
-      "detail": "Check out of the coastal hotel and travel with luggage to Yala. Take the afternoon safari, then continue by car to the Ella hotel for late check-in. Agree hotel-to-hotel drop-off, luggage storage during the safari and meal stops with the operator; no extra coastal detour.",
-      "time": "Full day; operator example ~11:45 pickup, 14:00–18:00 safari, ~20:15 Ella arrival",
+      "detail": "Check out by 11:00 for the proposed 11:30 car. Keep luggage in the driver’s vehicle while changing to the private jeep. Continue to the Ella hotel after the safari. Agree an arrival window allowing for delays and a meal stop.",
+      "time": "Operator example · 11:30 pickup → 14:00–18:00 safari → 20:15 Ella",
       "work": "Weekend / no planned work block",
-      "risk": "Advertised timings are estimates, not a confirmed 27 December booking. Allow an evening arrival buffer for the exact hotels and road conditions. Confirm the park gate, access and luggage arrangements; wildlife sightings are unpredictable.",
+      "risk": "The transfer is open. Verify the Liya pickup, afternoon cost with tickets, secure luggage, park access and late check-in in writing.",
       "activities": [
         "yala"
       ]
@@ -1558,13 +1572,13 @@
       "weekday": "Monday",
       "baseId": "colombo",
       "overnight": "Colombo seafront · districts 3 / 4",
-      "title": "One city morning · easy workday",
+      "title": "Colombo or departure · day 30",
       "type": "Before work",
-      "summary": "Choose a focused Colombo outing.",
-      "detail": "Fort/Pettah or one temple visit, then lunch and work. Keep dinner close to the hotel after 20:45.",
-      "time": "Morning outing; evening dinner",
-      "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "summary": "Return date to confirm before booking Colombo.",
+      "detail": "If leaving today, plan the airport ride around the confirmed flight. If authorised to stay longer, choose one city outing, then lunch and a quiet afternoon.",
+      "time": "Flight-dependent",
+      "work": "Only if travel and permission allow",
+      "risk": "Counting 20 December as day one, 18 January is day 30. Verify the permitted departure date on entry.",
       "activities": [
         "virticle"
       ]
@@ -1575,13 +1589,13 @@
       "weekday": "Tuesday",
       "baseId": "colombo",
       "overnight": "Colombo seafront · districts 3 / 4",
-      "title": "Final hotel morning · work · airport",
+      "title": "Optional final day · extended stay only",
       "type": "Before work",
-      "summary": "Keep the room for the entire day.",
-      "detail": "Gym or pool, packing and work until 20:45. Leave around 20:50 in a prebooked airport car. The paid night of 19 January is intentional.",
-      "time": "Airport car ~20:50; planned flight 02:40 next day",
-      "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "summary": "Requires permission beyond 30 days.",
+      "detail": "For a confirmed early 20 January departure, retain the room through the evening. Pack and leave for CMB at a time agreed with the driver. Skip this day if flying on 18 January.",
+      "time": "Airport pickup depends on the ticket",
+      "work": "Conditional on travel and permission",
+      "risk": "Book the final night only after confirming the flight and permission.",
       "activities": []
     },
     {
@@ -1590,13 +1604,13 @@
       "weekday": "Wednesday",
       "baseId": null,
       "overnight": "Return flight",
-      "title": "Return flight · CMB 02:40 → GDN 12:15",
+      "title": "Proposed return · flight open",
       "type": "Transfer",
-      "summary": "International travel day.",
-      "detail": "These are the carried-forward flight assumptions. Arrange work separately; do not rely on an exact landing time.",
-      "time": "Planned 02:40 CMB → 12:15 GDN",
+      "summary": "20 January is the longer route option.",
+      "detail": "Recalculate the final hotel and airport car around the actual flight. This date falls beyond a 30-day stay beginning 20 December.",
+      "time": "No confirmed departure time",
       "work": "International travel day · work arrangements required",
-      "risk": "Recheck the airline itinerary and airport reporting requirement.",
+      "risk": "Use this option only with valid permission for the full stay.",
       "activities": []
     }
   ],
@@ -1604,14 +1618,14 @@
     {
       "name": "CrossFit Ceylon at PALM",
       "baseId": "coast",
-      "location": "Weligama / Gurubebila",
-      "travel": "~10–30 min each way, hotel-dependent",
-      "distanceLabel": "~4–12 km each way",
+      "location": "Kathaluwa / Ahangama",
+      "travel": "Allow 15–30 min each way",
+      "distanceLabel": "~5–9 km from Liya, route-dependent",
       "roadKm": 0,
       "costPLN": 75,
       "costLabel": "~75 zł / two drop-ins; ~199 zł / two weekly open-gym passes",
       "equipment": "Strength and conditioning gym with open-gym access. Official prices: LKR3,000 drop-in or LKR8,000 weekly per person.",
-      "caveat": "One weekly open-gym pass each is the relevant coastal comparison now. Confirm current hours, equipment and the route from the actual hotel; choose a nearer Weligama gym if it saves daily travel.",
+      "caveat": "Three visits make a weekly open-gym pass worthwhile. Check Poya and Christmas hours. Classes have separate pricing.",
       "source": "https://crossfitceylon.com/palm/pricing/",
       "lat": 5.9886,
       "lon": 80.3823,
@@ -1620,14 +1634,14 @@
     {
       "name": "Anytime Fitzone · Weligama option",
       "baseId": "coast",
-      "location": "Weligama / Gurubebila",
-      "travel": "~5–30 min each way",
-      "distanceLabel": "Exact route from Weligama / Gurubebila hotel to check",
+      "location": "Kathaluwa / Ahangama",
+      "travel": "Allow 25–45 min each way",
+      "distanceLabel": "~11–15 km from Liya, route-dependent",
       "roadKm": 0,
       "costPLN": 26,
       "costLabel": "26 zł / two · provisional older allowance",
-      "equipment": "Free weights and machines; useful if the final coastal hotel is in Weligama.",
-      "caveat": "Choose the nearer suitable Weligama gym after selecting the hotel. Recheck visitor pass fees, equipment and Christmas hours.",
+      "equipment": "Free weights and machines. Pair with the Weligama surf outing.",
+      "caveat": "Check visitor fees and Poya hours before the ride. PALM is the closer option.",
       "source": "https://www.dailysweat.co/sri-lanka/weligama/anytime-fitzone-supplements-2eac6d",
       "lat": 5.972,
       "lon": 80.428,
@@ -1703,8 +1717,8 @@
       "destination": false
     }
   ],
-  "hotelIntro": "Target 300–500 zł per room night for two; up to 650 zł only for a clear upgrade. Prioritise a spacious, well-finished room with a sea-view balcony or a polished beach resort. A pool is optional; a photogenic one can add value. Breakfast is not used.",
-  "hotelNotes": "Choose the cheapest eligible rate that fits the room and cancellation needs. Room-only is preferred, but a cheaper rate with bundled breakfast is valid; breakfast adds no value. Prices count as dated offers only when they cover the current stay. Ella and Nuwara Eliya now need new six-night quotes; their earlier shorter-stay checks are historical evidence only. No room is held.",
+  "hotelIntro": "Liya Beach is booked. The remaining five bases are plans. Prioritise 300–500 zł per room for two, up to 650 zł for a clear upgrade. Check the room, location and workspace before committing.",
+  "hotelNotes": "The first two inland offers cover all six nights each. Confirm late check-in in Ella and a usable desk and connection at both. Prices may depend on account discounts. Breakfast adds no value to this plan.",
   "transport": {
     "intro": "Six overnight bases, with Yala visited during the Sunday transfer to Ella. Use cars for the longer journeys and the scenic train for the move to Nuwara Eliya. Times and distances are planning ranges; exact hotels, traffic and service changes affect them.",
     "trainTitle": "Saturday 2 January · Ella → Nanu Oya → Nuwara Eliya",
@@ -1737,8 +1751,8 @@
         "url": "https://www.slrailwayforum.com/ella-railway-station"
       },
       {
-        "label": "Coast → Yala → Ella · operator timing example",
-        "url": "https://safa.lk/guides/safari-from-mirissa-and-galle"
+        "label": "Ahangama → Yala → Ella · afternoon schedule",
+        "url": "https://safa.lk/transfers/ahangama-yala-ella"
       },
       {
         "label": "Safari transfers and luggage arrangements · independent operator",
@@ -1752,19 +1766,19 @@
     "transfers": [
       {
         "date": "20 Dec · Sun",
-        "leg": "CMB → Weligama / Gurubebila",
+        "leg": "CMB → Liya Beach, Kathaluwa",
         "mode": "Private car",
-        "distance": "~165–180 km",
-        "time": "About 3–4 h after airport formalities",
-        "work": "Arrival day; arrange evening check-in."
+        "distance": "~165–170 km via expressway",
+        "time": "13:45 landing · 2½–3 h on the road after airport exit",
+        "work": "Car open. Arrange pickup with flight tracking. Liya check-in ends at 22:00."
       },
       {
         "date": "27 Dec · Sun",
-        "leg": "Weligama / Gurubebila → Yala safari → Ella",
+        "leg": "Liya Beach → Yala safari → Ella",
         "mode": "Car or van + safari jeep + onward car",
-        "distance": "~240–290 km road, route-dependent, plus safari tracks",
-        "time": "Full day; advertised example 11:45 pickup → 14:00–18:00 safari → 20:15 Ella",
-        "work": "Sunday, with an evening arrival buffer. Confirm luggage handling and late hotel check-in; no Monday hotel move."
+        "distance": "~250–300 km by road plus park tracks",
+        "time": "Example · 11:30 pickup → 14:00–18:00 safari → 20:15 Ella",
+        "work": "Sunday. Confirm bags, park tickets and an evening check-in with delay margin."
       },
       {
         "date": "2 Jan · Sat",
@@ -1799,20 +1813,26 @@
         "work": "Weekend move; two normal workdays follow."
       },
       {
-        "date": "19 Jan · Tue",
+        "date": "Return date open",
         "leg": "Colombo → CMB",
-        "mode": "Prebooked airport car",
+        "mode": "Airport car to arrange",
         "distance": "~35–45 km",
-        "time": "About 45–90 min; depart ~20:50",
-        "work": "Keep the room through 20 January; planned flight at 02:40."
+        "time": "Allow 45–90 min on the road. Set pickup from the ticket.",
+        "work": "Check permitted stay before fixing the final nights."
       }
     ],
     "decisions": [
       {
+        "title": "Airport to Liya Beach",
+        "verdict": "Arrange · Sunday 20 December",
+        "detail": "Fabloos advertises LKR 19,500 for a sedan to Ahangama including tolls, parking and fuel. Confirm the Kathaluwa address, arrivals meeting point, luggage capacity, delay policy and final fare.",
+        "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/"
+      },
+      {
         "title": "Yala on the way to Ella",
         "verdict": "Default · Sunday 27 December",
-        "detail": "A private combined transfer keeps the safari and removes the Tissa hotel. Safa advertises approximately 11:45 Weligama pickup, 14:00–18:00 safari and 20:15 Ella arrival; allow delays and confirm the exact hotels, park gate, luggage handling and late check-in. No 27 December booking is held.",
-        "url": "https://safa.lk/guides/safari-from-mirissa-and-galle"
+        "detail": "Safa’s afternoon example leaves Ahangama at 11:30, visits Yala 14:00–18:00 and reaches Ella around 20:15. The advertised US$294.86 for two is labelled for the morning session. Request the afternoon total and reconfirm both addresses, bags and park fees.",
+        "url": "https://safa.lk/transfers/ahangama-yala-ella"
       },
       {
         "title": "A gentler safari Sunday",
@@ -1871,7 +1891,7 @@
           "value": "US$120"
         },
         {
-          "label": "Weligama delivery + collection",
+          "label": "Weligama delivery example only · request a Kathaluwa quote",
           "value": "US$75 + US$75"
         },
         {
@@ -1926,6 +1946,24 @@
     }
   },
   "hotelChecks": [
+    {
+      "name": "Liya Beach Ahangama",
+      "dates": "20–27 Dec · confirmed",
+      "result": "Deluxe Double Room with Side Sea View. Seven nights booked. The rate is settled in LKR at the property.",
+      "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html"
+    },
+    {
+      "name": "Su Casa Ella",
+      "dates": "27 Dec–2 Jan · six nights",
+      "result": "Six nights · 1,831 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Verify the total and cutoff time zone at checkout. No room held.",
+      "url": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Premier Villa",
+      "dates": "2–8 Jan · six nights",
+      "result": "Six nights · 1,480 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Check the cancellation time zone, room heating, worktop and Wi-Fi.",
+      "url": "https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
     {
       "name": "Country Homes Ella",
       "dates": "Historical: 28 Dec–2 Jan · 5 nights",
@@ -2059,12 +2097,6 @@
       "url": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
     },
     {
-      "name": "Liya Beach · Deluxe Side Sea View",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "2,865 zł displayed including taxes for two, loyalty rate. Only 23 m²; AC, balcony and desk listed. Non-refundable, pay property; work setup unverified.",
-      "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
       "name": "Sayura · Ocean View Super Deluxe",
       "dates": "20–27 Dec · 7 nights",
       "result": "4,334 zł displayed including taxes for two, loyalty rate. 37 m², sea balcony and desk listed; older room finish. Non-refundable.",
@@ -2109,84 +2141,13 @@
   ],
   "activitiesNote": "Selected activities contribute to the cash budget. Optional checkboxes do not move hotels or rewrite the calendar; a long outing replaces that day’s default. Yala is a stop during the 27 December transfer to Ella, not an overnight base. Overnight route alternatives are listed separately and are excluded from the default budget.",
   "firstStay": {
-    "title": "First hotel · three full-week rooms to compare",
-    "intro": "20–27 December 2026 · two adults · one room. These new options were displayed for all seven nights. Compare the bedroom as well as the view: none yet clears both the room-quality and work-setup requirements. The first hotel remains undecided.",
-    "budgetLabel": "Target: 300–500 zł per room / night.",
-    "budgetRule": "Up to 650 zł only for a clear upgrade. Breakfast adds no value. A photogenic pool is a bonus; the actual room, balcony and beach access matter more.",
-    "status": "Live room-table prices observed on 15 December, including displayed taxes and fees. No room is held. Final charges, allocated room and work suitability still need confirmation.",
-    "budgetNote": "The seven-night coastal budget is still an allowance. Observed room totals: Liya 2,865 zł; Mandala 3,603 zł; Sayura 4,334 zł. These comparison cards do not select a hotel or change the route. Choosing Hikkaduwa, Kathaluwa or Dalawella requires matching local outings and the 27 December Yala pickup. No extra hotel move is added.",
+    "title": "Seven nights at Liya Beach",
+    "intro": "20–27 December · Kathaluwa, Ahangama. One beach base through Christmas, then straight to Ella via Yala.",
+    "budgetLabel": "Booked for two.",
+    "budgetRule": "Deluxe Double Room with Side Sea View · one room, seven nights.",
+    "status": "Check in 14:00–22:00 on Sunday 20 December. Check out 08:00–12:00 on Sunday 27 December.",
+    "budgetNote": "The hotel is counted once at about 409 zł per night. The actual LKR amount depends on the hotel’s exchange rate on the day. The airport car and onward safari are separate.",
     "hotels": [
-      {
-        "checkIn": "2026-12-20",
-        "checkOut": "2026-12-27",
-        "dateLabel": "20–27 December 2026",
-        "nights": 7,
-        "approximatePLN": true,
-        "id": "mandala-sea-view",
-        "name": "Mandala Beach Hikkaduwa",
-        "area": "Hikkaduwa · Wewala beachfront",
-        "room": "Double Room with Sea View · 32 m²",
-        "totalPLN": 3603,
-        "nightlyPLN": 514.7142857142857,
-        "status": "Best new balcony find · indoor work setup unconfirmed",
-        "priceNote": "Displayed 3,603 zł including taxes and fees for two, seven nights. Public USD breakdown: US$735 + 18% VAT = US$867.30. Pay at the property; PLN is indicative. Breakfast is bundled and adds no value.",
-        "summary": "The ocean-facing balcony and outdoor soaking bath are the attraction. The actual bedroom is simple, with white furniture and a cement floor. Consider it for the view; room finish and workspace are compromises.",
-        "facts": [
-          {
-            "label": "Actual room",
-            "value": "32 m², king bed, AC and sea-view balcony. Both photographs belong to the available Double Room with Sea View category."
-          },
-          {
-            "label": "Beach / photos",
-            "value": "Direct beachfront with a reef surf break outside. The balcony bath is photogenic; the frontage is not a sheltered swimming lagoon. Confirm the elevated room shown in the gallery."
-          },
-          {
-            "label": "Work",
-            "value": "No proper indoor desk or backed work chair was shown or listed. The balcony has a small table and two chairs. In-room Wi-Fi performance, power backup and evening music remain unverified."
-          },
-          {
-            "label": "Terms",
-            "value": "Free cancellation shown until 20 December; no prepayment. Cash only. No compulsory Christmas supplement appeared, but the final total and cancellation time zone need confirmation."
-          },
-          {
-            "label": "Area fit",
-            "value": "This would make Hikkaduwa the first base: local beach/surf mornings and a Galle/Dalawella Saturday. Mirissa becomes a longer outing and the Yala transfer needs an earlier pickup."
-          }
-        ],
-        "checks": [
-          "Obtain a photo of a usable indoor table and backed chair, an internet test from the allocated room during the work period, and confirmation of backup power and music/noise.",
-          "Confirm the exact upper-floor balcony room and outdoor bath. The older official description says ground floor, while the available category gallery shows elevated balconies.",
-          "The observed cancellation cutoff was 20 December 2026 at 17:59. Confirm the time zone, cash payment currency, full tax-inclusive amount and any Christmas supplement before booking.",
-          "The new Booking listing has no review score yet. Older independent reviews concern the established property, not necessarily this allocated room. Nothing is reserved."
-        ],
-        "quoteUrl": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-        "quoteAction": "Recheck the seven-night room",
-        "officialUrl": "https://mandalabeach.lk/room-detail.php",
-        "photoSource": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-        "photoNote": "Exact Double Room with Sea View category: full bedroom and balcony. Allocation still needs confirmation.",
-        "photos": [
-          {
-            "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/940794168.jpg?k=ff1191630f68921b4725cf139e8a96f07604892ac14e56147f5c1a7e470abed6&o=",
-            "alt": "Mandala sea-view double bedroom with white furniture, patterned bedding and cement floor",
-            "label": "Actual bedroom · simple finish, no visible indoor desk"
-          },
-          {
-            "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/940793712.jpg?k=cd40db68dbdba75eeef24684bfcb47ac6a96d8fa5f654684e6ac960f100cde5c&o=",
-            "alt": "Mandala ocean-facing balcony with an outdoor round bath and two wooden chairs",
-            "label": "Actual category · ocean balcony and outdoor soaking bath"
-          }
-        ],
-        "sources": [
-          {
-            "label": "Dated room and terms",
-            "url": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-          },
-          {
-            "label": "Official room facilities",
-            "url": "https://mandalabeach.lk/room-detail.php"
-          }
-        ]
-      },
       {
         "checkIn": "2026-12-20",
         "checkOut": "2026-12-27",
@@ -2197,191 +2158,140 @@
         "name": "Liya Beach Ahangama",
         "area": "Kathaluwa · near Ahangama / Kabalana",
         "room": "Deluxe Double Room with Side Sea View · 23 m²",
-        "totalPLN": 2865,
-        "nightlyPLN": 409.2857142857143,
-        "status": "Lower-cost beachfront option · compact room",
-        "priceNote": "Displayed 2,865 zł including taxes and fees for two, seven nights, with the available loyalty discount. Pay at the property in USD; PLN is indicative. Breakfast is bundled and adds no value.",
-        "summary": "A bright room with AC, a balcony and side sea view, plus a small pool facing the beach. The actual quoted room is only 23 m². This is the lower-cost compromise, not a spacious suite or a large resort.",
+        "totalPLN": 2863,
+        "nightlyPLN": 409,
+        "status": "Booked · seven consecutive nights",
+        "priceNote": "Planning conversion for the full stay. The hotel settles in LKR at the rate on the payment date. Breakfast is included and optional.",
+        "summary": "Galle Road, Kathaluwa, Ahangama. Use this same room for the whole beach week, including Saturday after Galle.",
         "facts": [
           {
-            "label": "Actual room",
-            "value": "Deluxe Double with Side Sea View, 23 m², one king bed, AC, balcony and private bathroom. Do not substitute the hotel’s larger front-facing rooms when comparing this price."
+            "label": "Room",
+            "value": "Deluxe Double Room with Side Sea View · 23 m² · AC, balcony and private bathroom."
           },
           {
-            "label": "Beach / pool",
-            "value": "Direct Kathaluwa beachfront with an outdoor pool. Near Kabalana; Ahangama restaurants and Weligama/Mirissa need local transport. Side sea view is the offered category."
+            "label": "20 Dec · arrival",
+            "value": "Check-in 14:00–22:00. Aim for 17:30–19:00 after landing and the expressway drive. Contact the property if delayed."
           },
           {
-            "label": "Work / quality",
-            "value": "Desk and Wi-Fi are listed, but the usable table surface, backed chair, room connection and road noise need confirmation. The live overall Booking score was 7.9/10 from 66 reviews."
+            "label": "27 Dec · checkout",
+            "value": "08:00–12:00. Settle by 11:00 if taking the proposed 11:30 safari pickup."
           },
           {
-            "label": "Terms",
-            "value": "Non-refundable, no prepayment needed, pay at the property. Check the final allocated room, tax-inclusive amount and any Christmas charge before committing."
+            "label": "Internet backup",
+            "value": "Café Ceylon at Kabalana offers fibre, two meeting pods and a generator on request from 09:00 to 22:00. Full day LKR 2,550 per person. Buy access during staffed hours."
           },
           {
-            "label": "Area fit",
-            "value": "The closest of these three options to the provisional south-coast activity plan. Use local Kabalana/Ahangama mornings and group the Mirissa outing; recalculate travel from the actual hotel."
+            "label": "Gym",
+            "value": "PALM open gym costs LKR 3,000 per visit or LKR 8,000 for seven days per person. A weekly pass wins at three visits. Verify holiday hours."
           }
         ],
         "checks": [
-          "Confirm the exact Side Sea View room and balcony. The gallery labels the shown bedroom with this category; the room’s 23 m² size remains the relevant limit.",
-          "Ask for the actual desk/chair photo, a room internet test and power-backup information. Generic free Wi-Fi is not evidence that work calls will be reliable.",
-          "The observed total uses a loyalty rate, so another session can show a different price. Verify two adults, seven nights, all taxes and festive charges. This rate is non-refundable.",
-          "No room-only rate was displayed. Breakfast receives no value in the comparison. Nothing is reserved."
+          "Ask for a quiet room with a usable table and backed chair. Test video calls and a mobile hotspot on arrival.",
+          "Dates are fixed. Check the reservation terms before any change. Agree the local-currency total with reception.",
+          "For the Sunday transfer, agree where the bags stay during the safari and confirm late arrival at the Ella hotel."
         ],
-        "quoteUrl": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-        "quoteAction": "Recheck the seven-night room",
+        "quoteUrl": "https://www.google.com/maps/search/?api=1&query=Liya+Beach+Kathaluwa+Ahangama+Sri+Lanka",
+        "quoteAction": "Open Liya on the map",
         "officialUrl": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html",
-        "photoSource": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-        "photoNote": "Bedroom labelled Deluxe Double Room with Side Sea View in the live gallery; second image shows the property pool.",
+        "photoSource": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html",
+        "photoNote": "Side sea view room category and shared beachfront pool. Exact room allocation can vary.",
         "photos": [
           {
             "url": "https://xx.bstatic.com/xdata/images/hotel/max1024/783011095.jpg?k=38d20f462ac3bd181858b57b92d032abbddc7db87b1d43a4f32843d68cb879c3&o=",
-            "alt": "Liya available side-sea-view category with white bed, blue accents and balcony doors",
-            "label": "Actual available category · 23 m² side sea view"
+            "alt": "Liya side sea view double room with balcony doors",
+            "label": "Booked category · side sea view"
           },
           {
             "url": "https://xx.bstatic.com/xdata/images/hotel/max1024/783011129.jpg?k=55af597250fd8639129bd6459b7655153a4cead7b58c871a87df213ac10756a5&o=",
             "alt": "Liya small outdoor pool beside the beach and palm trees",
-            "label": "Property pool and beach · not a private room pool"
+            "label": "Beachfront pool"
           }
         ],
         "sources": [
           {
-            "label": "Dated room, reviews and terms",
-            "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-          }
-        ]
-      },
-      {
-        "checkIn": "2026-12-20",
-        "checkOut": "2026-12-27",
-        "dateLabel": "20–27 December 2026",
-        "nights": 7,
-        "approximatePLN": true,
-        "id": "sayura-ocean-super-deluxe",
-        "name": "Sayura Beach Hotel",
-        "area": "Dalawella · Unawatuna",
-        "room": "Ocean View Super Deluxe · 37 m²",
-        "totalPLN": 4334,
-        "nightlyPLN": 619.1428571428571,
-        "status": "Larger conventional room · strong view, older finish",
-        "priceNote": "Displayed 4,334 zł including taxes and fees for two, seven nights, with the available loyalty discount. Pay at the property in USD; PLN is indicative. Breakfast is bundled and adds no value.",
-        "summary": "A 37 m² king room with a real sea-facing balcony, AC and a listed desk, directly on Dalawella Beach. The room is more conventional and dated than the resort upgrade being sought; the view and location are its strongest features.",
-        "facts": [
-          {
-            "label": "Actual room",
-            "value": "Ocean View Super Deluxe, 37 m², one king bed, AC, private balcony and sea view."
+            "url": "https://www.cafeceylon.lk/coworking-space",
+            "label": "Café Ceylon passes"
           },
           {
-            "label": "Beach / pool",
-            "value": "Direct Dalawella beach access, near the reef and turtle-viewing area; swimming conditions vary. The shared partly covered pool is functional, not a signature infinity-pool attraction."
-          },
-          {
-            "label": "Work / quality",
-            "value": "Desk, Wi-Fi and soundproofing are listed. Confirm the allocated room’s chair, upload speed, backup power and quiet. The live Booking score was 8.0/10 from 267 reviews."
-          },
-          {
-            "label": "Terms",
-            "value": "Non-refundable, no prepayment needed, pay at the property. Confirm the complete amount, Christmas charges and assigned upper-floor sea view."
-          },
-          {
-            "label": "Area fit",
-            "value": "Best for Dalawella, Unawatuna and Galle mornings. Weligama/Mirissa would be a planned longer outing, with the first-week activity schedule adjusted to this base."
-          }
-        ],
-        "checks": [
-          "The recommended two-adult rate displayed 4,334 zł for seven nights. Recheck occupancy and the final total before booking.",
-          "Request current room and desk/chair photos, a room internet test, power-backup information and the exact balcony/floor allocation.",
-          "The old Expedia channel did not accept reservations, but the live Booking search did show this seven-night room. Availability is channel-specific and can change.",
-          "This is a non-refundable loyalty rate. Confirm the full charge including any festive supplement. No room-only rate was displayed and nothing is reserved."
-        ],
-        "quoteUrl": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-        "quoteAction": "Recheck the seven-night room",
-        "officialUrl": "https://www.sayurabeachhotel.com/Ocean%20View%20Super%20Double.php",
-        "photoSource": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-        "photoNote": "Both images are from the quoted Ocean View Super Deluxe category.",
-        "photos": [
-          {
-            "url": "https://xx.bstatic.com/xdata/images/hotel/max500/80229482.jpg?k=a5c8eb67228d00bb7f06900efb95ea4d5678507053b67ebe10561dbd24261dfd&o=",
-            "alt": "Sayura Ocean View Super Deluxe bedroom with wooden furniture and armchair",
-            "label": "Actual 37 m² room · conventional, older styling"
-          },
-          {
-            "url": "https://xx.bstatic.com/xdata/images/hotel/max500/80229405.jpg?k=1f3d515185c001f455207e0bcd9fba05245ab3bc7251874763e4be143ae29f0e&o=",
-            "alt": "Sayura sea-facing balcony with outdoor furniture above Dalawella Beach",
-            "label": "Actual room category · sea-facing balcony"
-          }
-        ],
-        "sources": [
-          {
-            "label": "Dated room and terms",
-            "url": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-          },
-          {
-            "label": "Official room facilities",
-            "url": "https://www.sayurabeachhotel.com/Ocean%20View%20Super%20Double.php"
+            "url": "https://crossfitceylon.com/palm/pricing/",
+            "label": "PALM gym prices"
           }
         ]
       }
     ],
-    "daysTitle": "First week · one coastal hotel, then Yala → Ella",
-    "workNote": "Work remains 14:45–20:45 on weekdays; return by 12:45. Keep one coastal room through Saturday night and make the hotel move on Sunday 27 December. These outings assume Weligama / Gurubebila; adjust local journeys once the actual coastal area is chosen.",
+    "daysTitle": "The first week from Liya",
+    "workNote": "Return by 12:45 on weekdays. Keep 14:45–20:45 free. Use the local mornings for the gym and beach.",
     "days": [
       {
         "date": "20 Dec",
         "weekday": "Sunday",
-        "title": "Arrive and settle into one coastal hotel",
-        "detail": "Allow the airport formalities and drive, eat nearby and rest. The same room should cover every night through 26 December."
+        "title": "Sharjah → Colombo → Liya Beach",
+        "detail": "Leave Gdańsk on 19 December at 20:50. Land in Sharjah at 06:10 and depart at 07:50. After the 13:45 Colombo arrival, allow for entry, bags and a local data connection. Take the expressway to Kathaluwa. Check in, test Wi-Fi and eat nearby."
       },
       {
         "date": "21 Dec",
         "weekday": "Monday",
-        "title": "Beach, local gym and work setup",
-        "detail": "Keep the first morning local and test the room connection and mobile backup before the work block."
+        "title": "Kathaluwa beach, PALM and a connection test",
+        "detail": "Start on the beach by the hotel. Check PALM gym access for the week. Test an indoor call and hotspot before lunch. If needed, arrange a day pass and meeting pod at Café Ceylon in Kabalana."
       },
       {
-        "date": "22–25 Dec",
-        "weekday": "Tuesday–Friday",
-        "title": "One short coastal outing each morning",
-        "detail": "From Weligama: separate Mirissa viewpoints, a surf lesson and a Koggala lagoon outing, with flexible beach/gym time. Return before lunch. No breakfast stop is scheduled."
+        "date": "22 Dec",
+        "weekday": "Tuesday",
+        "title": "Mirissa · Coconut Tree Hill and one beach",
+        "detail": "Take a car east for Coconut Tree Hill, then pick one beach according to sea conditions. Leave Mirissa by 10:45 and have lunch near Liya."
+      },
+      {
+        "date": "23 Dec",
+        "weekday": "Wednesday",
+        "title": "Weligama surf morning",
+        "detail": "Take a tuk-tuk or car from Liya. Aim for an 08:00 lesson, return to Kathaluwa for lunch. Confirm Poya-day hours and the surf conditions the evening before."
+      },
+      {
+        "date": "24 Dec",
+        "weekday": "Thursday",
+        "title": "Koggala Lake or the beach at Kabalana",
+        "detail": "Use an early guided lagoon trip with an agreed return. Switch to a local beach or the pool if weather or access is poor. Arrange a late dinner in advance for Christmas Eve."
+      },
+      {
+        "date": "25 Dec",
+        "weekday": "Friday",
+        "title": "Christmas beach morning and training",
+        "detail": "Beach and pool at Liya. Train only if the gym confirms Christmas opening. Keep lunch local and arrange dinner after 20:45."
       },
       {
         "date": "26 Dec",
         "weekday": "Saturday",
-        "title": "Dalawella and Galle Fort",
-        "detail": "Use the full day for the main coastal sightseeing outing and return to the same hotel. No Saturday checkout or extra one-night hotel is planned."
+        "title": "Dalawella → Galle Fort at sunset",
+        "detail": "Leave Liya for Dalawella or Wijaya in the morning. Continue west to Galle Fort for lunch, the lighthouse and sunset on the ramparts. Return to Liya after dinner and pack for the safari."
       },
       {
         "date": "27 Dec",
         "weekday": "Sunday",
-        "title": "Coast → Yala safari → Ella",
-        "detail": "Combine the move inland with the afternoon safari. Arrange luggage handling, the final Ella hotel drop-off and late check-in. The full day includes an evening drive; timings depend on the exact coastal hotel."
-      },
-      {
-        "date": "28 Dec",
-        "weekday": "Monday",
-        "title": "Easy morning in the Ella room",
-        "detail": "No hotel move today. Rest after the safari-transfer day, check the work setup and keep any outing nearby."
+        "title": "Liya Beach → Yala safari → Ella",
+        "detail": "Check out by 11:00 for the proposed 11:30 car. Keep luggage in the driver’s vehicle while changing to the private jeep. Continue to the Ella hotel after the safari. Agree an arrival window allowing for delays and a meal stop."
       }
     ],
-    "daysNote": "The calendar below still uses Weligama/Gurubebila as its provisional activity base. These three room alternatives would require a local itinerary adjustment after selection. Keep the 20–27 December stay in one hotel.",
+    "daysNote": "All rides and experiences remain to be arranged. Recheck sea conditions and holiday opening times.",
     "sources": [
       {
-        "label": "Mandala room",
-        "url": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+        "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
+        "label": "Airport sedan"
       },
       {
-        "label": "Liya room",
-        "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+        "url": "https://www.cafeceylon.lk/coworking-space",
+        "label": "Café Ceylon"
       },
       {
-        "label": "Sayura room",
-        "url": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+        "url": "https://crossfitceylon.com/palm/pricing/",
+        "label": "PALM gym"
+      },
+      {
+        "url": "https://safa.lk/transfers/ahangama-yala-ella",
+        "label": "Safari transfer"
       }
     ],
-    "budgetTitle": "First hotel undecided · 3,500 zł allowance retained"
+    "budgetTitle": "First week · approximately 2,863 zł for two",
+    "eyebrow": "First hotel · confirmed"
   },
   "hotelPrinciples": [
     {
@@ -2404,7 +2314,7 @@
       {
         "date": "26–27 Dec",
         "title": "Coastal day + Yala",
-        "detail": "Galle and Dalawella on Saturday; coast → Yala afternoon safari → Ella on Sunday, with an evening hotel arrival."
+        "detail": "Return to Liya after Dalawella and Galle on Saturday. Check out Sunday morning for the proposed 11:30 transfer via Yala to Ella."
       },
       {
         "date": "2–3 Jan",
@@ -2422,7 +2332,7 @@
         "detail": "Ancient city on Saturday, then an unhurried Sunday move towards the airport."
       }
     ],
-    "weekdayRule": "Friday 8 January is the only weekday hotel change. Confirm an early room and tested workspace at Nallathanniya before booking. Ordinary outings aim to return by 12:45; work is 14:45–20:45 local. Monday 28 December and Wednesday 6 January are now settled mornings.",
+    "weekdayRule": "Protect 14:45–20:45 local and aim to be back by 12:45. Confirm permission for planned work before relying on these blocks. The only weekday hotel move is Friday 8 January. Arrange an early room or quiet workspace at Nallathanniya.",
     "eveningRule": "After-work plans begin after 20:45: dinner, nearby walks and hotel facilities if open. Sunsets and daytime nature experiences belong before work or on weekends."
   },
   "newYear": {
@@ -2430,7 +2340,7 @@
     "intro": "Keep the same Ella hotel, have an easy morning and celebrate nearby after work. The event is real; late admission still needs written approval.",
     "venue": "Ravana Pool Club · 2.5 km from central Ella",
     "event": "Lost Horizon",
-    "status": "31 December 2026 confirmed · late entry unconfirmed",
+    "status": "Event advertised · tickets open · late entry unconfirmed",
     "experience": "DJs, live performances and midnight fireworks in a mountain-side venue. Opening is 17:00; plan a separate daytime visit if you want the daylight mountain-and-pool photograph.",
     "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
     "photoAlt": "Official Lost Horizon New Year’s Eve event poster from Ravana Pool Club’s 31 December 2026 booking calendar",
@@ -2489,5 +2399,70 @@
         }
       ]
     }
+  },
+  "checkDate": "15–16 December 2026",
+  "bookingPlan": {
+    "title": "Bookings and next steps",
+    "asOf": "16 December 2026",
+    "confirmed": [
+      {
+        "label": "19–20 Dec · outbound confirmed",
+        "title": "Gdańsk → Sharjah → Colombo",
+        "detail": "20:50 GDN → 06:10 SHJ the next morning. Connect in 1 h 40 min. Depart 07:50 and land at CMB at 13:45. All times local.",
+        "url": "https://www.airarabia.com/check-in/online-check-in",
+        "action": "Air Arabia check-in"
+      },
+      {
+        "label": "20–27 Dec · hotel confirmed",
+        "title": "Liya Beach Ahangama",
+        "detail": "Seven nights in Kathaluwa. Deluxe Double with Side Sea View. Check in by 22:00 and check out by noon.",
+        "url": "#first-hotel",
+        "action": "First week at Liya"
+      }
+    ],
+    "next": [
+      {
+        "when": "Before flying",
+        "title": "Set the return date",
+        "detail": "Check entry approval for both, return tickets and permission for planned activities. Day 30 falls on 18 January counting arrival as day one. The 20 January option needs longer permission.",
+        "url": "https://eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US",
+        "action": "Entry requirements"
+      },
+      {
+        "when": "20 Dec",
+        "title": "Arrange the airport car",
+        "detail": "Ask for flight tracking and direct drop-off at Liya. A sedan is advertised at LKR 19,500 including tolls, fuel and parking. Confirm the price and pickup point.",
+        "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
+        "action": "Airport transfer"
+      },
+      {
+        "when": "27 Dec–2 Jan",
+        "title": "Reserve Ella first",
+        "detail": "Su Casa Ella · 1,831 zł for six nights when checked. Get agreement for an evening arrival after Yala. Confirm late NYE entry before buying tickets.",
+        "url": "#hotel-base-ella",
+        "action": "Ella room and terms"
+      },
+      {
+        "when": "27 Dec",
+        "title": "Connect Liya to Ella via Yala",
+        "detail": "Proposed 11:30 pickup, 14:00–18:00 safari, Ella around 20:15. Ask for the afternoon total including both hotels, luggage, jeep and park tickets.",
+        "url": "https://safa.lk/transfers/ahangama-yala-ella",
+        "action": "Ahangama safari route"
+      },
+      {
+        "when": "2–8 Jan",
+        "title": "Pair the train with Nuwara Eliya",
+        "detail": "Check Ella → Nanu Oya seats for Saturday 2 January. Premier Villa showed 1,480 zł for six nights. Keep a road transfer as backup.",
+        "url": "https://seatreservation.railway.gov.lk/mtktwebslr/",
+        "action": "Rail reservations"
+      },
+      {
+        "when": "8 Jan onward",
+        "title": "Confirm the hill and city stays",
+        "detail": "Prioritise an early Friday workspace at Nallathanniya, then seven nights near Sigiriya. Set Colombo dates once the return flight is fixed.",
+        "url": "#hotel-base-nallathanniya",
+        "action": "Remaining hotels"
+      }
+    ]
   }
 }

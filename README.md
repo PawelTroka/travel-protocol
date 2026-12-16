@@ -1,10 +1,10 @@
 # Travel Protocol
 
-## Sri Lanka · 19 December 2026–20 January 2027
+## Sri Lanka · 19 December 2026 departure · return open
 
 **[Open the Sri Lanka trip website](https://paweltroka.github.io/travel-protocol/sri-lanka/)** — a photo itinerary with daily plans, hotel comparisons, gyms, interactive maps, New Year’s Eve and a complete editable budget for two.
 
-[Read the itinerary in Markdown](sri-lanka/README.md) · [Hotel comparison](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotels) · [Map](https://paweltroka.github.io/travel-protocol/sri-lanka/#route) · [Budget](https://paweltroka.github.io/travel-protocol/sri-lanka/#budget)
+[Bookings and next steps](https://paweltroka.github.io/travel-protocol/sri-lanka/#bookings) · [Read the itinerary in Markdown](sri-lanka/README.md) · [Hotel comparison](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotels) · [Map](https://paweltroka.github.io/travel-protocol/sri-lanka/#route) · [Budget](https://paweltroka.github.io/travel-protocol/sri-lanka/#budget)
 
 ## Prepare for the trip
 

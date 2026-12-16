@@ -43,3 +43,17 @@ main{max-width:1410px;padding:24px clamp(15px,3.8vw,60px) 80px;margin:auto}.sect
 .area-plan{margin:28px 0}.area-plan>p{margin:10px 0 16px;color:var(--mute);font-size:13px}.weekend-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.weekend-grid .panel{padding:18px}.weekend-grid h4{font:20px/1.2 Georgia,serif;margin:9px 0}.weekend-grid p,.area-rules p{font-size:12px;margin:0}.area-rules{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:18px 0 25px}.overnight{font-size:12px;color:var(--mute);margin-bottom:13px}.hotel-principles{margin:20px 0}.hotel-principles h3{font-size:22px;margin-bottom:10px}.hotel-principles p{font-size:13px;margin:0}.nye-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}.nye-poster img{aspect-ratio:auto;max-height:520px;object-fit:contain;background:#151e22}.nye-poster h3{margin:8px 0}.nye-poster .inside{padding:22px}.nye-details h3{font-size:25px;margin-bottom:12px}.nye-price{font:27px/1.2 Georgia,serif;margin-bottom:12px}.nye-details>p{font-size:13px}.nye-details .warntext p{margin:6px 0 0}.nye-details summary{cursor:pointer;font-size:13px;font-weight:700}.nye-details details p{font-size:12px}.nye-backup{margin-top:18px}.nye-backup h3{margin:8px 0 12px;font-size:24px}.nye-backup p{font-size:13px}.nye-backup .small{font-size:12px}.nye-layout a{overflow-wrap:anywhere}
 @media(max-width:950px){.weekend-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.nye-layout,.area-rules{grid-template-columns:1fr}.nye-poster img{max-height:440px}.weekend-grid{gap:9px}.weekend-grid .panel{padding:13px}.weekend-grid h4{font-size:18px}.area-rules{gap:10px}.hotel-principles{grid-template-columns:1fr}.nye-details,.nye-backup{padding:18px}}
+
+/* Booking overview and the settled opening stay */
+#bookings .booking-item{display:flex;flex-direction:column;min-width:0}
+#bookings h3{margin:8px 0;font-size:21px;line-height:1.2}
+#bookings p{margin:0 0 12px}
+#bookings .links{margin-top:auto}
+#bookings .booked-items article{border-top:4px solid var(--forest);background:#eff4ed}
+#bookings .pending-title{margin:26px 0 14px}
+#bookings .pending-items{grid-template-columns:repeat(3,minmax(0,1fr))}
+#bookings .pending-items .caps{color:#8e482c}
+.first-hotel-grid.one-stay .first-days{margin:0;min-width:0}
+.one-stay .first-hotel-card .first-hotel-status{background:#e2eee6;color:#184833}
+@media(max-width:900px){#bookings .pending-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:670px){#bookings .pending-items,#bookings .booked-items,.first-hotel-grid.one-stay{grid-template-columns:1fr}}

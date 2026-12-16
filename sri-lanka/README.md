@@ -1,8 +1,22 @@
 # Sri Lanka for two
 
-**[Open the interactive guide](https://paweltroka.github.io/travel-protocol/sri-lanka/)** · [New Year’s Eve](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year) · [First hotel](https://paweltroka.github.io/travel-protocol/sri-lanka/#first-hotel) · [Compare destinations](https://paweltroka.github.io/travel-protocol/itineraries/)
+**[Open the interactive guide](https://paweltroka.github.io/travel-protocol/sri-lanka/)** · [Bookings and next steps](https://paweltroka.github.io/travel-protocol/sri-lanka/#bookings) · [New Year’s Eve](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year) · [First hotel](https://paweltroka.github.io/travel-protocol/sri-lanka/#first-hotel) · [Compare destinations](https://paweltroka.github.io/travel-protocol/itineraries/)
 
-19 December 2026–20 January 2027 · Arrival 20 December · **31 paid hotel nights, six stays, five hotel changes** · Updated 15 December 2026.
+Updated 16 December 2026 · Outbound flight and Liya Beach confirmed · Return date open.
+
+## Bookings and next steps
+
+| When | Status | What to do |
+| --- | --- | --- |
+| 19–20 Dec | **Outbound confirmed** | Gdańsk 20:50 → Sharjah 06:10 next morning. Depart 07:50 → Colombo 13:45. All times local. [Air Arabia check-in](https://www.airarabia.com/check-in/online-check-in) |
+| 20–27 Dec | **Liya Beach confirmed** | Seven nights in Kathaluwa. Arrange a [car from CMB](https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/) and contact the hotel if arrival slips past 22:00. |
+| Before departure | **Return open** | Verify both travellers’ [entry requirements](https://eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US) and confirmed return tickets. Counting 20 December as day one gives 18 January as day 30. A 20 January flight needs permission for a longer stay. Verify [permitted activities](https://www.immigration.gov.lk/pages_e.php?id=61) separately. |
+| 27 Dec | Open | Confirm [Su Casa Ella](https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) can accept a late arrival, then agree the [afternoon Yala transfer](https://safa.lk/transfers/ahangama-yala-ella) with luggage, jeep and park admission. |
+| 31 Dec | Open | Get written agreement for entry after 21:00 before buying tickets. |
+| 2 Jan | Open | Check [Ella → Nanu Oya seats](https://seatreservation.railway.gov.lk/mtktwebslr/) and [Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) for six nights. |
+| 8 Jan onward | Open | Arrange early access at Nallathanniya, then the Sigiriya week. Fix Colombo once the departure is settled. |
+
+The full route below keeps the 31-night option through 20 January. If flying on 18 January, plan one Colombo night starting 17 January and adjust the airport pickup.
 
 ## The areas and dates
 
@@ -10,20 +24,20 @@ Stay in one coastal hotel for the first week, then combine the Yala safari with 
 
 | Stay / check-out | Area | Nights | Why stay here |
 | --- | --- | ---: | --- |
-| 20 Dec–27 Dec | **Weligama / Gurubebila** | 7 | One hotel for the full beach week. Weligama is the provisional area for surf, Mirissa and the Saturday Galle/Dalawella outing. Choose a suitable seven-night room before fixing transfers. |
+| 20 Dec–27 Dec | **Kathaluwa / Ahangama** | 7 | Liya Beach booked. Keep local mornings for Kabalana and Koggala. Go east for Mirissa and Weligama and west for Saturday in Dalawella and Galle. |
 | 27 Dec–2 Jan | **Ella** | 6 | Coast → afternoon Yala safari → Ella on Sunday, then a light Monday morning. Keep one room through New Year; Nine Arch Bridge and Little Adam’s Peak have separate mornings. |
 | 2 Jan–8 Jan | **Nuwara Eliya / Lake Gregory** | 6 | Saturday scenic train, Sunday Horton Plains, then four ordinary work mornings for tea landscapes, the town and rest. Premier Villa is a town option, not directly beside the lake. |
 | 8 Jan–10 Jan | **Nallathanniya / Adam’s Peak** | 2 | Keep the same room through Saturday night. Friday work needs a quiet desk and tested connection; Saturday is for the sunrise climb and recovery. Stay close to the Nallathanniya / Dalhousie Bridge. |
 | 10 Jan–17 Jan | **Sigiriya village / nearby outskirts** | 7 | Seven nights near Sigiriya’s rocks and restaurants. Lion Rock, Pidurangala, Dambulla and a private morning elephant safari fit workdays; Polonnaruwa gets Saturday. Summer is a previously priced budget fallback, with chair and internet still to verify. |
-| 17 Jan–20 Jan | **Colombo seafront · districts 3 / 4** | 3 | Arrive on Sunday, enjoy two city mornings and nearby evening restaurants, then keep the Tuesday room until the airport car after work. |
+| 17 Jan–20 Jan | **Colombo seafront · provisional** | 3 | The longer option requires valid permission. For a return on 18 January, keep only the night of 17 January. |
 
-**Work is 14:45–20:45 Sri Lanka / 10:15–16:15 Poland, Monday–Friday.** Return from ordinary outings by 12:45. The five hotel changes fall on 27 December, 2 January, 8 January, 10 January and 17 January. **Only Friday 8 January is a weekday move:** confirm an early room or quiet workspace and tested connection at Nallathanniya. After-work plans are nearby dinners and nightlife. Sunsets and daytime nature visits belong before work or on weekends. Public holidays are not assumed leave.
+**Weekday planning window** · 14:45–20:45 Sri Lanka / 10:15–16:15 Poland, subject to permission for planned work. Return by 12:45. Friday 8 January is the only weekday move, so confirm early room access and a tested connection at Nallathanniya.
 
-**The trade-off is one full safari-and-transfer Sunday.** [Safa](https://safa.lk/guides/safari-from-mirissa-and-galle) advertises Weligama/Mirissa pickup around 11:45, Yala safari 14:00–18:00 and Ella arrival around 20:15. These are operator estimates, not a confirmed schedule for the selected hotels. [Shehan Safari](https://www.yalasafari.lk/safari-tours-with-transit/) also offers the combined transfer with luggage. Confirm hotel-to-hotel transport, secure bags during the safari and late check-in. Keep Monday morning easy.
+[Safa’s Ahangama route](https://safa.lk/transfers/ahangama-yala-ella) shows pickup around **11:30**, safari 14:00–18:00 and Ella arrival around 20:15. The headline price covers the morning session. Request the all-in afternoon price with both hotels and a delay margin.
 
 **Gentler alternative:** retain Tissamaharama for 27–28 December and start Ella on 28 December. That creates seven hotels and a Monday morning transfer; it is a separate alternative, outside the six-hotel budget and calendar. Castlereagh remains an optional short scenic stop on 8 January if the actual route and work deadline allow it.
 
-The flight assumptions remain GDN 19 Dec 20:50 → CMB 20 Dec 13:45, and CMB 20 Jan 02:40 → GDN 20 Jan 12:15. These are carried-forward itinerary assumptions, not held tickets. Keep the Colombo room through the night of 19 January, then leave for the airport around 20:50. Arrange work separately for the international return day.
+The outbound is confirmed. The airport transfer, inland accommodation, experiences, train and return flight remain open.
 
 ## New Year’s Eve · Lost Horizon in Ella
 
@@ -39,35 +53,24 @@ Arrange food and a return car/tuk-tuk separately. The [venue](https://www.ravana
 
 The editable budget includes a **500 zł extra evening allowance for two**, not a quoted all-inclusive NYE package. Ordinary meals and local transport have separate budget lines. Old articles quoting LKR 5,000 describe 31 December 2025, so those prices and inclusions are excluded.
 
-## First hotel · three full-week rooms to compare
+## Liya Beach Ahangama · confirmed
 
-**20–27 December 2026 · two adults · seven nights in one room. Target 300–500 zł/night; up to 650 zł only for a clear upgrade.** The previous Golden Pearl, Oceanfront and Kingfisher cards have been removed from the shortlist. The first hotel remains undecided: none of the new options is yet fully validated for both room quality and reliable work.
+**20–27 December · Deluxe Double Room with Side Sea View · 23 m² · 2 adults.** Check-in 14:00–22:00, checkout 08:00–12:00. Estimate **2,863 zł for seven nights**. The property settles in LKR at the rate on the day.
 
-| Actual available room | Displayed total / nightly | Why consider it | Main compromise |
-| --- | ---: | --- | --- |
-| **[Mandala Beach Hikkaduwa — Double Room with Sea View](https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN)** | **3,603 zł / ~515 zł** | **32 m²**, king bed, AC, real ocean-facing balcony and outdoor soaking bath; beachfront | Simple bedroom. No proper indoor desk or work chair established; room internet and evening music need checking. **Cash only.** |
-| **[Liya Beach Ahangama — Deluxe Double with Side Sea View](https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN)** | **2,865 zł / ~409 zł** | Bright room, balcony, direct beach access and a small attractive pool; desk and AC listed | Only **23 m²**, side sea view, **7.9/10** from 66 live reviews. A compact value option, not a spacious suite. |
-| **[Sayura Beach — Ocean View Super Deluxe](https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN)** | **4,334 zł / ~619 zł** | **37 m²**, king bed, AC, desk listed, real sea balcony and direct Dalawella beach access | Older conventional room finish, **8.0/10** from 267 live reviews; work setup still unverified. |
+- [Liya on the map](https://www.google.com/maps/search/?api=1&query=Liya+Beach+Kathaluwa+Ahangama+Sri+Lanka) · Galle Road, Kathaluwa. Leave time after landing for entry, luggage and a data connection.
+- [Café Ceylon, Kabalana](https://www.cafeceylon.lk/coworking-space) · Fibre, two call pods and generator backup on request during 09:00–22:00. Day pass LKR 2,550. Buy access during staffed hours.
+- [PALM open gym](https://crossfitceylon.com/palm/pricing/) · LKR 3,000 per visit or 8,000 for the week per person. Check holiday hours.
 
-Prices were observed in the live room tables on **15 December 2026**, for the exact full week, and included the displayed taxes and fees. Liya and Sayura include loyalty discounts; the actual session rate can differ. PLN amounts are indicative conversions of USD rates; confirm the accepted cash currency at Mandala. All three bundle breakfast, which adds no value; no extra breakfast is planned.
-
-**Terms:** Mandala displayed free cancellation until **20 December at 17:59**, no prepayment and cash payment at the property; verify the cutoff time zone. Liya and Sayura were **non-refundable**, with no prepayment and payment at the property. No room is held. Confirm the allocated room, every tax/Christmas supplement, indoor table and backed chair, room internet and power backup before committing.
-
-**Actual room photographs:** [Mandala bedroom](https://cf.bstatic.com/xdata/images/hotel/max1024x768/940794168.jpg?k=ff1191630f68921b4725cf139e8a96f07604892ac14e56147f5c1a7e470abed6&o=) · [Mandala balcony and bath](https://cf.bstatic.com/xdata/images/hotel/max1024x768/940793712.jpg?k=cd40db68dbdba75eeef24684bfcb47ac6a96d8fa5f654684e6ac960f100cde5c&o=) · [Liya available 23 m² category](https://xx.bstatic.com/xdata/images/hotel/max1024/783011095.jpg?k=38d20f462ac3bd181858b57b92d032abbddc7db87b1d43a4f32843d68cb879c3&o=) · [Sayura 37 m² category](https://xx.bstatic.com/xdata/images/hotel/max500/80229482.jpg?k=a5c8eb67228d00bb7f06900efb95ea4d5678507053b67ebe10561dbd24261dfd&o=). The [interactive comparison](https://paweltroka.github.io/travel-protocol/sri-lanka/#first-hotel) shows both bedrooms and settings.
-
-**Area decision:** the route still uses Weligama/Gurubebila provisionally. Mandala would switch the first base to Hikkaduwa, favouring local surf/beaches and a Galle/Dalawella Saturday; Mirissa would become a longer outing and the Yala departure earlier. Liya keeps the first week near Kabalana/Ahangama. Sayura prioritises Dalawella, Unawatuna and Galle. Update local journeys after choosing the room; keep one hotel for all seven nights.
-
-**Budget remains an allowance:** 500 zł × 7 nights = **3,500 zł**, not the price of a selected hotel. The larger resort checks did not solve the value problem: [The Blue Water](https://www.booking.com/hotel/lk/the-blue-water.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) displayed **6,556 zł/week (~937 zł/night)** room only and [Avani Kalutara Ocean View](https://www.booking.com/hotel/lk/kani-lanka-resort-and-spa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) **6,685 zł/week (~955 zł/night)** including displayed taxes, even with available discounts. Both exceed the ceiling and are excluded.
 
 ## Hotels for the full route
 
-Stay dates below follow the six-hotel route. **Ella and Nuwara Eliya both need fresh six-night quotes:** the earlier five-night and four-night offers do not establish availability or prices for the extended stays. An allowance is a spending target, not a claim that a hotel is available at that price. Meal inclusions are recorded factually; breakfast has no value for this trip. Refund terms and exact room categories are shown in the interactive cards.
+Only the first hotel is booked. The next two prices were displayed for two adults on 16 December, including taxes and fees. Discounts and cancellation terms can change. Check the final payment schedule and local cutoff times.
 
 | Area / dates | Current comparison lead | Room-night amount for two | Evidence and trade-off |
 | --- | --- | ---: | --- |
-| Weligama / Gurubebila · 20 Dec–27 Dec | [Coastal hotel · not yet selected](#first-hotel) | **500 zł** · Planning allowance · unquoted | No coastal property selected. The new full-week room comparison is separate from this spending allowance; choose the room and area before revising local outings.  |
-| Ella · 27 Dec–2 Jan | [Su Casa Ella](https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **400 zł** · Planning allowance · six-night quote needed | Mountain balcony and larger room; the selected room photo shows a rectangular table with two backed wooden chairs. Confirm the full stay, late Sunday arrival, room internet, power backup and call-period noise. Fan listed; AC is not established. |
-| Nuwara Eliya / Lake Gregory · 2 Jan–8 Jan | [Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **400 zł** · Planning allowance · six-night quote needed | Spacious heated room, balcony and mountain/town views near restaurants. It is a town base with a separate drive to Lake Gregory. The exact-room photo shows a narrow worktop and one backed armchair; confirm useful surface space, room internet and quiet for the longer working week. |
+| Kathaluwa · 20–27 Dec | [Liya Beach Ahangama](https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html) | **≈409 zł** · booked | Side sea view, balcony and shared beach pool. Seven nights in one room. |
+| Ella · 27 Dec–2 Jan | [Su Casa Ella](https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **≈305 zł** · 1,831 zł total | 31 m² mountain balcony, desk and table. Room only. Free cancellation shown until 23:59 on 24 Dec. Prepayment required. Confirm late arrival and room Wi-Fi. |
+| Nuwara Eliya · 2–8 Jan | [Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **≈247 zł** · 1,480 zł total | Heated 37 m² balcony room with desk. No prepayment. Free cancellation shown until 23:59 on 29 Dec. Check Wi-Fi and worktop. |
 | Nallathanniya / Adam’s Peak · 8 Jan–10 Jan | [Hugging Clouds](https://www.booking.com/searchresults.html?ss=Hugging+Clouds+Sri+Lanka&checkin=2027-01-08&checkout=2027-01-10&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **250 zł** · Planning allowance · unquoted | A modest mountain-view guesthouse near the climb approach. The value is proximity and a retained recovery room, rather than resort facilities. A pool is unnecessary for this stop. Wi-Fi is listed, but no usable room desk, upload speed or quiet Friday workspace has been verified. This is a location candidate, not an approved work base. |
 | Sigiriya village / nearby outskirts · 10 Jan–17 Jan | [Sigiriya Summer Resort](https://www.booking.com/hotel/lk/sigiriya-summer-resort-and-restaurant.html?checkin=2027-01-10&checkout=2027-01-17&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **228 zł** · Observed / calculated dated price | A practical, low-cost village-area fallback with AC, balcony and a pool. The 20 m² room is modest; this is not the larger or more distinctive hotel upgrade still worth seeking. Larger listed categories mainly add beds rather than useful workspace. Desk and dining table are listed, but the inspected room photo shows a mirror console without a visible backed work chair. Confirm actual chair/table, room internet and power backup; two separate work positions are not established. |
 | Colombo seafront · districts 3 / 4 · 17 Jan–20 Jan | [Marino Beach Colombo](https://www.booking.com/searchresults.html?ss=Marino+Beach+Colombo+Sri+Lanka&checkin=2027-01-17&checkout=2027-01-20&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | **420 zł** · Planning allowance · unquoted | A rooftop pool, gym and ocean views make this a useful city finish. It is an urban seafront hotel; its beach lounge is off-site. Keep the final night’s room for work, a shower and the late airport departure. Wi-Fi is listed; confirm the selected room has a suitable desk and a quiet connection for calls. |
@@ -78,14 +81,14 @@ The [interactive hotel section](https://paweltroka.github.io/travel-protocol/sri
 
 | Date | Overnight area | Main experience / move | Timing / fit |
 | --- | --- | --- | --- |
-| **20 Dec · Sun** | Weligama / Gurubebila | Arrival → Weligama / Gurubebila | Afternoon arrival; evening hotel check-in |
-| **21 Dec · Mon** | Weligama / Gurubebila | Local beach and work setup | Local morning; workspace ready before lunch |
-| **22 Dec · Tue** | Weligama / Gurubebila | Mirissa viewpoints and beaches | ~07:00–11:30 including travel |
-| **23 Dec · Wed** | Weligama / Gurubebila | Weligama surf morning | ~07:30–10:30 |
-| **24 Dec · Thu** | Weligama / Gurubebila | Koggala lagoon or a flexible beach morning | ~07:00–11:30 |
-| **25 Dec · Fri** | Weligama / Gurubebila | Christmas beach morning and training | Morning flexible |
-| **26 Dec · Sat** | Weligama / Gurubebila | Dalawella → Galle Fort at sunset | Full day, with beach and meal breaks |
-| **27 Dec · Sun** | Ella | Coast → Yala safari → Ella | Full travel/safari day; afternoon safari and evening hotel arrival |
+| **20 Dec · Sun** | Liya Beach Ahangama · Kathaluwa | Sharjah → Colombo → Liya Beach | 13:45 at CMB · target hotel arrival 17:30–19:00 |
+| **21 Dec · Mon** | Liya Beach Ahangama · Kathaluwa | Kathaluwa beach, PALM and a connection test | 08:00–12:15 · ready by 12:45 |
+| **22 Dec · Tue** | Liya Beach Ahangama · Kathaluwa | Mirissa · Coconut Tree Hill and one beach | 06:45–12:00 including travel |
+| **23 Dec · Wed** | Liya Beach Ahangama · Kathaluwa | Weligama surf morning | 07:00–11:30 including travel |
+| **24 Dec · Thu** | Liya Beach Ahangama · Kathaluwa | Koggala Lake or the beach at Kabalana | 07:30–11:30 |
+| **25 Dec · Fri** | Liya Beach Ahangama · Kathaluwa | Christmas beach morning and training | Morning flexible |
+| **26 Dec · Sat** | Liya Beach Ahangama · Kathaluwa | Dalawella → Galle Fort at sunset | Full Saturday · return to Liya after dinner |
+| **27 Dec · Sun** | Ella | Liya Beach → Yala safari → Ella | Operator example · 11:30 pickup → 14:00–18:00 safari → 20:15 Ella |
 | **28 Dec · Mon** | Ella | Easy Ella morning and work setup | Local morning; workspace ready before lunch |
 | **29 Dec · Tue** | Ella | Nine Arch Bridge viewpoints | ~06:30–10:30 |
 | **30 Dec · Wed** | Ella | Little Adam’s Peak and terrace views | ~06:30–11:30 |
@@ -107,9 +110,9 @@ The [interactive hotel section](https://paweltroka.github.io/travel-protocol/sri
 | **15 Jan · Fri** | Sigiriya village / nearby outskirts | Weather buffer, pool or training | Morning flexible |
 | **16 Jan · Sat** | Sigiriya village / nearby outskirts | Polonnaruwa ancient city | ~07:00–16:30 |
 | **17 Jan · Sun** | Colombo seafront · districts 3 / 4 | Sigiriya → Colombo · seafront evening | Morning/early-afternoon transfer; evening flexible |
-| **18 Jan · Mon** | Colombo seafront · districts 3 / 4 | One city morning · easy workday | Morning outing; evening dinner |
-| **19 Jan · Tue** | Colombo seafront · districts 3 / 4 | Final hotel morning · work · airport | Airport car ~20:50; planned flight 02:40 next day |
-| **20 Jan · Wed** | Return flight | Return flight · CMB 02:40 → GDN 12:15 | Planned 02:40 CMB → 12:15 GDN |
+| **18 Jan · Mon** | Colombo seafront · districts 3 / 4 | Colombo or departure · day 30 | Flight-dependent |
+| **19 Jan · Tue** | Colombo seafront · districts 3 / 4 | Optional final day · extended stay only | Airport pickup depends on the ticket |
+| **20 Jan · Wed** | Return open | Proposed return · flight open | No confirmed departure time |
 
 Adam’s Peak is the demanding exception: move to Nallathanniya on Friday morning, nap, work and sleep promptly before the overnight ascent. Saturday is for the climb and recovery in the same room; the long transfer is Sunday. Summit visibility and exact return time cannot be promised.
 
@@ -125,17 +128,17 @@ Ella → Nanu Oya does not cross Nine Arch Bridge, which is between Demodara and
 
 ## Transfer allowances
 
-Times are planning ranges, not driver quotes. The combined Yala day includes a long evening transfer; confirm the selected coastal pickup, park session, luggage handling and final hotel drop-off. Friday 8 January needs early room or workspace access.
+All car and rail journeys are still to arrange. Allow for weather and road disruption. Confirm an early workspace on 8 January.
 
 | Date / leg | Method and distance | Time | Work fit |
 | --- | --- | --- | --- |
-| 20 Dec · Sun · CMB → Weligama / Gurubebila | Private car · ~165–180 km | About 3–4 h after airport formalities | Arrival day; arrange evening check-in. |
-| 27 Dec · Sun · Coast → Yala safari → Ella | Private road transfer + safari jeep; luggage carried to Ella | Full day; operator example ~11:45–20:15, with extra buffer for stops and road conditions | Sunday; confirmed evening check-in, followed by an easy Monday morning. |
+| 20 Dec · Sun · CMB → Liya Beach | [Airport sedan](https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/) · LKR 19,500 advertised | ~2½–3 hours after exiting CMB | Check in by 22:00. |
+| 27 Dec · Sun · Liya → Yala → Ella | [Car and private jeep](https://safa.lk/transfers/ahangama-yala-ella) | 11:30–20:15 example, plus delay margin | Secure luggage and confirm late check-in. |
 | 2 Jan · Sat · Ella → Nanu Oya → Nuwara Eliya | Train + station taxi; road alternative · ~60–70 km rail + ~8–12 km road | About 2½ h scheduled rail; roughly 4 h door to door if on time | Weekend; keep the afternoon flexible. |
 | 8 Jan · Fri · Nuwara Eliya → Nallathanniya | Private car through the tea country; route to confirm | Early departure; allow the full morning | Confirm early room/workspace by 12:45. A Castlereagh photo stop is optional only if time permits. |
 | 10 Jan · Sun · Nallathanniya → Sigiriya | Private car · ~200–230 km, route-dependent | Allow 6–7½ h including a break | Protect most of Sunday; no work deadline. |
 | 17 Jan · Sun · Sigiriya → Colombo | Private car · ~165–190 km | About 4–5½ h | Weekend move; two normal workdays follow. |
-| 19 Jan · Tue · Colombo → CMB | Prebooked airport car · ~35–45 km | About 45–90 min; depart ~20:50 | Keep the room through 20 January; planned flight at 02:40. |
+| Return open · Colombo → CMB | Private car · ~35–45 km | Allow 45–90 min | Set departure from confirmed flight. |
 
 ## The other places you suggested
 
@@ -175,12 +178,12 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 
 ## Budget for two
 
-**Current default total: approximately 44 837 zł**, including 8% reserve. This mixes dated hotel offers with explicitly unquoted allowances. It is not a bookable package or payment request.
+**The 31-night plan comes to approximately 43,625 zł for two** including an 8% reserve. The return flight is an estimate. Hotel offers for the inland stays may change.
 
 | Category | Amount for two |
 | --- | ---: |
-| Carried-forward flights | 9 396 zł |
-| 31 room nights | 11 659 zł |
+| Outbound budget 5,700 zł + provisional return 4,700 zł | 10 400 zł |
+| 31 room nights · one hotel confirmed | 9 533 zł |
 | Lunch, dinner, snacks and drinks | 4 500 zł |
 | Transfers, train / road fallback and local transport | 5 500 zł |
 | Gyms and rides | 850 zł |
@@ -189,14 +192,14 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 | Mobile data | 280 zł |
 | Laundry, tips and minor costs | 1 100 zł |
 | Selected experiences, including the NYE allowance | 3 197 zł |
-| 8% reserve | 3 321 zł |
+| 8% reserve | 3 231 zł |
 
-The first coast stay is a seven-night planning allowance, counted once. The observed six-night coastal offers are not extended or added to it. Ella and Nuwara Eliya each use a six-night **400 zł/night allowance** pending new quotes. The meals allowance covers lunch, dinner, snacks and drinks; no breakfast is planned. Rail and station transfers sit in transport, so the scenic-transfer activity adds no duplicate fare.
+The return allowance is half the previous round-trip estimate, rounded. Replace it with the actual ticket price. The three Colombo nights apply to the longer stay only. Liya is counted once. The two six-night quotes replace the previous Ella and Nuwara allowances. Check the scope of any included insurance before purchasing more.
 
-For 27 December, road transfers are inside the transport allowance and the **665 zł Yala allowance covers the safari jeep and park portion**. A confirmed all-inclusive transfer/safari package must replace both overlapping allocations rather than be added on top. The transport total remains an allowance pending that quote. The 19 January room is deliberately retained for work and the late airport departure.
+The 27 December road transfer sits in the transport allowance. The Yala activity amount of 665 zł covers the jeep and park. Replace both components once the combined price is agreed.
 
 ## Sources and booking status
 
-Hotel and event evidence was checked on 15 December 2026 for the date ranges recorded with each offer, two adults and one room. The newly extended Ella and Nuwara stays have planning allowances only. No hotel, train, safari or NYE ticket has been reserved by this update. Inventory and prices can change. Direct hotel sources, actual room photographs, availability checks, route references and price evidence are linked beside the relevant item on the site.
+The route and quoted hotels were checked on 15–16 December 2026. Only the outbound flight and first hotel are confirmed. Keep reservation references and documents private. Prices are rounded and the total is calculated before rounding individual lines.
 
-The route is planned around one coastal room for 20–27 December; the exact property and coastal area remain to be selected. The extended Ella and Nuwara stays need new quotes. Other outstanding items include the combined Yala transfer, Friday 8 January workspace access, late NYE entry, the train and room-level internet at subsequent stays.
+[Official ETA guidance](https://eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US) · [Tourist visa conditions](https://www.immigration.gov.lk/pages_e.php?id=61) · [Rail reservations](https://seatreservation.railway.gov.lk/mtktwebslr/) · [Interactive booking overview](https://paweltroka.github.io/travel-protocol/sri-lanka/#bookings)
