@@ -9,9 +9,9 @@ Updated 16 December 2026 · Outbound flight and Liya Beach confirmed · Return d
 | When | Status | What to do |
 | --- | --- | --- |
 | 19–20 Dec | **Outbound confirmed** | Gdańsk 20:50 → Sharjah 06:10 next morning. Depart 07:50 → Colombo 13:45. All times local. [Air Arabia check-in](https://www.airarabia.com/check-in/online-check-in) |
-| 20–27 Dec | **Liya Beach confirmed** | Seven nights in Kathaluwa. Arrange a [car from CMB](https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/) and contact the hotel if arrival slips past 22:00. |
+| 20–27 Dec | **Liya Beach confirmed** | Seven nights in Kathaluwa. Requested a quote for a [car from CMB](https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/) and contact the hotel if arrival slips past 22:00. |
 | Before departure | **Return open** | Verify both travellers’ [entry requirements](https://eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US) and confirmed return tickets. Counting 20 December as day one gives 18 January as day 30. A 20 January flight needs permission for a longer stay. Verify [permitted activities](https://www.immigration.gov.lk/pages_e.php?id=61) separately. |
-| 27 Dec | Open | Confirm [Su Casa Ella](https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) can accept a late arrival, then agree the [afternoon Yala transfer](https://safa.lk/transfers/ahangama-yala-ella) with luggage, jeep and park admission. |
+| 27 Dec | Quote requested | Safa has been asked for the [afternoon Yala transfer](https://safa.lk/transfers/ahangama-yala-ella). Finalise the hotel drop-off, luggage and late arrival. |
 | 31 Dec | Open | Get written agreement for entry after 21:00 before buying tickets. |
 | 2 Jan | Open | Check [Ella → Nanu Oya seats](https://seatreservation.railway.gov.lk/mtktwebslr/) and [Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) for six nights. |
 | 8 Jan onward | Open | Arrange early access at Nallathanniya, then the Sigiriya week. Fix Colombo once the departure is settled. |
@@ -64,7 +64,7 @@ The editable budget includes a **500 zł extra evening allowance for two**, not 
 
 ## Hotels for the full route
 
-Only the first hotel is booked. The next two prices were displayed for two adults on 16 December, including taxes and fees. Discounts and cancellation terms can change. Check the final payment schedule and local cutoff times.
+Only the first hotel is booked. The Ella and Premier Villa prices were displayed for two adults on 16 December, including taxes and fees. Discounts and cancellation terms can change. Check the final payment schedule and local cutoff times.
 
 | Area / dates | Current comparison lead | Room-night amount for two | Evidence and trade-off |
 | --- | --- | ---: | --- |
@@ -126,13 +126,27 @@ Ella → Nanu Oya does not cross Nine Arch Bridge, which is between Demodara and
 
 [Official reservations / current timetable](https://seatreservation.railway.gov.lk/mtktwebslr/) · [Rail reservation FAQ · 30-day booking window](https://seatreservation.railway.gov.lk/mtktwebslr/faq) · [Government: Nanu Oya reopening](https://news.lk/news/train-services-between-badulla-and-nanu-oya-to-resume-from-june-20) · [Parliament: through-service restoration target](https://www.parliament.lk/en/home/parliament-news/view/5626) · [Nine Arch Bridge location](https://up.gov.lk/new/activity?id=64&section=excursion) · [Temporary timetable · secondary, reconfirm for travel date](https://www.slrailwayforum.com/ella-railway-station)
 
+## Ella · which view is worth it?
+
+| Room for 27 Dec–2 Jan | Bedroom | View from this category |
+| --- | --- | --- |
+| [Different View · Superior King](https://www.booking.com/hotel/lk/different-view.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) · **1,524 zł** | ![Superior King room](https://xx.bstatic.com/xdata/images/hotel/max500/948093202.jpg?k=475b893e6e87fbc37c04e49d8fcdd55dddd4440a08ab94d4e767d35b75cbebe7&o=) | ![Open terrace and mountains](https://xx.bstatic.com/xdata/images/hotel/max500/948093215.jpg?k=cf3aa3fa0b855fbce7e8df1e8c0d37b8a913351d05b079de45246a0ddeffd9f8&o=) |
+| [Mayura · Deluxe King Studio](https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) · **2,351 zł** | ![King studio and sofa](https://xx.bstatic.com/xdata/images/hotel/max500/827209308.jpg?k=f0520f16b7c2cb95626154123e56b9687e1d706541a14441be822f7be4a8096b&o=) | ![Mountains through the wide windows](https://xx.bstatic.com/xdata/images/hotel/max500/815215326.jpg?k=f256485641cc7b8ddccea193bc12a36c6fda3333a360ecc4731568f4a72344bf&o=) |
+
+Compare with [Su Casa Ella](https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) at **1,831 zł**. These six-night offers for two included displayed taxes and fees on 16 December. No Ella room is booked. Photos come from the corresponding Booking.com room galleries.
+
+- **Different View** saves 307 zł. Check room Wi-Fi, terrace privacy and a final tuk-tuk if the driver cannot reach the entrance. Free cancellation shown until 25 December at 23:59.
+- **Mayura** costs 520 zł extra before transport. [The property](https://mayuraella360.ravanaadventurepark.com/) lists Panorama and Deluxe separately. Verify the exact studio and view. [MakeMyTrip](https://www.makemytrip.com/hotels-international/sri_lanka/ella-hotels/mayura_ella_360-details.html) lists the town centre at 11.5 km. Arrange a late return ride before paying for NYE. Free cancellation shown until 23 December at 23:59.
+
+Both alternatives showed payment at the property with no prepayment. Check the final price and cancellation time zone before booking. The interactive budget starts with Su Casa and updates when another room is selected.
+
 ## Transfer allowances
 
 All car and rail journeys are still to arrange. Allow for weather and road disruption. Confirm an early workspace on 8 January.
 
 | Date / leg | Method and distance | Time | Work fit |
 | --- | --- | --- | --- |
-| 20 Dec · Sun · CMB → Liya Beach | [Airport sedan](https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/) · LKR 19,500 advertised | ~2½–3 hours after exiting CMB | Check in by 22:00. |
+| 20 Dec · Sun · CMB → Liya Beach | [Airport sedan](https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/) · LKR 19,500 advertised · quote requested | ~2½–3 hours after exiting CMB | Check in by 22:00. |
 | 27 Dec · Sun · Liya → Yala → Ella | [Car and private jeep](https://safa.lk/transfers/ahangama-yala-ella) | 11:30–20:15 example, plus delay margin | Secure luggage and confirm late check-in. |
 | 2 Jan · Sat · Ella → Nanu Oya → Nuwara Eliya | Train + station taxi; road alternative · ~60–70 km rail + ~8–12 km road | About 2½ h scheduled rail; roughly 4 h door to door if on time | Weekend; keep the afternoon flexible. |
 | 8 Jan · Fri · Nuwara Eliya → Nallathanniya | Private car through the tea country; route to confirm | Early departure; allow the full morning | Confirm early room/workspace by 12:45. A Castlereagh photo stop is optional only if time permits. |

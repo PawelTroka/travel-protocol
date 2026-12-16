@@ -121,7 +121,7 @@
       "lon": 81.048,
       "drive": "Coast → Yala safari → Ella · one full Sunday",
       "mood": "Mountain views and New Year in Ella",
-      "benefit": "Six nights in the same room, arriving Sunday evening after Yala. Keep Monday morning light, then separate mornings for Nine Arch Bridge and Little Adam’s Peak. New Year’s Eve needs no intercity move. Confirm late check-in and convenient road access for the safari arrival, NYE return and train-day pickup.",
+      "benefit": "Six nights from the Sunday safari to the Saturday train. Su Casa is the central option. Different View offers a large open terrace for less. Mayura has the strongest view from indoors but requires more driving. Arrange late arrival, a return ride on New Year’s Eve and a station pickup before choosing.",
       "hotels": [
         {
           "id": "su-casa",
@@ -133,10 +133,10 @@
           "board": "Room only. Skip the optional breakfast",
           "url": "https://www.booking.com/hotel/lk/su-casa-ella.pl.html",
           "datedUrl": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "reason": "The mountain balcony, larger room and rooftop terrace earn the stay. The exact room photo shows a rectangular table with two backed wooden chairs. No pool is needed to make this a better fit than the previous 15 m² pool-room candidate.",
+          "reason": "The rectangular table and two backed wooden chairs are visible in the Deluxe Double gallery. Close to town for meals, the train and New Year’s Eve. Confirm the floor and the view from the allocated balcony.",
           "workspace": "Desk and dining table listed; table and two backed chairs visible in the selected room gallery. Table dimensions, sockets, room internet, power backup and call-period noise need confirmation. Fan listed; AC is not established.",
           "status": "27 Dec–2 Jan, two adults. Free cancellation shown until 23:59 on 24 December. Payment to the property before arrival. Confirm payment timing and late check-in before reserving.",
-          "badge": "Available when checked · 16 Dec · unbooked",
+          "badge": "Central option · unbooked",
           "rateEvidence": "Six nights · 1,831 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Verify the total and cutoff time zone at checkout. No room held.",
           "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/726811732.jpg?k=831928f1e210595802348112b883b19badbc19ebb796e1f95841b07baaca1bdc&o=",
           "photoAlt": "Exact Deluxe Double room gallery: table with two backed chairs and room seating",
@@ -144,6 +144,50 @@
           "photoCredit": "Su Casa Ella · exact Deluxe Double gallery via Booking.com",
           "locationNote": "The OTA’s 450 m to centre is straight-line, not a walking route. Confirm the road approach and NYE car/tuk-tuk pickup; do not rely on a shortcut along railway tracks.",
           "quoteTotalPLN": 1831
+        },
+        {
+          "id": "different-view-superior",
+          "name": "Different View",
+          "nightPLN": 254,
+          "quoteTotalPLN": 1524,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Superior King Room · listed as 60 m² · one king bed, terrace and fan",
+          "board": "Included breakfast carries no extra value",
+          "url": "https://www.booking.com/hotel/lk/different-view.html",
+          "datedUrl": "https://www.booking.com/hotel/lk/different-view.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+          "reason": "The gallery shows an open terrace facing the ridges and a bright bedroom with glass doors. Save 307 zł compared with Su Casa. Confirm whether the terrace is exclusive to the room and how much of the listed space is indoors.",
+          "workspace": "Desk and dining table listed. Guest Wi-Fi subscore 7.5. Check the room signal, seating and power backup.",
+          "locationNote": "Kithalella, about 800 m from the centre on the booking map. The last lane is narrow. Arrange a tuk-tuk for the bags if the safari car cannot reach the door. Confirm arrival before 22:00 or a late exception.",
+          "status": "Six nights for two including displayed taxes and fees. Free cancellation shown until 23:59 on 25 December. Pay at the property, no prepayment.",
+          "badge": "Best terrace value · unbooked",
+          "rateEvidence": "Checked 16 December. Select Superior King Room. Other king rooms may have different views. Confirm the cancellation time zone at checkout.",
+          "photo": "https://xx.bstatic.com/xdata/images/hotel/max500/948093215.jpg?k=cf3aa3fa0b855fbce7e8df1e8c0d37b8a913351d05b079de45246a0ddeffd9f8&o=",
+          "photoAlt": "Different View Superior King terrace looking across tree-covered hills",
+          "photoSource": "https://www.booking.com/hotel/lk/different-view.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+          "photoCredit": "Different View · Superior King Room gallery on Booking.com"
+        },
+        {
+          "id": "mayura-ella-360",
+          "name": "MAYURA Ella 360",
+          "nightPLN": 391.8333333333333,
+          "quoteTotalPLN": 2351,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Deluxe King Studio · 29 m² · one king bed, AC, sofa and terrace",
+          "board": "Included breakfast carries no extra value",
+          "url": "https://mayuraella360.ravanaadventurepark.com/",
+          "datedUrl": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+          "reason": "Wide glass doors frame the mountain skyline from indoors. The premium over Su Casa is 520 zł for six nights before extra rides. Ask for the exact studio in the photo. The hotel advertises Panorama and Deluxe studios separately.",
+          "workspace": "Desk, dining table and Wi-Fi listed. Only two reviews at the time of the check. Get a room speed test, a workspace photo and a backup-power plan before relying on calls.",
+          "locationNote": "Uva Karandagolla, outside Ella. MakeMyTrip lists 11.5 km to town. Use directions to the hotel instead of the Ella area marker. Price the evening return from Ravana Pool Club, station run and early excursions before choosing.",
+          "status": "Six nights for two including displayed taxes and fees. Free cancellation shown until 23:59 on 23 December. Pay at the property, no prepayment.",
+          "badge": "Best view from indoors · unbooked",
+          "rateEvidence": "Checked 16 December. Discounted offer. Confirm the assigned view and cancellation time zone. Transfers are extra and the trip budget does not add a hotel-specific ride surcharge.",
+          "photo": "https://xx.bstatic.com/xdata/images/hotel/max500/815215326.jpg?k=f256485641cc7b8ddccea193bc12a36c6fda3333a360ecc4731568f4a72344bf&o=",
+          "photoAlt": "Mayura Deluxe King Studio gallery with wide glass doors and mountain skyline",
+          "photoSource": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
+          "photoCredit": "MAYURA Ella 360 · Deluxe King Studio gallery on Booking.com"
         }
       ],
       "viaActivityIds": [
@@ -1278,10 +1322,10 @@
       "title": "New Year’s Eve · Lost Horizon in Ella",
       "type": "After work",
       "summary": "Confirmed event; after-work admission is still unresolved.",
-      "detail": "Keep the morning light. Finish work at 20:45, change and take the prebooked ride to Ravana Pool Club after 21:00 if late entry is confirmed. Plan food separately and retain the same hotel.",
-      "time": "Work 14:45–20:45; proposed party arrival ~21:15",
+      "detail": "Keep the morning light. After work at 20:45, leave for Ravana Pool Club only with a confirmed late-entry slot and driver. Arrange the return ride in advance. Keep dinner separate.",
+      "time": "Work 14:45–20:45 · target 21:15 from central Ella only if confirmed",
       "work": "14:45–20:45 local",
-      "risk": "Latest offered arrival is 20:00, with a 15-minute grace period. Written approval for 21:15–21:30 is required before payment. Otherwise use the central-Ella dinner/nightlife fallback; its NYE arrangements also need confirmation.",
+      "risk": "Latest arrival offered was 20:00 with 15 minutes’ grace. Get written approval before paying for later entry. Set the time from the actual hotel. Mayura is farther out and needs a separate ride estimate both ways.",
       "activities": [
         "nye"
       ]
@@ -1657,7 +1701,7 @@
       "costPLN": 0,
       "costLabel": "No external pass assumed",
       "equipment": "No serious onsite weights room is assumed for an Ella hotel. Choose a verified local option after the room is selected; hikes and light training remain available.",
-      "caveat": "Six nights make a useful local gym worth checking, but do not assume a distant Bandarawela gym is an everyday commute. Keep Monday light after the safari-transfer day.",
+      "caveat": "From Mayura, town trips require extra driving. Confirm any external gym route and day pass before planning several visits. Keep Monday light after the safari.",
       "source": "https://www.booking.com/hotel/lk/su-casa-ella.html",
       "destination": false
     },
@@ -1957,6 +2001,24 @@
       "dates": "27 Dec–2 Jan · six nights",
       "result": "Six nights · 1,831 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Verify the total and cutoff time zone at checkout. No room held.",
       "url": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "Different View · Superior King",
+      "dates": "27 Dec–2 Jan · six nights",
+      "result": "1,524 zł total for two on 16 December. Check the terrace and last stretch of road.",
+      "url": "https://www.booking.com/hotel/lk/different-view.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "MAYURA Ella 360 · Deluxe King Studio",
+      "dates": "27 Dec–2 Jan · six nights",
+      "result": "2,351 zł for two on 16 December. Check the view against the hotel’s Panorama Studio and ask for transport costs.",
+      "url": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+    },
+    {
+      "name": "MAYURA · location",
+      "dates": "Ella town access",
+      "result": "MakeMyTrip lists Ella Town Centre at 11.5 km. Confirm driving time to the venue and station directly.",
+      "url": "https://www.makemytrip.com/hotels-international/sri_lanka/ella-hotels/mayura_ella_360-details.html"
     },
     {
       "name": "Premier Villa",
@@ -2430,22 +2492,22 @@
       },
       {
         "when": "20 Dec",
-        "title": "Arrange the airport car",
-        "detail": "Ask for flight tracking and direct drop-off at Liya. A sedan is advertised at LKR 19,500 including tolls, fuel and parking. Confirm the price and pickup point.",
+        "title": "Airport car · quote requested",
+        "detail": "Fabloos was asked for the final fare to Liya, airport meeting point, delay cover and luggage capacity. Advertised sedan price LKR 19,500. Await confirmation before relying on a pickup.",
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
         "action": "Airport transfer"
       },
       {
         "when": "27 Dec–2 Jan",
-        "title": "Reserve Ella first",
-        "detail": "Su Casa Ella · 1,831 zł for six nights when checked. Get agreement for an evening arrival after Yala. Confirm late NYE entry before buying tickets.",
+        "title": "Choose the Ella view",
+        "detail": "Six nights for two. Different View 1,524 zł · Su Casa 1,831 zł · Mayura 2,351 zł. Confirm evening arrival after Yala and the New Year’s Eve return ride. All three are still open.",
         "url": "#hotel-base-ella",
-        "action": "Ella room and terms"
+        "action": "Compare three Ella rooms"
       },
       {
         "when": "27 Dec",
-        "title": "Connect Liya to Ella via Yala",
-        "detail": "Proposed 11:30 pickup, 14:00–18:00 safari, Ella around 20:15. Ask for the afternoon total including both hotels, luggage, jeep and park tickets.",
+        "title": "Yala transfer · quote requested",
+        "detail": "Safa was asked about the afternoon jeep, park fees, secure bags and hotel access. Proposed pickup 11:30 and Ella arrival around 20:15. Agree the final address before booking.",
         "url": "https://safa.lk/transfers/ahangama-yala-ella",
         "action": "Ahangama safari route"
       },
