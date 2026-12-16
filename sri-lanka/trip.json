@@ -3,7 +3,7 @@
   "name": "Sri Lanka",
   "country": "Sri Lanka",
   "title": "Beach life, wild elephants, tea-country trains.",
-  "tagline": "From Liya Beach through Yala to the mountains. Three nights at a valley pool, then three above Ella for New Year. Flights and Liya are confirmed. The next rooms and party are still open.",
+  "tagline": "From Liya Beach through Yala to the tea hills. Three nights at Mount Hunt in Beragala, then three at Solmira in Ella for New Year. Flights and Liya are confirmed. The two mountain stays and the party are proposals.",
   "dateLabel": "19 Dec 2026 – 20 Jan 2027",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
@@ -23,7 +23,7 @@
     ],
     "zoom": 8
   },
-  "routeNote": "31 room nights across six areas. The split adds a local move on 30 December. Choose one Ella hotel to remove it. The next weekday move is 8 January. Keep the final room until the evening of 19 January.",
+  "routeNote": "31 nights. The split adds a Beragala stop on the way to Ella and a car on 30 December. Select a single Ella cabin to remove that transfer. The next weekday move is 8 January. Keep the final room until the evening of 19 January.",
   "critical": "Both entry approvals received. Check that the stay covers 20 January, day 32. For 30-day permissions, arrange extensions early. Sri Lanka lists US$100 per Polish passport. Verify work permission separately before travel.",
   "disclaimer": "Updated 16 December 2026 · Local times. Both flights and Liya Beach are confirmed. Entry approvals reported for two. Check stay length and work permission separately. Recheck rain alerts, park access, trains and hotel terms before each leg.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
@@ -46,7 +46,7 @@
       },
       {
         "name": "Main transfers and airport cars",
-        "note": "Around 3,500 zł for long drives, including about 243 zł for arrival, 556 zł for the road part of the safari package and the final Colombo transfer. When the split is selected, the transport total includes an additional 150 zł allowance for hill pickups and the move to Ella. Replace it with actual fares when quoted."
+        "note": "Around 3,500 zł for long drives, including about 243 zł for arrival, 556 zł for the road part of the safari package and the final Colombo transfer. When the split is selected, the transport total includes an additional 300 zł allowance for the changed safari drop and the move to Ella. Replace it with actual fares when quoted."
       },
       {
         "name": "Scenic rail / road fallback",
@@ -74,7 +74,7 @@
       },
       {
         "name": "Extra outings for two",
-        "note": "Selected outings include 150 zł each for Hikkaduwa and Hiriketiya rides, 120 zł for Ella Rock, 250 zł for the Diyaluma detour and 100 zł for Stage 22. These are allowances pending quotes. Koggala, Kandy, the balloon, whale watching and the Ravana swim are optional."
+        "note": "Selected outings include 150 zł each for Hikkaduwa and Hiriketiya rides, 100 zł for Lipton’s Seat, 120 zł for Ella Rock, 250 zł for the Diyaluma outing and 100 zł for Stage 22. These are allowances pending quotes. Koggala, Kandy, the balloon, whale watching and the Ravana swim are optional."
       }
     ],
     "flightLabel": "Confirmed outbound and return flights for two"
@@ -123,9 +123,9 @@
       "dates": "27 Dec–2 Jan",
       "lat": 6.866,
       "lon": 81.048,
-      "drive": "Coast → Yala safari → Ella · one full Sunday",
-      "mood": "Pool in the hills, then a short ride home from Lost Horizon",
-      "benefit": "Start with the three-night New Year room. Add Dolape once its pickup and work setup check out. Choose Rock Side for all six nights if the split falls through. Switch the selection below to adjust the itinerary, map and cost.",
+      "drive": "Coast → Yala → Beragala · move to Ella on 30 Dec for the split",
+      "mood": "Tea hills and a mountain pool, then a private loft in Ella",
+      "benefit": "Three nights near Haputale for the tea hills and pool, then three in Ella for Lost Horizon. Compare the direct and flexible suites or spend all six nights in one cabin.",
       "hotels": [
         {
           "id": "su-casa",
@@ -194,71 +194,73 @@
           "photoCredit": "MAYURA Ella 360 · Deluxe King Studio gallery on Booking.com"
         },
         {
-          "id": "dolape-and-rawana",
-          "name": "Dolape Villa → Ella Rawana Den",
-          "nightPLN": 245.5,
-          "quoteTotalPLN": 1473,
+          "id": "mount-hunt-solmira",
+          "name": "Mount Hunt Sky Suite → Solmira",
+          "nightPLN": 588.3333333333334,
+          "quoteTotalPLN": 3530,
           "quoteVerified": true,
           "budgetOnly": false,
           "stays": [
             {
-              "name": "Dolape Villa, Ballaketuwa",
+              "name": "Mount Hunt Resort, Beragala",
               "dates": "27–30 Dec",
               "nights": 3,
-              "pricePLN": 1104,
-              "lat": 6.85387,
-              "lon": 81.08506,
+              "pricePLN": 2163,
+              "lat": 6.75436,
+              "lon": 80.92412,
               "approximate": true,
-              "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
+              "url": "https://mounthuntresort.com/booking?room-type=5056624"
             },
             {
-              "name": "Ella Rawana Den Hotel",
+              "name": "Solmira Lofts Luxury Cabins, Ella",
               "dates": "30 Dec–2 Jan",
               "nights": 3,
-              "pricePLN": 369,
-              "lat": 6.8749,
-              "lon": 81.0501,
+              "pricePLN": 1367,
+              "lat": 6.87061,
+              "lon": 81.05269,
               "approximate": true,
-              "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+              "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2"
             }
           ],
-          "extraTransportPLN": 150,
-          "roomType": "27–30 Dec · Suite, Balcony, Mountain View, 61 m², king and private hot tub. 30 Dec–2 Jan · Deluxe Balcony, 24 m², king and mountain view.",
-          "board": "Breakfast included at both",
-          "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
-          "datedUrl": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
-          "badge": "Best pool and party combination · 3 + 3 nights",
-          "reason": "Three mornings with a shared infinity pool facing the mountains, then three nights above town. Get the room keys a day before Lost Horizon and keep them through 1 January. Allow an extra 150 zł for pickups and the move, included under transport when selected.",
-          "workspace": "Require a current video-call test at Dolape. Arrange a usable table or an in-town desk from 13:00 on 30 December, with a hotspot tested by 14:15.",
-          "locationNote": "The last stretch to Dolape is rough. Agree on a daylight handover point, bag transfer and a delay plan. At Rawana Den check the steep last lane, gate access and the driver’s return point after midnight.",
-          "status": "Two separate listings checked for two adults, including displayed taxes. Check the currency, cancellation time and compulsory meals on each checkout. Neither room is held.",
-          "rateEvidence": "Dolape US$265 (about 1,104 zł) with free cancellation before 26 Dec. Rawana Den about 123 zł a night, payment from 27 Dec and free cancellation before 29 Dec. Recheck both before committing. A Deluxe Triple at Dolape was US$235 for three nights if the hot tub is dispensable.",
-          "photo": "https://images.trvl-media.com/lodging/128000000/127260000/127257400/127257396/32741c66.jpg?impolicy=resizecrop&rw=598&ra=fit",
-          "photoAlt": "The shared pool at Dolape Villa faces the mountain slopes across the valley",
-          "photoSource": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
-          "photoCredit": "Dolape Villa · property gallery via Hotels.com"
+          "extraTransportPLN": 300,
+          "roomType": "Sky Suite, 61 m², two levels and a private upper balcony in Beragala, then a Luxury Cabin with a mountain-view balcony in Ella.",
+          "board": "Room only for both stays",
+          "url": "https://mounthuntresort.com/booking?room-type=5056624",
+          "datedUrl": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2",
+          "badge": "US$519 direct · prepaid, non-refundable",
+          "reason": "The upstairs bed faces the glass gable and mountain balcony. The shared infinity pool is at this first stop. Ask for the exact view and confirm the car from Yala before committing. Breakfast for two raised the direct quote to US$537.",
+          "workspace": "Get a speed test, a desk photo and backup power confirmation in both rooms. Agree a 13:00 desk or use a tested backup in Ella on 30 December.",
+          "locationNote": "Confirm the change of safari destination to Beragala and the 30 December car to Ella. The 300 zł allowance covers both changes pending quotes. Agree on a late return through the cabin gate.",
+          "status": "Two adults · seen 17 December · no rooms held. Recheck final taxes, gala charges, deadlines and availability for both stays.",
+          "rateEvidence": "US$519 direct · prepaid, non-refundable at Mount Hunt. Select the non-resident rate for two, 27–30 Dec. At Solmira choose the US$328 flexible rate before 27 Dec. Check the local cutoff time.",
+          "photo": "https://images.trvl-media.com/lodging/112000000/111460000/111451100/111451013/a5558d3a.jpg?impolicy=fcrop&w=1200&h=800",
+          "photoAlt": "Upper bedroom, glass gable and balcony in the advertised Luxury Suite. Confirm the direct category.",
+          "photoSource": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
+          "photoCredit": "Mount Hunt Resort · property gallery via Hotels.com"
         },
         {
           "id": "solmira",
           "name": "Solmira Lofts Luxury Cabins",
-          "nightPLN": 456.6666666666667,
-          "quoteTotalPLN": 2740,
+          "nightPLN": 458.3333333333333,
+          "quoteTotalPLN": 2750,
           "quoteVerified": true,
           "budgetOnly": false,
           "roomType": "Luxury Cabin · balcony · mountain view",
           "board": "Check meal plan · no breakfast value assumed",
           "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/",
           "datedUrl": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-          "badge": "Best cabin interior · flexible",
+          "badge": "One cabin · 6 nights · flexible",
           "reason": "Glass, timber and a loft bed give the strongest sense of staying in the hills. Trees interrupt the panorama. Ask for an unedited video from the bed and balcony before paying the premium.",
           "workspace": "Verify the chair, desk, power backup and afternoon upload speed.",
           "locationNote": "Sapumal Thenna. Listed arrival until 23:00 works with Yala. Confirm the final lane and the return after midnight.",
-          "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
-          "rateEvidence": "US$660 refundable before 24 December versus US$606 non-refundable. The flexible rate costs about 224 zł more for the whole stay.",
-          "photo": "https://images.trvl-media.com/lodging/139000000/138040000/138033400/138033335/feb7bed1.jpg?impolicy=resizecrop&rw=598&ra=fit",
-          "photoAlt": "Timber cabin at Solmira in the wooded hills",
+          "status": "Rechecked 17 December for two. One cabin displayed. Verify the cutoff time and any gala charges before paying.",
+          "rateEvidence": "US$660 refundable before 24 December or US$606 non-refundable, including the displayed taxes. No on-site pool.",
+          "photo": "https://images.trvl-media.com/lodging/139000000/138040000/138033400/138033335/54a20d1a.jpg?impolicy=fcrop&w=1200&h=800",
+          "photoAlt": "Solmira’s timber staircase, mezzanine and glass doors",
           "photoCredit": "Solmira Lofts Luxury Cabins · property gallery via Hotels.com · room assignment may vary",
-          "photoSource": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+          "photoSource": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+          "lat": 6.87061,
+          "lon": 81.05269
         },
         {
           "id": "waterfall-view",
@@ -315,7 +317,7 @@
           "board": "Breakfast included",
           "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html",
           "datedUrl": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
-          "badge": "Best single stay · six nights",
+          "badge": "Budget alternative · no pool",
           "reason": "Stay in one room from Yala to the train. This keeps 30 December free and makes the afternoon safari possible if evening check-in is agreed. Add a separate Ravana swim for the infinity view.",
           "workspace": "Laptop workspace listed. Verify upload speed and power backup with the hotel.",
           "locationNote": "Passara Road. Arrange help with the steep approach, access after the safari and the post-midnight gate.",
@@ -325,6 +327,96 @@
           "photoAlt": "Rock Side Inn Ella property gallery",
           "photoSource": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
           "photoCredit": "Rock Side Inn Ella · property gallery via Agoda"
+        },
+        {
+          "id": "mount-hunt-flex",
+          "name": "Mount Hunt Luxury Suite → Solmira",
+          "nightPLN": 657,
+          "quoteTotalPLN": 3942,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "stays": [
+            {
+              "name": "Mount Hunt Resort, Beragala",
+              "dates": "27–30 Dec",
+              "nights": 3,
+              "pricePLN": 2575,
+              "lat": 6.75436,
+              "lon": 80.92412,
+              "approximate": true,
+              "url": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
+            },
+            {
+              "name": "Solmira Lofts Luxury Cabins, Ella",
+              "dates": "30 Dec–2 Jan",
+              "nights": 3,
+              "pricePLN": 1367,
+              "lat": 6.87061,
+              "lon": 81.05269,
+              "approximate": true,
+              "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2"
+            }
+          ],
+          "extraTransportPLN": 300,
+          "roomType": "Luxury Suite, Mountain View, 61 m² with two king beds in Beragala, then a Luxury Cabin with a mountain-view balcony in Ella.",
+          "board": "Room only for both stays",
+          "url": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
+          "datedUrl": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2",
+          "badge": "US$618 · refundable before 25 Dec",
+          "reason": "The listing shows the glass-fronted loft. Get written confirmation that this category matches the Sky Suite. The extra US$99 buys flexibility while the driver and work setup are unresolved.",
+          "workspace": "Get a speed test, a desk photo and backup power confirmation in both rooms. Agree a 13:00 desk or use a tested backup in Ella on 30 December.",
+          "locationNote": "Confirm the change of safari destination to Beragala and the 30 December car to Ella. The 300 zł allowance covers both changes pending quotes. Agree on a late return through the cabin gate.",
+          "status": "Two adults · seen 17 December · no rooms held. Recheck final taxes, gala charges, deadlines and availability for both stays.",
+          "rateEvidence": "US$618 · refundable before 25 Dec at Mount Hunt. Select the non-resident rate for two, 27–30 Dec. At Solmira choose the US$328 flexible rate before 27 Dec. Check the local cutoff time.",
+          "photo": "https://images.trvl-media.com/lodging/112000000/111460000/111451100/111451013/a5558d3a.jpg?impolicy=fcrop&w=1200&h=800",
+          "photoAlt": "Luxury Suite upper floor facing the balcony at Mount Hunt",
+          "photoSource": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
+          "photoCredit": "Mount Hunt Resort · property gallery via Hotels.com"
+        },
+        {
+          "id": "mount-hunt-value",
+          "name": "Mount Hunt Deluxe Triple → Solmira",
+          "nightPLN": 509.1666666666667,
+          "quoteTotalPLN": 3055,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "stays": [
+            {
+              "name": "Mount Hunt Resort, Beragala",
+              "dates": "27–30 Dec",
+              "nights": 3,
+              "pricePLN": 1688,
+              "lat": 6.75436,
+              "lon": 80.92412,
+              "approximate": true,
+              "url": "https://mounthuntresort.com/booking?room-type=5056624"
+            },
+            {
+              "name": "Solmira Lofts Luxury Cabins, Ella",
+              "dates": "30 Dec–2 Jan",
+              "nights": 3,
+              "pricePLN": 1367,
+              "lat": 6.87061,
+              "lon": 81.05269,
+              "approximate": true,
+              "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2"
+            }
+          ],
+          "extraTransportPLN": 300,
+          "roomType": "Deluxe Triple Room in Beragala, then a Luxury Cabin with a mountain-view balcony in Ella.",
+          "board": "Room only for both stays",
+          "url": "https://mounthuntresort.com/booking?room-type=5056624",
+          "datedUrl": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2",
+          "badge": "From US$405 direct · check refund terms",
+          "reason": "Same shared pool and roof terrace. The cheaper room loses the private attic view. Open the direct search for 27–30 December and choose Show other available rooms. A flexible mountain-view triple was US$484 on Hotels.com before 25 December.",
+          "workspace": "Get a speed test, a desk photo and backup power confirmation in both rooms. Agree a 13:00 desk or use a tested backup in Ella on 30 December.",
+          "locationNote": "Confirm the change of safari destination to Beragala and the 30 December car to Ella. The 300 zł allowance covers both changes pending quotes. Agree on a late return through the cabin gate.",
+          "status": "Two adults · seen 17 December · no rooms held. Recheck final taxes, gala charges, deadlines and availability for both stays.",
+          "rateEvidence": "From US$405 direct · check refund terms at Mount Hunt. Select the non-resident rate for two, 27–30 Dec. At Solmira choose the US$328 flexible rate before 27 Dec. Check the local cutoff time.",
+          "photo": "https://images.trvl-media.com/lodging/112000000/111460000/111451100/111451013/f0ad9b7c.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+          "photoAlt": "Shared outdoor pool at Mount Hunt Resort",
+          "photoSource": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
+          "photoCredit": "Mount Hunt Resort · property gallery via Hotels.com"
         }
       ],
       "viaActivityIds": [
@@ -333,9 +425,9 @@
       "defaultHotel": 3,
       "featuredHotels": [
         3,
-        7,
-        1,
-        0
+        8,
+        9,
+        4
       ],
       "upgrade": {
         "title": "Hide Ella · prioritise the view from the room",
@@ -685,7 +777,7 @@
       "priority": "NYE first choice · conditional",
       "fit": "31 Dec · early finish or written late access",
       "duration": "17:00 opening to midnight fireworks and beyond",
-      "travel": "Short prebooked return ride from an Ella hotel; exact pickup route to quote",
+      "travel": "Prearrange a return ride from Ella and confirm the last lane with the host.",
       "distance": "Ravana Pool Club, near Little Adam’s Peak",
       "pricePLN": 500,
       "why": "Catch the mountain view before sunset and stay for live performances, DJs and fireworks. The plan requires an earlier finish or written late access.",
@@ -908,14 +1000,14 @@
       "name": "Upper Diyaluma Falls",
       "base": "Ella",
       "priority": "Weather permitting",
-      "fit": "2 Jan · before afternoon train",
+      "fit": "29 Dec · before work if dry",
       "duration": "Up to 2½ h on foot",
-      "travel": "Allow 1½–2 h to the upper trailhead and a separate drive to Demodara.",
+      "travel": "Confirm the upper trailhead and car time from Beragala. From Ella allow 1½–2 hours each way.",
       "distance": "Guided out-and-back · leave by 10:30",
       "pricePLN": 250,
-      "why": "See the upper cascades before the scenic train. Confirm the total surcharge for the driver, luggage and guide the day before.",
+      "why": "Use a separate dry morning for the upper cascades. Reconfirm the driver and local guide the evening before.",
       "shot": "Photograph the smaller cascades from the dry trail, well back from the drop.",
-      "downside": "Only go in dry conditions with a confirmed guide, timed return and road backup. Avoid pools and cliff edges. Skip the outing for the morning train if uncertain. The 250 zł covers the waterfall detour only. Keep the station taxis in the transport budget.",
+      "downside": "Only go with confirmed access, dry conditions and a timed return. Stay away from pools and cliff edges. The 250 zł allowance covers the driver and guide pending a quote.",
       "photo": "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dcenter%2Cquality%3D60%2Cwidth%3D450%2Cheight%3D450%2Cdpr%3D2/tour_img/5ccc25bfb1ef4.jpeg",
       "source": "https://blog.reservations.lk/diyaluma-falls-guide/",
       "selected": true,
@@ -923,7 +1015,7 @@
       "lat": 6.728,
       "lon": 81.035,
       "mapQuery": "Upper Diyaluma Falls Poonagala",
-      "priceLabel": "250 zł guide and detour allowance"
+      "priceLabel": "250 zł guide and car allowance"
     },
     {
       "id": "hiriketiya",
@@ -988,17 +1080,17 @@
       "id": "lipton",
       "name": "Lipton's Seat, Haputale",
       "base": "Ella",
-      "priority": "Optional",
-      "fit": "28 Dec · replaces Ella Rock",
+      "priority": "Clear weather",
+      "fit": "28 Dec · before work",
       "duration": "45–75 min at viewpoint",
-      "travel": "Allow at least 1½–2 h each way from town, plus hotel access. Confirm the last uphill stretch.",
+      "travel": "Via Haputale and Dambatenne. Confirm resort pickup and the last uphill stretch. Allow up to two hours each way from Ella.",
       "distance": "Tea estate access",
       "pricePLN": 100,
       "why": "Tea-ridge panorama and vintage plantation history in clear morning weather.",
       "shot": "Silhouette on a tea ridge.",
       "downside": "Only choose on a clear morning with a confirmed return. Leave the viewpoint by 09:30. Recheck the 100 zł allowance against the full car and entry quote.",
       "source": "https://www.google.com/maps/search/?api=1&query=Liptons+Seat+Haputale",
-      "selected": false,
+      "selected": true,
       "lat": 6.769,
       "lon": 81.029
     },
@@ -1127,12 +1219,12 @@
       "name": "Little Adam's Peak",
       "base": "Ella",
       "priority": "Great value",
-      "fit": "29 Dec · before work",
+      "fit": "31 Dec · before work",
       "duration": "1½–2 h",
-      "travel": "Allow up to 45 min from Dolape or 10–20 min from town. Check with the driver.",
+      "travel": "Allow 10–25 minutes to the trailhead from Ella and confirm the car.",
       "distance": "~2 km hike",
       "pricePLN": 0,
-      "why": "A short ridge walk with a large view-to-effort payoff. Useful on a work morning and different in scale from the overnight Adam’s Peak pilgrimage.",
+      "why": "A short ridge walk with a large view-to-effort payoff. Useful on a work morning and different in scale from the Sri Pada climb.",
       "shot": "Tea fields and green ridge.",
       "downside": "Visit early and keep the exposed ridge for dry conditions. This stays in the default route even if you skip the larger pilgrimage.",
       "photo": "assets/hill-littleadam.webp",
@@ -1153,7 +1245,7 @@
       "travel": "20–30 min each way from Ella",
       "distance": "Roadside viewpoint",
       "pricePLN": 0,
-      "why": "An easy Monday outing before lunch after the late Yala transfer.",
+      "why": "An optional short roadside stop if rested on New Year’s Day.",
       "shot": "Include the trees to show the height of the cascade.",
       "downside": "Stop only at a legal pull-in. No rock scrambling or bathing.",
       "source": "https://www.google.com/maps/search/?api=1&query=Ravana+Falls+Ella",
@@ -1170,9 +1262,9 @@
       "name": "Ella Rock",
       "base": "Ella",
       "priority": "Recommended",
-      "fit": "28 Dec · before work",
+      "fit": "2 Jan · before the afternoon train",
       "duration": "4–4½ h return",
-      "travel": "Arrange a Kithalella pickup. Allow around an hour each way from Dolape, 10–25 min from town.",
+      "travel": "Allow 10–25 minutes to a permitted Kithalella approach from Ella. Confirm where to leave bags.",
       "distance": "Steep woodland climb · allow 6–9 km depending on access",
       "pricePLN": 120,
       "why": "A longer dawn hike through tea and woodland to a view over Ella Gap. Budget 120 zł for a guide and viewpoint fees for two.",
@@ -1251,7 +1343,7 @@
       "id": "ninearch",
       "name": "Nine Arch Bridge viewpoints",
       "base": "Ella",
-      "fit": "29 Dec · after the ridge",
+      "fit": "31 Dec · after the ridge",
       "duration": "60–90 min",
       "travel": "~10–25 min to trail access",
       "distance": "~2–3 km walk",
@@ -1279,7 +1371,7 @@
       "pricePLN": 0,
       "why": "The train takes you from one overnight base to the next, through tea country, instead of being only an extra sightseeing loop.",
       "shot": "Tea slopes and stations from a safe seated/window position.",
-      "downside": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 29 December viewpoint visit gives a separate photograph of the train from outside.",
+      "downside": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 31 December viewpoint visit gives a separate photograph of the train from outside.",
       "source": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya",
       "lat": 6.9435,
       "lon": 80.7445,
@@ -1677,14 +1769,14 @@
       "isoDate": "2026-12-27",
       "weekday": "Sunday",
       "baseId": "ella",
-      "overnight": "Dolape Villa · Ballaketuwa",
-      "title": "Yala at first light → Dolape Villa",
+      "overnight": "Mount Hunt Resort · Beragala",
+      "title": "Liya Beach → Yala → Beragala",
       "type": "Transfer",
-      "summary": "Combine the safari with the move inland and reach the hills in daylight.",
-      "detail": "Subject to Liya’s key arrangements, take the 03:30 car and the 06:00–10:00 private jeep. Leave luggage locked with the driver. Safa lists Ella around 12:15. Agree a main-road handover with Dolape in advance. Check the room, test a call and hotspot, then enjoy the infinity pool and rest.",
-      "time": "03:30 pickup · 06:00–10:00 Yala · target noon to 14:00 check-in",
+      "summary": "Pair the morning safari with a daylight drive to the hills.",
+      "detail": "Settle at Liya the evening before. Arrange the 03:30 key return, keep the bags with the driver and take the 06:00–10:00 jeep. Request a direct drop at Mount Hunt via Wellawaya and Koslanda. Have lunch on the way, test Wi-Fi and the hotspot, then try the pool and roof deck.",
+      "time": "03:30 pickup · 06:00–10:00 Yala · afternoon check-in",
       "work": "Weekend / no planned work block",
-      "risk": "The morning service and out-of-town drop need confirmation. Allow for delays with the hotel in writing. If the early handover fails, choose the town option with a confirmed evening check-in. Recheck park access on 25 December.",
+      "risk": "The package price ends in Ella. The Beragala drop is a proposed change. Obtain the revised total and exact pickup before paying for the suite. Check park access on 25 December.",
       "activities": [
         "yala"
       ],
@@ -1694,8 +1786,8 @@
           "url": "https://safa.lk/transfers/ahangama-yala-ella"
         },
         {
-          "label": "Dolape · 27–30 Dec",
-          "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
+          "label": "Mount Hunt · location",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mount%20Hunt%20Resort%20Beragala%20Sri%20Lanka"
         }
       ],
       "singleStay": {
@@ -1718,29 +1810,28 @@
       "isoDate": "2026-12-28",
       "weekday": "Monday",
       "baseId": "ella",
-      "overnight": "Dolape Villa · Ballaketuwa",
-      "title": "Ella Rock → mountain pool",
+      "overnight": "Mount Hunt Resort · Beragala",
+      "title": "Lipton’s Seat and the Dambatenne tea hills",
       "type": "Before work",
-      "summary": "Hike in the cool morning and leave time for a swim and lunch.",
-      "detail": "Arrange a guide and pickup at the hotel’s agreed road point by 05:15. Begin from a permitted Kithalella approach in daylight around 06:15. Turn around by 08:45. Meet the driver by 11:00 for lunch and pool time. For a clear tea-country morning instead, leave by 05:30 for Lipton’s Seat and return from the viewpoint by 09:30.",
-      "time": "05:15 pickup · 06:15–11:00 hike · desk by 14:15",
+      "summary": "Use the Haputale side of the hills for the tea-country morning.",
+      "detail": "Aim for a 05:15 pickup, with the driver confirming the last uphill stretch. Visit Lipton’s Seat first and take a short permitted walk past the tea rows. Start down by 09:30. Have breakfast in Haputale and keep the early afternoon for the balcony or pool.",
+      "time": "05:15 pickup · 09:30 downhill · lunch and swim · desk by 14:15",
       "work": "14:45–20:45 local",
-      "risk": "Avoid railway tracks, wet ridges and heavy mist. Choose a rest morning if the safari took a toll. Check pickup times and budget for only one outing.",
+      "risk": "Check visibility before leaving. If the ridge is clouded in, swap with Tuesday only if the waterfall route is safe. Confirm the return time and fare.",
       "activities": [
-        "ellarock",
         "lipton"
       ],
       "links": [
         {
-          "label": "Kithalella pickup area",
-          "url": "https://www.google.com/maps/search/?api=1&query=Kithalella+Ella+Sri+Lanka"
+          "label": "Lipton’s Seat",
+          "url": "https://www.google.com/maps/search/?api=1&query=Liptons+Seat+Haputale"
         }
       ],
       "singleStay": {
-        "title": "Ella Rock or a slow morning",
-        "summary": "Start with the guide only if rested after the drive. A second opportunity is 30 December.",
-        "detail": "Arrange the Kithalella pickup for 05:45 and a daylight hike by 06:15. Turn around by 08:45 and finish before 11:00. If tired, rest today and hike on Wednesday in place of the pool. Lipton’s Seat is a substitute only on a clear day.",
-        "time": "05:45 pickup · 11:00 back at trailhead · desk by 14:15"
+        "title": "Lipton’s Seat from Ella",
+        "summary": "Allow a longer drive from town for the tea ridge.",
+        "detail": "Ask a driver for an early pickup around 05:00 and a confirmed return. Leave the viewpoint by 09:30. If tired after the evening safari, stay local and remove the excursion from the budget.",
+        "time": "05:00 pickup · 09:30 downhill · desk by 14:15"
       }
     },
     {
@@ -1748,28 +1839,29 @@
       "isoDate": "2026-12-29",
       "weekday": "Tuesday",
       "baseId": "ella",
-      "overnight": "Dolape Villa · Ballaketuwa",
-      "title": "Little Adam’s Peak → Nine Arch Bridge",
+      "overnight": "Mount Hunt Resort · Beragala",
+      "title": "Upper Diyaluma or a morning at the resort",
       "type": "Before work",
-      "summary": "See the ridge first, then the bridge from above and tea country over lunch.",
-      "detail": "Arrange a 05:30 transfer for the first-light ridge walk. Return to the trailhead by 08:00 and reach the Ella-side bridge viewpoints by 09:00. If 1016SPL runs on time, look for it between 09:37 and 09:52. Leave by 10:30, stop at 98 Acres for an optional terrace lunch and start back by 12:30.",
-      "time": "05:30 departure · bridge by 09:00 · desk by 14:15",
+      "summary": "Visit the cascades from the Beragala side to keep Saturday free for Ella Rock.",
+      "detail": "Confirm the upper trailhead, driver and local guide on Monday. Leave by 06:00 for a dry daylight walk to the upper cascades. Be back at the car by 10:30. Return for lunch and a swim, with the laptop ready by 14:15.",
+      "time": "06:00 car · 10:30 leave the trailhead · 13:30 hotel target",
       "work": "14:45–20:45 local",
-      "risk": "Confirm the train and terrace locally, stay off the tracks and skip the ridge in bad weather. Cut lunch first if the drive back looks slow.",
+      "risk": "Skip after rain, if access is uncertain or the driver cannot commit to an early return. Avoid pools and cliff edges. Use the roof deck or the pool at the hotel instead.",
       "activities": [
-        "littleadam",
-        "ninearch",
-        "acres"
+        "diyaluma"
       ],
       "links": [
         {
-          "label": "Ridge to bridge",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=Little+Adams+Peak+Ella&destination=Nine+Arch+Bridge+Viewpoint+Ella"
+          "label": "Upper falls area",
+          "url": "https://www.google.com/maps/search/?api=1&query=Upper%20Diyaluma%20Falls%20Poonagala%20Sri%20Lanka"
         }
       ],
       "singleStay": {
-        "detail": "Arrange a 05:50 transfer for the first-light ridge walk. Return to the trailhead by 08:00 and reach the Ella-side bridge viewpoints by 09:00. If 1016SPL runs on time, look for it between 09:37 and 09:52. Leave by 10:30, stop at 98 Acres for an optional terrace lunch and start back by 12:30.",
-        "time": "05:50 pickup · 09:00 bridge · desk by 14:15"
+        "detail": "From Ella allow up to two hours each way. Confirm a 05:30 pickup and a guide at the upper trailhead. Keep the walk short and be in the car by 10:30. Skip if wet or the return is uncertain.",
+        "time": "05:30 departure · 10:30 return car · desk by 14:15",
+        "title": "Upper Diyaluma from Ella if dry",
+        "summary": "A longer return drive from the single cabin.",
+        "risk": "Check the guide, access and weather before setting out. Stay away from pools and cliff edges. Rest at the cabin if conditions are poor."
       }
     },
     {
@@ -1777,32 +1869,34 @@
       "isoDate": "2026-12-30",
       "weekday": "Wednesday",
       "baseId": "ella",
-      "overnight": "Ella Rawana Den · above town",
-      "title": "Dolape pool → move into Ella town",
+      "overnight": "Solmira Lofts · Ella",
+      "title": "Mountain swim → Solmira in Ella",
       "type": "Transfer",
-      "summary": "Last mountain swim and an easy move a day before the party.",
-      "detail": "Take pool photos after breakfast. Check out by 11:00 and meet the car with the bags. Arrange luggage drop, lunch and Rawana Den check-in from 13:00. Test the desk and hotspot by 14:15. Walk the last lane in daylight and agree the pickup landmark for tomorrow.",
-      "time": "08:00–10:00 pool · leave by 11:00 · 13:00 check-in · work 14:45",
+      "summary": "Collect the cabin keys the day before the party.",
+      "detail": "Start with the roof deck and pool. Leave by 09:30 with the bags. Go directly to the cabin, confirm the return gate and identify a driver pickup point. Arrange a usable table from 13:00 and run a test call by 14:15.",
+      "time": "07:30 swim · 09:30 car · 13:00 desk access · 14:45 work",
       "work": "14:45–20:45 local",
-      "risk": "Get an early workspace or a tested town backup. With one hotel, use the separate Ravana morning pool slot if desired. The NYE ticket does not include that visit.",
-      "activities": [
-        "ravana-morning"
-      ],
+      "risk": "Published check-in times differ. Agree on bag drop and a tested backup workspace if the room is not ready. Skip the swim if the car needs an earlier start.",
+      "activities": [],
       "links": [
         {
-          "label": "Rawana Den · 30 Dec–2 Jan",
-          "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+          "label": "Solmira · 30 Dec–2 Jan",
+          "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2"
+        },
+        {
+          "label": "Route to Solmira",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Mount+Hunt+Resort+Beragala&destination=Solmira+Lofts+Luxury+Cabins+Ella&travelmode=driving"
         }
       ],
       "singleStay": {
-        "title": "Ravana pool morning or Ella Rock catch-up",
+        "title": "Ravana pool morning or Ravana Falls",
         "summary": "An optional swim with a view, with the same room all week.",
-        "detail": "Check the separate daytime calendar for a three-hour Main Pool Lounge visit. Aim for 08:00–11:00 if offered. If Monday’s hike was postponed, do Ella Rock instead. Confirm the return driver, hotel gate and pickup point for the party.",
+        "detail": "Check the separate daytime calendar for a three-hour Main Pool Lounge visit. Aim for 08:00–11:00 if offered. Alternatively use the roadside viewpoint at Ravana Falls. Confirm the driver, hotel gate and pickup point for the party.",
         "time": "Morning swim · lunch near town · desk by 14:15",
         "risk": "Confirm the exact bed, hours, inclusions, payment and rain terms. Tick the swim in Experiences if you decide to buy it.",
         "activities": [
           "ravana-morning",
-          "ellarock"
+          "ravanafalls"
         ],
         "links": [
           {
@@ -1820,19 +1914,25 @@
       "isoDate": "2026-12-31",
       "weekday": "Thursday",
       "baseId": "ella",
-      "overnight": "Ella Rawana Den · above town",
-      "title": "Ravana Falls → Lost Horizon",
+      "overnight": "Solmira Lofts · Ella",
+      "title": "Little Adam’s Peak → Nine Arch Bridge → Lost Horizon",
       "type": "After work",
-      "summary": "Short waterfall stop, rest and an early work finish for the countdown.",
-      "detail": "Use a legal roadside viewpoint at Ravana Falls around 08:30, then try the gym if open. Have an early lunch, rest and start work at 14:45. Choose sunset or a later confirmed arrival. Arrange the 00:45 ride with a 01:30 fallback and confirm access to the hotel gate.",
-      "time": "08:00–11:30 outing · 17:00 opening or 20:00 entry if available · 00:45 ride",
+      "summary": "Two nearby landmarks before work, then the countdown in Ella.",
+      "detail": "Start at 05:50. Return from the ridge by 08:00, then use an Ella-side viewpoint over Nine Arch Bridge by 09:00. Check for the morning train locally. Leave by 10:30 even if it runs late. If open, have an early terrace lunch at 98 Acres. Return by 13:30, rest, then work from 14:45. Arrange a 00:45 ride home with a 01:30 fallback.",
+      "time": "05:50 pickup · 09:00 bridge · 13:30 return · 19:00 work finish for 20:00 entry",
       "work": "Target 19:00 local finish (14:30 CET) or 16:00 for sunset",
-      "risk": "The last arrival shown at the earlier checkout was 20:00 with 15 minutes of grace. Aim to finish by 19:00 local (14:30 CET) for that slot or by 16:00 (11:30 CET) for sunset. A normal 20:45 finish works only with written permission for both guests to arrive at 21:15–21:30. Recheck the slot before paying.",
+      "risk": "Skip the ridge in bad weather and stay off railway tracks. The last arrival shown at the earlier checkout was 20:00 with 15 minutes of grace. Aim to finish by 19:00 local (14:30 CET) for that slot or by 16:00 (11:30 CET) for sunset. A normal 20:45 finish works only with written permission for both guests to arrive at 21:15–21:30. Recheck the slot before paying.",
       "activities": [
-        "ravanafalls",
+        "littleadam",
+        "ninearch",
+        "acres",
         "nye"
       ],
       "links": [
+        {
+          "label": "Ridge to bridge",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Little+Adams+Peak+Ella&destination=Nine+Arch+Bridge+Viewpoint+Ella"
+        },
         {
           "label": "Official event calendar",
           "url": "https://book.ravanapoolclub.com/"
@@ -1847,15 +1947,17 @@
       "isoDate": "2027-01-01",
       "weekday": "Friday",
       "baseId": "ella",
-      "overnight": "Ella Rawana Den · above town",
+      "overnight": "Solmira Lofts · Ella",
       "title": "Slow New Year morning and train check",
       "type": "Before work",
       "summary": "Choose Saturday’s train before packing.",
-      "detail": "Sleep in. Verify both Demodara trains, ticket arrangements and road conditions with the station and driver. Choose the afternoon train only with a dry trail, a timed waterfall pickup, secure luggage handling, a road fallback and evening hotel check-in. Otherwise take the morning train. Agree on the morning key return and settle the bill before bed.",
+      "detail": "Sleep in. If the roads are clear and you feel rested, take a short trip to the roadside view of Ravana Falls. Verify both Demodara trains, the guide and secure bag storage. Confirm the afternoon service only with a dry trail, a timed pickup, a road fallback and evening hotel check-in. Settle the bill before bed.",
       "time": "Sleep in · confirm rail and driver by 13:30 · desk by 14:30",
       "work": "14:45–20:45 local",
       "risk": "Arrange the Nanu Oya taxi, dinner and the early Horton Plains car in advance.",
-      "activities": [],
+      "activities": [
+        "ravanafalls"
+      ],
       "links": [
         {
           "label": "Check Sri Lanka Railways",
@@ -1874,15 +1976,15 @@
       "weekday": "Saturday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Upper Diyaluma → scenic train to Nanu Oya",
+      "title": "Ella Rock → scenic train to Nanu Oya",
       "type": "Transfer",
-      "summary": "Decide on 1 January. If conditions are poor, skip the falls and take the 09:37 train.",
-      "detail": "Arrange early checkout for 05:45 with a driver who can keep the bags secure. Use a local guide for Upper Diyaluma. Leave the trailhead by 10:30, allow time for lunch and reach Demodara by 14:30. The published 1006SPL crosses Nine Arch Bridge on the 15:37–18:16 run to Nanu Oya. Allow 20–40 minutes for the hotel taxi.",
-      "time": "05:45 departure · 14:30 station · 15:37–18:16 train · hotel around 19:00",
+      "summary": "Hike locally before the afternoon train, or leave on the morning service for more rest before Horton Plains.",
+      "detail": "Arrange early checkout and secure luggage storage. Meet a guide at a permitted Kithalella approach for a 06:15 daylight start. Turn around by 08:45 and finish by 11:00. Collect bags, have lunch and reach Demodara by 14:30 for the scheduled 15:37–18:16 train over Nine Arch Bridge. Allow 20–40 minutes for the Nanu Oya taxi.",
+      "time": "06:15 hike · 14:30 station · 15:37–18:16 train · hotel around 19:00",
       "work": "Weekend / no planned work block",
-      "risk": "Decide on 1 January. If wet, tired or the afternoon service is uncertain, skip the falls and take 1016SPL at 09:37–12:16. If delayed after setting out, use the direct car. Keep clear of cliff edges and pools.",
+      "risk": "Avoid the tracks. If the trail is wet, the party took its toll or the afternoon service looks uncertain, skip the hike and take the 09:37 train. If delayed on the day, use the direct car.",
       "activities": [
-        "diyaluma",
+        "ellarock",
         "hill-train"
       ],
       "links": [
@@ -2254,7 +2356,7 @@
       "costPLN": 0,
       "costLabel": "Day pass unverified",
       "equipment": "Ask for current free weights, bench and rack photos before buying several visits.",
-      "caveat": "Try the gym on 31 December, after the move into town. Directions for the split start at Rawana Den. Confirm holiday hours first.",
+      "caveat": "Check holiday hours. Use a short session on 30 December if the cabin and work desk are ready, or on 1 January if rested.",
       "source": "https://www.google.com/maps/search/?api=1&query=Ella+Fit+Forward+Gym",
       "destination": true
     },
@@ -2315,13 +2417,13 @@
     }
   ],
   "hotelIntro": "One room for two. Target 300–500 zł a night, up to 650 zł for a clear upgrade. Only Liya Beach is booked. Select a room to update the budget and route.",
-  "hotelNotes": "Check all six nights for two people. The split uses separate bookings, each with its own cancellation cutoff. The Dolape estimate uses 4.167 zł per US dollar. Older quotes elsewhere use about 4.15 zł. Verify current prices, gala supplements and access after midnight.",
+  "hotelNotes": "Rates seen for two on 17 December. The new comparison uses 4.167 zł per US dollar. Older quotes use about 4.15 zł. Only the first half of the split has a pool. Verify the exact room, final charges and cancellation time before paying.",
   "transport": {
-    "intro": "Six areas and 31 nights. Combine the safari with Sunday’s journey inland. The split adds one short move on 30 December, with the scenic train on 2 January. Times are local planning ranges. Confirm the actual pickup pins before paying.",
+    "intro": "31 nights. Combine Yala with Sunday’s journey inland. If staying at Mount Hunt, change hotels on 30 December. Check the proposed times and exact pickup points with the driver.",
     "trainTitle": "2 January · Demodara → Ella → Nanu Oya",
-    "trainDetail": "Check both services on 1 January. For a dry Upper Diyaluma morning, leave the trailhead by 10:30 and reach Demodara by 14:30 for 1006SPL at 15:37–18:16. Expect the last part of the ride near dusk. If the hike or late train is uncertain, go directly to Demodara by 08:45 for 1016SPL at 09:37–12:16. Confirm luggage, tickets and the 20–40 minute taxi from Nanu Oya. Keep a direct car available if delayed.",
+    "trainDetail": "Check both services on 1 January. For a dry Ella Rock morning, finish the hike by 11:00 and reach Demodara by 14:30 for 1006SPL at 15:37–18:16. Expect the last part of the ride near dusk. If the hike or late train is uncertain, go directly to Demodara by 08:45 for 1016SPL at 09:37–12:16. Confirm luggage, tickets and the 20–40 minute taxi from Nanu Oya. Keep a direct car available if delayed.",
     "trainStatus": "The government confirmed Badulla–Nanu Oya services resumed in June 2026. Parliament’s 4 December update targets restoration of normal through Badulla services for 15 January 2027; that is a target, not a confirmed early-January through timetable. Recheck the shorter section and weather shortly before travelling.",
-    "bridgeNote": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 29 December viewpoint visit gives a separate photograph of the train from outside.",
+    "bridgeNote": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 31 December viewpoint visit gives a separate photograph of the train from outside.",
     "sources": [
       {
         "label": "Official reservations / current timetable",
@@ -2407,33 +2509,34 @@
       },
       {
         "date": "27 Dec · Sun",
-        "leg": "Liya Beach → Yala safari → Ella",
+        "leg": "Liya Beach → Yala safari → Beragala",
         "mode": "Car or van + safari jeep + onward car",
-        "distance": "Map estimate 233 km / 4 h 14 min driving to Dolape, excluding the jeep and stops",
-        "time": "Proposed 03:30 → 06:00–10:00 safari → around 12:15 Ella",
-        "work": "Agree a pre-dawn key return at Liya, luggage and daylight handover to Dolape. For a single town stay consider 11:00 → 14:00–18:00 → 20:00–21:00 with late check-in. Calculated road legs are about 132 km to Palatupana and 101 km onward to Dolape. Keep the provider's more conservative timings and confirm the actual last-lane pickup.",
+        "distance": "About 132 km to Palatupana. Confirm the revised distance from the park to Mount Hunt.",
+        "time": "03:30 pickup → 06:00–10:00 jeep → afternoon in Beragala",
+        "work": "Request the drop via Wellawaya and Koslanda, with luggage secured. Confirm price and check-in. The posted Ella arrival time does not apply.",
         "baseId": "ella",
         "singleStay": {
           "time": "11:00 car → 14:00–18:00 safari → 20:00–21:00 Ella",
           "work": "Verify the agreed evening arrival, last lane and delay plan with the hotel and driver.",
-          "distance": "Approximate road distance depends on the selected town hotel"
+          "distance": "Approximate road distance depends on the selected town hotel",
+          "leg": "Liya Beach → Yala safari → Ella"
         }
       },
       {
         "date": "30 Dec · Wed",
-        "leg": "Dolape Villa → Rawana Den, Ella",
+        "leg": "Mount Hunt → Solmira, Ella",
         "mode": "Prearranged car and luggage pickup",
-        "distance": "About 10.2 km / 16 min calculated driving. Allow 30–60 min with luggage and rough access.",
-        "time": "Leave by 11:00 · check-in from 13:00",
-        "work": "Split only. Secure a desk or café backup and complete a test call by 14:15. Allow 150 zł for additional transfers across the split.",
+        "distance": "About 27 km between towns plus hotel access. Allow 60–90 minutes for the transfer and verify locally.",
+        "time": "09:30 car · desk from 13:00",
+        "work": "Arrange a bag drop and desk before arrival. The 300 zł reserve covers the safari route change and this car.",
         "requiresSplit": "ella"
       },
       {
         "date": "2 Jan · Sat",
-        "leg": "Ella → Upper Diyaluma if dry → Demodara → Nanu Oya → Nuwara Eliya",
+        "leg": "Ella → Demodara → Nanu Oya → Nuwara Eliya",
         "mode": "Car, train and station taxi",
-        "distance": "2 h 39 min on the train plus taxis at both ends. Direct Rawana Den to Demodara station is about 6.7 km / 12 min driving. The waterfall detour adds separate driving and hiking time.",
-        "time": "Dry plan 15:37–18:16 · direct morning option 09:37–12:16",
+        "distance": "2 h 39 min by train plus taxis at both ends. Agree on secure luggage storage for the hike.",
+        "time": "After Ella Rock 15:37–18:16 · direct 09:37–12:16",
         "work": "Confirm the service, driver, luggage and hotel arrival on 1 January. If already on the road and running late, drive directly to the hotel."
       },
       {
@@ -2477,9 +2580,9 @@
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/"
       },
       {
-        "title": "Yala on the way to Ella",
+        "title": "Yala on the way inland",
         "verdict": "Morning published · afternoon quoted · neither booked",
-        "detail": "Safa lists US$294.86 for two to Ella for either time. The afternoon quote includes the connecting car, private jeep, four hours in Block I, entry, taxes, water, tolls and up to three bags. Passara Road and Waterfall Road were included. Cash at safari start, free cancellation until 24 hours before pickup. Reconfirm those terms for the morning and price the Ballaketuwa handover separately.",
+        "detail": "Safa lists US$294.86 for two to Ella for either time. The afternoon quote includes the connecting car, private jeep, four hours in Block I, entry, taxes, water, tolls and up to three bags. Passara Road and Waterfall Road were included. Cash at safari start, free cancellation until 24 hours before pickup. Get a separate quote for the morning safari ending in Beragala. Only the single-cabin plan ends directly in Ella.",
         "url": "https://safa.lk/transfers/ahangama-yala-ella"
       },
       {
@@ -2489,10 +2592,10 @@
         "url": "https://yalawild.com/tangalle-yalasafari-ella"
       },
       {
-        "title": "If a pre-dawn start fails",
-        "verdict": "Use a town hotel for three nights or the full week",
-        "detail": "An Ella town hotel with evening access lets you leave Liya at 11:00, take the jeep from 14:00–18:00 and reach Ella around 20:00–21:00. If Rawana Den is already secured, use Rock Side Inn for just 27–30 December. Give the hotel a delay plan. Avoid the rough Dolape approach in darkness.",
-        "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN"
+        "title": "If the Beragala transfer fails",
+        "verdict": "Single cabin · flexible rate",
+        "detail": "Use the single cabin for six nights with evening access agreed. Leave Liya at 11:00, take the jeep from 14:00–18:00 and reach Ella around 20:00–21:00. Confirm the final lane and delay plan with the host.",
+        "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
       },
       {
         "title": "Castlereagh / Dickoya",
@@ -2607,39 +2710,33 @@
       "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html"
     },
     {
-      "name": "Dolape Villa · Suite",
+      "name": "Mount Hunt · Sky Suite",
       "dates": "27–30 Dec",
-      "result": "US$265, private hot tub, mountain balcony and shared pool. The Deluxe Triple was US$235. Require a daylight car handover. Rechecked on 17 December, US$265 still displayed with breakfast and refundable before 26 December.",
-      "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
+      "result": "The upper bed faces a full-height glass gable and private balcony. The resort listed one Sky Suite for two non-residents. Room only requires card prepayment and is non-refundable. With breakfast the price was US$537. The photo comes from the similarly sized Luxury Suite listing. Confirm the match and view.",
+      "url": "https://mounthuntresort.com/booking?room-type=5056624"
     },
     {
-      "name": "Rock Side Inn Ella",
-      "dates": "27 Dec–2 Jan",
-      "result": "Agoda showed about 166 zł a night for two with displayed taxes. Two rooms appeared at this price. No hold. Payment from 22 December. Free cancellation before 24 December, then full stay charged. Check the cutoff locally. No mountain pool here.",
-      "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN"
-    },
-    {
-      "name": "Ella Rawana Den · Deluxe Balcony",
-      "dates": "30 Dec–2 Jan",
-      "result": "About 369 zł for three nights. No six-night stay in the latest search. Recheck the late gate and the work desk. Rechecked 17 December: 123 zł/night for the last Deluxe Balcony, with taxes and breakfast.",
-      "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
-    },
-    {
-      "name": "Rock Side Inn · first three nights",
+      "name": "Mount Hunt · Luxury Suite",
       "dates": "27–30 Dec",
-      "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
-      "result": "Double Room · 159 zł per night with breakfast and taxes. About 477 zł total. Pay from 22 December. Cancel free before 24 December, then full stay charged."
+      "result": "US$618 for two, refundable before 25 December. The Deluxe Triple was US$484 with the same cutoff. Confirm the final bill and room category.",
+      "url": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
     },
     {
-      "name": "Rock Side Inn · New Year fallback",
+      "name": "Solmira · NYE cabin",
       "dates": "30 Dec–2 Jan",
-      "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
-      "result": "Double Room · 162 zł per night with breakfast and taxes. About 486 zł total. Pay from 25 December. Cancel free before 27 December, then full stay charged."
+      "result": "US$328 flexible for two before 27 December. Only one cabin displayed. Check access after midnight and workspace.",
+      "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2"
+    },
+    {
+      "name": "Tip Top Ella",
+      "dates": "27 Dec–2 Jan or 30 Dec–2 Jan",
+      "result": "No six-night inventory on Agoda. Asked for a direct quote with views of Nine Arch Bridge and access to the rooftop pool.",
+      "url": "https://tiptopella.lk/"
     },
     {
       "name": "Te Dalu Resort & Spa",
       "dates": "27–30 Dec and 30 Dec–2 Jan",
-      "result": "Modern mountain-view rooms and heated infinity pool. Agoda showed sold out for both three-night blocks on 17 December. Requested direct prices and cancellations. No confirmed offer.",
+      "result": "Modern mountain-view rooms and heated infinity pool. Agoda showed sold out for both three-night blocks on 17 December. Requested direct prices and cancellations. No confirmed offer. Also sold out on Agoda for 3–6 January.",
       "url": "https://www.agoda.com/en-ie/te-dalu-resort-spa/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
     },
     {
@@ -2662,7 +2759,7 @@
     },
     {
       "name": "Solmira Lofts Luxury Cabins",
-      "result": "Luxury Cabin · balcony · mountain view. US$660 refundable before 24 December versus US$606 non-refundable. The flexible rate costs about 224 zł more for the whole stay.",
+      "result": "US$660 refundable before 24 December or US$606 non-refundable, including the displayed taxes. No on-site pool.",
       "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
       "dates": "27 Dec–2 Jan · six nights"
     },
@@ -2877,7 +2974,7 @@
       "url": "https://gartonscape.com/booking/"
     }
   ],
-  "activitiesNote": "Aim for a tested desk by 14:15 local, up to 14:30 on short days. Choose Ella Rock or Lipton’s Seat on 28 December. The 30 December Ravana swim suits a single town stay. If the falls are wet, remove Upper Diyaluma and take the morning train. Activity checks update the map and budget.",
+  "activitiesNote": "Aim for a tested desk by 14:15 local. Use the tea ridge on 28 December and a dry waterfall outing on 29 December. The 30 December Ravana swim suits a single stay. Remove any skipped outing from the budget. Work starts at 14:45.",
   "firstStay": {
     "title": "Seven nights at Liya Beach",
     "intro": "20–27 December · Kathaluwa, Ahangama. One beach base through Christmas, then straight to Ella via Yala.",
@@ -3005,8 +3102,8 @@
       {
         "date": "27 Dec",
         "weekday": "Sunday",
-        "title": "Yala at first light → Dolape Villa",
-        "detail": "Subject to Liya’s key arrangements, take the 03:30 car and the 06:00–10:00 private jeep. Leave luggage locked with the driver. Safa lists Ella around 12:15. Agree a main-road handover with Dolape in advance. Check the room, test a call and hotspot, then enjoy the infinity pool and rest. For an afternoon safari, arrange evening check-in in town.",
+        "title": "Liya Beach → Yala → Beragala",
+        "detail": "Settle at Liya the evening before. Arrange the 03:30 key return, keep the bags with the driver and take the 06:00–10:00 jeep. Request a direct drop at Mount Hunt via Wellawaya and Koslanda. Have lunch on the way, test Wi-Fi and the hotspot, then try the pool and roof deck. The package price ends in Ella. The Beragala drop is a proposed change. Obtain the revised total and exact pickup before paying for the suite. Check park access on 25 December.",
         "singleStay": {
           "title": "Liya Beach → Yala safari → Ella town",
           "detail": "Settle at Liya by 10:30 and collect lunch. The proposed car leaves at 11:00. Bags stay locked with the driver. Take a private jeep in Block I from 14:00 to 18:00. Reach Ella around 20:00–21:00 with dinner and hotel access agreed in advance."
@@ -3062,12 +3159,12 @@
       {
         "date": "27 Dec–2 Jan",
         "title": "Pool views and Lost Horizon",
-        "detail": "For the split, combine a morning Yala jeep with the daylight pickup at Dolape. Move to Rawana Den on Wednesday 30 December. Keep the same key over New Year. The one-room option removes that move."
+        "detail": "Visit Lipton’s Seat and Upper Diyaluma from Beragala. Move to Ella on 30 December and keep the cabin through New Year’s Day. The single-cabin option takes out the move."
       },
       {
         "date": "2–3 Jan",
-        "title": "Upper Diyaluma and the scenic train",
-        "detail": "Decide on 1 January. Pair a dry waterfall walk with the 15:37 train or ride at 09:37 and skip the falls. Confirm Sunday’s Horton Plains pickup before leaving Ella."
+        "title": "Ella Rock and the scenic train",
+        "detail": "Confirm the afternoon train and dry hiking conditions on 1 January or use the morning service. Arrange Sunday’s Horton Plains pickup before leaving Ella."
       },
       {
         "date": "9–10 Jan",
@@ -3115,11 +3212,11 @@
       },
       {
         "label": "Pool photos",
-        "value": "Dolape covers the mountain pool. With a single room in town, consider a separate three-hour swim on 30 December. Confirm the bed, credit and slot on the pool calendar."
+        "value": "The split includes the resort pool in Beragala. With a single room in town, consider a separate three-hour swim at Ravana on 30 December. Check the bed, credit and slot on the pool calendar."
       },
       {
         "label": "Getting back",
-        "value": "Ask a named driver to meet at an agreed landmark at 00:45 on 1 January, with a 01:30 fallback. Confirm after-midnight gate access and the final lane at the hotel. The mapped road distance from Rawana Den to Ravana is about 2.4 km (5 min without stops). Allow 20–40 min for pickup, traffic, crowds and the hotel's steep final lane."
+        "value": "Agree on a landmark with a driver for 00:45 on 1 January, with a 01:30 fallback. Verify after-midnight entry and the last lane at Solmira. Allow extra time for the holiday crowds."
       },
       {
         "label": "Budget",
@@ -3206,16 +3303,16 @@
       {
         "when": "First room · 30 Dec–2 Jan",
         "title": "Secure the nights around Lost Horizon",
-        "detail": "Rawana Den Deluxe Balcony showed about 369 zł total for two, breakfast included. Confirm the steep lane, a 13:00 desk and post-midnight gate. Recheck both parts of the split before choosing a refundable rate.",
-        "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
-        "action": "Rawana Den · 3 nights"
+        "detail": "Solmira’s Luxury Cabin showed US$328 for two including displayed taxes, refundable before 27 December. Verify the desk by 13:00, late gate and driver drop-off. Keep it through the morning of 2 January.",
+        "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2",
+        "action": "Solmira · flexible cabin"
       },
       {
         "when": "Second room · 27–30 Dec",
-        "title": "Dolape Villa with a mountain pool",
-        "detail": "US$265 for three nights in the balcony suite with hot tub. Verify current pool condition, an indoor desk and a daylight luggage pickup. If Dolape fails, keep Rawana Den and use Rock Side Inn for 27–30 December at about 477 zł. A single six-night stay is also available on the checked listing.",
+        "title": "Choose the mountain suite in Beragala",
+        "detail": "US$519 direct for the Sky Suite is prepaid and non-refundable. While the safari drop and Wi-Fi are unresolved, check the US$618 flexible Luxury Suite and confirm it is the glass-fronted loft. Recheck both stays before committing.",
         "url": "#ella-pools",
-        "action": "Open both stays and the fallback"
+        "action": "Compare prices and see the rooms"
       },
       {
         "when": "31 Dec · two tickets",
@@ -3227,7 +3324,7 @@
       {
         "when": "27 Dec · safari",
         "title": "Match safari and hotel access",
-        "detail": "The published morning option is the best fit for Dolape. Confirm a 03:30 Liya departure, final drop point and delay plan before committing. The quoted afternoon option works with a town hotel that accepts evening arrivals.",
+        "detail": "Ask for a revised quote to Mount Hunt in Beragala. The US$294.86 package ends in Ella. Confirm the pre-dawn key return at Liya or choose the single cabin route with evening arrival.",
         "url": "#transport",
         "action": "Compare Yala timings"
       },
@@ -3248,92 +3345,96 @@
     ]
   },
   "poolGuide": {
-    "title": "Six nights around Ella",
-    "intro": "27 December–2 January · Two adults. Check Rawana Den first for the nights around the party. Use Dolape for the quieter first half only if pickup, pool condition and Wi-Fi are confirmed. The prices below are listings, with no rooms reserved.",
+    "title": "Beragala for the views, Ella for New Year",
+    "intro": "27 December–2 January · Two adults · six nights. Start with the refundable Solmira cabin for 30 December–2 January. For the first three nights compare the direct price against the cost of keeping the suite cancellable. No rooms are held.",
     "cards": [
       {
-        "name": "Dolape Villa",
-        "tag": "27–30 Dec · US$265 total ≈ 1,104 zł",
-        "detail": "Choose the mountain-view balcony suite. It has a private hot tub and access to a shared infinity pool with a valley view. The finish is rustic. Reviews flag rough access, cleanliness and pool upkeep. The listing mentions nearby construction. Ask for current photos, a quiet desk and a luggage pickup. Usual check-in is noon to 14:00.",
-        "photo": "https://images.trvl-media.com/lodging/128000000/127260000/127257400/127257396/32741c66.jpg?impolicy=resizecrop&rw=598&ra=fit",
-        "photoAlt": "The shared pool at Dolape Villa faces the mountain slopes across the valley",
-        "photoSource": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
-        "photoCredit": "Dolape Villa · property gallery via Hotels.com",
-        "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
-        "action": "Check the suite · 27–30 Dec"
+        "name": "Mount Hunt · Sky Suite",
+        "tag": "27–30 Dec · US$519 direct · 2,163 zł",
+        "detail": "The upper bed faces a full-height glass gable and private balcony. The resort listed one Sky Suite for two non-residents. Room only requires card prepayment and is non-refundable. With breakfast the price was US$537. The photo comes from the similarly sized Luxury Suite listing. Confirm the match and view.",
+        "photo": "https://images.trvl-media.com/lodging/112000000/111460000/111451100/111451013/a5558d3a.jpg?impolicy=fcrop&w=1200&h=800",
+        "photoAlt": "Upper bedroom, glass gable and balcony in the advertised Luxury Suite. Confirm the direct category.",
+        "photoCredit": "Mount Hunt Resort · property gallery via Hotels.com",
+        "photoSource": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
+        "url": "https://mounthuntresort.com/booking?room-type=5056624",
+        "action": "Check direct · set 27–30 Dec"
       },
       {
-        "name": "Ella Rawana Den",
-        "tag": "30 Dec–2 Jan · about 369 zł total",
-        "detail": "Deluxe Balcony with mountain view. The last room in this category appeared for three nights. The six-night search sold out. Check in from 13:00 the day before the party, leave by 10:00 on 2 January and arrange bags with the driver. Get the gate and driver details in writing.",
-        "photo": "https://pix8.agoda.net/hotelImages/59247919/0/e119ec81d5c7781364648d2b39f339df.jpg?ce=2&s=800x",
-        "photoAlt": "Hotel terrace facing the hills above Ella. Check the assigned room separately.",
-        "photoCredit": "Ella Rawana Den Hotel · property gallery via Agoda · room assignment may vary",
-        "photoSource": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
-        "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
-        "action": "Check the NYE room · 30 Dec–2 Jan"
+        "name": "Mount Hunt · shared pool",
+        "tag": "Same dates · US$618 flexible suite · 2,575 zł",
+        "detail": "The resort describes mountain views and a separate sunrise roof deck. Booking.com lists an infinity pool. The photos leave the view from water level uncertain. A current video has been requested. The hotel has few independent reviews. The Luxury Suite showed cancellation before 25 December.",
+        "photo": "https://images.trvl-media.com/lodging/112000000/111460000/111451100/111451013/f0ad9b7c.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+        "photoAlt": "Shared outdoor pool at Mount Hunt Resort",
+        "photoCredit": "Mount Hunt Resort · property gallery via Hotels.com",
+        "photoSource": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
+        "url": "https://ie.hotels.com/ho3567432416/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
+        "action": "Check flexible rooms · 27–30 Dec"
       },
       {
-        "name": "Rock Side Inn Ella",
-        "tag": "27 Dec–2 Jan · about 996 zł total",
-        "detail": "One mountain balcony and a listed laptop workspace. No midweek move. A separate three-hour pool morning at Ravana brings the planning total to about 1,311 zł. No pool booking or seat is included with the party.",
-        "photo": "https://pix8.agoda.net/hotelImages/730266/0/4403b6b0a4a7d1afece3239825ee8180.jpeg?ce=3&s=1024x768",
-        "photoAlt": "Rock Side Inn Ella property gallery",
-        "photoSource": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
-        "photoCredit": "Rock Side Inn Ella · property gallery via Agoda",
-        "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
-        "action": "Check all six nights"
+        "name": "Solmira Lofts · Luxury Cabin",
+        "tag": "30 Dec–2 Jan · US$328 flexible · 1,367 zł",
+        "detail": "One cabin was listed for both sides of the party. Wood, glass and a private balcony with trees partly screening the mountains. No pool. Choose free cancellation before 27 December over the US$301 non-refundable alternative. Confirm a workspace on arrival and a driver drop-off with after-midnight access.",
+        "photo": "https://images.trvl-media.com/lodging/139000000/138040000/138033400/138033335/54a20d1a.jpg?impolicy=fcrop&w=1200&h=800",
+        "photoAlt": "Solmira’s timber staircase, mezzanine and glass doors",
+        "photoCredit": "Solmira Lofts Luxury Cabins · property gallery via Hotels.com · room assignment may vary",
+        "photoSource": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2",
+        "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-30&chkout=2027-01-02&rm1=a2",
+        "action": "Check NYE cabin · 30 Dec–2 Jan"
       }
     ],
-    "note": "Both split rooms total about 1,473 zł, or 246 zł a night. Add 150 zł for unquoted hill transfers and 250 zł for two party tickets. That is about 1,873 zł before the safari, meals, drinks and ordinary rides. Compare final prices for two with any compulsory gala included. If Dolape falls through, keep Rawana Den and take Rock Side Inn for 27–30 December. Rooms total about 846 zł. Use the afternoon safari with evening access agreed. Move across town on 30 December after leaving bags with the hotel. If Rawana sells out, keep Dolape and use Rock Side for 30 December–2 January. Rooms total about 1,590 zł. Confirm the night gate in either case. Prioritise a refundable room for the party dates. Review the first stay by 23 December, before Rock Side's earlier cancellation cutoff, and keep only the bookings you intend to use.",
-    "other": "Dewpoint showed no private-pool room for either three-night block. Direct requests include Dolape, Dewpoint, The Pinnacle and Walaa Kulu. A six-night Dolape suite was US$529, but returning along its last road after midnight is the drawback. Location pins are approximate. Use property pickup instructions. Two more modern pool resorts were checked on 17 December. Te Dalu showed no rooms for either three-night block. Wishing Tree, near Haputale, had no rooms for 27–30 December. Both were asked about direct availability and discounts.",
+    "note": "The direct Sky Suite and flexible cabin total US$847, about 3,530 zł for six nights or 588 zł a night. Keeping both flexible costs US$946, about 3,942 zł. The Deluxe Triple and flexible cabin total US$733, about 3,055 zł. Add a provisional 300 zł for the revised transfers. Entry for two at Ravana adds about 250 zł within the existing evening allowance.",
+    "other": "For a single stay, Solmira showed US$660 flexible for six nights. Add a separate Ravana morning swim for about 315 zł. Moving Ella to 3–6 January still left Te Dalu sold out on Agoda. Tip Top has been asked about bridge-view rooms and its rooftop infinity pool. Keep the coast dates unless a better room, Liya extension and KAI entry all line up.",
     "alternatives": [
       {
-        "label": "Rock Side · 27–30 Dec · 477 zł",
-        "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+        "label": "Sky Suite layout",
+        "url": "https://mounthuntresort.com/accommodation/sky-suite"
       },
       {
-        "label": "Rock Side · 30 Dec–2 Jan · 486 zł",
-        "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+        "label": "Suite bedroom photo",
+        "url": "https://images.trvl-media.com/lodging/112000000/111460000/111451100/111451013/a5558d3a.jpg?impolicy=fcrop&w=1200&h=800"
       },
       {
-        "label": "Choose the stay and recalculate",
-        "url": "#hotel-base-ella"
+        "label": "Lower floor photo",
+        "url": "https://images.trvl-media.com/lodging/112000000/111460000/111451100/111451013/9fa68a63.jpg?impolicy=fcrop&w=1200&h=800"
       },
       {
-        "label": "Ravana daytime swim",
-        "url": "#exp-ravana-morning"
+        "label": "Solmira · six nights",
+        "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
       },
       {
-        "label": "The Pinnacle gallery",
-        "url": "https://pinnacleella.com/gallery/"
+        "label": "Solmira balcony",
+        "url": "https://images.trvl-media.com/lodging/139000000/138040000/138033400/138033335/feb7bed1.jpg?impolicy=resizecrop&rw=598&ra=fit"
       },
       {
-        "label": "Walaa Kulu gallery",
-        "url": "https://www.walaakulu.com/gallery/"
+        "label": "Tip Top · pending",
+        "url": "https://tiptopella.lk/"
       },
       {
-        "label": "Te Dalu · 27–30 Dec",
-        "url": "https://www.agoda.com/en-ie/te-dalu-resort-spa/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
-      },
-      {
-        "label": "Wishing Tree · 27–30 Dec",
-        "url": "https://www.hotels.com/ho4002783424/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
-      },
-      {
-        "label": "Lost Horizon tickets",
+        "label": "Ravana entry times",
         "url": "#new-year"
+      },
+      {
+        "label": "Daytime swim",
+        "url": "#exp-ravana-morning"
       }
     ],
     "baseId": "ella",
     "options": [
       {
         "index": 3,
-        "label": "Dolape + Rawana Den · 3 + 3 nights"
+        "label": "Sky Suite + cabin · 3,530 zł"
       },
       {
-        "index": 7,
-        "label": "Rock Side Inn · 6 nights"
+        "index": 8,
+        "label": "Both flexible · 3,942 zł"
+      },
+      {
+        "index": 9,
+        "label": "Triple + cabin · 3,055 zł"
+      },
+      {
+        "index": 4,
+        "label": "Cabin only · 2,750 zł"
       }
     ]
   },
