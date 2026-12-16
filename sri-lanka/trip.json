@@ -71,6 +71,10 @@
       {
         "name": "Insurance check",
         "note": "Travel insurance appears in flight paperwork. Keep this allowance until coverage dates, activities and exclusions have been verified."
+      },
+      {
+        "name": "Extra outings for two",
+        "note": "Selected experiences include 150 zł for the Hiriketiya ride, 120 zł for Ella Rock, 250 zł for the Diyaluma detour and 100 zł for Stage 22. These are allowances pending quotes. The local transport line excludes these extras. Koggala, the balloon, whale watching and the Ravana swim are optional."
       }
     ],
     "flightLabel": "Confirmed outbound and return flights for two"
@@ -87,7 +91,7 @@
       "lon": 80.3401,
       "drive": "CMB → Liya · 2½–3 h by car after airport exit",
       "mood": "Liya Beach · booked",
-      "benefit": "Stay at Liya for the full week. Kabalana and Koggala are the local mornings. Travel east for Mirissa and Weligama and west for Saturday in Dalawella and Galle.",
+      "benefit": "Stay at Liya for the full week. Head west for Dalawella and Galle on 24 December, then east for Hiriketiya and Nilwella on Saturday. Pack that evening for Yala.",
       "hotels": [
         {
           "id": "liya-side-sea-view",
@@ -98,7 +102,7 @@
           "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html",
           "roomType": "Deluxe Double Room with Side Sea View · 23 m²",
           "board": "Breakfast included, no extra allowance",
-          "reason": "Galle Road, Kathaluwa, Ahangama. Use this same room for the whole beach week, including Saturday after Galle.",
+          "reason": "Galle Road, Kathaluwa, Ahangama. Use this same room for the whole beach week, including Saturday after Hiriketiya.",
           "status": "Confirmed for 20–27 December. The PLN figure is approximate. Payment at the property in LKR.",
           "badge": "Confirmed · 7 nights",
           "workspace": "Test the room Wi-Fi, desk and a mobile hotspot on arrival. Café Ceylon in Kabalana offers a full-day backup.",
@@ -306,7 +310,7 @@
       "lon": 80.77,
       "drive": "Nanu Oya station → about 20–40 min by car",
       "mood": "Scenic train, Horton Plains and a settled workweek",
-      "benefit": "Six nights in the town / Lake Gregory area replace separate Nuwara Eliya and Castlereagh bookings. Arrive by scenic train on Saturday, hike Horton Plains on Sunday, then use short weekday outings and unplanned mornings to enjoy the hotel. Premier Villa is a town option, not directly beside the lake.",
+      "benefit": "Stay in town or near Lake Gregory for six nights. Take the train on Saturday, hike Horton Plains on Sunday and save 6 January for the tea trail if conditions allow. Premier Villa is in town.",
       "hotels": [
         {
           "id": "premier-villa",
@@ -717,20 +721,43 @@
       "name": "Galle Fort and lighthouse",
       "base": "Kathaluwa / Ahangama",
       "priority": "Great value",
-      "fit": "Before work / weekend",
-      "duration": "2–3 h",
+      "fit": "24 Dec · before work",
+      "duration": "1½–2 h",
       "travel": "Allow 35–60 min each way from Liya, longer with a Dalawella stop",
       "distance": "2–3 km walk",
       "pricePLN": 0,
       "why": "Beautiful old streets at sunrise, colonial façades and the fort ramparts without a costly tour.",
       "shot": "A couple walking under arched doorways, lighthouse framed by palms.",
-      "downside": "Saturday 26 December gives time for Dalawella, Galle’s ramparts around sunset and dinner. Do not treat this as a work-morning trip with an afternoon deadline. Allow for festive traffic on the return.",
+      "downside": "Leave the fort by 10:45. A morning walk gives up the sunset but keeps Saturday free for the east coast drive.",
       "photo": "assets/coast-galle.webp",
       "source": "https://galleheritage.gov.lk/",
       "selected": true,
       "photoSource": "https://galleheritage.gov.lk/",
       "lat": 6.0266,
-      "lon": 80.217
+      "lon": 80.217,
+      "mapQuery": "Galle Fort Lighthouse"
+    },
+    {
+      "id": "dalawella",
+      "name": "Dalawella Beach · Frog Rock and palm swing",
+      "base": "Kathaluwa / Ahangama",
+      "priority": "Recommended",
+      "fit": "Before work",
+      "duration": "45 min",
+      "travel": "Allow 20–35 min from Liya, then 20–30 min to Galle",
+      "distance": "Short walk along the sand",
+      "pricePLN": 0,
+      "why": "Start 24 December among the palms before walking the fort ramparts.",
+      "shot": "Frame Frog Rock under the arch of a leaning palm.",
+      "downside": "Stay on shore. The swing may have a separate fee and may be closed.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Frog+Rock+Dalawella",
+      "selected": true,
+      "mapQuery": "Frog Rock Dalawella Beach",
+      "lat": 6.0029,
+      "lon": 80.2683,
+      "photo": "assets/coast-dalawella.webp",
+      "photoCredit": "Feel Free Travel",
+      "photoSource": "https://feelfreetravel.com/blog/bucket-list-inspo/10-absolute-must-dos-when-travelling-sri-lanka/"
     },
     {
       "id": "surf",
@@ -754,23 +781,43 @@
     },
     {
       "id": "turtle",
-      "name": "Turtle Beach, Mirissa and Secret Beach",
+      "name": "Coconut Tree Hill, Mirissa",
       "base": "Kathaluwa / Ahangama",
       "priority": "Great value",
-      "fit": "Weekend / before work",
-      "duration": "2–3 h",
+      "fit": "22 Dec · before work",
+      "duration": "45–60 min",
       "travel": "Allow 40–65 min each way from Kathaluwa",
       "distance": "2–4 km walk",
       "pricePLN": 0,
       "why": "Photogenic coastal headlands and simple beach time for almost no admission fee.",
-      "shot": "Coconut Tree Hill at dawn, then Secret Beach with open sky and rock textures.",
+      "shot": "Shoot through the palms towards the bay, then head down to the sand for Parrot Rock.",
       "downside": "Wild turtles are not guaranteed. Do not feed, touch or chase them. Check local sea conditions; Coconut Tree Hill is a viewpoint, not a verified swimming spot.",
       "photo": "assets/coast-mirissa.webp",
       "source": "https://www.google.com/maps/search/?api=1&query=Turtle+Beach+Mirissa+Sri+Lanka",
       "selected": true,
       "photoSource": "https://www.google.com/maps/search/?api=1&query=Turtle+Beach+Mirissa+Sri+Lanka",
       "lat": 5.938,
-      "lon": 80.463
+      "lon": 80.463,
+      "mapQuery": "Coconut Tree Hill Mirissa"
+    },
+    {
+      "id": "parrot",
+      "name": "Parrot Rock, Mirissa",
+      "base": "Kathaluwa / Ahangama",
+      "priority": "Recommended",
+      "fit": "Before work",
+      "duration": "20–30 min",
+      "travel": "Continue along Mirissa Beach",
+      "distance": "Short beach walk",
+      "pricePLN": 0,
+      "why": "See the headland from the opposite side of the bay on 22 December.",
+      "shot": "Photograph the islet from the sand or frame the curve of the bay from above.",
+      "downside": "Only cross in calm water at low tide with a clear way back. Skip the climb if rocks are wet.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Parrot+Rock+Mirissa",
+      "selected": true,
+      "mapQuery": "Parrot Rock Mirissa",
+      "lat": 5.94162,
+      "lon": 80.4623
     },
     {
       "id": "tea",
@@ -795,74 +842,116 @@
       "name": "Sigiriya sunrise balloon",
       "base": "Sigiriya village / nearby outskirts",
       "priority": "Optional",
-      "fit": "Before work",
+      "fit": "15 Jan · optional sunrise",
       "duration": "~3 h including pickup",
-      "travel": "Meet operator near Kandalama",
+      "travel": "Confirm pickup from Sigiriya and return before lunch.",
       "distance": "Weather-dependent flight",
       "pricePLN": 2066,
-      "why": "Aerial sunrise experience but expensive compared with Pidurangala.",
+      "why": "A one-hour sunrise flight from the Kandalama area. The operator lists US$250 per adult with hotel transfers, about 2,066 zł for two at the planning rate.",
       "shot": "Balloon shadow over paddies.",
-      "downside": "Operator weather cancellations and exact availability.",
+      "downside": "Flight paths depend on wind. Check cancellation terms and protect this morning for missed climbs first.",
       "photo": "assets/tri-balloon.webp",
-      "source": "https://www.srilankaballoon.com/hot-air-ballooning-sri-lanka/",
+      "source": "https://www.srilankaballoon.com/balloon-ride-reservation/",
       "selected": false,
       "photoSource": "https://www.srilankaballoon.com/hot-air-ballooning-sri-lanka/",
       "lat": 7.87,
-      "lon": 80.66
+      "lon": 80.66,
+      "mapQuery": "Kandalama Dambulla"
     },
     {
       "id": "diyaluma",
-      "name": "Diyaluma Falls upper pools",
+      "name": "Upper Diyaluma Falls",
       "base": "Ella",
-      "priority": "Optional",
-      "fit": "Full day",
-      "duration": "6–8 h including hikes and drive",
-      "travel": "~1½–2 h each way",
-      "distance": "Cliff paths",
+      "priority": "Weather permitting",
+      "fit": "2 Jan · before afternoon train",
+      "duration": "Up to 2½ h on foot",
+      "travel": "Allow 1½–2 h to the upper trailhead and a separate drive to Demodara.",
+      "distance": "Guided out-and-back · leave by 10:30",
       "pricePLN": 250,
-      "why": "Raw rock shapes and extraordinary valley views; worth a separate leave day.",
-      "shot": "Photograph natural pools from dry rock.",
-      "downside": "Unsafe near cliff edges in rain; no cliff-edge swimming.",
+      "why": "See the upper cascades before the scenic train. Confirm the total surcharge for the driver, luggage and guide the day before.",
+      "shot": "Photograph the smaller cascades from the dry trail, well back from the drop.",
+      "downside": "Only go in dry conditions with a confirmed guide, timed return and road backup. Avoid pools and cliff edges. Skip the outing for the morning train if uncertain. The 250 zł covers the waterfall detour only. Keep the station taxis in the transport budget.",
       "photo": "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dcenter%2Cquality%3D60%2Cwidth%3D450%2Cheight%3D450%2Cdpr%3D2/tour_img/5ccc25bfb1ef4.jpeg",
-      "source": "https://www.erlebensrilanka.com/en/destinations/diyaluma-srilanka",
-      "selected": false,
+      "source": "https://blog.reservations.lk/diyaluma-falls-guide/",
+      "selected": true,
       "photoSource": "https://www.getyourguide.com/colombo-l112/diyaluma-falls-full-day-tour-with-lunch-t241422/",
       "lat": 6.728,
-      "lon": 81.035
+      "lon": 81.035,
+      "mapQuery": "Upper Diyaluma Falls Poonagala",
+      "priceLabel": "250 zł guide and detour allowance"
     },
     {
       "id": "hiriketiya",
-      "name": "Hiriketiya Beach and surf cove",
+      "name": "Hiriketiya Beach",
       "base": "Kathaluwa / Ahangama",
-      "priority": "Optional",
-      "fit": "Weekend · replace another coastal outing",
-      "duration": "Allow a substantial coastal outing with travel",
-      "travel": "Long day trip from Kathaluwa. Get a road estimate before substituting this outing.",
+      "priority": "Recommended",
+      "fit": "26 Dec · Saturday",
+      "duration": "Full day with Nilwella",
+      "travel": "Allow 75–120 min each way from Liya depending on traffic and vehicle.",
       "distance": "~1 km walk",
-      "pricePLN": 0,
-      "why": "Horseshoe surf bay and cafés, a lovely lunch stop if not rushed.",
+      "pricePLN": 150,
+      "why": "Give the surf bay and cafés a full Saturday and stop at Nilwella on the same ride.",
       "shot": "Wide cliff-to-bay shot.",
-      "downside": "A full alternative to the 26 December outing. Leave the 27 December safari transfer intact.",
+      "downside": "Confirm the return fare and vehicle. The 150 zł estimate covers this outing separately from everyday transfers. Use the coast road by tuk-tuk.",
       "photo": "https://wanderon-images.gumlet.io/blogs/new/2024/05/hirketiya.jpg",
       "source": "https://www.google.com/maps/search/?api=1&query=Hiriketiya+Beach+Sri+Lanka",
-      "selected": false,
+      "selected": true,
       "photoSource": "https://wanderon.in/blogs/hiriketiya-beach-in-sri-lanka",
       "lat": 5.962,
-      "lon": 80.706
+      "lon": 80.706,
+      "priceLabel": "150 zł ride allowance for two"
+    },
+    {
+      "id": "nilwella",
+      "name": "Blue Beach Island · Nilwella",
+      "base": "Kathaluwa / Ahangama",
+      "priority": "Recommended",
+      "fit": "26 Dec · with Hiriketiya",
+      "duration": "30–60 min",
+      "travel": "About 2 km east of Hiriketiya",
+      "distance": "Shore viewpoint by the harbour",
+      "pricePLN": 0,
+      "why": "See the sandbar from the mainland and time the stop around low tide. The pin marks the harbour area.",
+      "shot": "Frame the narrow strip of sand between the two bays.",
+      "downside": "Check tide and swell locally. Stay ashore if the return route may flood. The Hiriketiya ride covers this detour.",
+      "source": "https://www.nilwella.com/blue-beach-island",
+      "selected": true,
+      "mapQuery": "Blue Beach Island Nilwella",
+      "lat": 5.96563,
+      "lon": 80.71822
+    },
+    {
+      "id": "whales",
+      "name": "Mirissa whale watching",
+      "base": "Kathaluwa / Ahangama",
+      "priority": "Optional",
+      "fit": "Weekend alternative",
+      "duration": "2–8 h at sea",
+      "travel": "Arrange a pre-dawn car from Kathaluwa and confirm check-in",
+      "distance": "Depart from Mirissa harbour",
+      "pricePLN": 500,
+      "why": "A dedicated wildlife trip for a free Saturday or a longer coast stay. Raja & the Whales lists LKR 20,000 per adult.",
+      "shot": "Use a longer lens from the boat for dolphins and surfacing whales.",
+      "downside": "Replace Hiriketiya and Nilwella if choosing this on 26 December. Sightings and return times vary. Check sea conditions and the car fare.",
+      "source": "https://rajaandthewhales.com/book-a-tour/",
+      "selected": false,
+      "mapQuery": "Mirissa Fisheries Harbour",
+      "lat": 5.94851,
+      "lon": 80.45
     },
     {
       "id": "lipton",
       "name": "Lipton's Seat, Haputale",
       "base": "Ella",
       "priority": "Optional",
-      "fit": "Before work — early",
-      "duration": "2–3 h",
-      "travel": "~1½ h each way",
+      "fit": "30 Dec · replaces Ella Rock",
+      "duration": "45–75 min at viewpoint",
+      "travel": "Allow 1½–2 h each way and confirm the last uphill stretch.",
       "distance": "Tea estate access",
       "pricePLN": 100,
       "why": "Tea-ridge panorama and vintage plantation history in clear morning weather.",
       "shot": "Silhouette on a tea ridge.",
-      "downside": "Long early drive; better paired with a Haputale overnight.",
+      "downside": "Only choose on a clear morning with a confirmed return. Leave the viewpoint by 09:30. Recheck the 100 zł allowance against the full car and entry quote.",
       "source": "https://www.google.com/maps/search/?api=1&query=Liptons+Seat+Haputale",
       "selected": false,
       "lat": 6.769,
@@ -993,7 +1082,7 @@
       "name": "Little Adam's Peak",
       "base": "Ella",
       "priority": "Great value",
-      "fit": "Before work",
+      "fit": "29 Dec · before work",
       "duration": "1½–2 h",
       "travel": "10–20 min each way",
       "distance": "~2 km hike",
@@ -1006,7 +1095,52 @@
       "selected": true,
       "photoSource": "https://www.google.com/maps/search/?api=1&query=Little+Adams+Peak+Ella",
       "lat": 6.863,
-      "lon": 81.064
+      "lon": 81.064,
+      "mapQuery": "Little Adams Peak Ella"
+    },
+    {
+      "id": "ravanafalls",
+      "name": "Ravana Falls, Ella",
+      "base": "Ella",
+      "priority": "Recommended",
+      "fit": "Before work",
+      "duration": "15–25 min",
+      "travel": "20–30 min each way from Ella",
+      "distance": "Roadside viewpoint",
+      "pricePLN": 0,
+      "why": "An easy Monday outing before lunch after the late Yala transfer.",
+      "shot": "Include the trees to show the height of the cascade.",
+      "downside": "Stop only at a legal pull-in. No rock scrambling or bathing.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Ravana+Falls+Ella",
+      "selected": true,
+      "mapQuery": "Ravana Falls Ella",
+      "lat": 6.8409,
+      "lon": 81.0545,
+      "photo": "assets/hill-ravanafalls.webp",
+      "photoCredit": "Advantiko",
+      "photoSource": "https://advantiko.com/en/countries/sri-lanka-en/ella-city-in-sri-lanka/"
+    },
+    {
+      "id": "ellarock",
+      "name": "Ella Rock",
+      "base": "Ella",
+      "priority": "Recommended",
+      "fit": "Before work",
+      "duration": "4–4½ h return",
+      "travel": "Arrange a Kithalella drop-off and pickup, about 10–25 min each way",
+      "distance": "Steep woodland climb · allow 6–9 km depending on access",
+      "pricePLN": 120,
+      "why": "The longer dawn hike on 30 December leads through tea and woodland to a view over Ella Gap. Budget 120 zł for a guide and viewpoint fees for two.",
+      "shot": "Frame the ridge between the trees from well back on level ground.",
+      "downside": "Agree on the route and full guide price in advance. Use road access and permitted paths away from railway tracks. Turn around by 08:45.",
+      "source": "https://ella-srilanka.com/things-to-do/ella-rock",
+      "selected": true,
+      "mapQuery": "Ella Rock Kithalella",
+      "lat": 6.853,
+      "lon": 81.051,
+      "photo": "assets/hill-ellarock.webp",
+      "photoCredit": "kimkim",
+      "photoSource": "https://www.kimkim.com/c/immersive-exploration-of-sri-lanka-11-days"
     },
     {
       "id": "acres",
@@ -1072,21 +1206,22 @@
       "id": "ninearch",
       "name": "Nine Arch Bridge viewpoints",
       "base": "Ella",
-      "fit": "Before work",
-      "duration": "1½–2 h",
+      "fit": "29 Dec · after the ridge",
+      "duration": "60–90 min",
       "travel": "~10–25 min to trail access",
       "distance": "~2–3 km walk",
       "pricePLN": 0,
       "why": "Keep the famous bridge in the plan without an extra train journey or a car doubling back.",
       "shot": "Bridge arches framed by the tea-covered valley.",
-      "downside": "Use surrounding viewpoints and footpaths; it is an active railway. A train passing at your preferred time is not guaranteed.",
+      "downside": "Only use paths and viewpoints away from the railway. Verify the crossing time locally and leave by 10:30 even if the train runs late.",
       "source": "https://up.gov.lk/new/activity?id=64&section=excursion",
       "lat": 6.8768,
       "lon": 81.0608,
       "selected": true,
       "priority": "Must do",
       "photo": "assets/hill-ninearch.webp",
-      "photoSource": "https://up.gov.lk/new/activity?id=64&section=excursion"
+      "photoSource": "https://up.gov.lk/new/activity?id=64&section=excursion",
+      "mapQuery": "Nine Arch Bridge Ella"
     },
     {
       "id": "hill-train",
@@ -1146,7 +1281,7 @@
       "pricePLN": 0,
       "why": "A cool highland contrast: tea-country architecture and an easy town or lake outing during a settled six-night stay.",
       "shot": "Colonial streets or tea hills in soft morning light.",
-      "downside": "Public-town walking is free; paid gardens, lake attractions and tea tours are not assumed included. Keep 6–7 January flexible rather than filling the saved hotel-change time with more excursions.",
+      "downside": "Save the waterfront for 5 January or the 7 January weather buffer. Paid gardens and lake activities are extra.",
       "source": "https://www.google.com/maps/search/?api=1&query=Nuwara+Eliya+Sri+Lanka",
       "lat": 6.973,
       "lon": 80.767,
@@ -1159,17 +1294,75 @@
       "photoAlt": "Old red-brick post office in Nuwara Eliya"
     },
     {
+      "id": "pedro",
+      "name": "Pedro Tea Estate",
+      "base": "Nuwara Eliya / Lake Gregory",
+      "priority": "Recommended",
+      "fit": "4 Jan · before work",
+      "duration": "30–60 min if open",
+      "travel": "15–25 min by car from town",
+      "distance": "Start the waterfall walk near the factory",
+      "pricePLN": 0,
+      "priceLabel": "Estate stop · tour fee extra",
+      "why": "Pair the tea estate with the walk to Lover’s Leap on Monday. The trail from Kandapola also finishes in this area on Wednesday.",
+      "shot": "Look across the rows of tea towards the factory.",
+      "downside": "Check factory access and tour price before leaving town. Stay on permitted paths.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Pedro+Tea+Factory+Nuwara+Eliya",
+      "selected": true,
+      "mapQuery": "Pedro Tea Factory Nuwara Eliya",
+      "lat": 6.96996,
+      "lon": 80.79562
+    },
+    {
+      "id": "loversleap",
+      "name": "Lover’s Leap Falls",
+      "base": "Nuwara Eliya / Lake Gregory",
+      "priority": "Recommended",
+      "fit": "Before work",
+      "duration": "1½–2 h walk",
+      "travel": "Start near Pedro Tea Estate, about 15–25 min by car from town",
+      "distance": "About 5 km return",
+      "pricePLN": 0,
+      "why": "Pair the climb through the tea fields with Pedro on 4 January.",
+      "shot": "Use a tea-lined path as the foreground to the waterfall.",
+      "downside": "Ask about permitted access. Skip wet paths. Confirm any tea factory tour fee separately.",
+      "source": "https://www.lonelyplanet.com/points-of-interest/lovers-leap/1395281",
+      "selected": true,
+      "mapQuery": "Lovers Leap Waterfall Nuwara Eliya",
+      "lat": 6.9784,
+      "lon": 80.7867
+    },
+    {
+      "id": "pekoe22",
+      "name": "Pekoe Trail · Stage 22",
+      "base": "Nuwara Eliya / Lake Gregory",
+      "priority": "Recommended",
+      "fit": "6 Jan · weather permitting",
+      "duration": "4–4½ h",
+      "travel": "Drop off in Kandapola and collect at Pedro Estate",
+      "distance": "11.3 km one way · 345 m ascent",
+      "pricePLN": 100,
+      "why": "Walk the tea ridges on 6 January. The pin shows the starting village. The 100 zł allowance covers passes and local arrangements. Check the current fee.",
+      "shot": "Use the curves of the planted rows to lead into the hills.",
+      "downside": "Check the bulletin and pass requirements before departure. On 16 December the trail team warned of slippery ground. Choose the shorter local option in poor conditions.",
+      "source": "https://status.thepekoetrail.org/stages/22",
+      "selected": true,
+      "mapQuery": "Kandapola Nuwara Eliya",
+      "lat": 6.99713,
+      "lon": 80.82303
+    },
+    {
       "id": "edinburgh",
       "name": "Edinburgh Estate · tentative match",
       "base": "Nuwara Eliya / Lake Gregory",
-      "fit": "Before work · optional",
+      "fit": "6 Jan · backup for Stage 22",
       "duration": "~20–45 min, if access allowed",
       "travel": "Near Nanu Oya, on the way towards Hatton",
       "distance": "Permitted viewpoint / estate access only",
       "pricePLN": 0,
       "why": "A possible short tea-landscape stop if this is the Edinburgh location you meant.",
       "shot": "Rows of tea following the hillside.",
-      "downside": "Tentative match for the requested Edinburgh. If this means Edinburgh Estate at Nanu Oya, use 6 January as a permitted tea-centre/scenery stop. The owner lists the factory as not functioning; no factory tour is promised.",
+      "downside": "Use only with access confirmed. The factory is listed as inactive. Lake Gregory is the simpler wet-weather backup.",
       "source": "https://www.kvpl.com/estate_nuwaraeliya_edinburgh",
       "lat": 6.9403,
       "lon": 80.7408,
@@ -1221,7 +1414,7 @@
       "id": "koggala",
       "name": "Koggala Lake kayak / lagoon outing",
       "base": "Kathaluwa / Ahangama",
-      "fit": "Before work",
+      "fit": "25 Dec · beach alternative",
       "duration": "~2 h on water",
       "travel": "Allow 10–25 min each way depending on the launch point",
       "distance": "Calm-water guided route",
@@ -1232,8 +1425,8 @@
       "source": "https://www.kkcollection.com/kahanda-kanda/experiences/koggala-lake-boat-trip",
       "lat": 5.999,
       "lon": 80.329,
-      "selected": true,
-      "priority": "Great value",
+      "selected": false,
+      "priority": "Optional",
       "photo": "assets/coast-koggala.webp",
       "photoSource": "https://www.kkcollection.com/kahanda-kanda/experiences/koggala-lake-boat-trip"
     },
@@ -1244,7 +1437,7 @@
       "priority": "Optional",
       "fit": "Before work",
       "duration": "30 Dec · 09:00–12:00",
-      "travel": "Continue from Little Adam’s Peak. Arrange the return in advance.",
+      "travel": "A rest morning instead of Ella Rock. Confirm the return ride before paying.",
       "distance": "Main Pool Lounge · MPB-03",
       "pricePLN": 250,
       "priceLabel": "About 250 zł per bed · food credit included",
@@ -1298,15 +1491,16 @@
       "weekday": "Tuesday",
       "baseId": "coast",
       "overnight": "Liya Beach Ahangama · Kathaluwa",
-      "title": "Mirissa · Coconut Tree Hill and one beach",
+      "title": "Mirissa · Coconut Tree Hill and Parrot Rock",
       "type": "Before work",
-      "summary": "An early out-and-back from Kathaluwa.",
-      "detail": "Take a car east for Coconut Tree Hill, then pick one beach according to sea conditions. Leave Mirissa by 10:45 and have lunch near Liya.",
-      "time": "06:45–12:00 including travel",
+      "summary": "Photograph the bay from both ends before lunch.",
+      "detail": "Leave Liya at 06:45 for Coconut Tree Hill. Continue to Mirissa Beach for the view of Parrot Rock. If the sea is rough, stay on the sand. Choose a quiet beach stop or Secret Beach if time allows. Leave Mirissa by 10:45.",
+      "time": "06:45–12:00 · back by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "risk": "Only cross to the islet at low tide with calm water and a clear return. A whale boat can run into work hours. Keep it for a free day.",
       "activities": [
-        "turtle"
+        "turtle",
+        "parrot"
       ]
     },
     {
@@ -1332,15 +1526,22 @@
       "weekday": "Thursday",
       "baseId": "coast",
       "overnight": "Liya Beach Ahangama · Kathaluwa",
-      "title": "Koggala Lake or the beach at Kabalana",
+      "title": "Dalawella palms → Galle Fort lighthouse",
       "type": "Before work",
-      "summary": "An easy morning west of the hotel.",
-      "detail": "Use an early guided lagoon trip with an agreed return. Switch to a local beach or the pool if weather or access is poor. Arrange a late dinner in advance for Christmas Eve.",
-      "time": "07:30–11:30",
+      "summary": "An early visit to the fort frees up Saturday for Hiriketiya.",
+      "detail": "Leave Liya at 06:30. Spend 45 minutes on Dalawella Beach for Frog Rock and the palm swing, then continue to Galle Fort. Walk from the lighthouse to Flag Rock and along the ramparts. Leave by 10:45. Arrange a late Christmas Eve dinner near Liya.",
+      "time": "06:30–12:00 · leave Galle by 10:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "risk": "If traffic builds, shorten the beach stop. The swing may be closed or charge extra. For a Galle sunset, use Saturday instead of Hiriketiya.",
       "activities": [
-        "koggala"
+        "dalawella",
+        "galle"
+      ],
+      "links": [
+        {
+          "label": "Dalawella to Galle Fort",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Dalawella+Beach+Sri+Lanka&destination=Galle+Fort+Lighthouse+Sri+Lanka"
+        }
       ]
     },
     {
@@ -1349,14 +1550,16 @@
       "weekday": "Friday",
       "baseId": "coast",
       "overnight": "Liya Beach Ahangama · Kathaluwa",
-      "title": "Christmas beach morning and training",
+      "title": "Christmas beach morning or Koggala Lake",
       "type": "Before work",
-      "summary": "A short Christmas morning around Liya.",
-      "detail": "Beach and pool at Liya. Train only if the gym confirms Christmas opening. Keep lunch local and arrange dinner after 20:45.",
-      "time": "Morning flexible",
+      "summary": "Stay local and keep the afternoon clear for work.",
+      "detail": "Relax at Liya or Kabalana and check the gym’s holiday hours. For a change of scenery, swap the beach for a two-hour guided lagoon outing with a confirmed pickup and return. Arrange dinner after 20:45.",
+      "time": "07:30–11:30 · lunch near Liya",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
-      "activities": []
+      "risk": "Check the holiday schedule, equipment and weather before paying for the lagoon trip.",
+      "activities": [
+        "koggala"
+      ]
     },
     {
       "date": "26 Dec",
@@ -1364,15 +1567,23 @@
       "weekday": "Saturday",
       "baseId": "coast",
       "overnight": "Liya Beach Ahangama · Kathaluwa",
-      "title": "Dalawella → Galle Fort at sunset",
+      "title": "Hiriketiya Bay and Blue Beach Island",
       "type": "Weekend",
-      "summary": "The substantial coastal sightseeing day.",
-      "detail": "Leave Liya for Dalawella or Wijaya in the morning. Continue west to Galle Fort for lunch, the lighthouse and sunset on the ramparts. Return to Liya after dinner and pack for the safari.",
-      "time": "Full Saturday · return to Liya after dinner",
+      "summary": "One full day for the surf bay, lunch and the sandbar at Nilwella.",
+      "detail": "Leave Liya at 07:00. Take the coast road by tuk-tuk or arrange a driver. Spend the morning at Hiriketiya, have lunch by the bay and visit Nilwella, about 2 km east. Swap the order for low tide. Head back by 15:30 and pack for Yala.",
+      "time": "07:00–18:00 · allow up to 2 h each way by tuk-tuk",
       "work": "Weekend / no planned work block",
-      "risk": "Allow a traffic/weather buffer. Keep meal and rest breaks in the day.",
+      "risk": "Admire the sandbar from shore if waves cover it. With an uncertain return tide, stay on the mainland. A whale trip or Galle sunset would replace this outing.",
       "activities": [
-        "galle"
+        "hiriketiya",
+        "nilwella",
+        "whales"
+      ],
+      "links": [
+        {
+          "label": "Sandbar and tides",
+          "url": "https://www.nilwella.com/blue-beach-island"
+        }
       ]
     },
     {
@@ -1398,14 +1609,16 @@
       "weekday": "Monday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Easy Ella morning and work setup",
+      "title": "Ravana Falls and an easy Ella morning",
       "type": "Before work",
-      "summary": "Test the room and arrange the New Year driver.",
-      "detail": "Sleep in after the safari. Test a video call, the mobile hotspot and the desk before lunch. Locate Ella Fit Forward Gym and confirm a ride home for New Year’s Eve.",
-      "time": "Morning flexible; work setup confirmed by 12:45",
+      "summary": "A short waterfall stop after the late safari arrival.",
+      "detail": "Test the desk, hotspot and a video call first. Take a short ride to the roadside viewpoint at Ravana Falls and return to Ella for lunch. Locate the gym and confirm a ride home for New Year’s Eve.",
+      "time": "08:30–11:30 · workspace ready by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Room internet, backup power and quiet still need verification before booking. Keep a practical backup workspace.",
-      "activities": []
+      "risk": "Use a legal pull-in and stay behind barriers. Skip the stop if the road is affected by rain or the room needs a different work setup.",
+      "activities": [
+        "ravanafalls"
+      ]
     },
     {
       "date": "29 Dec",
@@ -1413,15 +1626,23 @@
       "weekday": "Tuesday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Nine Arch Bridge · the train in the landscape",
+      "title": "Little Adam’s Peak → Nine Arch Bridge",
       "type": "Before work",
-      "summary": "See the bridge in morning light.",
-      "detail": "Aim for an elevated viewpoint on the Ella side by 08:45. If 1016SPL runs to schedule it crosses between Demodara 09:37 and Ella 09:52. Stay on viewing paths clear of the tracks.",
-      "time": "08:45–10:30",
+      "summary": "Walk the ridge in the cool morning, then photograph the train from above.",
+      "detail": "Start the ridge walk at first light around 06:15. Return to the trailhead by 08:00 and take the footpath or a tuk-tuk to the Ella-side bridge viewpoints. Aim to be there by 09:00. If 1016SPL runs on time, it passes between 09:37 and 09:52. Head back by 10:30.",
+      "time": "06:15–11:30 · back by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Train times can change. If the view is fogged in, try another clear morning.",
+      "risk": "Check trains locally and stay off the tracks. If the ridge is wet, go straight to the bridge. An optional 98 Acres stop fits only if time allows.",
       "activities": [
-        "ninearch"
+        "littleadam",
+        "ninearch",
+        "acres"
+      ],
+      "links": [
+        {
+          "label": "Ridge to bridge",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Little+Adams+Peak+Ella&destination=Nine+Arch+Bridge+Viewpoint+Ella"
+        }
       ]
     },
     {
@@ -1430,17 +1651,23 @@
       "weekday": "Wednesday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Little Adam’s Peak and a mountain swim",
+      "title": "Ella Rock at first light",
       "type": "Before work",
-      "summary": "A sunrise ridge walk followed by a pool morning or the zipline.",
-      "detail": "Aim for the trail by 06:30. If the hotel has a mountain pool, return there. Otherwise consider Ravana’s 09:00–12:00 Early Bird package. Use the food credit for an early lunch, then return by 12:45. Flying Ravana or a terrace stop can replace the swim.",
-      "time": "06:30 walk · optional 09:00–12:00 swim · back by 12:45",
+      "summary": "Choose one morning outing. Lipton’s Seat and the Ravana pool are alternatives.",
+      "detail": "Arrange a guide and road pickup for Kithalella. Begin in daylight around 06:15 and allow 4–4½ hours for the round trip. Turn around by 08:45. For tea views instead, leave at 05:30 for Lipton’s Seat and drive back by 09:30. For a slow morning choose the 09:00–12:00 Ravana pool slot.",
+      "time": "05:45 pickup · finish hiking by 11:00 · back by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Confirm a return driver and shower access before choosing the pool. If skies are clear on 29 December, consider swapping the ridge and bridge mornings. Recheck the pool date first.",
+      "risk": "Confirm a legal approach clear of the tracks. Skip the ridge in mist or heavy rain. Check return transport before choosing the pool. Budget for only one outing.",
       "activities": [
-        "littleadam",
-        "ravana-morning",
-        "acres"
+        "ellarock",
+        "lipton",
+        "ravana-morning"
+      ],
+      "links": [
+        {
+          "label": "Kithalella pickup area",
+          "url": "https://www.google.com/maps/search/?api=1&query=Kithalella+Ella+Sri+Lanka"
+        }
       ]
     },
     {
@@ -1466,14 +1693,24 @@
       "weekday": "Friday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Slow New Year morning",
+      "title": "Slow New Year morning and train check",
       "type": "Before work",
-      "summary": "No essential dawn excursion after the celebration.",
-      "detail": "Sleep in, have lunch and verify the train at the station. Arrange both station rides and a road fallback. Pack tonight so the early departure is easy.",
-      "time": "Morning flexible",
+      "summary": "Choose Saturday’s train before packing.",
+      "detail": "Sleep in. Verify both Demodara trains, ticket arrangements and road conditions with the station and driver. Choose the afternoon train only with a dry trail, a timed waterfall pickup, secure luggage handling, a road fallback and evening hotel check-in. Otherwise take the morning train.",
+      "time": "By lunch · pack before bed",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
-      "activities": []
+      "risk": "Arrange the Nanu Oya taxi, dinner and the early Horton Plains car in advance.",
+      "activities": [],
+      "links": [
+        {
+          "label": "Check Sri Lanka Railways",
+          "url": "https://seatreservation.railway.gov.lk/mtktwebslr/"
+        },
+        {
+          "label": "Demodara departures",
+          "url": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya"
+        }
+      ]
     },
     {
       "date": "2 Jan",
@@ -1481,15 +1718,26 @@
       "weekday": "Saturday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Cross Nine Arch Bridge on the way to tea country",
+      "title": "Upper Diyaluma → scenic train to Nanu Oya",
       "type": "Transfer",
-      "summary": "The train moves you between overnight bases.",
-      "detail": "Aim to reach Demodara station by 08:45. The published 1016SPL runs at 09:37 via Ella 09:52 to Nanu Oya 12:16, daily except Wednesday. Confirm operation, luggage and ticket arrangements on 1 January. Bring cash and plan for unreserved seating. Arrange a 20–40 min taxi from Nanu Oya.",
-      "time": "08:45 at Demodara · 09:37–12:16 train · hotel around 13:15",
+      "summary": "Decide on 1 January. If conditions are poor, skip the falls and take the 09:37 train.",
+      "detail": "Arrange early checkout for 05:45 with a driver who can keep the bags secure. Use a local guide for Upper Diyaluma. Leave the trailhead by 10:30, allow time for lunch and reach Demodara by 14:30. The published 1006SPL crosses Nine Arch Bridge on the 15:37–18:16 run to Nanu Oya. Allow 20–40 minutes for the hotel taxi.",
+      "time": "05:45 departure · 14:30 station · 15:37–18:16 train · hotel around 19:00",
       "work": "Weekend / no planned work block",
-      "risk": "Exact service and seats for 2 January are unconfirmed. Keep a road alternative; no work is planned on the train.",
+      "risk": "Decide on 1 January. If wet, tired or the afternoon service is uncertain, skip the falls and take 1016SPL at 09:37–12:16. If delayed after setting out, use the direct car. Keep clear of cliff edges and pools.",
       "activities": [
+        "diyaluma",
         "hill-train"
+      ],
+      "links": [
+        {
+          "label": "Check Sri Lanka Railways",
+          "url": "https://seatreservation.railway.gov.lk/mtktwebslr/"
+        },
+        {
+          "label": "Demodara departures",
+          "url": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya"
+        }
       ]
     },
     {
@@ -1515,15 +1763,16 @@
       "weekday": "Monday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Pedro Tea Estate and Lake Gregory",
+      "title": "Pedro Tea Estate and Lover’s Leap Falls",
       "type": "Before work",
-      "summary": "Choose one nearby tea visit.",
-      "detail": "Confirm the factory tour first. Leave room for an easy lakeside walk before lunch.",
-      "time": "~07:30–11:30",
+      "summary": "Walk through the tea fields to the waterfall.",
+      "detail": "Ask Pedro about factory hours and the permitted walking route. Allow up to two hours for the 5 km return walk to Lover’s Leap and visit the factory if open. Save Lake Gregory for Tuesday.",
+      "time": "07:00–11:45 · lunch in town",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "risk": "Stay on public paths. If rain makes the approach slippery, take the tea tour and skip the falls.",
       "activities": [
-        "nuwara-town"
+        "pedro",
+        "loversleap"
       ]
     },
     {
@@ -1549,15 +1798,26 @@
       "weekday": "Wednesday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Edinburgh tea landscapes near Nanu Oya",
+      "title": "Pekoe Trail · Stage 22",
       "type": "Before work",
-      "summary": "An optional short outing for the tea landscapes.",
-      "detail": "Visit only with local access confirmed. The estate lists the factory as inactive. Keep this morning flexible for a weather swap.",
-      "time": "Morning flexible · back by 12:45",
+      "summary": "Walk from Kandapola to Pedro Estate if the route is clear.",
+      "detail": "Check the trail bulletin, passes and weather the night before. Arrange separate drop-off and pickup points. Start in Kandapola by 06:30 and follow the marked 11.3 km route through tea estates to Pedro. Meet the driver there around 11:15.",
+      "time": "05:50 pickup · 06:30–11:00 walk · back by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "No factory tour assumed. Check access before travelling.",
+      "risk": "Allow 4½ hours and 345 m of ascent. If access, rain or pickup is uncertain, choose a short permitted visit to Edinburgh Estate or stay by Lake Gregory.",
       "activities": [
+        "pekoe22",
         "edinburgh"
+      ],
+      "links": [
+        {
+          "label": "Stage 22 alerts",
+          "url": "https://status.thepekoetrail.org/stages/22"
+        },
+        {
+          "label": "Route and trail pass",
+          "url": "https://thepekoetrail.org/pekoe-stages/stage-22/"
+        }
       ]
     },
     {
@@ -1698,13 +1958,13 @@
       "weekday": "Friday",
       "baseId": "sigiriya",
       "overnight": "Sigiriya village / nearby outskirts",
-      "title": "Thai Pongal · clear-weather backup",
+      "title": "Sigiriya · optional sunrise balloon",
       "type": "Before work",
-      "summary": "Leave a useful unscheduled morning.",
-      "detail": "Use this holiday for a missed viewpoint or a pool and gym morning. Confirm opening hours and a driver for Polonnaruwa.",
-      "time": "Morning flexible",
+      "summary": "Weather backup for the rocks, or a premium balloon flight for two.",
+      "detail": "Use the morning for a missed climb or the hotel pool. If both viewpoints are already covered, consider a sunrise balloon from Kandalama. Confirm hotel pickup, cancellation terms and a return before lunch. Check the holiday schedule and Saturday’s Polonnaruwa driver.",
+      "time": "Dawn to late morning · back by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "risk": "Flights depend on wind and visibility. The route over Lion Rock is never guaranteed. The flight is excluded from the standard budget.",
       "activities": [
         "balloon"
       ]
@@ -1895,7 +2155,7 @@
   "transport": {
     "intro": "Six overnight bases, with Yala visited during the Sunday transfer to Ella. Use cars for the longer journeys and the scenic train for the move to Nuwara Eliya. Times and distances are planning ranges; exact hotels, traffic and service changes affect them.",
     "trainTitle": "2 January · Demodara → Ella → Nanu Oya",
-    "trainDetail": "Aim to reach Demodara station by 08:45. The published 1016SPL runs at 09:37 via Ella 09:52 to Nanu Oya 12:16, daily except Wednesday. Confirm operation, luggage and ticket arrangements on 1 January. Bring cash and plan for unreserved seating. Arrange a 20–40 min taxi from Nanu Oya.",
+    "trainDetail": "Check both services on 1 January. For a dry Upper Diyaluma morning, leave the trailhead by 10:30 and reach Demodara by 14:30 for 1006SPL at 15:37–18:16. Expect the last part of the ride near dusk. If the hike or late train is uncertain, go directly to Demodara by 08:45 for 1016SPL at 09:37–12:16. Confirm luggage, tickets and the 20–40 minute taxi from Nanu Oya. Keep a direct car available if delayed.",
     "trainStatus": "The government confirmed Badulla–Nanu Oya services resumed in June 2026. Parliament’s 4 December update targets restoration of normal through Badulla services for 15 January 2027; that is a target, not a confirmed early-January through timetable. Recheck the shorter section and weather shortly before travelling.",
     "bridgeNote": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 29 December viewpoint visit gives a separate photograph of the train from outside.",
     "sources": [
@@ -1991,11 +2251,11 @@
       },
       {
         "date": "2 Jan · Sat",
-        "leg": "Ella hotel → Demodara → Nanu Oya → Nuwara Eliya",
-        "mode": "Train + station taxi; road alternative",
+        "leg": "Ella → Upper Diyaluma if dry → Demodara → Nanu Oya → Nuwara Eliya",
+        "mode": "Car, train and station taxi",
         "distance": "2 h 39 min on the train plus taxis at both ends",
-        "time": "Station by 08:45 · train 09:37–12:16 · hotel around 13:15",
-        "work": "Service and seats unconfirmed. Keep a direct road fallback to protect Sunday’s hike."
+        "time": "Dry plan 15:37–18:16 · direct morning option 09:37–12:16",
+        "work": "Confirm the service, driver, luggage and hotel arrival on 1 January. If already on the road and running late, drive directly to the hotel."
       },
       {
         "date": "8 Jan · Fri",
@@ -2402,7 +2662,7 @@
       "url": "https://gartonscape.com/booking/"
     }
   ],
-  "activitiesNote": "Selected activities contribute to the cash budget. Optional checkboxes do not move hotels or rewrite the calendar; a long outing replaces that day’s default. Yala is a stop during the 27 December transfer to Ella, not an overnight base. Overnight route alternatives are listed separately and are excluded from the default budget.",
+  "activitiesNote": "The map and budget follow your selections. Each day shows the suggested outing first, followed by any alternatives. Choose a single outing for 30 December. If you skip Upper Diyaluma, remove its allowance and use the morning train. Use High-value choices in Budget to restore the suggested activities.",
   "firstStay": {
     "title": "Seven nights at Liya Beach",
     "intro": "20–27 December · Kathaluwa, Ahangama. One beach base through Christmas, then straight to Ella via Yala.",
@@ -2425,7 +2685,7 @@
         "nightlyPLN": 409,
         "status": "Booked · seven consecutive nights",
         "priceNote": "Planning conversion for the full stay. The hotel settles in LKR at the rate on the payment date. Breakfast is included and optional.",
-        "summary": "Galle Road, Kathaluwa, Ahangama. Use this same room for the whole beach week, including Saturday after Galle.",
+        "summary": "Galle Road, Kathaluwa, Ahangama. Use this same room for the whole beach week, including Saturday after Hiriketiya.",
         "facts": [
           {
             "label": "Room",
@@ -2500,8 +2760,8 @@
       {
         "date": "22 Dec",
         "weekday": "Tuesday",
-        "title": "Mirissa · Coconut Tree Hill and one beach",
-        "detail": "Take a car east for Coconut Tree Hill, then pick one beach according to sea conditions. Leave Mirissa by 10:45 and have lunch near Liya."
+        "title": "Mirissa · Coconut Tree Hill and Parrot Rock",
+        "detail": "Leave Liya at 06:45 for Coconut Tree Hill. Continue to Mirissa Beach for the view of Parrot Rock. If the sea is rough, stay on the sand. Choose a quiet beach stop or Secret Beach if time allows. Leave Mirissa by 10:45. Only cross to the islet at low tide with calm water and a clear return. A whale boat can run into work hours. Keep it for a free day."
       },
       {
         "date": "23 Dec",
@@ -2512,20 +2772,20 @@
       {
         "date": "24 Dec",
         "weekday": "Thursday",
-        "title": "Koggala Lake or the beach at Kabalana",
-        "detail": "Use an early guided lagoon trip with an agreed return. Switch to a local beach or the pool if weather or access is poor. Arrange a late dinner in advance for Christmas Eve."
+        "title": "Dalawella palms → Galle Fort lighthouse",
+        "detail": "Leave Liya at 06:30. Spend 45 minutes on Dalawella Beach for Frog Rock and the palm swing, then continue to Galle Fort. Walk from the lighthouse to Flag Rock and along the ramparts. Leave by 10:45. Arrange a late Christmas Eve dinner near Liya. If traffic builds, shorten the beach stop. The swing may be closed or charge extra. For a Galle sunset, use Saturday instead of Hiriketiya."
       },
       {
         "date": "25 Dec",
         "weekday": "Friday",
-        "title": "Christmas beach morning and training",
-        "detail": "Beach and pool at Liya. Train only if the gym confirms Christmas opening. Keep lunch local and arrange dinner after 20:45."
+        "title": "Christmas beach morning or Koggala Lake",
+        "detail": "Relax at Liya or Kabalana and check the gym’s holiday hours. For a change of scenery, swap the beach for a two-hour guided lagoon outing with a confirmed pickup and return. Arrange dinner after 20:45. Check the holiday schedule, equipment and weather before paying for the lagoon trip."
       },
       {
         "date": "26 Dec",
         "weekday": "Saturday",
-        "title": "Dalawella → Galle Fort at sunset",
-        "detail": "Leave Liya for Dalawella or Wijaya in the morning. Continue west to Galle Fort for lunch, the lighthouse and sunset on the ramparts. Return to Liya after dinner and pack for the safari."
+        "title": "Hiriketiya Bay and Blue Beach Island",
+        "detail": "Leave Liya at 07:00. Take the coast road by tuk-tuk or arrange a driver. Spend the morning at Hiriketiya, have lunch by the bay and visit Nilwella, about 2 km east. Swap the order for low tide. Head back by 15:30 and pack for Yala. Admire the sandbar from shore if waves cover it. With an uncertain return tide, stay on the mainland. A whale trip or Galle sunset would replace this outing."
       },
       {
         "date": "27 Dec",
@@ -2575,14 +2835,14 @@
     "intro": "Six bases across 31 room nights. No one-night safari stop and no extra move for New Year. The last room covers the evening before the 02:40 flight.",
     "anchors": [
       {
-        "date": "26–27 Dec",
-        "title": "Coastal day + Yala",
-        "detail": "Return after Galle Fort on Saturday. Settle the bill on Sunday by 10:30 for an 11:00 pickup, subject to confirmation."
+        "date": "24–27 Dec",
+        "title": "Galle, Hiriketiya and Yala",
+        "detail": "Visit Galle on Thursday morning. Leave Saturday for Hiriketiya and Nilwella. Settle the Liya bill by 10:30 on Sunday for the proposed 11:00 safari pickup."
       },
       {
         "date": "2–3 Jan",
-        "title": "Scenic train + Horton Plains",
-        "detail": "Start at Demodara to cross Nine Arch Bridge. Keep Sunday free for Horton Plains, subject to park access."
+        "title": "Upper Diyaluma and the scenic train",
+        "detail": "Decide on 1 January. Pair a dry waterfall walk with the 15:37 train or ride at 09:37 and skip the falls. Confirm Sunday’s Horton Plains pickup before leaving Ella."
       },
       {
         "date": "9–10 Jan",
@@ -2630,7 +2890,7 @@
       },
       {
         "label": "Pool photos",
-        "value": "Take them on 30 December if the hotel lacks a good pool. The daytime package and the New Year ticket are separate."
+        "value": "Choose the 30 December pool slot instead of Ella Rock if the hotel lacks a mountain pool. The daytime package and the New Year ticket are separate."
       },
       {
         "label": "Getting back",
@@ -2779,7 +3039,7 @@
       },
       {
         "name": "One morning at Ravana",
-        "tag": "30 Dec · 09:00–12:00",
+        "tag": "30 Dec · 09:00–12:00 instead of Ella Rock",
         "detail": "The live 30 December offer showed LKR 20,000 per bed for three hours, including LKR 10,000 in food and drink credit. Returnable towels and main pool access included. Swimwear required. Recheck the checkout total, rain terms and bed availability.",
         "photo": "https://bookings.ravanapoolclub.com/storage/area-seat-types/01HPGBQH7X8Z1P6ZN3V10FTG8D.jpg",
         "photoAlt": "Main pool lounge at Ravana Pool Club in Ella",
@@ -2881,7 +3141,7 @@
         "bank": "Union Bank · Church Street",
         "lat": 6.0244342,
         "lon": 80.2180937,
-        "note": "Backup on the Saturday walk through the fort.",
+        "note": "Backup during Thursday’s walk through the fort.",
         "source": "https://lk.near-place.com/union-bank-atm-church-street-galle"
       },
       {
