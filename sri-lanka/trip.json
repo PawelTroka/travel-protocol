@@ -2489,8 +2489,8 @@
       },
       {
         "title": "If a pre-dawn start fails",
-        "verdict": "Keep the 27 December safari and use one Ella hotel",
-        "detail": "A town stay with evening check-in lets you leave Liya at 11:00, take the jeep from 14:00–18:00 and reach Ella around 20:00–21:00. Give the hotel a delay plan. Avoid the rough Dolape approach in darkness.",
+        "verdict": "Use a town hotel for three nights or the full week",
+        "detail": "An Ella town hotel with evening access lets you leave Liya at 11:00, take the jeep from 14:00–18:00 and reach Ella around 20:00–21:00. If Rawana Den is already secured, use Rock Side Inn for just 27–30 December. Give the hotel a delay plan. Avoid the rough Dolape approach in darkness.",
         "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN"
       },
       {
@@ -2622,6 +2622,18 @@
       "dates": "30 Dec–2 Jan",
       "result": "About 369 zł for three nights. No six-night stay in the latest search. Recheck the late gate and the work desk.",
       "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+    },
+    {
+      "name": "Rock Side Inn · first three nights",
+      "dates": "27–30 Dec",
+      "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
+      "result": "Double Room · 159 zł per night with breakfast and taxes. About 477 zł total. Pay from 22 December. Cancel free before 24 December, then full stay charged."
+    },
+    {
+      "name": "Rock Side Inn · New Year fallback",
+      "dates": "30 Dec–2 Jan",
+      "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN",
+      "result": "Double Room · 162 zł per night with breakfast and taxes. About 486 zł total. Pay from 25 December. Cancel free before 27 December, then full stay charged."
     },
     {
       "name": "Walaa Kulu",
@@ -3188,7 +3200,7 @@
       {
         "when": "Second room · 27–30 Dec",
         "title": "Dolape Villa with a mountain pool",
-        "detail": "US$265 for three nights in the balcony suite with hot tub. Verify current pool condition, an indoor desk and a daylight luggage pickup. If these fail, use Rock Side Inn for all six nights at about 996 zł while both short stays are still cancellable.",
+        "detail": "US$265 for three nights in the balcony suite with hot tub. Verify current pool condition, an indoor desk and a daylight luggage pickup. If Dolape fails, keep Rawana Den and use Rock Side Inn for 27–30 December at about 477 zł. A single six-night stay is also available on the checked listing.",
         "url": "#ella-pools",
         "action": "Open both stays and the fallback"
       },
@@ -3229,7 +3241,7 @@
       {
         "name": "Dolape Villa",
         "tag": "27–30 Dec · US$265 total ≈ 1,104 zł",
-        "detail": "Choose the mountain-view balcony suite. It has a private hot tub and a shared infinity pool with a valley view. The finish is rustic. One poor review flagged access and cleanliness, and the listing mentions nearby construction. Ask for current photos, a quiet desk and a luggage pickup before paying. Usual check-in is noon to 14:00.",
+        "detail": "Choose the mountain-view balcony suite. It has a private hot tub and access to a shared infinity pool with a valley view. The finish is rustic. Reviews flag rough access, cleanliness and pool upkeep. The listing mentions nearby construction. Ask for current photos, a quiet desk and a luggage pickup. Usual check-in is noon to 14:00.",
         "photo": "https://images.trvl-media.com/lodging/128000000/127260000/127257400/127257396/32741c66.jpg?impolicy=resizecrop&rw=598&ra=fit",
         "photoAlt": "The shared pool at Dolape Villa faces the mountain slopes across the valley",
         "photoSource": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2",
@@ -3260,9 +3272,17 @@
         "action": "Check all six nights"
       }
     ],
-    "note": "Both split rooms total about 1,473 zł, or 246 zł a night. Add 150 zł for unquoted hill transfers and 250 zł for two party tickets. That is about 1,873 zł before the safari, meals, drinks and ordinary rides. Compare final prices for two with any compulsory gala included.",
+    "note": "Both split rooms total about 1,473 zł, or 246 zł a night. Add 150 zł for unquoted hill transfers and 250 zł for two party tickets. That is about 1,873 zł before the safari, meals, drinks and ordinary rides. Compare final prices for two with any compulsory gala included. If Dolape falls through, keep Rawana Den and take Rock Side Inn for 27–30 December. Rooms total about 846 zł. Use the afternoon safari with evening access agreed. Move across town on 30 December after leaving bags with the hotel. If Rawana sells out, keep Dolape and use Rock Side for 30 December–2 January. Rooms total about 1,590 zł. Confirm the night gate in either case.",
     "other": "Dewpoint showed no private-pool room for either three-night block. Direct requests include Dolape, Dewpoint, The Pinnacle and Walaa Kulu. A six-night Dolape suite was US$529, but returning along its last road after midnight is the drawback. Location pins are approximate. Use property pickup instructions.",
     "alternatives": [
+      {
+        "label": "Rock Side · 27–30 Dec · 477 zł",
+        "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+      },
+      {
+        "label": "Rock Side · 30 Dec–2 Jan · 486 zł",
+        "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-30&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
+      },
       {
         "label": "Choose the stay and recalculate",
         "url": "#hotel-base-ella"
