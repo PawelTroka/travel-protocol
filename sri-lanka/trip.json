@@ -3,8 +3,8 @@
   "name": "Sri Lanka",
   "country": "Sri Lanka",
   "title": "Beach life, wild elephants, tea-country trains.",
-  "tagline": "The outbound flight and seven nights at Liya Beach are confirmed. Next up are Ella for New Year and the train into tea country.",
-  "dateLabel": "19 Dec 2026 · return date open",
+  "tagline": "Flights both ways and Liya Beach are confirmed. Next up are the airport car, a mountain room for six nights in Ella and New Year’s Eve at Ravana.",
+  "dateLabel": "19 Dec 2026 – 20 Jan 2027",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
   "kind": "self",
@@ -23,30 +23,30 @@
     ],
     "zoom": 8
   },
-  "routeNote": "19 December departure · 20 December arrival. One of six hotels booked. The full route through 20 January models 31 nights and five hotel changes. The last two nights depend on the return flight and permitted stay.",
-  "critical": "Before departure, verify entry clearance for both travellers and a confirmed return ticket. Counting 20 December as day one, 18 January is day 30. A departure on 20 January needs longer permission. Settle the exit date before committing to the Colombo nights.",
-  "disclaimer": "Updated 16 December 2026. All times are local. Only the outbound flight and Liya Beach are marked booked. Prices for other rooms can change. Check road and park access, train operation and weather before each leg. Work blocks depend on permission for the activity. A tourist ETA alone does not authorise employment or self-employment.",
+  "routeNote": "31 room nights, six bases and five moves. Friday 8 January is the only weekday move. Keep the final room until the evening of 19 January for the overnight flight.",
+  "critical": "Both entry approvals received. Check that the stay covers 20 January, day 32. For 30-day permissions, arrange extensions early. Sri Lanka lists US$100 per Polish passport. Verify work permission separately before travel.",
+  "disclaimer": "Updated 16 December 2026 · Local times. Both flights and Liya Beach are confirmed. Entry approvals reported for two. Check stay length and work permission separately. Recheck rain alerts, park access, trains and hotel terms before each leg.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
-  "costConclusion": "The 31-night estimate includes a provisional return airfare and three Colombo nights. Replace both once the departure is settled. Room prices in PLN are rounded and can vary with exchange rates.",
+  "costConclusion": "Both flights are included. The remaining hotel prices are quotes or planning allowances. The budget counts the safari and the connecting car once. It assumes three Colombo room nights, including the final evening before departure.",
   "budget": {
-    "flightPLN": 10400,
+    "flightPLN": 10031,
     "foodPLN": 4500,
     "transportPLN": 5500,
     "gymPLN": 850,
-    "visaPLN": 4133,
+    "visaPLN": 830,
     "insurancePLN": 900,
     "dataPLN": 280,
     "otherPLN": 1100,
     "reserve": 8,
-    "notes": "The model covers 31 nights through 20 January, subject to return arrangements and entry permission. Liya is counted once. Ella and Nuwara Eliya use observed six-night offers. The remaining stays mix earlier offers and allowances. The transport allowance covers the road portion of the Yala transfer. The safari activity covers the jeep and park portion. Replace both components with a combined price when agreed.",
+    "notes": "Both flights and Liya Beach are confirmed. The other rooms are based on observed rates or allowances. The budget includes a conditional US$200 tourist extension for two and an 8% margin. Any separate work authorisation is outside the estimate. The Yala car and jeep are counted once.",
     "itemDetails": [
       {
         "name": "Airfares",
-        "note": "Two adults. Rounded outbound budget 5,700 zł for the confirmed trip via Sharjah. The return allowance of 4,700 zł is half the previous round-trip estimate, rounded. Replace it with a ticket price."
+        "note": "Both flights for two via Sharjah, rounded to the nearest złoty."
       },
       {
         "name": "Main transfers and airport cars",
-        "note": "Roughly 3,500 zł within transport covers the ride to Liya, the road from Liya via Yala to Ella and the later long drives including CMB. The 19,500 LKR airport sedan example is within this allowance."
+        "note": "Around 3,500 zł for long drives, including about 243 zł for arrival, 556 zł for the road part of the safari package and the final Colombo transfer."
       },
       {
         "name": "Scenic rail / road fallback",
@@ -54,7 +54,7 @@
       },
       {
         "name": "Yala safari-transfer accounting",
-        "note": "The 665 zł Yala activity amount is the safari/park allowance for two. Its coast-to-Ella road portion is already within the main-transfer allowance. Obtain one complete quote for 27 December; replace the overlapping road and activity amounts rather than adding the full package to both."
+        "note": "The quoted US$294.86 for two is about 1,224 zł. The planning split is 556 zł for the car and 668 zł for the park and jeep. Apply any discount only once."
       },
       {
         "name": "Local outings and special pickups",
@@ -65,15 +65,15 @@
         "note": "4,500 zł for two across 31 nights (~145 zł/day) for lunch, dinner, snacks and drinks. No breakfast is planned or added. This remains a flexible spending allowance; compulsory festive meals need a separate check."
       },
       {
-        "name": "Entry / work permission",
-        "note": "The 4,133 zł is a contingency. Confirm the right permission for the length and purpose of the trip. The free 30-day tourist option for Polish nationals excludes employment and self-employment. A longer stay and permission to work are separate questions."
+        "name": "Possible stay extensions",
+        "note": "830 zł is a conditional allowance for two tourist extensions at US$100 each if the permitted stay ends on day 30. Separate work permission requires its own check."
       },
       {
         "name": "Insurance check",
-        "note": "Insurance was included with the outbound booking. Check dates, medical and activity cover before buying extra protection. Retain the allowance until the policy has been reviewed."
+        "note": "Travel insurance appears in flight paperwork. Keep this allowance until coverage dates, activities and exclusions have been verified."
       }
     ],
-    "flightLabel": "Outbound flight + provisional return for two"
+    "flightLabel": "Confirmed outbound and return flights for two"
   },
   "bases": [
     {
@@ -120,8 +120,8 @@
       "lat": 6.866,
       "lon": 81.048,
       "drive": "Coast → Yala safari → Ella · one full Sunday",
-      "mood": "Mountain views and New Year in Ella",
-      "benefit": "Six nights from the Sunday safari to the Saturday train. Su Casa is the central option. Different View offers a large open terrace for less. Mayura has the strongest view from indoors but requires more driving. Arrange late arrival, a return ride on New Year’s Eve and a station pickup before choosing.",
+      "mood": "Six nights for a mountain view and New Year in town",
+      "benefit": "Start with Rawana Den for town access or Solmira for the cabin. For a panoramic upgrade ask Hide Ella for a guaranteed Ella Gap room. Require an actual balcony video, a usable desk, evening check-in after Yala and a fixed-price ride home after midnight. Pass on compulsory dinners that clash with Ravana.",
       "hotels": [
         {
           "id": "su-casa",
@@ -188,11 +188,112 @@
           "photoAlt": "Mayura Deluxe King Studio gallery with wide glass doors and mountain skyline",
           "photoSource": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
           "photoCredit": "MAYURA Ella 360 · Deluxe King Studio gallery on Booking.com"
+        },
+        {
+          "id": "rawana-den",
+          "name": "Ella Rawana Den Hotel",
+          "nightPLN": 321.0,
+          "quoteTotalPLN": 1926,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Double Room with Balcony · 24 m² · queen · mountain view",
+          "board": "Breakfast included in both rates",
+          "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html",
+          "datedUrl": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
+          "badge": "Best town option · flexible",
+          "reason": "The deck looks across the hills above town. Ask for the highest unobstructed balcony. The Deluxe Balcony was sold out. This is the practical choice for late nights.",
+          "workspace": "The Wi-Fi review score was 7/10. Get an in-room video-call test and have a hotspot ready.",
+          "locationNote": "Lizi Villa Road, above the main street. Confirm car access on arrival and a quiet room away from music.",
+          "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
+          "rateEvidence": "321 zł per night with free cancellation and payment at the hotel. Check the deadline. The 289 zł non-refundable rate saves just 192 zł across six nights.",
+          "photo": "https://pix8.agoda.net/hotelImages/59247919/0/e119ec81d5c7781364648d2b39f339df.jpg?ce=2&s=800x",
+          "photoAlt": "Hotel terrace facing the hills above Ella. Check the assigned room separately.",
+          "photoCredit": "Ella Rawana Den Hotel · property gallery via Agoda · room assignment may vary",
+          "photoSource": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN"
+        },
+        {
+          "id": "solmira",
+          "name": "Solmira Lofts Luxury Cabins",
+          "nightPLN": 456.6666666666667,
+          "quoteTotalPLN": 2740,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Luxury Cabin · balcony · mountain view",
+          "board": "Check meal plan · no breakfast value assumed",
+          "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/",
+          "datedUrl": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+          "badge": "Best cabin interior · flexible",
+          "reason": "Glass, timber and a loft bed give the strongest sense of staying in the hills. Trees interrupt the panorama. Ask for an unedited video from the bed and balcony before paying the premium.",
+          "workspace": "Verify the chair, desk, power backup and afternoon upload speed.",
+          "locationNote": "Sapumal Thenna. Listed arrival until 23:00 works with Yala. Confirm the final lane and the return after midnight.",
+          "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
+          "rateEvidence": "US$660 refundable before 24 December versus US$606 non-refundable. The flexible rate costs about 224 zł more for the whole stay.",
+          "photo": "https://images.trvl-media.com/lodging/139000000/138040000/138033400/138033335/feb7bed1.jpg?impolicy=resizecrop&rw=598&ra=fit",
+          "photoAlt": "Timber cabin at Solmira in the wooded hills",
+          "photoCredit": "Solmira Lofts Luxury Cabins · property gallery via Hotels.com · room assignment may vary",
+          "photoSource": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+        },
+        {
+          "id": "waterfall-view",
+          "name": "Ella Waterfall View",
+          "nightPLN": 313.5,
+          "quoteTotalPLN": 1881,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Superior Double Room · balcony · mountain view",
+          "board": "Check meal plan · no breakfast value assumed",
+          "url": "https://ie.hotels.com/ho3974756960/",
+          "datedUrl": "https://ie.hotels.com/ho3974756960/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+          "badge": "Best waterfall setting · flexible",
+          "reason": "Choose this for greenery and waterfall views. Request an exact balcony video. The photogenic A-frame and the best property viewpoint may belong to another category.",
+          "workspace": "Verify a backed chair, quiet workspace and signal in this specific room.",
+          "locationNote": "Arrival listed until 22:30. Ask for the final approach and midnight transport cost.",
+          "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
+          "rateEvidence": "US$453 for six nights with cancellation before 26 December. Check the local cutoff time.",
+          "photo": "https://images.trvl-media.com/lodging/125000000/124180000/124180000/124179905/241fbd46.jpg?impolicy=resizecrop&rw=598&ra=fit",
+          "photoAlt": "Property terrace with a leafy view toward the waterfall",
+          "photoCredit": "Ella Waterfall View · property gallery via Hotels.com · room assignment may vary",
+          "photoSource": "https://ie.hotels.com/ho3974756960/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+        },
+        {
+          "id": "mountain-vibe",
+          "name": "Mountain Vibe Ella",
+          "nightPLN": 121.16666666666667,
+          "quoteTotalPLN": 727,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Luxury Double Room · patio · mountain view · king",
+          "board": "Check meal plan · no breakfast value assumed",
+          "url": "https://ie.hotels.com/ho3444130048/",
+          "datedUrl": "https://ie.hotels.com/ho3444130048/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+          "badge": "Lowest rate · prepaid risk",
+          "reason": "The open patio and big windows are exceptional for the price. Rough access and stairs make this a weaker choice for the midnight return.",
+          "workspace": "Confirm internet and furniture by video, plus hot water and pressure.",
+          "locationNote": "Check the pickup point and agree on a return driver before committing.",
+          "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
+          "rateEvidence": "US$175 total, non-refundable. Double-check that all six nights and the Luxury room are still selected.",
+          "photo": "https://images.trvl-media.com/lodging/108000000/107600000/107597900/107597814/a5733efc.jpg?impolicy=resizecrop&rw=598&ra=fit",
+          "photoAlt": "Mountain Vibe outdoor table looking out past the pines",
+          "photoCredit": "Mountain Vibe Ella · property gallery via Hotels.com · room assignment may vary",
+          "photoSource": "https://ie.hotels.com/ho3444130048/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
         }
       ],
       "viaActivityIds": [
         "yala"
-      ]
+      ],
+      "defaultHotel": 3,
+      "featuredHotels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "upgrade": {
+        "title": "Hide Ella · the panoramic upgrade to pursue",
+        "detail": "Ask for an Ella Gap-facing Deluxe Double in writing. Some Deluxe rooms face forest. Compare the Premium Deluxe with its extra-large balcony, loungers and outdoor hot tub. Ask for a single six-night price including taxes and any compulsory New Year dinner. Aim for 3,000 zł total. Stretch to 3,900 zł only with a guaranteed view, desk, reliable internet and late access. Availability and price remain unconfirmed.",
+        "url": "https://www.hideella.com/acommodations/deluxe-room/",
+        "premium": "https://www.hideella.com/acommodations/premium-room/"
+      }
     },
     {
       "id": "nuwara",
@@ -347,24 +448,29 @@
       "lat": 6.897,
       "lon": 79.854,
       "drive": "Sigiriya → about 4–5½ h on Sunday",
-      "mood": "City finish · return date open",
-      "benefit": "Length depends on the return ticket and permitted stay. Keep three nights only for a 20 January departure with valid permission. For an 18 January departure, plan one night from 17 January and confirm late checkout or day use if needed.",
+      "mood": "Seafront sunset and a late airport run",
+      "benefit": "Use the same Colombo room for two full nights and the last working evening. Price guaranteed access to 21:00 on 19 January against a third night. Keep the third night unless the cheaper late checkout is guaranteed.",
       "hotels": [
         {
           "id": "marino",
           "name": "Marino Beach Colombo",
-          "nightPLN": 420,
-          "budgetOnly": true,
+          "nightPLN": 598.3333333333334,
+          "budgetOnly": false,
           "reason": "A rooftop pool, gym and ocean views make this a useful city finish. It is an urban seafront hotel; its beach lounge is off-site. Keep the final night’s room for work, a shower and the late airport departure.",
-          "roomType": "Choose room by final view and desk photos; room-specific desk not yet verified.",
+          "roomType": "Deluxe King · 35 m² · partial sea view",
           "workspace": "Wi-Fi is listed; confirm the selected room has a suitable desk and a quiet connection for calls.",
           "url": "https://www.marinobeach.com/rooms.php",
-          "datedUrl": "https://www.booking.com/searchresults.html?ss=Marino+Beach+Colombo+Sri+Lanka&checkin=2027-01-17&checkout=2027-01-20&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "status": "No date-specific quote obtained; checked/researched 15 Dec 2026. The displayed PLN allowance is not a hotel offer.",
-          "board": "Confirm the selected rate’s meal plan",
+          "datedUrl": "https://reservation.marinobeach.com/?adult=2&arrive=2027-01-17&chain=10237&child=0&currency=USD&depart=2027-01-20&hotel=40812&level=hotel&locale=en-US&productcurrency=USD&rooms=1",
+          "status": "Official engine checked 16 December for 17–20 January. Free cancellation displayed. Recheck cutoff and payment terms.",
+          "board": "Room only",
           "photo": "assets/hotel-col0.webp",
           "photoSource": "https://www.expedia.com/Colombo-Hotels-Marino-Beach-Colombo.h29961010.Hotel-Information",
-          "photoCredit": "Marino Beach hotel gallery via Expedia"
+          "photoCredit": "Marino Beach hotel gallery via Expedia",
+          "quoteTotalPLN": 1795,
+          "quoteVerified": true,
+          "badge": "Best city finish",
+          "rateEvidence": "US$432.39 including taxes for three nights. Superior King without an outside view was US$373.44. The partial view adds about 82 zł per night.",
+          "photoAlt": "Marino Beach Colombo property photograph"
         },
         {
           "id": "granbell",
@@ -406,24 +512,24 @@
   "activities": [
     {
       "id": "yala",
-      "name": "Yala: afternoon safari on the way to Ella",
+      "name": "Yala · private afternoon jeep and park tickets",
       "base": "Ella",
       "priority": "Must do",
       "fit": "Weekend transfer",
-      "duration": "3–4 h in the park",
-      "travel": "Liya Beach → Yala → Ella · full Sunday from around 11:30",
+      "duration": "4 hours in the park",
+      "travel": "Ahangama → Palatupana → Ella · 11:00 proposed departure",
       "distance": "Road transfer plus jeep route inside the park",
-      "pricePLN": 665,
+      "pricePLN": 668,
       "why": "Keep the wildlife experience while combining it with the move inland. A private safari allows space for photography without adding a one-night hotel stop.",
       "shot": "Wildlife and the jeep in the late-afternoon landscape.",
-      "downside": "Sunday 27 December, with an evening arrival in Ella. The 665 zł allowance covers the safari jeep and park portion for two; the road transfer is budgeted under Transport. A combined all-in quote replaces both overlapping amounts, rather than being added again. Confirm the gate, luggage, final drop-off and late hotel check-in; no booking or sighting is guaranteed.",
+      "downside": "Safa quoted US$294.86 in total for two with the connecting car. For budgeting, 668 zł is allocated here for jeep and entry and 556 zł within transport. These are planning splits. No sightings are guaranteed.",
       "photo": "https://www.pelago.com/img/products/LK-Sri%20Lanka/leopard-safari-tour-in-yala-national-park/b7fb560e-9a3b-494d-b0b3-5d1a682d9670_leopard-safari-tour-in-yala-national-park.jpg",
       "source": "https://safa.lk/transfers/ahangama-yala-ella",
       "selected": true,
       "photoSource": "https://www.pelago.com/en/activity/p6eag4pu4-leopard-safari-tour-in-yala-national-park-yala-national-park/",
       "lat": 6.362,
       "lon": 81.513,
-      "priceLabel": "665 zł safari allowance · road transfer in Transport"
+      "priceLabel": "US$294.86 total for two · split across safari and road budget"
     },
     {
       "id": "sripada",
@@ -437,7 +543,7 @@
       "pricePLN": 0,
       "why": "A real overnight pilgrimage: climb in darkness, join pilgrims, see sunrise and the triangular mountain shadow if clear.",
       "shot": "Ribbons of lights ascending the mountain at night, then the shadow at dawn.",
-      "downside": "Climb overnight Friday 8–Saturday 9 January. Friday includes the morning transfer from Nuwara Eliya and work until 20:45, so sleep will be short. Keep the time after arrival quiet and start around 00:30–02:00 according to local crowd advice. Reserve Saturday for recovery in the same room through Saturday night.",
+      "downside": "Do not rely on early access until confirmed. A normal 20:45 finish followed by a 01:00 climb leaves little sleep. Skip the climb if too tired.",
       "photo": "https://www.directtriphub.com/static/images/circuits/296/ascension-d-adam-s-peak-et-immersion-sri-lankaise-trek-plantations-et-littoral/ascension-d-adam-s-peak-et-immersion-sri-lankaise-trek-plantations-et-littoral_1.jpg",
       "source": "https://www.sripada.org/nallathanni_trail.htm",
       "selected": true,
@@ -467,7 +573,7 @@
     },
     {
       "id": "train",
-      "name": "Optional train across Nine Arch Bridge",
+      "name": "Backup bridge ride · Demodara to Ella",
       "base": "Ella",
       "priority": "Optional",
       "fit": "Before work",
@@ -475,9 +581,9 @@
       "travel": "Demodara → Ella; station drop-off ~20–30 min",
       "distance": "Choose train that crosses the bridge",
       "pricePLN": 70,
-      "why": "A short Demodara → Ella journey if riding over the bridge itself matters. This is separate from the useful Ella → Nanu Oya transfer.",
+      "why": "Consider this only if boarding at Ella on 2 January and the bridge crossing matters enough for a separate outing.",
       "shot": "Film from an open window only when safely seated; frame a second train from the viewpoint.",
-      "downside": "The default viewpoint walk is 29 December and the onward scenic train is 2 January. Ella → Nanu Oya does not cross the bridge. Only add a separate Demodara ride or board there if the service and reservation are confirmed; do not duplicate train costs.",
+      "downside": "The main 2 January plan already crosses the bridge from Demodara. Avoid paying for a duplicate trip.",
       "photo": "assets/hill-ninearch.webp",
       "source": "https://seatreservation.railway.gov.lk/mtktwebslr/faq",
       "selected": false,
@@ -529,18 +635,18 @@
       "base": "Ella",
       "priority": "NYE first choice · conditional",
       "fit": "After work",
-      "duration": "Opens 17:00; arrival after 21:00 needs approval",
+      "duration": "17:00 opening to midnight fireworks and beyond",
       "travel": "Short prebooked return ride from an Ella hotel; exact pickup route to quote",
       "distance": "Ravana Pool Club, near Little Adam’s Peak",
       "pricePLN": 500,
-      "why": "A confirmed 31 December 2026 party in the hill country, with DJs, live performances and midnight fireworks. Stay in Ella and celebrate after work without an intercity journey.",
-      "shot": "The illuminated venue and midnight fireworks; daylight mountain-and-pool photographs need a separate daytime visit.",
-      "downside": "The official quote is LKR 20,000 for two general-admission tickets. Its arrival selector stops at 20:00 with a 15-minute grace period, earlier than the work finish. Written approval for 21:15–21:30 is required before paying. Food/drinks, seating, pool access and transfers are not listed included.",
+      "why": "Catch the mountain view before sunset and stay for live performances, DJs and fireworks. The plan requires an earlier finish or written late access.",
+      "shot": "Sunset over the hills, then midnight fireworks from the club.",
+      "downside": "Arrange to finish by 16:00 local time (11:30 in Poland). The booking form ends at 20:00 with 15 minutes of grace. A normal 20:45 finish misses that window. Only pay for a 21:15–21:30 arrival with explicit written approval for both guests.",
       "source": "https://book.ravanapoolclub.com/",
       "selected": true,
       "lat": 6.8628,
       "lon": 81.0625,
-      "priceLabel": "LKR 20,000 / two tickets; 500 zł extra evening allowance",
+      "priceLabel": "500 zł allowance for two · includes about 250 zł for both tickets",
       "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
       "photoSource": "https://book.ravanapoolclub.com/",
       "photoCredit": "Ravana Pool Club · official 2026/27 event poster",
@@ -984,17 +1090,17 @@
     },
     {
       "id": "hill-train",
-      "name": "Ella → Nanu Oya scenic transfer",
+      "name": "Demodara → Nanu Oya scenic transfer",
       "base": "Ella",
       "fit": "Weekend transfer",
-      "duration": "About 2½ h scheduled rail; allow around 4 h door to door",
-      "travel": "Station drop-off + 20–40 min taxi after arrival",
-      "distance": "~60–70 km rail",
+      "duration": "2 h 39 min published rail time plus station transfers",
+      "travel": "Car to Demodara, train via Ella, taxi from Nanu Oya",
+      "distance": "Demodara via Ella and Haputale to Nanu Oya",
       "pricePLN": 0,
       "why": "The train takes you from one overnight base to the next, through tea country, instead of being only an extra sightseeing loop.",
       "shot": "Tea slopes and stations from a safe seated/window position.",
-      "downside": "Saturday 2 January. Current temporary timetable lists 09:52 Ella → 12:16 Nanu Oya; confirm the operating train and seats for the actual date. Tickets and station taxis are counted in transport. This leg does not cross Nine Arch Bridge.",
-      "source": "https://seatreservation.railway.gov.lk/mtktwebslr/",
+      "downside": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 29 December viewpoint visit gives a separate photograph of the train from outside.",
+      "source": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya",
       "lat": 6.9435,
       "lon": 80.7445,
       "selected": true,
@@ -1063,7 +1169,7 @@
       "pricePLN": 0,
       "why": "A possible short tea-landscape stop if this is the Edinburgh location you meant.",
       "shot": "Rows of tea following the hillside.",
-      "downside": "Tentative match for the requested Edinburgh. If this means Edinburgh Estate at Nanu Oya, use 5 January as a permitted tea-centre/scenery stop. The owner lists the factory as not functioning; no factory tour is promised.",
+      "downside": "Tentative match for the requested Edinburgh. If this means Edinburgh Estate at Nanu Oya, use 6 January as a permitted tea-centre/scenery stop. The owner lists the factory as not functioning; no factory tour is promised.",
       "source": "https://www.kvpl.com/estate_nuwaraeliya_edinburgh",
       "lat": 6.9403,
       "lon": 80.7408,
@@ -1142,7 +1248,7 @@
       "title": "Sharjah → Colombo → Liya Beach",
       "type": "Transfer",
       "summary": "Outbound flight and hotel confirmed. Airport car still needed.",
-      "detail": "Leave Gdańsk on 19 December at 20:50. Land in Sharjah at 06:10 and depart at 07:50. After the 13:45 Colombo arrival, allow for entry, bags and a local data connection. Take the expressway to Kathaluwa. Check in, test Wi-Fi and eat nearby.",
+      "detail": "Connect in Sharjah at 06:10 for the 07:50 flight. Land at 13:45. Check both exit dates at immigration, collect bags and find the name board after customs. Contact the driver by 15:15 if on time, even if delayed in the terminal. Use the expressway. Check in and test the connection before dinner.",
       "time": "13:45 at CMB · target hotel arrival 17:30–19:00",
       "work": "Weekend / no planned work block",
       "risk": "Liya check-in closes at 22:00. Agree a delay plan with reception and a meeting point with the driver.",
@@ -1255,10 +1361,10 @@
       "title": "Liya Beach → Yala safari → Ella",
       "type": "Transfer",
       "summary": "One full Sunday combines the safari and the hotel move.",
-      "detail": "Check out by 11:00 for the proposed 11:30 car. Keep luggage in the driver’s vehicle while changing to the private jeep. Continue to the Ella hotel after the safari. Agree an arrival window allowing for delays and a meal stop.",
-      "time": "Operator example · 11:30 pickup → 14:00–18:00 safari → 20:15 Ella",
+      "detail": "Settle the Liya bill by 10:30 and take lunch for the road. Safa suggests leaving at 11:00 for Palatupana, Block I. Bags stay with the driver in the locked car. Private jeep 14:00–18:00. Arrange dinner and check-in until 22:00 in Ella.",
+      "time": "Proposed 11:00 pickup · 14:00–18:00 jeep · 20:00–21:00 Ella",
       "work": "Weekend / no planned work block",
-      "risk": "The transfer is open. Verify the Liya pickup, afternoon cost with tickets, secure luggage, park access and late check-in in writing.",
+      "risk": "Recheck park and road access on 25 December. Confirm bag count and the last lane with the hotel. Ask about a direct car or the Udawalawe alternative if access is restricted.",
       "activities": [
         "yala"
       ]
@@ -1271,8 +1377,8 @@
       "overnight": "Ella",
       "title": "Easy Ella morning and work setup",
       "type": "Before work",
-      "summary": "Already in Ella; no Monday packing or hotel transfer.",
-      "detail": "Sleep in after the safari-transfer day. Enjoy the room or a short nearby walk, test the connection and mobile backup, and find an easy lunch. Keep the first workday in this hotel light.",
+      "summary": "Test the room and arrange the New Year driver.",
+      "detail": "Sleep in after the safari. Test a video call, the mobile hotspot and the desk before lunch. Locate Ella Fit Forward Gym and confirm a ride home for New Year’s Eve.",
       "time": "Morning flexible; work setup confirmed by 12:45",
       "work": "14:45–20:45 local",
       "risk": "Room internet, backup power and quiet still need verification before booking. Keep a practical backup workspace.",
@@ -1284,13 +1390,13 @@
       "weekday": "Tuesday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Nine Arch Bridge viewpoints",
+      "title": "Nine Arch Bridge · the train in the landscape",
       "type": "Before work",
       "summary": "See the bridge in morning light.",
-      "detail": "Use permitted paths and viewpoints. Keep the train-transfer day separate from the viewpoint outing.",
-      "time": "~06:30–10:30",
+      "detail": "Aim for an elevated viewpoint on the Ella side by 08:45. If 1016SPL runs to schedule it crosses between Demodara 09:37 and Ella 09:52. Stay on viewing paths clear of the tracks.",
+      "time": "08:45–10:30",
       "work": "14:45–20:45 local",
-      "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
+      "risk": "Train times can change. If the view is fogged in, try another clear morning.",
       "activities": [
         "ninearch"
       ]
@@ -1301,10 +1407,10 @@
       "weekday": "Wednesday",
       "baseId": "ella",
       "overnight": "Ella",
-      "title": "Little Adam’s Peak and terrace views",
+      "title": "Little Adam’s Peak and optional zipline",
       "type": "Before work",
       "summary": "A short ridge walk from the right base.",
-      "detail": "Walk early, then enjoy the terrace views nearby. Any paid pool visit is separate and needs a current offer.",
+      "detail": "Walk early for ridge views. Flying Ravana opens at 09:00. Choose the optional zipline or ask 98 Acres about terrace access, then return by lunch. Check prices separately.",
       "time": "~06:30–11:30",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
@@ -1321,11 +1427,11 @@
       "overnight": "Ella",
       "title": "New Year’s Eve · Lost Horizon in Ella",
       "type": "After work",
-      "summary": "Confirmed event; after-work admission is still unresolved.",
-      "detail": "Keep the morning light. After work at 20:45, leave for Ravana Pool Club only with a confirmed late-entry slot and driver. Arrange the return ride in advance. Keep dinner separate.",
-      "time": "Work 14:45–20:45 · target 21:15 from central Ella only if confirmed",
-      "work": "14:45–20:45 local",
-      "risk": "Latest arrival offered was 20:00 with 15 minutes’ grace. Get written approval before paying for later entry. Set the time from the actual hotel. Mayura is farther out and needs a separate ride estimate both ways.",
+      "summary": "Aim for the sunset opening. Admission and driver still to arrange.",
+      "detail": "Eat before leaving, arrive for the 17:00 opening and stay for the DJs and midnight fireworks. Book a return ride for 00:45 with a backup time. If late access is declined, confirm Café Chill and One Love instead.",
+      "time": "Target 16:00 finish · 17:00 event · 00:45 return ride",
+      "work": "Arrange a short day or time off · 16:00 local is 11:30 in Poland",
+      "risk": "Arrange to finish by 16:00 local time (11:30 in Poland). The booking form ends at 20:00 with 15 minutes of grace. A normal 20:45 finish misses that window. Only pay for a 21:15–21:30 arrival with explicit written approval for both guests.",
       "activities": [
         "nye"
       ]
@@ -1339,7 +1445,7 @@
       "title": "Slow New Year morning",
       "type": "Before work",
       "summary": "No essential dawn excursion after the celebration.",
-      "detail": "A short walk or pool if the hotel has one, then packing. Keep the work block protected.",
+      "detail": "Sleep in, have lunch and verify the train at the station. Arrange both station rides and a road fallback. Pack tonight so the early departure is easy.",
       "time": "Morning flexible",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
@@ -1351,11 +1457,11 @@
       "weekday": "Saturday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Scenic train → Nanu Oya / Nuwara Eliya",
+      "title": "Cross Nine Arch Bridge on the way to tea country",
       "type": "Transfer",
       "summary": "The train moves you between overnight bases.",
-      "detail": "Use the confirmed operating morning service. The temporary published schedule is Ella 09:52 → Nanu Oya 12:16; arrange the station pickup and leave the afternoon flexible.",
-      "time": "Around 4 h door to door if on time; weekend buffer",
+      "detail": "Aim to reach Demodara station by 08:45. The published 1016SPL runs at 09:37 via Ella 09:52 to Nanu Oya 12:16, daily except Wednesday. Confirm operation, luggage and ticket arrangements on 1 January. Bring cash and plan for unreserved seating. Arrange a 20–40 min taxi from Nanu Oya.",
+      "time": "08:45 at Demodara · 09:37–12:16 train · hotel around 13:15",
       "work": "Weekend / no planned work block",
       "risk": "Exact service and seats for 2 January are unconfirmed. Keep a road alternative; no work is planned on the train.",
       "activities": [
@@ -1371,8 +1477,8 @@
       "title": "Horton Plains / World’s End",
       "type": "Weekend",
       "summary": "A full hiking morning without a work deadline.",
-      "detail": "Leave early for the park, walk at a comfortable pace and return for lunch/rest. No onward hotel transfer today.",
-      "time": "~05:00 departure; full morning plus road travel",
+      "detail": "Ask for a 04:45 car for a 06:00 park opening, subject to access. Go to World’s End before the cloud builds, then Baker’s Falls on the loop. Agree a return ride and keep the afternoon free.",
+      "time": "04:45 departure · allow the full morning plus driving",
       "work": "Weekend / no planned work block",
       "risk": "Confirm current park access and weather. Keep the afternoon free.",
       "activities": [
@@ -1385,10 +1491,10 @@
       "weekday": "Monday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Tea country and lake views",
+      "title": "Pedro Tea Estate and Lake Gregory",
       "type": "Before work",
       "summary": "Choose one nearby tea visit.",
-      "detail": "Visit a permitted tea estate or tea centre, then return. Confirm any factory operation and tour slot locally.",
+      "detail": "Confirm the factory tour first. Leave room for an easy lakeside walk before lunch.",
       "time": "~07:30–11:30",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
@@ -1402,15 +1508,14 @@
       "weekday": "Tuesday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Edinburgh / Nanu Oya or Lake Gregory",
+      "title": "Single Tree Hill or Lake Gregory",
       "type": "Before work",
-      "summary": "A flexible local morning.",
-      "detail": "If the requested Edinburgh means the estate near Nanu Oya, combine a permitted tea-centre/scenery stop with an easy morning. Otherwise enjoy the lake/town.",
-      "time": "~08:00–11:30",
+      "summary": "A weather-dependent viewpoint above town.",
+      "detail": "Choose the hill for clear views across the town. If it is misty or slippery, use the waterfront or a short café and gym morning.",
+      "time": "Early walk · back before lunch",
       "work": "14:45–20:45 local",
-      "risk": "Edinburgh is a tentative location match. The owner lists its factory as not functioning.",
+      "risk": "Use the lakeside alternative if the trail is wet.",
       "activities": [
-        "edinburgh",
         "nuwara-town"
       ]
     },
@@ -1420,14 +1525,16 @@
       "weekday": "Wednesday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Unplanned Nuwara morning · hotel or town",
+      "title": "Edinburgh tea landscapes near Nanu Oya",
       "type": "Before work",
-      "summary": "Keep the same room and leave space to slow down.",
-      "detail": "Enjoy the room, take a short town or lake walk, or check a nearby gym. This morning stays free for weather changes and rest; no hotel move.",
-      "time": "Morning flexible; back by 12:45",
+      "summary": "An optional short outing for the tea landscapes.",
+      "detail": "Visit only with local access confirmed. The estate lists the factory as inactive. Keep this morning flexible for a weather swap.",
+      "time": "Morning flexible · back by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Choose only a short local outing if desired. Paid activities and local gym access remain to confirm.",
-      "activities": []
+      "risk": "No factory tour assumed. Check access before travelling.",
+      "activities": [
+        "edinburgh"
+      ]
     },
     {
       "date": "7 Jan",
@@ -1453,10 +1560,10 @@
       "title": "Nuwara Eliya → Adam’s Peak trailhead",
       "type": "Transfer",
       "summary": "The only weekday hotel change.",
-      "detail": "Leave around 07:00 and allow 3–4 hours by car. A brief Castlereagh viewpoint is optional only if the agreed route and timing leave a comfortable arrival before lunch. Use the confirmed early room or quiet workspace, rest if possible, work 14:45–20:45, then sleep promptly.",
-      "time": "~07:00 departure; workspace ready by 12:45",
+      "detail": "Leave by 07:00. Go directly to a confirmed quiet room or desk, ready by 12:45. Stop at Castlereagh only if comfortably ahead. Arrange an early finish or substantial rest before the climb.",
+      "time": "07:00 departure · desk ready by 12:45",
       "work": "14:45–20:45 local",
-      "risk": "Early room access and a tested Friday connection are prerequisites, not confirmed inclusions. Skip any scenic stop if delayed. The overnight climb still follows a short-sleep night.",
+      "risk": "Do not rely on early access until confirmed. A normal 20:45 finish followed by a 01:00 climb leaves little sleep. Skip the climb if too tired.",
       "activities": [
         "tea"
       ]
@@ -1470,8 +1577,8 @@
       "title": "Adam’s Peak sunrise · recovery",
       "type": "Weekend",
       "summary": "Stay in the same room after the climb.",
-      "detail": "Begin around 00:30–02:00 according to pace, weather and crowd advice. Descend carefully, shower and rest. Keep the room through Saturday night.",
-      "time": "Overnight climb; Saturday recovery",
+      "detail": "If well rested and conditions allow, use the Nallathanniya route. Check queues and opening locally and take headlamps, dry layers and water. Return to the same room and leave Saturday free for sleep.",
+      "time": "Proposed 01:00–01:30 start · allow 7–9 hours or longer with queues",
       "work": "Weekend / no planned work block",
       "risk": "Summit visibility and return time are not guaranteed. No long transfer today.",
       "activities": [
@@ -1486,7 +1593,7 @@
       "overnight": "Sigiriya village / nearby outskirts",
       "title": "Nallathanniya → Sigiriya",
       "type": "Transfer",
-      "summary": "Give the longest inland move its own Sunday.",
+      "summary": "One long Sunday drive. Skip detours unless the road is clear.",
       "detail": "Allow 6–7½ hours including a break and settle in before the workweek. A substantial sightseeing detour would need a separate time plan.",
       "time": "Most of the day; no work deadline",
       "work": "Weekend / no planned work block",
@@ -1567,10 +1674,10 @@
       "weekday": "Friday",
       "baseId": "sigiriya",
       "overnight": "Sigiriya village / nearby outskirts",
-      "title": "Weather buffer, pool or training",
+      "title": "Thai Pongal · clear-weather backup",
       "type": "Before work",
       "summary": "Leave a useful unscheduled morning.",
-      "detail": "Catch up a rained-off rock visit or enjoy the hotel. A balloon remains a separately quoted optional excursion.",
+      "detail": "Use this holiday for a missed viewpoint or a pool and gym morning. Confirm opening hours and a driver for Polonnaruwa.",
       "time": "Morning flexible",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
@@ -1603,8 +1710,8 @@
       "overnight": "Colombo seafront · districts 3 / 4",
       "title": "Sigiriya → Colombo · seafront evening",
       "type": "Transfer",
-      "summary": "The second long move happens on Sunday.",
-      "detail": "Allow 4–5½ hours and settle in. If the drive goes smoothly, enjoy a seafront sunset and dinner.",
+      "summary": "A Sunday drive before two city mornings.",
+      "detail": "Drive in the morning. Check in and use the hotel rooftop for sunset. Reconfirm Tuesday evening room access and the airport car.",
       "time": "Morning/early-afternoon transfer; evening flexible",
       "work": "Weekend / no planned work block",
       "risk": "Allow a traffic/weather buffer. Keep meal and rest breaks in the day.",
@@ -1615,31 +1722,29 @@
       "isoDate": "2027-01-18",
       "weekday": "Monday",
       "baseId": "colombo",
-      "overnight": "Colombo seafront · districts 3 / 4",
-      "title": "Colombo or departure · day 30",
+      "overnight": "Colombo",
+      "title": "Colombo · old city and rooftop",
       "type": "Before work",
-      "summary": "Return date to confirm before booking Colombo.",
-      "detail": "If leaving today, plan the airport ride around the confirmed flight. If authorised to stay longer, choose one city outing, then lunch and a quiet afternoon.",
-      "time": "Flight-dependent",
-      "work": "Only if travel and permission allow",
-      "risk": "Counting 20 December as day one, 18 January is day 30. Verify the permitted departure date on entry.",
-      "activities": [
-        "virticle"
-      ]
+      "summary": "A full city day before the final evening.",
+      "detail": "Go to Pettah and the Red Mosque exterior early. Return for lunch and gym before the afternoon. Confirm onward transport and online check-in when available.",
+      "time": "Morning outing · back by 12:45",
+      "work": "14:45–20:45 local",
+      "risk": "Check the authorised stay well before this date. Count 18 January as day 30 for a 20 December arrival.",
+      "activities": []
     },
     {
       "date": "19 Jan",
       "isoDate": "2027-01-19",
       "weekday": "Tuesday",
       "baseId": "colombo",
-      "overnight": "Colombo seafront · districts 3 / 4",
-      "title": "Optional final day · extended stay only",
-      "type": "Before work",
-      "summary": "Requires permission beyond 30 days.",
-      "detail": "For a confirmed early 20 January departure, retain the room through the evening. Pack and leave for CMB at a time agreed with the driver. Skip this day if flying on 18 January.",
-      "time": "Airport pickup depends on the ticket",
-      "work": "Conditional on travel and permission",
-      "risk": "Book the final night only after confirming the flight and permission.",
+      "overnight": "Colombo room until evening · overnight flight from CMB",
+      "title": "Last swim, pack and leave for CMB",
+      "type": "Transfer",
+      "summary": "Tuesday night airport run for Wednesday’s flight.",
+      "detail": "Pack, settle the bill and shower before afternoon calls. Keep the room through the evening. Have the airport car ready at 21:00. Allow 45–90 minutes and aim to be in departures by 22:40, four hours before takeoff.",
+      "time": "21:00 hotel pickup · 22:40 latest arrival target",
+      "work": "14:45–20:45 local · avoid a late finish",
+      "risk": "Check traffic earlier today. Move the car and finish time forward if the driver expects delays.",
       "activities": []
     },
     {
@@ -1647,14 +1752,14 @@
       "isoDate": "2027-01-20",
       "weekday": "Wednesday",
       "baseId": null,
-      "overnight": "Return flight",
-      "title": "Proposed return · flight open",
+      "overnight": "Home",
+      "title": "Fly home via Sharjah",
       "type": "Transfer",
-      "summary": "20 January is the longer route option.",
-      "detail": "Recalculate the final hotel and airport car around the actual flight. This date falls beyond a 30-day stay beginning 20 December.",
-      "time": "No confirmed departure time",
-      "work": "International travel day · work arrangements required",
-      "risk": "Use this option only with valid permission for the full stay.",
+      "summary": "Return confirmed for two.",
+      "detail": "Depart Colombo at 02:40. Arrive in Sharjah at 05:50 and depart at 08:15 after a 2 h 25 min connection. Arrive in Gdańsk at 12:15. Local times at each airport.",
+      "time": "CMB 02:40 → SHJ 05:50 · SHJ 08:15 → GDN 12:15",
+      "work": "Travel day · protect the connection",
+      "risk": "Check the departure board and airline updates before both flights.",
       "activities": []
     }
   ],
@@ -1692,32 +1797,32 @@
       "mapQuery": "Anytime Fitzone Weligama Sri Lanka"
     },
     {
-      "name": "Ella · hikes and light training",
+      "name": "Ella Fit Forward Gym",
       "baseId": "ella",
-      "location": "Ella",
-      "travel": "At selected hotel / short local outing",
-      "distanceLabel": "No long gym commute in the default plan",
+      "location": "Kithal Ella",
+      "travel": "Confirm the route once the hotel is selected",
+      "distanceLabel": "Depends on the chosen room",
       "roadKm": 0,
       "costPLN": 0,
-      "costLabel": "No external pass assumed",
-      "equipment": "No serious onsite weights room is assumed for an Ella hotel. Choose a verified local option after the room is selected; hikes and light training remain available.",
-      "caveat": "From Mayura, town trips require extra driving. Confirm any external gym route and day pass before planning several visits. Keep Monday light after the safari.",
-      "source": "https://www.booking.com/hotel/lk/su-casa-ella.html",
-      "destination": false
+      "costLabel": "Day pass unverified",
+      "equipment": "Ask for current free weights, bench and rack photos before buying several visits.",
+      "caveat": "Test a single visit on 28 December. Keep the ridge morning light.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Ella+Fit+Forward+Gym",
+      "destination": true
     },
     {
-      "name": "Nuwara Eliya · local gym to verify",
+      "name": "Iron Kingdom Gym",
       "baseId": "nuwara",
-      "location": "Nuwara Eliya / Lake Gregory",
+      "location": "Kandy Road, Nuwara Eliya",
       "travel": "A local pass / short ride if available",
       "distanceLabel": "Hotel-specific",
       "roadKm": 0,
       "costPLN": 0,
-      "costLabel": "No unverified hotel-gym inclusion assumed",
-      "equipment": "Premier Villa and Jetwing St Andrews are chosen for rooms and setting; a serious onsite weights room is not established. Araliya Red has official fitness facilities, but outside-guest access is not confirmed.",
-      "caveat": "With six nights in one room, check a nearby local gym or day pass after choosing the hotel. No onsite weights gym is assumed; local walks and light training remain available.",
-      "source": "https://www.araliyaresorts.com/araliya-red/",
-      "destination": false
+      "costLabel": "Reported LKR 1,000 per person · verify at door",
+      "equipment": "Small local gym. Verify rack, bench and available weights.",
+      "caveat": "Ask about a week pass before returning. Walks and the Horton Plains hike are separate.",
+      "source": "https://www.dailysweat.co/sri-lanka/nuwara-eliya/iron-kingdom-gym-11c349",
+      "destination": true
     },
     {
       "name": "Adam’s Peak stop · climb and recovery",
@@ -1761,14 +1866,14 @@
       "destination": false
     }
   ],
-  "hotelIntro": "Liya Beach is booked. The remaining five bases are plans. Prioritise 300–500 zł per room for two, up to 650 zł for a clear upgrade. Check the room, location and workspace before committing.",
-  "hotelNotes": "The first two inland offers cover all six nights each. Confirm late check-in in Ella and a usable desk and connection at both. Prices may depend on account discounts. Breakfast adds no value to this plan.",
+  "hotelIntro": "One room for two. Target 300–500 zł a night, up to 650 zł for a clear upgrade. Only Liya Beach is booked. Select a room to update the budget and route.",
+  "hotelNotes": "Compare all six nights in Ella below. Prices include the displayed taxes where stated. Recheck compulsory meals, local cancellation times and access after midnight. Prices can change and account discounts may vary. Approximate conversion of US$1 to 4.15 zł.",
   "transport": {
     "intro": "Six overnight bases, with Yala visited during the Sunday transfer to Ella. Use cars for the longer journeys and the scenic train for the move to Nuwara Eliya. Times and distances are planning ranges; exact hotels, traffic and service changes affect them.",
-    "trainTitle": "Saturday 2 January · Ella → Nanu Oya → Nuwara Eliya",
-    "trainDetail": "Use the train as the onward transfer. The current temporary timetable lists 1016SPL at Ella 09:52 → Nanu Oya 12:16 on Saturdays. Allow station time and a 20–40 minute taxi to the Nuwara Eliya hotel, roughly four hours door to door if on time. Confirm the operating service and seats for 2 January; keep the afternoon free and a road alternative.",
+    "trainTitle": "2 January · Demodara → Ella → Nanu Oya",
+    "trainDetail": "Aim to reach Demodara station by 08:45. The published 1016SPL runs at 09:37 via Ella 09:52 to Nanu Oya 12:16, daily except Wednesday. Confirm operation, luggage and ticket arrangements on 1 January. Bring cash and plan for unreserved seating. Arrange a 20–40 min taxi from Nanu Oya.",
     "trainStatus": "The government confirmed Badulla–Nanu Oya services resumed in June 2026. Parliament’s 4 December update targets restoration of normal through Badulla services for 15 January 2027; that is a target, not a confirmed early-January through timetable. Recheck the shorter section and weather shortly before travelling.",
-    "bridgeNote": "Ella → Nanu Oya does not cross Nine Arch Bridge, which is between Demodara and Ella. Keep the 29 December viewpoint visit. If crossing it aboard the transfer train matters, investigate boarding the same service at Demodara, with that stop and the ticket from the actual boarding station confirmed.",
+    "bridgeNote": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 29 December viewpoint visit gives a separate photograph of the train from outside.",
     "sources": [
       {
         "label": "Official reservations / current timetable",
@@ -1805,6 +1910,42 @@
       {
         "label": "Horton Plains access from Nuwara Eliya",
         "url": "https://env.gov.lk/web/images/WFRCD/15_-_Horton_Plain_National_Park.pdf"
+      },
+      {
+        "label": "Airport pickup terms",
+        "url": "https://fablooslankatravel.com/terms/"
+      },
+      {
+        "label": "Safari price calculator",
+        "url": "https://yalasafarisrilanka.lk/transfers/south-coast-yala-ella/"
+      },
+      {
+        "label": "Demodara departures",
+        "url": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya"
+      },
+      {
+        "label": "Yala access",
+        "url": "https://www.yalasrilanka.lk/"
+      },
+      {
+        "label": "Weather and road alerts",
+        "url": "https://www.dmc.gov.lk/index.php?lang=en&option=com_dmcreports&view=reports"
+      },
+      {
+        "label": "CMB departures",
+        "url": "https://www.airport.lk/passenger_guide/departure_info/procedures"
+      },
+      {
+        "label": "Backup airport car",
+        "url": "https://ahangamatourstaxi.com/airport-transfers/colombo-airport-to-ahangama-taxi/"
+      },
+      {
+        "label": "Tourist visa conditions",
+        "url": "https://www.immigration.gov.lk/pages_e.php?id=61"
+      },
+      {
+        "label": "Immigration fees",
+        "url": "https://www.immigration.gov.lk/pages_e.php?id=45"
       }
     ],
     "transfers": [
@@ -1814,23 +1955,23 @@
         "mode": "Private car",
         "distance": "~165–170 km via expressway",
         "time": "13:45 landing · 2½–3 h on the road after airport exit",
-        "work": "Car open. Arrange pickup with flight tracking. Liya check-in ends at 22:00."
+        "work": "Get the name board and driver contact in advance. Message the driver if delayed, within 90 minutes of landing. Liya check-in closes at 22:00."
       },
       {
         "date": "27 Dec · Sun",
         "leg": "Liya Beach → Yala safari → Ella",
         "mode": "Car or van + safari jeep + onward car",
         "distance": "~250–300 km by road plus park tracks",
-        "time": "Example · 11:30 pickup → 14:00–18:00 safari → 20:15 Ella",
-        "work": "Sunday. Confirm bags, park tickets and an evening check-in with delay margin."
+        "time": "Proposed 11:00 → 14:00–18:00 safari → 20:00–21:00 Ella",
+        "work": "Confirm 22:00 check-in and last-lane pickup. No Monday transfer."
       },
       {
         "date": "2 Jan · Sat",
-        "leg": "Ella → Nanu Oya → Nuwara Eliya",
+        "leg": "Ella hotel → Demodara → Nanu Oya → Nuwara Eliya",
         "mode": "Train + station taxi; road alternative",
-        "distance": "~60–70 km rail + ~8–12 km road",
-        "time": "About 2½ h scheduled rail; roughly 4 h door to door if on time",
-        "work": "Weekend; keep the afternoon flexible."
+        "distance": "2 h 39 min on the train plus taxis at both ends",
+        "time": "Station by 08:45 · train 09:37–12:16 · hotel around 13:15",
+        "work": "Service and seats unconfirmed. Keep a direct road fallback to protect Sunday’s hike."
       },
       {
         "date": "8 Jan · Fri",
@@ -1857,26 +1998,32 @@
         "work": "Weekend move; two normal workdays follow."
       },
       {
-        "date": "Return date open",
+        "date": "19 Jan · Tue evening",
         "leg": "Colombo → CMB",
         "mode": "Airport car to arrange",
         "distance": "~35–45 km",
-        "time": "Allow 45–90 min on the road. Set pickup from the ticket.",
-        "work": "Check permitted stay before fixing the final nights."
+        "time": "21:00 pickup · allow 45–90 min · reach CMB by 22:40",
+        "work": "Check out Tuesday evening for the confirmed 02:40 departure on Wednesday 20 January. Bring pickup forward if traffic demands it."
       }
     ],
     "decisions": [
       {
         "title": "Airport to Liya Beach",
-        "verdict": "Arrange · Sunday 20 December",
-        "detail": "Fabloos advertises LKR 19,500 for a sedan to Ahangama including tolls, parking and fuel. Confirm the Kathaluwa address, arrivals meeting point, luggage capacity, delay policy and final fare.",
+        "verdict": "First priority · confirm for 20 December",
+        "detail": "Fabloos advertises LKR 19,500 per sedan, about 243 zł. Two large bags, flight tracking, fuel, tolls and parking included. Ask for the Kathaluwa drop-off in writing. Cash after the ride. Free cancellation. No reservation confirmed. If unavailable, Ahangama Tours Taxi lists sedans from LKR 19,500. Avoid duplicate reservations.",
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/"
       },
       {
         "title": "Yala on the way to Ella",
-        "verdict": "Default · Sunday 27 December",
-        "detail": "Safa’s afternoon example leaves Ahangama at 11:30, visits Yala 14:00–18:00 and reaches Ella around 20:15. The advertised US$294.86 for two is labelled for the morning session. Request the afternoon total and reconfirm both addresses, bags and park fees.",
+        "verdict": "Quote received · awaiting best price",
+        "detail": "Safa quoted US$294.86 total for two in a private sedan with up to three bags. Private jeep and driver, Block I entry, taxes, water and tolls included. Cash at safari start, free cancellation up to 24 h before pickup. Ask who collects payment. Van US$344.86. No booking yet.",
         "url": "https://safa.lk/transfers/ahangama-yala-ella"
+      },
+      {
+        "title": "Safari price comparison",
+        "verdict": "Save US$29 with a shorter safari or US$69 by sharing the transfer",
+        "detail": "Ajith’s three-hour drive and town drop-off work out to about US$266 private, US$226 with private jeep and shared shuttle or US$146 sharing both. Two US$30 fares plus about US$43 each for entry, then US$120, US$80 or zero extra. Ask for the final fare from Kathaluwa. Another private calculator totalled LKR 102,200 with the right endpoints, above Safa’s LKR 98,483.",
+        "url": "https://yalawild.com/tangalle-yalasafari-ella"
       },
       {
         "title": "A gentler safari Sunday",
@@ -1923,7 +2070,7 @@
       {
         "title": "Adam’s Peak trade-off",
         "verdict": "Two trailhead nights · 8–10 January",
-        "detail": "Friday 8 January is the only weekday hotel change. Confirm the early room and work setup, keep the time after arrival quiet, then work until 20:45. Saturday sunrise follows short sleep, so retain the room through Saturday night and leave for Sigiriya on Sunday.",
+        "detail": "On Friday 8 January arrange early room access and a tested desk. Make time for sleep before a possible 01:00 climb on Saturday. Ask about queues. If heavy rain, fatigue or crowds rule out the ascent, recover instead. If decided in advance, extend Nuwara Eliya through 10 January and go directly to Sigiriya.",
         "url": "https://www.sripada.org/nallathanni_trail.htm"
       }
     ],
@@ -1997,6 +2144,66 @@
       "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html"
     },
     {
+      "name": "Ella Rawana Den Hotel",
+      "result": "Double Room with Balcony · 24 m² · queen · mountain view. 321 zł per night with free cancellation and payment at the hotel. Check the deadline. The 289 zł non-refundable rate saves just 192 zł across six nights.",
+      "url": "https://www.agoda.com/en-ie/rawana-den/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Solmira Lofts Luxury Cabins",
+      "result": "Luxury Cabin · balcony · mountain view. US$660 refundable before 24 December versus US$606 non-refundable. The flexible rate costs about 224 zł more for the whole stay.",
+      "url": "https://ie.hotels.com/ho4418066720/solmira-lofts-luxury-cabins/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Ella Waterfall View",
+      "result": "Superior Double Room · balcony · mountain view. US$453 for six nights with cancellation before 26 December. Check the local cutoff time.",
+      "url": "https://ie.hotels.com/ho3974756960/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Mountain Vibe Ella",
+      "result": "Luxury Double Room · patio · mountain view · king. US$175 total, non-refundable. Double-check that all six nights and the Luxury room are still selected.",
+      "url": "https://ie.hotels.com/ho3444130048/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Hide Ella",
+      "result": "Deluxe rooms vary in view. No six-night price or availability verified. Request a guarantee for Ella Gap.",
+      "url": "https://www.hideella.com/acommodations/deluxe-room/",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "98 Acres Resort & Spa",
+      "result": "Direct booking engine showed no availability across all seven categories. A cancellation is a bonus.",
+      "url": "https://www.resort98acres.com/",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "EKHO Ella",
+      "result": "No continuous six-night stay in the direct calendar.",
+      "url": "https://www.ekhohotels.com/ekhoella/",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Hillcrest Ella",
+      "result": "No continuous six-night stay in the calendar.",
+      "url": "https://www.booking.com/searchresults.html?ss=Hillcrest+Ella&checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Morning Dew Boutique Hotel",
+      "result": "US$3,456 for the six nights. Well above the room budget.",
+      "url": "https://www.booking.com/searchresults.html?ss=Morning+Dew+Boutique+Hotel+Ella&checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1",
+      "dates": "27 Dec–2 Jan · six nights"
+    },
+    {
+      "name": "Marino Beach Colombo",
+      "result": "US$432.39 including taxes for three nights. Superior King without an outside view was US$373.44. The partial view adds about 82 zł per night.",
+      "url": "https://reservation.marinobeach.com/?adult=2&arrive=2027-01-17&chain=10237&child=0&currency=USD&depart=2027-01-20&hotel=40812&level=hotel&locale=en-US&productcurrency=USD&rooms=1",
+      "dates": "17–20 Jan · three nights"
+    },
+    {
       "name": "Su Casa Ella",
       "dates": "27 Dec–2 Jan · six nights",
       "result": "Six nights · 1,831 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Verify the total and cutoff time zone at checkout. No room held.",
@@ -2027,52 +2234,10 @@
       "url": "https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
     },
     {
-      "name": "Country Homes Ella",
-      "dates": "Historical: 28 Dec–2 Jan · 5 nights",
-      "result": "Earlier five-night search only; the revised 27 December–2 January stay has not been checked. No rooms available for 28 December 2026–2 January 2027 for 2 adults in official Exely engine",
-      "url": "https://countryhomesella.com/booking/"
-    },
-    {
-      "name": "Morning Dew Boutique Hotel",
-      "dates": "Historical: 28 Dec–2 Jan · 5 nights",
-      "result": "Earlier five-night search only; the revised 27 December–2 January stay has not been checked. Official Vestibel engine displayed No rooms are available for these dates; 28 Dec–2 Jan, 5 nights, 2 adults, 1 room",
-      "url": "https://cm.vestibel.com/reservation/01a1ed59-a850-70fd-8255-7ace38a07b11?checkin=2026-12-28&checkout=2027-01-02&rooms%5B0%5D%5Badults%5D=2&rooms%5B0%5D%5Bchildren%5D=0"
-    },
-    {
-      "name": "Galway Heights",
-      "dates": "Historical: 2–6 Jan · 4 nights",
-      "result": "Earlier four-night search only; the revised 2–8 January stay has not been checked. Available in official engine for 2–6 Jan 2027, foreign nationality, Double, 2 adults, 1 room Above the 650 zł nightly ceiling: 705.9 USD for the stay.",
-      "url": "https://galwayheights.bookingeye.net/rooms?pr=2&ci=02-01-2027&co=06-01-2027&islocal=0"
-    },
-    {
-      "name": "Mirage Kings Cottage",
-      "dates": "Historical: 2–6 Jan · 4 nights",
-      "result": "Earlier four-night search only; the revised 2–8 January stay has not been checked. Official Exely engine returned no rooms 2–6 Jan 2027 for 2 adults; suggested earliest alternative 3–6 Jan",
-      "url": "https://miragekingscottage.hotelsbymirage.com/booking/?room-type=5040211"
-    },
-    {
       "name": "Hotel Sigiriya",
       "dates": "10–17 Jan · 7 nights",
       "result": "Official Swiftbook engine showed No Availability For Your Dates for all five displayed categories, 10–17 Jan 2027, 1 room, 2 adults, non Sri Lankan selected",
       "url": "https://www.brownshotels.com/hotelsigiriya/room/superior-room/"
-    },
-    {
-      "name": "Ella Mount View Guest Inn",
-      "dates": "Historical: 28 Dec–2 Jan · 5 nights",
-      "result": "Earlier five-night search only; the revised 27 December–2 January stay has not been checked. Public Booking exact-date UI showed no availability 28 Dec 2026–2 Jan 2027 for 2 adults, 1 room. All six room categories unavailable.",
-      "url": "https://www.booking.com/hotel/lk/ella-mount-view-guest-inn.html"
-    },
-    {
-      "name": "Meyon Ella",
-      "dates": "Historical: 28 Dec–2 Jan · 5 nights",
-      "result": "Earlier five-night search only; the revised 27 December–2 January stay has not been checked. Available exact dates28Dec–2Jan",
-      "url": "https://www.booking.com/hotel/lk/meyon-ella.html"
-    },
-    {
-      "name": "Ella Jungle Rock",
-      "dates": "Historical: 28 Dec–2 Jan · 5 nights",
-      "result": "Earlier five-night search only; the revised 27 December–2 January stay has not been checked. Available28Dec–2Jan",
-      "url": "https://www.booking.com/hotel/lk/the-wilderness-ella.html"
     },
     {
       "name": "Ceylon Sliders",
@@ -2236,7 +2401,7 @@
           },
           {
             "label": "27 Dec · checkout",
-            "value": "08:00–12:00. Settle by 11:00 if taking the proposed 11:30 safari pickup."
+            "value": "08:00–12:00. Plan to settle by 10:30, ready for the proposed 11:00 safari car."
           },
           {
             "label": "Internet backup",
@@ -2288,7 +2453,7 @@
         "date": "20 Dec",
         "weekday": "Sunday",
         "title": "Sharjah → Colombo → Liya Beach",
-        "detail": "Leave Gdańsk on 19 December at 20:50. Land in Sharjah at 06:10 and depart at 07:50. After the 13:45 Colombo arrival, allow for entry, bags and a local data connection. Take the expressway to Kathaluwa. Check in, test Wi-Fi and eat nearby."
+        "detail": "Connect in Sharjah at 06:10 for the 07:50 flight. Land at 13:45. Check both exit dates at immigration, collect bags and find the name board after customs. Contact the driver by 15:15 if on time, even if delayed in the terminal. Use the expressway. Check in and test the connection before dinner."
       },
       {
         "date": "21 Dec",
@@ -2330,7 +2495,7 @@
         "date": "27 Dec",
         "weekday": "Sunday",
         "title": "Liya Beach → Yala safari → Ella",
-        "detail": "Check out by 11:00 for the proposed 11:30 car. Keep luggage in the driver’s vehicle while changing to the private jeep. Continue to the Ella hotel after the safari. Agree an arrival window allowing for delays and a meal stop."
+        "detail": "Settle the Liya bill by 10:30 and take lunch for the road. Safa suggests leaving at 11:00 for Palatupana, Block I. Bags stay with the driver in the locked car. Private jeep 14:00–18:00. Arrange dinner and check-in until 22:00 in Ella."
       }
     ],
     "daysNote": "All rides and experiences remain to be arranged. Recheck sea conditions and holiday opening times.",
@@ -2371,17 +2536,17 @@
   ],
   "areaPlan": {
     "title": "The dates that shape the trip",
-    "intro": "Six hotels across 31 nights: five hotel changes, only one on a workday. Combine the coast-to-Ella move with Yala on Sunday 27 December and use one Nuwara Eliya room through 8 January. New Year’s Eve stays in Ella.",
+    "intro": "Six bases across 31 room nights. No one-night safari stop and no extra move for New Year. The last room covers the evening before the 02:40 flight.",
     "anchors": [
       {
         "date": "26–27 Dec",
         "title": "Coastal day + Yala",
-        "detail": "Return to Liya after Dalawella and Galle on Saturday. Check out Sunday morning for the proposed 11:30 transfer via Yala to Ella."
+        "detail": "Return after Galle Fort on Saturday. Settle the bill on Sunday by 10:30 for an 11:00 pickup, subject to confirmation."
       },
       {
         "date": "2–3 Jan",
         "title": "Scenic train + Horton Plains",
-        "detail": "Travel by rail on Saturday, then hike on Sunday without a work deadline."
+        "detail": "Start at Demodara to cross Nine Arch Bridge. Keep Sunday free for Horton Plains, subject to park access."
       },
       {
         "date": "9–10 Jan",
@@ -2392,31 +2557,36 @@
         "date": "16–17 Jan",
         "title": "Polonnaruwa + Colombo",
         "detail": "Ancient city on Saturday, then an unhurried Sunday move towards the airport."
+      },
+      {
+        "date": "19–20 Jan",
+        "title": "Airport on Tuesday night",
+        "detail": "Pack before the afternoon. Leave Colombo at 21:00 on 19 January for the 02:40 international departure on 20 January."
       }
     ],
     "weekdayRule": "Protect 14:45–20:45 local and aim to be back by 12:45. Confirm permission for planned work before relying on these blocks. The only weekday hotel move is Friday 8 January. Arrange an early room or quiet workspace at Nallathanniya.",
-    "eveningRule": "After-work plans begin after 20:45: dinner, nearby walks and hotel facilities if open. Sunsets and daytime nature experiences belong before work or on weekends."
+    "eveningRule": "Normal evenings start at 20:45. Arrange an earlier finish on 31 December for sunset at Ravana. On 19 January pack before afternoon calls and be ready to leave at 21:00."
   },
   "newYear": {
     "title": "New Year’s Eve in Ella",
-    "intro": "Keep the same Ella hotel, have an easy morning and celebrate nearby after work. The event is real; late admission still needs written approval.",
+    "intro": "Make the sunset part of the celebration. Arrange an early finish on Thursday and keep Friday morning empty. Stay in the same room through 2 January.",
     "venue": "Ravana Pool Club · 2.5 km from central Ella",
     "event": "Lost Horizon",
-    "status": "Event advertised · tickets open · late entry unconfirmed",
-    "experience": "DJs, live performances and midnight fireworks in a mountain-side venue. Opening is 17:00; plan a separate daytime visit if you want the daylight mountain-and-pool photograph.",
+    "status": "Event listed · tickets and rides still open",
+    "experience": "Lost Horizon opens at 17:00. Start with the mountain backdrop in daylight, then stay for the DJs, live performances and midnight fireworks. Confirm outdoor access and the rain plan.",
     "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
     "photoAlt": "Official Lost Horizon New Year’s Eve event poster from Ravana Pool Club’s 31 December 2026 booking calendar",
     "photoSource": "https://book.ravanapoolclub.com/",
     "photoCredit": "Ravana Pool Club · official event poster",
     "priceTitle": "Two general-admission tickets",
-    "price": "LKR 20,000 displayed grand total",
-    "priceNote": "Live official quote checked 15 December: LKR 10,000 each and no processing fee. Dinner, drinks, seating, swimming and transfers are not listed as included. No tickets held or bought.",
-    "entryTitle": "The booking form stops at 20:00",
-    "entryNotice": "Work finishes at 20:45. The actual ticket review offers arrival times only up to 20:00 and displays a 15-minute grace period before cancellation/deposit forfeiture. Obtain written approval for 21:15–21:30 arrival before paying; do not select 20:00 and assume a later arrival is accepted.",
+    "price": "LKR 20,000 total · about 250 zł for two",
+    "priceNote": "The official checkout showed LKR 10,000 each. Confirm the final conditions before purchase. Budget for dinner and drinks separately. Seating, swimming and transport are unconfirmed.",
+    "entryTitle": "Aim for 17:00, before sunset",
+    "entryNotice": "Arrange to finish by 16:00 local time (11:30 in Poland). The booking form ends at 20:00 with 15 minutes of grace. A normal 20:45 finish misses that window. Only pay for a 21:15–21:30 arrival with explicit written approval for both guests.",
     "facts": [
       {
         "label": "Timing",
-        "value": "17:00 event opening; proposed arrival 21:15–21:30 only if approved. Closing time is unverified."
+        "value": "Eat a late lunch, be ready at 16:00 and leave at about 16:15. Allow more time if staying outside Ella. Confirm the selected arrival slot."
       },
       {
         "label": "Food",
@@ -2424,14 +2594,14 @@
       },
       {
         "label": "Getting back",
-        "value": "Prebook a local car/tuk-tuk with a specific return pickup. Fare and availability need a quote."
+        "value": "Agree on a 00:45 pickup, a landmark and a 01:30 fallback with one driver in advance. Confirm room access at that hour."
       },
       {
         "label": "Budget",
         "value": "500 zł extra evening allowance for two is included in selected activities. This is a planning amount for admission and extras, not a quoted all-inclusive package. Ordinary meals and local transport already have their own budget lines."
       }
     ],
-    "confirmation": "Ask for late-arrival approval for both nonresident guests, the final ticket total and inclusions, kitchen hours, seating/pool access, closing and re-entry times, cancellation terms and a separately priced return ride. The booking footer currently links to an unrelated/template terms PDF, so obtain the applicable NYE conditions directly.",
+    "confirmation": "Before paying, check admission for two outside guests, wet-weather cover, last food orders, closing time and re-entry. Confirm the meeting point and the return driver. An enquiry about late admission is still open.",
     "sources": [
       {
         "label": "Official ticket calendar",
@@ -2448,8 +2618,8 @@
     ],
     "fallback": {
       "title": "Café Chill dinner → One Love dancing",
-      "detail": "Aim for a 21:00–21:15 dinner at Café Chill; its ordinary main-kitchen closing time is 22:00 and the venue publishes opening until 02:00. One Love advertises daily DJ parties as an optional later stop. Confirm 31 December access, any cover and service before relying on either.",
-      "status": "Practical nearby alternatives; no dated 2026/27 special programme, table or admission has been verified.",
+      "detail": "If a late finish is unavoidable and the club cannot guarantee entry, request a 21:15 table at Café Chill, then check One Love for dancing. Confirm holiday kitchen hours, DJ, cover and return transport by 28 December.",
+      "status": "Regular service advertised. No specific NYE programme or table confirmed.",
       "sources": [
         {
           "label": "Café Chill hours",
@@ -2480,50 +2650,64 @@
         "detail": "Seven nights in Kathaluwa. Deluxe Double with Side Sea View. Check in by 22:00 and check out by noon.",
         "url": "#first-hotel",
         "action": "First week at Liya"
+      },
+      {
+        "label": "Both travellers · entry approved",
+        "title": "Arrival approvals received",
+        "detail": "Carry both approvals. Check the permitted exit date against 20 January and extend early if necessary. Verify any permission needed for working separately.",
+        "url": "https://www.immigration.gov.lk/pages_e.php?id=58",
+        "action": "Official extension service"
+      },
+      {
+        "label": "20 Jan · return confirmed",
+        "title": "Colombo → Sharjah → Gdańsk",
+        "detail": "CMB 02:40 → SHJ 05:50. Connect for 2 h 25 min. SHJ 08:15 → GDN 12:15 on Wednesday. Leave the hotel on Tuesday night.",
+        "url": "https://www.airport.lk/passenger_guide/departure_info/procedures",
+        "action": "Airport departure guide"
       }
     ],
     "next": [
       {
-        "when": "Before flying",
-        "title": "Set the return date",
-        "detail": "Check entry approval for both, return tickets and permission for planned activities. Day 30 falls on 18 January counting arrival as day one. The 20 January option needs longer permission.",
-        "url": "https://eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US",
-        "action": "Entry requirements"
-      },
-      {
-        "when": "20 Dec",
-        "title": "Airport car · quote requested",
-        "detail": "Fabloos was asked for the final fare to Liya, airport meeting point, delay cover and luggage capacity. Advertised sedan price LKR 19,500. Await confirmation before relying on a pickup.",
+        "when": "First · 20 Dec",
+        "title": "Secure the airport pickup",
+        "detail": "Fabloos advertises LKR 19,500 per sedan, about 243 zł. Two large bags, flight tracking, fuel, tolls and parking included. Ask for the Kathaluwa drop-off in writing. Cash after the ride. Free cancellation. No reservation confirmed.",
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
-        "action": "Airport transfer"
+        "action": "Fabloos rate and contact"
       },
       {
-        "when": "27 Dec–2 Jan",
-        "title": "Choose the Ella view",
-        "detail": "Six nights for two. Different View 1,524 zł · Su Casa 1,831 zł · Mayura 2,351 zł. Confirm evening arrival after Yala and the New Year’s Eve return ride. All three are still open.",
+        "when": "Today · 27 Dec–2 Jan",
+        "title": "Keep one Ella room for six nights",
+        "detail": "Rawana Den 1,926 zł for town access or Solmira 2,740 zł for the cabin. Compare the views and cancellation deadlines. Ask Hide Ella for a guaranteed panorama before upgrading.",
         "url": "#hotel-base-ella",
-        "action": "Compare three Ella rooms"
+        "action": "Compare the new rooms"
       },
       {
-        "when": "27 Dec",
-        "title": "Yala transfer · quote requested",
-        "detail": "Safa was asked about the afternoon jeep, park fees, secure bags and hotel access. Proposed pickup 11:30 and Ella arrival around 20:15. Agree the final address before booking.",
-        "url": "https://safa.lk/transfers/ahangama-yala-ella",
-        "action": "Ahangama safari route"
+        "when": "Today · 31 Dec",
+        "title": "Protect the sunset and countdown",
+        "detail": "Aim for the 17:00 opening at Ravana. Arrange an early finish or get written approval for late entry before paying. Two admissions about 250 zł. Agree on a return driver.",
+        "url": "#new-year",
+        "action": "New Year’s Eve"
       },
       {
-        "when": "2–8 Jan",
-        "title": "Pair the train with Nuwara Eliya",
-        "detail": "Check Ella → Nanu Oya seats for Saturday 2 January. Premier Villa showed 1,480 zł for six nights. Keep a road transfer as backup.",
-        "url": "https://seatreservation.railway.gov.lk/mtktwebslr/",
-        "action": "Rail reservations"
+        "when": "Next · 27 Dec",
+        "title": "Close the private safari quote",
+        "detail": "Safa offered US$294.86 for two including the transfers and four hours in Yala. A lower price has been requested. Compare the drive length, gate, bag storage and final drop-off.",
+        "url": "#transport",
+        "action": "Safari and transport"
       },
       {
-        "when": "8 Jan onward",
-        "title": "Confirm the hill and city stays",
-        "detail": "Prioritise an early Friday workspace at Nallathanniya, then seven nights near Sigiriya. Set Colombo dates once the return flight is fixed.",
-        "url": "#hotel-base-nallathanniya",
-        "action": "Remaining hotels"
+        "when": "Before travel · check permissions",
+        "title": "Check both authorised exit dates",
+        "detail": "The return is on day 32. For standard 30-day tourist admission, arrange extensions early. The published fee for Polish passports is US$100 each. Separately verify permission for remote work.",
+        "url": "https://www.immigration.gov.lk/pages_e.php?id=45",
+        "action": "Official fee table"
+      },
+      {
+        "when": "2–20 Jan",
+        "title": "Secure the January bases",
+        "detail": "Start with six nights in Nuwara Eliya and Friday desk access at Nallathanniya. Then secure seven Sigiriya nights. Keep Colombo until 21:00 on 19 January.",
+        "url": "#hotel-base-nuwara",
+        "action": "January rooms"
       }
     ]
   }

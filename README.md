@@ -1,6 +1,6 @@
 # Travel Protocol
 
-## Sri Lanka · 19 December 2026 departure · return open
+## Sri Lanka · 19 December 2026 – 20 January 2027 · both flights booked
 
 **[Open the Sri Lanka trip website](https://paweltroka.github.io/travel-protocol/sri-lanka/)** — a photo itinerary with daily plans, hotel comparisons, gyms, interactive maps, New Year’s Eve and a complete editable budget for two.
 
