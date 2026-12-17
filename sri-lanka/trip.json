@@ -385,10 +385,10 @@
           "reason": "Hotels.com lists a king and AC. The hotel’s basic double has a queen and no AC. Confirm which room this rate buys and ask for a balcony photo before choosing it over the Deluxe.",
           "rateEvidence": "US$268 for six nights on Hotels.com. Two rooms shown at this rate on 17 December. No room held.",
           "url": "https://www.scenicviewella.com/rooms/mountain-view-double/",
-          "photo": "https://images.trvl-media.com/lodging/137000000/136830000/136826500/136826476/10dedc89.jpg?impolicy=fcrop&w=1200&h=800",
-          "photoAlt": "Room in the Scenic View Comfort Double gallery",
-          "photoSource": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-          "photoCredit": "Scenic View · Comfort Double on Hotels.com"
+          "photo": "https://www.scenicviewella.com/img/comfort-01.jpg",
+          "photoAlt": "The hotel’s Mountain View Double, shown for comparison with the Comfort rate",
+          "photoSource": "https://www.scenicviewella.com/rooms/mountain-view-double/",
+          "photoCredit": "Scenic View · basic double for comparison"
         },
         {
           "id": "bethel-ella-king",
@@ -3420,10 +3420,10 @@
         "detail": "US$268 for two. Confirm AC, king bed and view in writing. Both Scenic View rates showed a full refund before 18:00 local time on 26 December.",
         "action": "Check all six nights",
         "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-        "photo": "https://images.trvl-media.com/lodging/137000000/136830000/136826500/136826476/10dedc89.jpg?impolicy=fcrop&w=1200&h=800",
-        "photoAlt": "Room in the Scenic View Comfort Double gallery",
-        "photoCredit": "Scenic View · Comfort Double on Hotels.com",
-        "photoSource": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+        "photo": "https://www.scenicviewella.com/img/comfort-01.jpg",
+        "photoAlt": "The hotel’s Mountain View Double, shown for comparison with the Comfort rate",
+        "photoCredit": "Scenic View · basic double for comparison",
+        "photoSource": "https://www.scenicviewella.com/rooms/mountain-view-double/"
       },
       {
         "name": "Ella Mandakini · Super King",
