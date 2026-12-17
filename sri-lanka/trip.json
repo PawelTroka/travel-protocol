@@ -125,12 +125,12 @@
       "lon": 81.048,
       "drive": "Yala on the way inland, then Ella for New Year",
       "mood": "Tea country and New Year in Ella",
-      "benefit": "Ella Crest covers all six nights in one room, subject to availability. Compare its internet and pool with the Bandarawela split before choosing.",
+      "benefit": "One room for six nights keeps the day after the safari and the New Year break free of hotel moves. Compare the Scenic View balcony rooms first. The pool at Ravana can be a separate morning.",
       "hotels": [
         {
           "id": "su-casa",
           "name": "Su Casa Ella",
-          "nightPLN": 305.1666666666667,
+          "nightPLN": 308.8333333333333,
           "quoteVerified": true,
           "budgetOnly": false,
           "roomType": "Deluxe Double · 31 m² · queen bed · private mountain-view balcony",
@@ -141,35 +141,23 @@
           "workspace": "Desk and dining table listed; table and two backed chairs visible in the selected room gallery. Table dimensions, sockets, room internet, power backup and call-period noise need confirmation. Fan listed; AC is not established.",
           "status": "27 Dec–2 Jan, two adults. Free cancellation shown until 23:59 on 24 December. Payment to the property before arrival. Confirm payment timing and late check-in before reserving.",
           "badge": "Central option · unbooked",
-          "rateEvidence": "Six nights · 1,831 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Verify the total and cutoff time zone at checkout. No room held.",
+          "rateEvidence": "Six nights · 1,853 zł including displayed taxes and fees on 17 December. Verify the total and cutoff time zone at checkout. No room held.",
           "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/726811732.jpg?k=831928f1e210595802348112b883b19badbc19ebb796e1f95841b07baaca1bdc&o=",
           "photoAlt": "Exact Deluxe Double room gallery: table with two backed chairs and room seating",
           "photoSource": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
           "photoCredit": "Su Casa Ella · exact Deluxe Double gallery via Booking.com",
           "locationNote": "The OTA’s 450 m to centre is straight-line, not a walking route. Confirm the road approach and NYE car/tuk-tuk pickup; do not rely on a shortcut along railway tracks.",
-          "quoteTotalPLN": 1831
+          "quoteTotalPLN": 1853
         },
         {
           "id": "different-view-superior",
-          "name": "Different View",
-          "nightPLN": 241,
-          "quoteTotalPLN": 1446,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Superior King Room · listed as 60 m² · one king bed, terrace and fan",
-          "board": "Included breakfast carries no extra value",
-          "url": "https://www.agoda.com/en-ie/different-view/hotel/all/ella-lk.html",
-          "datedUrl": "https://www.agoda.com/en-ie/different-view/hotel/all/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
-          "reason": "Bright bedroom and a terrace facing the ridges. Confirm private use and the actual indoor area.",
-          "workspace": "Desk and dining table listed. Guest Wi-Fi subscore 7.5. Check the room signal, seating and power backup.",
-          "locationNote": "Kithalella, about 800 m from the centre on the booking map. The last lane is narrow. Arrange a tuk-tuk for the bags if the safari car cannot reach the door. Confirm arrival before 22:00 or a late exception.",
-          "status": "About 241 zł per night including displayed taxes. Pay at the hotel. Free cancellation before 26 December.",
-          "badge": "Terrace alternative · six nights",
-          "rateEvidence": "Select Superior King. Confirm room-specific Wi-Fi and whether a card is required at checkout.",
-          "photo": "https://xx.bstatic.com/xdata/images/hotel/max500/948093215.jpg?k=cf3aa3fa0b855fbce7e8df1e8c0d37b8a913351d05b079de45246a0ddeffd9f8&o=",
-          "photoAlt": "Different View Superior King terrace looking across tree-covered hills",
-          "photoSource": "https://www.booking.com/hotel/lk/different-view.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "photoCredit": "Different View · Superior King Room gallery on Booking.com"
+          "name": "Different View · unavailable",
+          "budgetOnly": true,
+          "nightPLN": 500,
+          "badge": "Sold out for these dates",
+          "reason": "The earlier offer has expired. If this was your saved choice, pick a replacement above.",
+          "status": "Same planning allowance as the open room until a replacement is selected.",
+          "url": "#ella-pools"
         },
         {
           "id": "mayura-ella-360",
@@ -182,7 +170,7 @@
           "board": "Included breakfast carries no extra value",
           "url": "https://mayuraella360.ravanaadventurepark.com/",
           "datedUrl": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "reason": "Wide glass doors frame the mountain skyline from indoors. The premium over Su Casa is 520 zł for six nights before extra rides. Ask for the exact studio in the photo. The hotel advertises Panorama and Deluxe studios separately.",
+          "reason": "Wide glass doors frame the mountain skyline from indoors. The premium over Su Casa is 498 zł for six nights before extra rides. Ask for the exact studio in the photo. The hotel advertises Panorama and Deluxe studios separately.",
           "workspace": "Desk, dining table and Wi-Fi listed. Only two reviews at the time of the check. Get a room speed test, a workspace photo and a backup-power plan before relying on calls.",
           "locationNote": "Uva Karandagolla, outside Ella. MakeMyTrip lists 11.5 km to town. Use directions to the hotel instead of the Ella area marker. Price the evening return from Ravana Pool Club, station run and early excursions before choosing.",
           "status": "Six nights for two including displayed taxes and fees. Free cancellation shown until 23:59 on 23 December. Pay at the property, no prepayment.",
@@ -214,7 +202,7 @@
           "roomType": "Private twin with en-suite bathroom and balcony",
           "badge": "Available at last check · compromise",
           "reason": "Good Ella Gap balcony. Two separate single beds, a simple interior and trees at the edge of the pool. No reviews for this listing at the time checked. A better double was requested separately.",
-          "workspace": "A workspace and Wi-Fi are listed. Test the connection and verify power backup.",
+          "workspace": "The hotel advertises 14 Mbps. A workspace is listed, but upload speed in this twin and backup power are unverified.",
           "locationNote": "The listing gives check-in from 14:00 to 21:00. Choose the morning safari unless late arrival is agreed. Confirm after-midnight re-entry for 1 January.",
           "status": "Observed 17 December for two. Free cancellation before 26 December for the six-night stay. Verify time, final charges and any compulsory dinner.",
           "url": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
@@ -342,10 +330,10 @@
           "quoteTotalPLN": 2166,
           "quoteVerified": true,
           "roomType": "Executive Suite Rooms · two beds, attached bathroom, air conditioning and an outdoor pool.",
-          "badge": "First choice for six nights · check Wi-Fi",
-          "reason": "Bright bedroom with full-height glass and a wooded hillside across the balcony. The property advertises two king beds in the Executive Quadruple Suite. Confirm this exact category and the outlook. No infinity edge verified.",
-          "workspace": "The hotel describes limited Wi-Fi. Awaiting a room speed test, data limits and backup power details. Test the mobile fallback before the first call.",
-          "locationNote": "Hettipola Estate. The route via central Ella took an estimated 6 min to town and a further 11 min to Ravana. Allow extra time for the event and agree on the return pickup.",
+          "badge": "Pool option · Wi-Fi concerns",
+          "reason": "Full-height doors look over a wooded slope. The suite on the hotel website has two king beds. Verify the exact Airbnb category and balcony with the property. No infinity edge verified.",
+          "workspace": "The hotel describes limited Wi-Fi. Hotels.com advertises 25+ Mbps with a five-device limit. Guests report unreliable internet and access codes. Check the cap, desk, event noise and backup power in the exact suite before booking.",
+          "locationNote": "Hettipola Estate. Allow for about 4.6 km or 14 min to Ravana before holiday traffic. Confirm the pin and agree on a pickup for the return.",
           "status": "Airbnb showed 2,166 zł for two on 17 December with free cancellation before 26 December. The unit has no reviews. Confirm entry after midnight and any gala fees. No reservation.",
           "url": "https://www.aloftgrand.com/view_chalet%20Executive%20Quadruple%20Suites.php",
           "datedUrl": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
@@ -355,6 +343,96 @@
           "photoAlt": "Executive Suite with two large beds, full-height glass and a balcony facing a wooded hillside",
           "photoSource": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
           "photoCredit": "Ella Crest by Aloft · Airbnb"
+        },
+        {
+          "lat": 6.8831187,
+          "lon": 81.0330818,
+          "datedUrl": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+          "locationNote": "Kumbalwela. A guest reports about 10 min to town by tuk-tuk. The drive to Ravana is about 6.3 km or 18 min before holiday traffic. Confirm vehicle access to the gate and arrange the return.",
+          "status": "For two, including displayed taxes and fees on 17 December. Reserve now and pay later. Cancel before 18:00 Sri Lanka time on 26 December for a full refund. Recheck the terms and cash payment at checkout.",
+          "workspace": "100+ Mbps and a desk are advertised. Check the upload from this room in the afternoon and evening, a table with a backed chair, mobile coverage and backup power for the router and sockets.",
+          "id": "scenic-view-deluxe",
+          "name": "Scenic View · Deluxe Double",
+          "nightPLN": 242.66666666666666,
+          "quoteTotalPLN": 1456,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Deluxe Double Room, Balcony, Mountain View · 30 m² · king bed · private bathroom · AC",
+          "badge": "First choice for value · no pool",
+          "reason": "Bright room with mountain views and a private balcony. The hotel gallery shows lounge seating. Ask to see the desk and confirm the exact room, arrival after the safari and overnight access after the party.",
+          "rateEvidence": "US$348 for six nights on Hotels.com. Last room shown at this rate on 17 December. No room held.",
+          "url": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/",
+          "photo": "https://www.scenicviewella.com/img/deluxe-03.jpg",
+          "photoAlt": "Scenic View Deluxe Double with balcony doors and seating by the windows",
+          "photoSource": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/",
+          "photoCredit": "Scenic View · Deluxe Double gallery"
+        },
+        {
+          "lat": 6.8831187,
+          "lon": 81.0330818,
+          "datedUrl": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+          "locationNote": "Kumbalwela. A guest reports about 10 min to town by tuk-tuk. The drive to Ravana is about 6.3 km or 18 min before holiday traffic. Confirm vehicle access to the gate and arrange the return.",
+          "status": "For two, including displayed taxes and fees on 17 December. Reserve now and pay later. Cancel before 18:00 Sri Lanka time on 26 December for a full refund. Recheck the terms and cash payment at checkout.",
+          "workspace": "100+ Mbps and a desk are advertised. Check the upload from this room in the afternoon and evening, a table with a backed chair, mobile coverage and backup power for the router and sockets.",
+          "id": "scenic-view-comfort",
+          "name": "Scenic View · Comfort Double",
+          "nightPLN": 187,
+          "quoteTotalPLN": 1122,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Comfort Double Room, Balcony, Mountain View · private bathroom · confirm bed size and AC",
+          "badge": "Lowest price · check category",
+          "reason": "Hotels.com lists a king and AC. The hotel’s basic double has a queen and no AC. Confirm which room this rate buys and ask for a balcony photo before choosing it over the Deluxe.",
+          "rateEvidence": "US$268 for six nights on Hotels.com. Two rooms shown at this rate on 17 December. No room held.",
+          "url": "https://www.scenicviewella.com/rooms/mountain-view-double/",
+          "photo": "https://images.trvl-media.com/lodging/137000000/136830000/136826500/136826476/10dedc89.jpg?impolicy=fcrop&w=1200&h=800",
+          "photoAlt": "Room in the Scenic View Comfort Double gallery",
+          "photoSource": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+          "photoCredit": "Scenic View · Comfort Double on Hotels.com"
+        },
+        {
+          "id": "bethel-ella-king",
+          "name": "Bethel Ella · King",
+          "nightPLN": 271.3333333333333,
+          "quoteTotalPLN": 1628,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "King bed · private bathroom · dedicated workspace",
+          "badge": "Closer to the party · no pool",
+          "reason": "The property has strong reviews on Booking.com. This particular Airbnb listing still has no reviews. Check whether the room looks over the mountains or the garden.",
+          "workspace": "A dedicated workspace is listed. Wi-Fi upload, desk height, call noise and backup power are unverified.",
+          "locationNote": "About 2.9 km or 11 min to Ravana by car in normal traffic.",
+          "status": "Airbnb showed free cancellation before 26 December for two on 17 December. Confirm all charges, late check-in and return after midnight. No booking.",
+          "url": "https://www.booking.com/hotel/lk/bethel-ella.html",
+          "datedUrl": "https://www.airbnb.com/rooms/1706979216257124179?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+          "lat": 6.8690096,
+          "lon": 81.0446771,
+          "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1706979216257124179/original/af232071-46b1-4ab7-8fa2-765f842ab467.jpeg?im_w=1680",
+          "photoAlt": "Bethel Ella King room listing photo",
+          "photoSource": "https://www.airbnb.com/rooms/1706979216257124179?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+          "photoCredit": "Bethel Ella · King listing on Airbnb"
+        },
+        {
+          "id": "mandakini-super-king",
+          "name": "Ella Mandakini · Super King",
+          "nightPLN": 462,
+          "quoteTotalPLN": 2772,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Super King · pool · hot tub",
+          "badge": "On-site pool · verify the view",
+          "reason": "Green outlook from the room and a pool on site. A mountain panorama and an infinity edge remain unverified. Ask for the exact room view before paying the premium.",
+          "workspace": "The unreviewed Airbnb listing describes high-speed Wi-Fi. Ask for a room test during call hours, a desk photo and the power backup plan.",
+          "locationNote": "Allow about 4.3 km or 14 min to Ravana by car in normal traffic.",
+          "status": "Airbnb showed free cancellation before 26 December for two on 17 December. Confirm all charges, late check-in and return after midnight. No booking.",
+          "url": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+          "datedUrl": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+          "lat": 6.8763063,
+          "lon": 81.0344437,
+          "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640438146326769301/original/67f1028e-997f-4fc1-96df-09c60564ee03.jpeg?im_w=1680",
+          "photoAlt": "Ella Mandakini Super King listing photo",
+          "photoSource": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+          "photoCredit": "Ella Mandakini · Airbnb listing"
         }
       ],
       "viaActivityIds": [
@@ -362,8 +440,11 @@
       ],
       "defaultHotel": 3,
       "featuredHotels": [
+        10,
+        11,
+        12,
+        13,
         9,
-        8,
         3
       ],
       "upgrade": {
@@ -2618,9 +2699,39 @@
       "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html"
     },
     {
+      "name": "Scenic View · balcony doubles",
+      "dates": "27 Dec–2 Jan · US$268 or US$348",
+      "result": "Comfort and Deluxe for six nights. Full refund before 18:00 local time on 26 December on the offers checked. Verify the cheaper room’s AC and bed. The advertised 100+ Mbps lacks an in-room upload test.",
+      "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+    },
+    {
+      "name": "Bethel Ella · King",
+      "dates": "27 Dec–2 Jan · 1,628 zł",
+      "result": "The property has strong reviews on Booking.com. This particular Airbnb listing still has no reviews. Check whether the room looks over the mountains or the garden. A dedicated workspace is listed. Wi-Fi upload, desk height, call noise and backup power are unverified.",
+      "url": "https://www.airbnb.com/rooms/1706979216257124179?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
+    },
+    {
+      "name": "Ella Mandakini · Super King",
+      "dates": "27 Dec–2 Jan · 2,772 zł",
+      "result": "Green outlook from the room and a pool on site. A mountain panorama and an infinity edge remain unverified. Ask for the exact room view before paying the premium. The unreviewed Airbnb listing describes high-speed Wi-Fi. Ask for a room test during call hours, a desk photo and the power backup plan.",
+      "url": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
+    },
+    {
+      "name": "49 Ella · Deluxe Triple",
+      "dates": "27 Dec–2 Jan · US$326",
+      "result": "Mountain balcony, queen and single. About 4.1 km or 15 min to Ravana. Advertised 250+ Mbps needs an actual upload test. Check noise and housekeeping given mixed reviews. Cash payment. Check-in listed until 23:30.",
+      "url": "https://ie.hotels.com/ho4078799136/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+    },
+    {
+      "name": "Misty Villas · family balcony",
+      "dates": "27 Dec–2 Jan · 1,655 zł",
+      "result": "About 4.2 km or 15 min to Ravana. The Airbnb summary indicated a shared bathroom. Confirm a private bathroom, locking door and room internet before considering either rate.",
+      "url": "https://www.airbnb.com/rooms/791853066196069878?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
+    },
+    {
       "name": "Ella Crest by Aloft",
       "dates": "27 Dec–2 Jan · 2,166 zł",
-      "result": "Executive Suite Rooms, 361 zł a night. Free cancellation before 26 December. Confirm two king beds, mountain balcony, internet limits and entry after midnight. About 6 min to town.",
+      "result": "The hotel is established. The exact Airbnb listing has no reviews. Guests have reported connection problems and requests for additional Wi-Fi codes. Check the room category, access, signal and noise before choosing this for work.",
       "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
     },
     {
@@ -2758,13 +2869,13 @@
     {
       "name": "Su Casa Ella",
       "dates": "27 Dec–2 Jan · six nights",
-      "result": "Six nights · 1,831 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Verify the total and cutoff time zone at checkout. No room held.",
+      "result": "Six nights · 1,853 zł including displayed taxes and fees on 17 December. Verify the total and cutoff time zone at checkout. No room held.",
       "url": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
     },
     {
       "name": "Different View · Superior King",
       "dates": "27 Dec–2 Jan",
-      "result": "About 241 zł per night including displayed taxes. Pay at the hotel. Free cancellation before 26 December.",
+      "result": "Unavailable for these dates. Disregard the earlier rate.",
       "url": "https://www.agoda.com/en-ie/different-view/hotel/all/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN"
     },
     {
@@ -3167,7 +3278,7 @@
         "value": "500 zł extra evening allowance for two is included in selected activities. This is a planning amount for admission and extras, not a quoted all-inclusive package. Ordinary meals and local transport already have their own budget lines."
       }
     ],
-    "confirmation": "Ravana has been asked twice about arrival and return arrangements. Late entry is still pending. No tickets, seats or rides are reserved.",
+    "confirmation": "Late entry beyond the published time is still unconfirmed. No tickets, seats or rides are reserved.",
     "sources": [
       {
         "label": "Official ticket calendar",
@@ -3246,10 +3357,10 @@
       },
       {
         "when": "27 Dec–2 Jan · check first",
-        "title": "Confirm Ella Crest’s room and Wi-Fi",
-        "detail": "2,166 zł for all six nights with cancellation before 26 December. Request a guaranteed view, room internet test and access after midnight. The offer is unbooked.",
-        "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-        "action": "Check six nights for two"
+        "title": "Compare the two Scenic View doubles",
+        "detail": "The Deluxe with a king and mountain balcony showed US$348 for all six nights. Check the US$268 Comfort room for the same view and AC. Confirm internet, a real desk, check-in after Yala and the return after midnight before paying.",
+        "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+        "action": "Check both refundable rates"
       },
       {
         "when": "Backup · 27 Dec–2 Jan",
@@ -3289,13 +3400,46 @@
     ]
   },
   "poolGuide": {
-    "title": "Six nights near Ella for 2,166 zł",
-    "intro": "27 December–2 January · two adults. Ella Crest is the best-value single stay if the room internet and night access check out. It saves 915 zł in room costs and avoids moving on a workday. All five listings showed rates on 17 December. No room is held.",
+    "title": "Ella for six nights · balcony or pool?",
+    "intro": "27 December–2 January · two adults. Start with Scenic View’s Deluxe for its mountain balcony, king bed and AC. The Comfort saves US$80 if the hotel confirms the same features. No hotel has yet demonstrated stable calls from the exact room. Prices checked 17 December. No room held.",
     "cards": [
       {
+        "name": "Scenic View · Deluxe Double",
+        "tag": "Mountain balcony · 243 zł/night",
+        "detail": "US$348 for two. A 30 m² king room with AC and no hotel pool. Advertised Wi-Fi is 100+ Mbps. Ask to see the desk and a room speed test. Allow 18 min to Ravana before holiday traffic.",
+        "action": "Check all six nights",
+        "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+        "photo": "https://www.scenicviewella.com/img/deluxe-03.jpg",
+        "photoAlt": "Scenic View Deluxe Double with balcony doors and seating by the windows",
+        "photoCredit": "Scenic View · Deluxe Double gallery",
+        "photoSource": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/"
+      },
+      {
+        "name": "Scenic View · Comfort Double",
+        "tag": "Check the room type · 187 zł/night",
+        "detail": "US$268 for two. Confirm AC, king bed and view in writing. Both Scenic View rates showed a full refund before 18:00 local time on 26 December.",
+        "action": "Check all six nights",
+        "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+        "photo": "https://images.trvl-media.com/lodging/137000000/136830000/136826500/136826476/10dedc89.jpg?impolicy=fcrop&w=1200&h=800",
+        "photoAlt": "Room in the Scenic View Comfort Double gallery",
+        "photoCredit": "Scenic View · Comfort Double on Hotels.com",
+        "photoSource": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+      },
+      {
+        "name": "Ella Mandakini · Super King",
+        "tag": "Pool and hot tub · 462 zł/night",
+        "detail": "About 14 min to Ravana. Request the actual bedroom view and pool video. The listing has no reviews and gives no measured internet speed. Bethel is closer if the party matters most.",
+        "action": "Check all six nights",
+        "url": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+        "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640438146326769301/original/67f1028e-997f-4fc1-96df-09c60564ee03.jpeg?im_w=1680",
+        "photoAlt": "Ella Mandakini Super King listing photo",
+        "photoCredit": "Ella Mandakini · Airbnb listing",
+        "photoSource": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
+      },
+      {
         "name": "Ella Crest by Aloft",
-        "tag": "One room · 361 zł/night",
-        "detail": "The listing photo shows two large beds and a green hillside through full-height doors. It has no guest reviews. The hotel advertises limited Wi-Fi. Confirm the exact view, data limits and late access before relying on it for work or New Year.",
+        "tag": "Wi-Fi concerns · 361 zł/night",
+        "detail": "An outdoor pool and a wooded view from full-height doors. The Airbnb suite has no reviews. Guests elsewhere at the hotel report unreliable Wi-Fi and having to request additional codes. Verify the suite with the hotel and test the connection.",
         "action": "Check all six nights",
         "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
         "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1540406369004665850/original/b66dbdf7-2b29-463d-840b-26cfca681d10.jpeg?im_w=1680",
@@ -3317,7 +3461,7 @@
       {
         "name": "Serenite Ella",
         "tag": "Best balcony view · 702 zł/night",
-        "detail": "About 6 min to town. The available room has two single beds and includes breakfast. Free cancellation before 26 December. A double and better rate were requested. The balcony has the clearest view of the gap.",
+        "detail": "The balcony has a clear view of Ella Gap. The available room has two single beds and includes breakfast. The hotel advertises 14 Mbps. Free cancellation before 26 December.",
         "action": "See the twin room",
         "url": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
         "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1658580288276311076/original/aec8cedd-f863-4624-bb2b-768c3b4a8598.jpeg?im_w=960",
@@ -3359,15 +3503,31 @@
         "photoCredit": "Ella Tea Heaven · Agoda gallery"
       }
     ],
-    "note": "The published Ravana Main Pool Lounge day rate is LKR 20,000 per bed with LKR 10,000 food and drink credit. At 80 LKR per zł, two days plus Ella Crest would be about 2,666 zł for two. The 29 and 30 December calendars showed daytime slots. Holiday pricing and the credit still need confirmation. The party and rides cost extra.",
-    "other": "Prefer one swim on 30 December and keep Upper Diyaluma on the 29th if dry. A second swim replaces the falls. Ella Deck showed a mountain room at 381 zł with conflicting addresses. Romance Valley costs about 858 zł per night and is roughly 73 min from town. Room costs are based on the displayed totals or rounded nightly rates, using 4.167 zł per USD.",
+    "note": "30 December · aim for 08:00–11:00 at Ravana. One main pool lounge at the published full-day rate of LKR 20,000 includes LKR 10,000 in food and drink credit. The Deluxe plus one lounge would cost about 1,708 zł for two. Check festive rates and inclusions. Party tickets and rides are separate.",
+    "other": "Keep 29 December for Upper Diyaluma if dry. Before the first call, test the room connection and a hotspot on a different network. The new dollar estimates use 4.185 zł per US dollar and about 79.5 rupees per zł. Older comparisons use their original exchange rates.",
     "alternatives": [
+      {
+        "label": "Deluxe gallery",
+        "url": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/"
+      },
+      {
+        "label": "Compare the basic double",
+        "url": "https://www.scenicviewella.com/rooms/mountain-view-double/"
+      },
+      {
+        "label": "Scenic View to Ravana",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Scenic%20View%20Ella%2C%20Mahamewanawa%20Road%2C%20Kumbalwela%2C%20Ella%2C%20Sri%20Lanka&destination=Ravana%20Pool%20Club%2C%20Ella%2C%20Sri%20Lanka&travelmode=driving"
+      },
+      {
+        "label": "Ella Crest guest reports",
+        "url": "https://gateera.com/hotels/ellacrest-by-aloft"
+      },
       {
         "label": "Executive suite details",
         "url": "https://www.aloftgrand.com/view_chalet%20Executive%20Quadruple%20Suites.php"
       },
       {
-        "label": "Drive via Ella to Ravana",
+        "label": "Ella Crest via town to Ravana",
         "url": "https://www.google.com/maps/dir/Ella+Crest+by+Aloft,+Ella,+Sri+Lanka/Ella+Railway+Station,+Ella,+Sri+Lanka/Ravana+Pool+Club,+Ella,+Sri+Lanka/"
       },
       {
@@ -3397,6 +3557,22 @@
     ],
     "baseId": "ella",
     "options": [
+      {
+        "index": 10,
+        "label": "Deluxe · 1,456 zł"
+      },
+      {
+        "index": 11,
+        "label": "Comfort · 1,122 zł"
+      },
+      {
+        "index": 12,
+        "label": "Bethel · 1,628 zł"
+      },
+      {
+        "index": 13,
+        "label": "Mandakini · 2,772 zł"
+      },
       {
         "index": 9,
         "label": "Ella Crest · 2,166 zł"
