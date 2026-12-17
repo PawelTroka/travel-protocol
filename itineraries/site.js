@@ -8,10 +8,21 @@
  const stateKey="travel-protocol-"+slug+"-"+(document.body.dataset.plan||"2026");
  try { const x=JSON.parse(localStorage.getItem(stateKey)||"{}");selected=x.selected||{};hotelChoices=x.hotels||{};valueMode=x.valueMode!==false; } catch {}
  const store=()=>{try{localStorage.setItem(stateKey,JSON.stringify({selected,hotels:hotelChoices,valueMode}))}catch{}};
+ // Retire saved indices only once, without changing unrelated room or activity choices.
+ if(document.body.dataset.roomRevision){
+   const migrationKey=stateKey+"-rooms-"+document.body.dataset.roomRevision;
+   try {
+     if(!localStorage.getItem(migrationKey)){
+       if(slug==="sri-lanka"&&[3,4,8,9].includes(Number(hotelChoices.ella)))delete hotelChoices.ella;
+       store();
+       localStorage.setItem(migrationKey,"1");
+     }
+   } catch {}
+ }
  store();
  const chosen=a=>!a.routeAlternative&&(selected[a.id]??a.selected);
- const currentHotel=b=>b.hotels[Number(hotelChoices[b.id]??b.defaultHotel??0)]||b.hotels[0];
- const hotelPlace=(b,h=currentHotel(b))=>h.id==="coast-unselected"?b.name:(h.stays?.at(-1)?.name||h.name);
+ const currentHotel=b=>b.hotels[Number(hotelChoices[b.id]??b.defaultHotel??0)]||b.hotels[b.defaultHotel??0]||b.hotels[0];
+ const hotelPlace=(b,h=currentHotel(b))=>(h.id==="coast-unselected"||h.id==="ella-unselected")?b.name:(h.stays?.at(-1)?.name||h.name);
  const hotelFor=id=>{const b=data.bases.find(b=>b.id===id);return b&&currentHotel(b)};
  const planForStay=row=>{
    if(!row.singleStay)return row;
