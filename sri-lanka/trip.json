@@ -125,7 +125,7 @@
       "lon": 81.048,
       "drive": "Yala on the way inland, then Ella for New Year",
       "mood": "Tea country and New Year in Ella",
-      "benefit": "Compare three nights in Bandarawela and three in Ella with the one-hotel budget. Both keep the same room from 30 December until 2 January.",
+      "benefit": "Ella Crest covers all six nights in one room, subject to availability. Compare its internet and pool with the Bandarawela split before choosing.",
       "hotels": [
         {
           "id": "su-casa",
@@ -334,6 +334,27 @@
               "approximate": true
             }
           ]
+        },
+        {
+          "id": "ella-crest-executive",
+          "name": "Ella Crest by Aloft",
+          "nightPLN": 361,
+          "quoteTotalPLN": 2166,
+          "quoteVerified": true,
+          "roomType": "Executive Suite Rooms · two beds, attached bathroom, air conditioning and an outdoor pool.",
+          "badge": "First choice for six nights · check Wi-Fi",
+          "reason": "Bright bedroom with full-height glass and a wooded hillside across the balcony. The property advertises two king beds in the Executive Quadruple Suite. Confirm this exact category and the outlook. No infinity edge verified.",
+          "workspace": "The hotel describes limited Wi-Fi. Awaiting a room speed test, data limits and backup power details. Test the mobile fallback before the first call.",
+          "locationNote": "Hettipola Estate. The route via central Ella took an estimated 6 min to town and a further 11 min to Ravana. Allow extra time for the event and agree on the return pickup.",
+          "status": "Airbnb showed 2,166 zł for two on 17 December with free cancellation before 26 December. The unit has no reviews. Confirm entry after midnight and any gala fees. No reservation.",
+          "url": "https://www.aloftgrand.com/view_chalet%20Executive%20Quadruple%20Suites.php",
+          "datedUrl": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+          "lat": 6.8763636,
+          "lon": 81.0331542,
+          "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1540406369004665850/original/b66dbdf7-2b29-463d-840b-26cfca681d10.jpeg?im_w=1680",
+          "photoAlt": "Executive Suite with two large beds, full-height glass and a balcony facing a wooded hillside",
+          "photoSource": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+          "photoCredit": "Ella Crest by Aloft · Airbnb"
         }
       ],
       "viaActivityIds": [
@@ -341,6 +362,7 @@
       ],
       "defaultHotel": 3,
       "featuredHotels": [
+        9,
         8,
         3
       ],
@@ -1488,14 +1510,14 @@
       "base": "Ella",
       "priority": "Optional",
       "fit": "30 Dec · optional morning",
-      "duration": "3 hours · aim for 08:00–11:00 if offered",
+      "duration": "Aim for 08:00–11:00. Compare the full-day price.",
       "travel": "Short ride from Ella town. Confirm the ride, slot and exact bed.",
       "distance": "Main Pool Lounge",
       "pricePLN": 315,
       "priceLabel": "315 zł allowance per bed for two",
       "why": "A way to enjoy a mountain infinity pool even with a simpler hotel. Use the food credit towards early lunch.",
       "shot": "The infinity edge and the valley in morning light.",
-      "downside": "The calendars have shown different slots and packages. Allow LKR 25,000 for the bed and confirm the food credit, two-person access and rain terms at checkout. Deduct only credit actually used from meal spending. The NYE ticket is separate.",
+      "downside": "The full-day page lists LKR 20,000 with LKR 10,000 credit, subject to dates and terms. Budget 315 zł for one bed until the live rate is confirmed. Count any food credit only once. The NYE ticket is separate.",
       "source": "https://bookings.ravanapoolclub.com/",
       "photoSource": "https://book.ravanapoolclub.com/",
       "photo": "https://bookings.ravanapoolclub.com/storage/area-seat-types/01HPGBQH7X8Z1P6ZN3V10FTG8D.jpg",
@@ -1763,7 +1785,7 @@
       ],
       "singleStay": {
         "title": "Upper Diyaluma from Ella if dry",
-        "detail": "From Ella allow up to two hours each way. Confirm a 05:30 pickup and a guide at the upper trailhead. Keep the walk short and be in the car by 10:30. Skip if wet or the return is uncertain.",
+        "detail": "From Ella allow up to two hours each way. Confirm a 05:30 pickup and a guide at the upper trailhead. Keep the walk short and be in the car by 10:30. Skip if wet or the return is uncertain. A second Ravana swim from 08:00 to 11:00 can replace the falls in poor trail conditions if the pool is open and the rate works.",
         "time": "05:30 departure · 10:30 return car · desk by 14:15"
       }
     },
@@ -1788,12 +1810,16 @@
         {
           "label": "Daytime calendar",
           "url": "https://bookings.ravanapoolclub.com/"
+        },
+        {
+          "label": "Published full-day rate",
+          "url": "https://www.ravanapoolclub.com/packages/main-pool-lounge-full-day"
         }
       ],
       "singleStay": {
         "title": "Ravana pool morning or Ravana Falls",
         "summary": "An optional swim and a daytime check of the party pickup point.",
-        "detail": "Check the separate daytime calendar for a three-hour Main Pool Lounge visit. Aim for 08:00–11:00 if offered. Alternatively use the roadside viewpoint at Ravana Falls. Confirm the driver, hotel gate and pickup point for the party.",
+        "detail": "Aim for 08:00–11:00 at Ravana. The full-day package may be better value if available. Check the final price and credit for two before paying. Have lunch, verify the party pickup point, then return to the desk by 14:15. Use Ravana Falls as a backup.",
         "time": "Morning swim · lunch near town · desk by 14:15",
         "risk": "Confirm the exact bed, hours, inclusions, payment and rain terms. Tick the swim in Experiences if you decide to buy it."
       },
@@ -2592,6 +2618,30 @@
       "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html"
     },
     {
+      "name": "Ella Crest by Aloft",
+      "dates": "27 Dec–2 Jan · 2,166 zł",
+      "result": "Executive Suite Rooms, 361 zł a night. Free cancellation before 26 December. Confirm two king beds, mountain balcony, internet limits and entry after midnight. About 6 min to town.",
+      "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
+    },
+    {
+      "name": "Dolape Villa",
+      "dates": "27 Dec–2 Jan · US$529",
+      "result": "Mountain-view balcony suite with private hot tub, king bed and breakfast, about 2,204 zł. Free cancellation before 26 December. The 30 min drive to town puts it outside the target. The cheaper US$470 offer is a triple.",
+      "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+    },
+    {
+      "name": "Ella Deck Resort",
+      "dates": "27 Dec–2 Jan · about 2,286 zł",
+      "result": "The 50 m² Triple Room with mountain balcony showed 381 zł per night with taxes. Free cancellation before 27 December. Two Agoda records have different addresses. The 9 min drive is for the No. 16 map pin. Verify the address before relying on it.",
+      "url": "https://www.agoda.com/hotel-budget-1st/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=6"
+    },
+    {
+      "name": "Romance Valley",
+      "dates": "27 Dec–2 Jan · US$1,235",
+      "result": "Clouds, a mountain-view king suite with breakfast. Free cancellation before 24 December. About 5,146 zł and 73 min to Ella town from Beragala. Too far for a late return.",
+      "url": "https://ie.hotels.com/ho1126575232/romance-valley-haputhale-sri-lanka/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2&selectedRoomType=221444903&selectedRatePlan=296182258"
+    },
+    {
       "name": "Ella Tea Heaven Resort",
       "dates": "30 Dec–2 Jan · 1,062 zł",
       "result": "Deluxe Double with Balcony, 34 m², king bed, private bathroom, air conditioning and mountain view. Taxes included. Pay on arrival, free cancellation before 29 December. Breakfast raises the rate to 443 zł per night. The full six-night search showed no room.",
@@ -3195,18 +3245,18 @@
         "action": "Fabloos rate and contact"
       },
       {
-        "when": "First room · 30 Dec–2 Jan",
-        "title": "Check Ella Tea Heaven for New Year",
-        "detail": "A mountain king with balcony showed at 354 zł per night and free cancellation before 29 December. Verify the cutoff, late gate access and a desk on arrival.",
-        "url": "https://www.agoda.com/ella-tea-heaven-villa/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-30&currencyCode=PLN&los=3",
-        "action": "Check the king room"
+        "when": "27 Dec–2 Jan · check first",
+        "title": "Confirm Ella Crest’s room and Wi-Fi",
+        "detail": "2,166 zł for all six nights with cancellation before 26 December. Request a guaranteed view, room internet test and access after midnight. The offer is unbooked.",
+        "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+        "action": "Check six nights for two"
       },
       {
-        "when": "27–30 Dec · first three nights",
-        "title": "Compare the Bandarawela villa terms",
-        "detail": "Samanpaya showed 673 zł a night with breakfast and an 84% cancellation charge. The price for a higher floor with a better view is pending. No hotel booked for these dates.",
+        "when": "Backup · 27 Dec–2 Jan",
+        "title": "Compare the two-hotel split",
+        "detail": "Samanpaya and Tea Heaven together cost 3,081 zł plus extra rides. Verify both rooms and check Samanpaya’s 84% cancellation fee before committing.",
         "url": "#ella-pools",
-        "action": "Check rooms and photos"
+        "action": "Compare the rooms"
       },
       {
         "when": "31 Dec · two tickets",
@@ -3239,9 +3289,42 @@
     ]
   },
   "poolGuide": {
-    "title": "A pool in Bandarawela, a mountain balcony in Ella",
-    "intro": "27 December–2 January for two. These two offers cover all six nights for about 3,081 zł including room taxes. The move is on Wednesday morning. Neither room is held. Choose the split below to preview the route, costs and day plan.",
+    "title": "Six nights near Ella for 2,166 zł",
+    "intro": "27 December–2 January · two adults. Ella Crest is the best-value single stay if the room internet and night access check out. It saves 915 zł in room costs and avoids moving on a workday. All five listings showed rates on 17 December. No room is held.",
     "cards": [
+      {
+        "name": "Ella Crest by Aloft",
+        "tag": "One room · 361 zł/night",
+        "detail": "The listing photo shows two large beds and a green hillside through full-height doors. It has no guest reviews. The hotel advertises limited Wi-Fi. Confirm the exact view, data limits and late access before relying on it for work or New Year.",
+        "action": "Check all six nights",
+        "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+        "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1540406369004665850/original/b66dbdf7-2b29-463d-840b-26cfca681d10.jpeg?im_w=1680",
+        "photoAlt": "Executive Suite with two large beds, full-height glass and a balcony facing a wooded hillside",
+        "photoSource": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+        "photoCredit": "Ella Crest by Aloft · Airbnb"
+      },
+      {
+        "name": "Dolape Villa",
+        "tag": "Infinity pool · about 367 zł/night",
+        "detail": "Mountain-view balcony suite with private hot tub, king bed and breakfast, about 2,204 zł. Free cancellation before 26 December. The 30 min drive to town puts it outside the target. The cheaper US$470 offer is a triple.",
+        "action": "Check the balcony suite",
+        "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+        "photo": "https://images.trvl-media.com/lodging/128000000/127260000/127257400/127257396/32741c66.jpg",
+        "photoAlt": "Infinity edge and hill views at Dolape Villa",
+        "photoSource": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
+        "photoCredit": "Dolape Villa · Hotels.com"
+      },
+      {
+        "name": "Serenite Ella",
+        "tag": "Best balcony view · 702 zł/night",
+        "detail": "About 6 min to town. The available room has two single beds and includes breakfast. Free cancellation before 26 December. A double and better rate were requested. The balcony has the clearest view of the gap.",
+        "action": "See the twin room",
+        "url": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+        "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1658580288276311076/original/aec8cedd-f863-4624-bb2b-768c3b4a8598.jpeg?im_w=960",
+        "photoAlt": "Ella Gap from the balcony at Serenite",
+        "photoSource": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
+        "photoCredit": "Serenite · Airbnb"
+      },
       {
         "name": "Samanpaya Luxury Boutique Villa",
         "tag": "27–30 Dec · 673 zł/night · 2,019 zł",
@@ -3276,39 +3359,55 @@
         "photoCredit": "Ella Tea Heaven · Agoda gallery"
       }
     ],
-    "note": "At about 514 zł per night, the split is 81 zł above the room target. Allow another 150 zł for extra rides. First confirm the Ella room, Wi-Fi, access after midnight and any gala fees. Compare the direct villa reply before accepting the cancellation charge.",
-    "other": "The budget alternative at Lipton View Villa showed a king with breakfast for 134 zł a night from 27–30 December. Room Wi-Fi is uncertain. Only use it with a tested alternative for calls. Liya Beach cannot cover New Year. Regular Ravana bookings are closed on 31 December. Look at 08:00–11:00 on 30 December for a separate swim.",
+    "note": "The published Ravana Main Pool Lounge day rate is LKR 20,000 per bed with LKR 10,000 food and drink credit. At 80 LKR per zł, two days plus Ella Crest would be about 2,666 zł for two. The 29 and 30 December calendars showed daytime slots. Holiday pricing and the credit still need confirmation. The party and rides cost extra.",
+    "other": "Prefer one swim on 30 December and keep Upper Diyaluma on the 29th if dry. A second swim replaces the falls. Ella Deck showed a mountain room at 381 zł with conflicting addresses. Romance Valley costs about 858 zł per night and is roughly 73 min from town. Room costs are based on the displayed totals or rounded nightly rates, using 4.167 zł per USD.",
     "alternatives": [
       {
-        "label": "Tea Heaven · exact room photo",
-        "url": "https://q-xx.bstatic.com/xdata/images/hotel/840x460/768525220.jpg?k=095d6c0da312e23cccec769612f300ea54fd7f8fc187959e4027fdb21d64f242&o=&s=1024x"
+        "label": "Executive suite details",
+        "url": "https://www.aloftgrand.com/view_chalet%20Executive%20Quadruple%20Suites.php"
       },
       {
-        "label": "Samanpaya · exact room photo",
-        "url": "https://q-xx.bstatic.com/xdata/images/hotel/840x460/896084561.jpg?k=48a300220625594290e46c0540057ab8b023f7cf25ff5e33bb22f50bd86b0053&o=&s=1024x"
+        "label": "Drive via Ella to Ravana",
+        "url": "https://www.google.com/maps/dir/Ella+Crest+by+Aloft,+Ella,+Sri+Lanka/Ella+Railway+Station,+Ella,+Sri+Lanka/Ravana+Pool+Club,+Ella,+Sri+Lanka/"
       },
       {
-        "label": "Pool photo",
-        "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/896084833.jpg?k=e537401ac1f9d296e839a978d3b5bde308a552d09673ce9f0a3b00e1223d3e30&o=&s=375x"
+        "label": "Ella Deck · verify address",
+        "url": "https://www.agoda.com/hotel-budget-1st/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=6"
       },
       {
-        "label": "Lipton View Villa · cheaper first stay",
-        "url": "https://www.agoda.com/lipton-view-villa/hotel/all/bandarawela-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=3"
+        "label": "Romance Valley · Clouds",
+        "url": "https://ie.hotels.com/ho1126575232/romance-valley-haputhale-sri-lanka/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2&selectedRoomType=221444903&selectedRatePlan=296182258"
       },
       {
-        "label": "Ravana swim",
+        "label": "Day pass and credit",
+        "url": "https://www.ravanapoolclub.com/packages/main-pool-lounge-full-day"
+      },
+      {
+        "label": "Ravana calendar",
         "url": "https://bookings.ravanapoolclub.com/"
       },
       {
-        "label": "Party entry times",
+        "label": "Event entry",
         "url": "#new-year"
+      },
+      {
+        "label": "Compare all quotes",
+        "url": "#hotel-base-ella"
       }
     ],
     "baseId": "ella",
     "options": [
       {
+        "index": 9,
+        "label": "Ella Crest · 2,166 zł"
+      },
+      {
         "index": 8,
         "label": "3 + 3 nights · 3,081 zł"
+      },
+      {
+        "index": 4,
+        "label": "Serenite · 4,211 zł"
       },
       {
         "index": 3,
