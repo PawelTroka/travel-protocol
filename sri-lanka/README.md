@@ -115,12 +115,20 @@ One double for two. Liya Beach and both Ella hotels are booked through the morni
 | 20 Dec–27 Dec | [Liya Beach Ahangama](https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html) | 2 863 zł | Deluxe Double Room with Side Sea View · 23 m² · Confirmed for 20–27 December. The PLN figure is approximate. Payment at the property in LKR. |
 | 27–30 Dec | [Tina Nature villa](https://www.booking.com/hotel/lk/tina-nature-villa.html) | 1 444 zł | Confirmed · Deluxe Double · two adults · breakfast. Check in 13:00–midnight. Check out by 10:30. Cash or card. US$348 total · 1,444 zł. Free cancellation through 25 Dec at 23:59 local, then US$116. |
 | 30 Dec–2 Jan | [Villa Verde Ella](https://www.booking.com/hotel/lk/villa-verde-ella.html) | 900 zł | Confirmed · Deluxe Double · garden-view terrace · breakfast. Check in 14:00–18:30. Regular checkout 10:00–12:00. Arrange early departure. Cash only. US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. |
-| 2 Jan–8 Jan | [Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | 1 480 zł | Deluxe Double with Balcony · 37 m² · queen bed · heating · 2–8 Jan, two adults. Free cancellation shown until 23:59 on 29 December. No prepayment required. Pay at the property. |
+| 2 Jan–8 Jan | [Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c) | 1 512 zł | Deluxe Double Room with Balcony · 37 m² · heating · 2–8 Jan for two. Listed free cancellation through 29 December at 23:59 Sri Lanka time. Verify at checkout. 1,512.30 zł for six nights with displayed taxes and breakfast. No hold or written hotel confirmation. |
 | 8 Jan–10 Jan | [Hugging Clouds](https://www.booking.com/searchresults.html?ss=Hugging+Clouds+Sri+Lanka&checkin=2027-01-08&checkout=2027-01-10&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | 500 zł | Double Room with Mountain View; confirm balcony, private bathroom and a proper desk · No date-specific quote obtained for 8–10 January. The amount is a planning allowance, not a quoted hotel price. |
 | 10 Jan–17 Jan | [Sigiriya Summer Resort](https://www.booking.com/hotel/lk/sigiriya-summer-resort-and-restaurant.html?checkin=2027-01-10&checkout=2027-01-17&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN) | 1 599 zł | Deluxe Double Room for 2 adults · 20 m² · 1 king · Available for these seven nights on the public listing, checked 15 December. Free cancellation before 9 January; pay at property, no prepayment, cash only. No room held. |
 | 17 Jan–20 Jan | [Marino Beach Colombo](https://reservation.marinobeach.com/?adult=2&arrive=2027-01-17&chain=10237&child=0&currency=USD&depart=2027-01-20&hotel=40812&level=hotel&locale=en-US&productcurrency=USD&rooms=1) | 1 795 zł | Deluxe King · 35 m² · partial sea view · Official engine checked 16 December for 17–20 January. Free cancellation displayed. Recheck cutoff and payment terms. |
 
 US$432.39 including taxes for three nights. Superior King without an outside view was US$373.44. The partial view adds about 82 zł per night.
+
+### Nuwara Eliya · room search on 19 December
+
+**[Premier Villa](https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c)** — Best value for six nights in town. A heated 37 m² room with balcony and mountain and town views. Rated 8.9 from 333 reviews in the dated search. Check which floor and direction the room faces. Desk listed. The room photo shows a narrow worktop and a backed armchair. Ask for usable depth, an in-room upload and download test, latency during calls and power backup.
+
+**[Hills by Kubura](https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c)** — Deluxe Double Room · 46 m² · balcony and mountain view. 2,169.39 zł including displayed charges and breakfast. No hold or written hotel confirmation. Desk listed. Confirm a quiet room, chair, heating, backup power and an evening Wi-Fi test before paying more.
+
+Four nights at Premier Villa (1,000.38 zł) plus two at Hatton Summer House in Dickoya (456.52 zł) save just 55.40 zł before transport. The 6 January move would displace the tea walk and require another work setup. Keep six nights together. [First four nights](https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-06&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-fbedce252215285e) · [Dickoya option](https://www.booking.com/hotel/lk/hatton-summer-house.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-d5da56368492b4da)
 
 ## Date-by-date plan
 
@@ -227,12 +235,12 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 
 ## Budget for two
 
-**41 140 zł with the default selections.** The first 13 nights are booked, including 2,344 zł for both Ella rooms. Later hotels and local rides are estimates. The 8% margin and conditional tourist extension allowance remain. Yala and the car are counted once.
+**41 175 zł with the default selections.** The first 13 nights are booked, including 2,344 zł for both Ella rooms. Later hotels and local rides are estimates. The 8% margin and conditional tourist extension allowance remain. Yala and the car are counted once.
 
 | Item | PLN for two |
 | --- | --- |
 | Flights | 10 031 |
-| Accommodation including 2,344 zł for Ella | 10 581 |
+| Accommodation including 2,344 zł for Ella | 10 614 |
 | Food and cafés | 4 500 |
 | Transfers and rail | 5 500 |
 | Training | 850 |
@@ -241,8 +249,8 @@ These are published tariffs, not an available date quote. Ahangama delivery need
 | Mobile data | 280 |
 | Laundry, tips and other | 1 100 |
 | Selected experiences | 3 520 |
-| 8% reserve | 3 047 |
-| Total | 41 140 |
+| 8% reserve | 3 050 |
+| Total | 41 175 |
 
 US$294.86 for two, payable in cash at safari start. Budget 556 zł for the car within transport and 668 zł for the jeep and tickets within activities. The total estimate is 1,224 zł. Totals use unrounded inputs.
 

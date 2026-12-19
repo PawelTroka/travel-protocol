@@ -212,24 +212,26 @@
         {
           "id": "premier-villa",
           "name": "Premier Villa",
-          "nightPLN": 246.66666666666666,
+          "nightPLN": 252.04999999999998,
           "quoteVerified": true,
           "budgetOnly": false,
-          "roomType": "Deluxe Double with Balcony · 37 m² · queen bed · heating",
-          "board": "Breakfast bundled, no extra value assigned",
-          "url": "https://www.booking.com/hotel/lk/premier-villa.en-gb.html",
-          "datedUrl": "https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "reason": "A spacious heated room with a balcony and mountain/town views, close to the town’s restaurants. The room and setting earn the price; a pool is not needed. It is a town base, with a separate drive to Lake Gregory.",
-          "workspace": "Exact-room photo shows a narrow console/worktop and one backed wooden armchair. Free Wi-Fi is listed, with guest subscore 7.5. Confirm usable surface dimensions, a second chair if needed, room internet and quiet before choosing it.",
+          "roomType": "Deluxe Double Room with Balcony · 37 m² · heating",
+          "board": "Breakfast included",
+          "url": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c",
+          "datedUrl": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-e415a7de0d1fc122&highlighted_blocks=1368490804_417912051_2_1_0",
+          "reason": "Best value for six nights in town. A heated 37 m² room with balcony and mountain and town views. Rated 8.9 from 333 reviews in the dated search. Check which floor and direction the room faces.",
+          "workspace": "Desk listed. The room photo shows a narrow worktop and a backed armchair. Ask for usable depth, an in-room upload and download test, latency during calls and power backup.",
           "locationNote": "Town-area property on Sir Jayathilake Mawatha. The host claims a five-minute walk to restaurants, not independently measured. Upper rooms require stairs; Lake Gregory road route and time are unverified.",
-          "status": "2–8 Jan, two adults. Free cancellation shown until 23:59 on 29 December. No prepayment required. Pay at the property.",
-          "badge": "Available when checked · 16 Dec · unbooked",
-          "rateEvidence": "Six nights · 1,480 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Check the cancellation time zone, room heating, worktop and Wi-Fi.",
+          "status": "2–8 Jan for two. Listed free cancellation through 29 December at 23:59 Sri Lanka time. Verify at checkout.",
+          "badge": "19 Dec · room rate found · unbooked",
+          "rateEvidence": "1,512.30 zł for six nights with displayed taxes and breakfast. No hold or written hotel confirmation.",
           "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933924930.jpg?k=ab9441c603ca46b4b2bdff60edb72e7d0839c245817a7958224674140fc1a547&o=",
           "photoAlt": "Premier Villa Deluxe Double showing its narrow worktop and backed armchair",
           "photoSource": "https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
           "photoCredit": "Premier Villa · exact room-category photograph via Booking.com",
-          "quoteTotalPLN": 1480
+          "quoteTotalPLN": 1512.3,
+          "lat": 6.975922,
+          "lon": 80.767591
         },
         {
           "id": "jetwing_st_andrews",
@@ -248,6 +250,30 @@
           "photoCredit": "Jetwing St Andrews · official photography",
           "photoAlt": "Jetwing St Andrews facade and lawns",
           "quoteVerified": false
+        },
+        {
+          "id": "hills-by-kubura",
+          "name": "Hills by Kubura",
+          "roomType": "Deluxe Double Room · 46 m² · balcony and mountain view",
+          "reason": "More room to spread out. The 9 m² gain costs an extra 657.09 zł for six nights. Rated 8.5 from 121 reviews in the dated search.",
+          "workspace": "Desk listed. Confirm a quiet room, chair, heating, backup power and an evening Wi-Fi test before paying more.",
+          "status": "2–8 Jan for two. The flexible rate shows free cancellation until 17:59 on 2 January local time. Recheck the terms at checkout.",
+          "locationNote": "Windermere Park, Katumana. Plan for more driving for town dinners and the gym.",
+          "rateEvidence": "2,169.39 zł including displayed charges and breakfast. No hold or written hotel confirmation.",
+          "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/628430121.jpg?k=8b223610e98bca965c46754ec9cca8218abccfd11d792f698c518bbbdb8f60b2&o=&a=2438770",
+          "photoSource": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c",
+          "photoAlt": "Hills by Kubura · property gallery",
+          "photoCredit": "Booking.com · Hills by Kubura",
+          "lat": 6.943633,
+          "lon": 80.797191,
+          "quoteTotalPLN": 2169.39,
+          "nightPLN": 361.565,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "url": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c",
+          "datedUrl": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-3a79914be44d693f&highlighted_blocks=1272184703_408146814_2_41_0",
+          "board": "Breakfast included",
+          "badge": "19 Dec · room rate found · unbooked"
         }
       ]
     },
@@ -2214,6 +2240,14 @@
       {
         "label": "Immigration fees",
         "url": "https://www.immigration.gov.lk/pages_e.php?id=45"
+      },
+      {
+        "label": "Premier Villa · 2–6 Jan comparison",
+        "url": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-06&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-fbedce252215285e"
+      },
+      {
+        "label": "Hatton Summer House · 6–8 Jan comparison",
+        "url": "https://www.booking.com/hotel/lk/hatton-summer-house.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-d5da56368492b4da"
       }
     ],
     "transfers": [
@@ -2320,6 +2354,12 @@
         "verdict": "Quote requested",
         "detail": "Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare.",
         "url": "https://www.ellacabs.lk/contact"
+      },
+      {
+        "title": "One base or two in tea country?",
+        "verdict": "Prefer six nights in Nuwara Eliya",
+        "detail": "Four nights at Premier Villa (1,000.38 zł) plus two at Hatton Summer House in Dickoya (456.52 zł) save just 55.40 zł before transport. The 6 January move would displace the tea walk and require another work setup. Keep six nights together.",
+        "url": "https://www.booking.com/hotel/lk/hatton-summer-house.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-d5da56368492b4da"
       },
       {
         "title": "Castlereagh / Dickoya",
@@ -2448,8 +2488,14 @@
     {
       "name": "Premier Villa",
       "dates": "2–8 Jan · six nights",
-      "result": "Six nights · 1,480 zł including displayed taxes and fees. A discounted rate was shown on 16 December. Check the cancellation time zone, room heating, worktop and Wi-Fi.",
-      "url": "https://www.booking.com/hotel/lk/premier-villa.html?checkin=2027-01-02&checkout=2027-01-08&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+      "result": "1,512.30 zł for six nights with displayed taxes and breakfast. No hold or written hotel confirmation. 2–8 Jan for two. Listed free cancellation through 29 December at 23:59 Sri Lanka time. Verify at checkout.",
+      "url": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c"
+    },
+    {
+      "name": "Hills by Kubura",
+      "dates": "2–8 Jan · six nights",
+      "result": "2,169.39 zł including displayed charges and breakfast. No hold or written hotel confirmation. 2–8 Jan for two. The flexible rate shows free cancellation until 17:59 on 2 January local time. Recheck the terms at checkout.",
+      "url": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c"
     },
     {
       "name": "Hotel Sigiriya",
@@ -2842,7 +2888,7 @@
       {
         "when": "2–20 Jan",
         "title": "Secure the January bases",
-        "detail": "Start with six nights in Nuwara Eliya and Friday desk access at Nallathanniya. Then secure seven Sigiriya nights. Keep Colombo until 21:00 on 19 January.",
+        "detail": "Check Premier Villa first for 2–8 January. Secure a desk near Adam’s Peak for 8 January and compare the seven Sigiriya nights. Keep Colombo until 21:00 on 19 January.",
         "url": "#hotel-base-nuwara",
         "action": "January rooms"
       }
