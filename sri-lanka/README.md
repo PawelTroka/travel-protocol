@@ -41,7 +41,7 @@ Pins use published listings. Check access, card acceptance and fees on arrival. 
 
 | Stop | Directions | Cash plan |
 |---|---|---|
-| CMB arrivals | [People’s Bank](https://www.google.com/maps/dir/?api=1&destination=7.1743904,79.8874268) · [Listing](https://lk.near-place.com/peoples-bank-atm-katunayake) | Try 50,000 LKR. Follow the terminal ATM signs. If the car is confirmed at 19,500 LKR cash, that leaves 30,500 LKR. |
+| CMB arrivals | [People’s Bank](https://www.google.com/maps/dir/?api=1&destination=7.1743904,79.8874268) · [Listing](https://lk.near-place.com/peoples-bank-atm-katunayake) | Use the confirmed People’s Bank stop with Fabloos or the arrivals ATM. Withdrawing LKR 50,000 leaves LKR 30,500 after paying the driver. |
 | Kathaluwa / Ahangama | [People’s Bank](https://www.google.com/maps/dir/?api=1&destination=5.9725225,80.3642986) · [Listing](https://lk.near-place.com/peoples-bank-atm-ahangama/pl) | Top up in Ahangama before the 27 Dec safari transfer. Confirm the cash balance and currency with the driver. |
 | Weligama | [People’s Bank](https://www.google.com/maps/dir/?api=1&destination=5.9735582,80.4298234) · [Listing](https://lk.near-place.com/peoples-bank-atm-weligama) | Use on the surf day or on the way to Mirissa. |
 | Mirissa | [COM ATM](https://www.google.com/maps/dir/?api=1&destination=5.9484838,80.456527) · [Listing](https://lk.near-place.com/com-atm-mirissa) | Beach day backup. Check the fee first. |
@@ -81,6 +81,8 @@ Pins use published listings. Check access, card acceptance and fees on arrival. 
 The form warns of cancellation and loss of deposit after 15 minutes. The team previously indicated tickets could be bought at the door. A place at 21:15–21:30 still needs written confirmation. Avoid paying for the early slot without a valid exception. Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving.
 
 Only choose 20:00 with an agreed early finish and a confirmed pickup allowing time for traffic. Otherwise check capacity at the door before leaving. If the driver or late gate cannot be secured, arrange dinner at Villa Verde before the kitchen closes.
+
+[Ella Cabs · backup dispatch](https://www.ellacabs.lk/contact) · Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare.
 
 ## Ella · 27 December to 2 January
 

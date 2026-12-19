@@ -906,7 +906,7 @@
       "pricePLN": 450,
       "why": "World-class mountain hiking, but geographically belongs with Kandy/Matale.",
       "shot": "Cloud-wrapped peaks and narrow green valleys.",
-      "downside": "A different route branch requiring an overnight base or leave time. Not a day trip from the six-hotel plan and incompatible with keeping the Adam’s Peak recovery weekend unchanged.",
+      "downside": "This trek needs a separate base in Kandy or Matale and a different travel weekend.",
       "source": "https://www.google.com/maps/search/?api=1&query=Knuckles+Mountain+Range",
       "selected": false,
       "lat": 7.39,
@@ -2316,6 +2316,12 @@
         "url": "https://book.ravanapoolclub.com/"
       },
       {
+        "title": "NYE backup driver",
+        "verdict": "Quote requested",
+        "detail": "Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare.",
+        "url": "https://www.ellacabs.lk/contact"
+      },
+      {
         "title": "Castlereagh / Dickoya",
         "verdict": "Optional transfer stop · no overnight booking",
         "detail": "Consider one brief permitted viewpoint on 8 January only if the driver’s route and timing preserve the early Nallathanniya room/work buffer. Otherwise continue directly. No separate lake stay, boat trip or tea tour is included.",
@@ -2648,8 +2654,8 @@
       },
       {
         "date": "2–3 Jan",
-        "title": "Ella Rock and the scenic train",
-        "detail": "Confirm the afternoon train and dry hiking conditions on 1 January or use the morning service. Arrange Sunday’s Horton Plains pickup before leaving Ella."
+        "title": "Morning train and Horton Plains",
+        "detail": "Check the 09:37 Demodara train and the jeep pickup on 1 January. Use the afternoon in Nuwara Eliya to prepare for the 04:45 departure to Horton Plains on Sunday."
       },
       {
         "date": "9–10 Jan",
@@ -2702,6 +2708,10 @@
       {
         "label": "Budget",
         "value": "500 zł for admission and extras for two. The transport allowance covers the ride separately."
+      },
+      {
+        "label": "Backup driver",
+        "value": "Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare."
       }
     ],
     "confirmation": "Two general admissions requested for first entry at 21:15–21:30. No tickets issued or payment made. Online entry ends at 20:00 with 15 minutes of grace. Get written late entry or arrange an earlier finish.",
@@ -2713,6 +2723,10 @@
       {
         "label": "Venue and contact",
         "url": "https://www.ravanapoolclub.com/"
+      },
+      {
+        "label": "Ella Cabs · dispatch",
+        "url": "https://www.ellacabs.lk/contact"
       }
     ],
     "fallback": {
@@ -2814,7 +2828,7 @@
       {
         "when": "31 Dec → 1 Jan · ride requested",
         "title": "Secure the return to Villa Verde",
-        "detail": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving.",
+        "detail": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving. Ella Cabs has a separate quote request only.",
         "url": "#new-year",
         "action": "Ride and fallback"
       },
@@ -2911,7 +2925,7 @@
         "bank": "People’s Bank",
         "lat": 7.1743904,
         "lon": 79.8874268,
-        "note": "Try 50,000 LKR. Follow the terminal ATM signs. If the car is confirmed at 19,500 LKR cash, that leaves 30,500 LKR.",
+        "note": "Use the confirmed People’s Bank stop with Fabloos or the arrivals ATM. Withdrawing LKR 50,000 leaves LKR 30,500 after paying the driver.",
         "source": "https://lk.near-place.com/peoples-bank-atm-katunayake"
       },
       {
