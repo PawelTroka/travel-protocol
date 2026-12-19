@@ -3,7 +3,7 @@
   "name": "Sri Lanka",
   "country": "Sri Lanka",
   "title": "Beach life, wild elephants, tea-country trains.",
-  "tagline": "Liya Beach and both flights are confirmed. The six nights around New Year are open. Ella remains the proposed base for the hills and Ravana Pool Club.",
+  "tagline": "Flights, the airport car and the first 13 nights are booked. From Liya Beach, travel inland via Yala and split six Ella nights between Tina Nature villa and Villa Verde Ella.",
   "dateLabel": "19 Dec 2026 – 20 Jan 2027",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
@@ -23,11 +23,11 @@
     ],
     "zoom": 8
   },
-  "routeNote": "31 nights. Keep Yala on the way inland on 27 December. The map uses Ella town until a room is chosen. Keep the same room on 31 December and 1 January. The next weekday move is 8 January.",
+  "routeNote": "31 nights. Use Tina for Nine Arch Bridge, Little Adam’s Peak and Ella Rock. Move on 30 December for three quieter nights at Villa Verde. Travel to Nuwara Eliya on 2 January, then continue to Adam’s Peak, Sigiriya and Colombo.",
   "critical": "Both entry approvals received. Check that the stay covers 20 January, day 32. For 30-day permissions, arrange extensions early. Sri Lanka lists US$100 per Polish passport. Verify work permission separately before travel.",
-  "disclaimer": "Updated 16 December 2026 · Local times. Both flights and Liya Beach are confirmed. Entry approvals reported for two. Check stay length and work permission separately. Recheck rain alerts, park access, trains and hotel terms before each leg.",
+  "disclaimer": "Updated 19 December 2026 · All times local. Prices are for two. Bookings through 2 January cover the rooms. Safa, the local drivers and Ravana still need to confirm arrangements. Recheck road, weather and rail conditions before travel.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
-  "costConclusion": "Both flights are included. The remaining hotel prices are quotes or planning allowances. The budget counts the safari and the connecting car once. It assumes three Colombo room nights, including the final evening before departure.",
+  "costConclusion": "Flights and three stays are included. Ella costs 2,344 zł for six nights. January rooms from 2 January are estimates. The budget counts the safari and the connecting car once. It includes a Colombo room for the evening before departure.",
   "budget": {
     "flightPLN": 10031,
     "foodPLN": 4500,
@@ -38,7 +38,7 @@
     "dataPLN": 280,
     "otherPLN": 1100,
     "reserve": 8,
-    "notes": "Both flights and Liya Beach are confirmed. The other rooms are based on observed rates or allowances. The budget includes a conditional US$200 tourist extension for two and an 8% margin. Any separate work authorisation is outside the estimate. The Yala car and jeep are counted once.",
+    "notes": "The first 13 nights are booked, including 2,344 zł for both Ella rooms. Later hotels and local rides are estimates. The 8% margin and conditional tourist extension allowance remain. Yala and the car are counted once.",
     "itemDetails": [
       {
         "name": "Airfares",
@@ -54,15 +54,15 @@
       },
       {
         "name": "Yala safari-transfer accounting",
-        "note": "The quoted US$294.86 for two is about 1,224 zł. The planning split is 556 zł for the car and 668 zł for the park and jeep. Apply any discount only once."
+        "note": "US$294.86 for two, payable in cash at safari start. Budget 556 zł for the car within transport and 668 zł for the jeep and tickets within activities. The total estimate is 1,224 zł."
       },
       {
         "name": "Local outings and special pickups",
-        "note": "About 1,600 zł within transport for Horton Plains, Polonnaruwa, coastal/triangle outings and the short NYE return ride. Staying at the Adam’s Peak trailhead avoids a long overnight approach. Safari jeeps and park fees are allocated to their activity lines, not this road allowance."
+        "note": "Allow 1,600 zł within transport for local rides including the Villa Verde move, NYE round trip and station transfer, plus Horton Plains and regional outings. Replace allowances with actual fares when quoted."
       },
       {
         "name": "Food and cafés",
-        "note": "4,500 zł for two across 31 nights (~145 zł/day) for lunch, dinner, snacks and drinks. No breakfast is planned or added. This remains a flexible spending allowance; compulsory festive meals need a separate check."
+        "note": "4,500 zł for meals, snacks and drinks over 31 nights. Both Ella bookings include breakfast. Confirm any mandatory festival dinner separately."
       },
       {
         "name": "Possible stay extensions",
@@ -74,7 +74,7 @@
       },
       {
         "name": "Extra outings for two",
-        "note": "Selected outings include 150 zł each for Hikkaduwa and Hiriketiya rides, 100 zł for Lipton’s Seat, 120 zł for Ella Rock, 250 zł for the Diyaluma outing and 100 zł for Stage 22. These are allowances pending quotes. Koggala, Kandy, the balloon, whale watching and the Ravana swim are optional."
+        "note": "Include Ella Rock at 120 zł and Lost Horizon at 500 zł for admission and extras for two. Lipton’s Seat, Diyaluma and a separate pool pass are optional."
       }
     ],
     "flightLabel": "Confirmed outbound and return flights for two"
@@ -89,7 +89,7 @@
       "dates": "20 Dec–27 Dec",
       "lat": 5.981,
       "lon": 80.3401,
-      "drive": "CMB → Liya · 2½–3 h by car after airport exit",
+      "drive": "Confirmed private sedan from Colombo airport with an ATM stop",
       "mood": "Liya Beach · booked",
       "benefit": "Stay at Liya for the full week. Head west for Dalawella and Galle on 24 December, then east for Hiriketiya and Nilwella on Saturday. Pack that evening for Yala.",
       "hotels": [
@@ -116,343 +116,85 @@
     },
     {
       "id": "ella",
-      "name": "Ella",
+      "name": "Ella · 3rd Mile Post",
       "checkIn": "2026-12-27",
-      "checkOut": "2027-01-02",
-      "nights": 6,
-      "dates": "27 Dec–2 Jan",
-      "lat": 6.866,
-      "lon": 81.048,
-      "drive": "Yala on the way inland, then Ella for New Year",
-      "mood": "Tea country and New Year in Ella",
-      "benefit": "One room for six nights keeps the day after the safari and the New Year break free of hotel moves. Compare the Scenic View balcony rooms first. The pool at Ravana can be a separate morning.",
+      "checkOut": "2026-12-30",
+      "nights": 3,
+      "dates": "27–30 Dec",
+      "lat": 6.874503,
+      "lon": 81.060973,
+      "mood": "Tina Nature villa · booked",
+      "drive": "Liya Beach → Yala → Tina",
+      "benefit": "Start with the bridge viewpoint and the Little Adam’s Peak trail. Use the second morning for Ella Rock with a guide.",
       "hotels": [
         {
-          "id": "su-casa",
-          "name": "Su Casa Ella",
-          "nightPLN": 308.8333333333333,
+          "id": "tina-nature",
+          "name": "Tina Nature villa",
+          "lat": 6.874503,
+          "lon": 81.060973,
+          "quoteTotalPLN": 1444,
+          "nightPLN": 481.3333333333333,
+          "booked": true,
           "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Deluxe Double · 31 m² · queen bed · private mountain-view balcony",
-          "board": "Room only. Skip the optional breakfast",
-          "url": "https://www.booking.com/hotel/lk/su-casa-ella.pl.html",
-          "datedUrl": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "reason": "The rectangular table and two backed wooden chairs are visible in the Deluxe Double gallery. Close to town for meals, the train and New Year’s Eve. Confirm the floor and the view from the allocated balcony.",
-          "workspace": "Desk and dining table listed; table and two backed chairs visible in the selected room gallery. Table dimensions, sockets, room internet, power backup and call-period noise need confirmation. Fan listed; AC is not established.",
-          "status": "27 Dec–2 Jan, two adults. Free cancellation shown until 23:59 on 24 December. Payment to the property before arrival. Confirm payment timing and late check-in before reserving.",
-          "badge": "Central option · unbooked",
-          "rateEvidence": "Six nights · 1,853 zł including displayed taxes and fees on 17 December. Verify the total and cutoff time zone at checkout. No room held.",
-          "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/726811732.jpg?k=831928f1e210595802348112b883b19badbc19ebb796e1f95841b07baaca1bdc&o=",
-          "photoAlt": "Exact Deluxe Double room gallery: table with two backed chairs and room seating",
-          "photoSource": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "photoCredit": "Su Casa Ella · exact Deluxe Double gallery via Booking.com",
-          "locationNote": "The OTA’s 450 m to centre is straight-line, not a walking route. Confirm the road approach and NYE car/tuk-tuk pickup; do not rely on a shortcut along railway tracks.",
-          "quoteTotalPLN": 1853
-        },
-        {
-          "id": "different-view-superior",
-          "name": "Different View · unavailable",
-          "budgetOnly": true,
-          "nightPLN": 500,
-          "badge": "Sold out for these dates",
-          "reason": "The earlier offer has expired. If this was your saved choice, pick a replacement above.",
-          "status": "Same planning allowance as the open room until a replacement is selected.",
-          "url": "#ella-pools"
-        },
-        {
-          "id": "mayura-ella-360",
-          "name": "MAYURA Ella 360",
-          "nightPLN": 391.8333333333333,
-          "quoteTotalPLN": 2351,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Deluxe King Studio · 29 m² · one king bed, AC, sofa and terrace",
-          "board": "Included breakfast carries no extra value",
-          "url": "https://mayuraella360.ravanaadventurepark.com/",
-          "datedUrl": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "reason": "Wide glass doors frame the mountain skyline from indoors. The premium over Su Casa is 498 zł for six nights before extra rides. Ask for the exact studio in the photo. The hotel advertises Panorama and Deluxe studios separately.",
-          "workspace": "Desk, dining table and Wi-Fi listed. Only two reviews at the time of the check. Get a room speed test, a workspace photo and a backup-power plan before relying on calls.",
-          "locationNote": "Uva Karandagolla, outside Ella. MakeMyTrip lists 11.5 km to town. Use directions to the hotel instead of the Ella area marker. Price the evening return from Ravana Pool Club, station run and early excursions before choosing.",
-          "status": "Six nights for two including displayed taxes and fees. Free cancellation shown until 23:59 on 23 December. Pay at the property, no prepayment.",
-          "badge": "Best view from indoors · unbooked",
-          "rateEvidence": "Checked 16 December. Discounted offer. Confirm the assigned view and cancellation time zone. Transfers are extra and the trip budget does not add a hotel-specific ride surcharge.",
-          "photo": "https://xx.bstatic.com/xdata/images/hotel/max500/815215326.jpg?k=f256485641cc7b8ddccea193bc12a36c6fda3333a360ecc4731568f4a72344bf&o=",
-          "photoAlt": "Mayura Deluxe King Studio gallery with wide glass doors and mountain skyline",
-          "photoSource": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN",
-          "photoCredit": "MAYURA Ella 360 · Deluxe King Studio gallery on Booking.com"
-        },
-        {
-          "name": "Ella · room still open",
-          "id": "ella-unselected",
-          "budgetOnly": true,
-          "nightPLN": 500,
-          "roomType": "One double with a mountain panorama, private bathroom and access to a mountain-facing infinity pool.",
-          "badge": "Target · 3,000 zł for six nights",
-          "reason": "The map pin marks the town. There is no confirmed room at this price. Keep the same keys from 30 December until 2 January even if the first three nights change.",
-          "workspace": "Require an in-room video-call test, a real table and a backup connection by 14:15.",
-          "locationNote": "Confirm arrival after Yala and the return gate after midnight on 1 January in writing.",
-          "status": "Unbooked. Only a planning figure. Recheck all fees and mandatory dinners.",
-          "url": "#ella-pools"
-        },
-        {
-          "name": "Serenite · twin room backup",
-          "id": "serenite-ella-twin",
-          "budgetOnly": false,
-          "nightPLN": 701.8333333333334,
-          "roomType": "Private twin with en-suite bathroom and balcony",
-          "badge": "Available at last check · compromise",
-          "reason": "Good Ella Gap balcony. Two separate single beds, a simple interior and trees at the edge of the pool. No reviews for this listing at the time checked. A better double was requested separately.",
-          "workspace": "The hotel advertises 14 Mbps. A workspace is listed, but upload speed in this twin and backup power are unverified.",
-          "locationNote": "The listing gives check-in from 14:00 to 21:00. Choose the morning safari unless late arrival is agreed. Confirm after-midnight re-entry for 1 January.",
-          "status": "Observed 17 December for two. Free cancellation before 26 December for the six-night stay. Verify time, final charges and any compulsory dinner.",
-          "url": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "quoteVerified": true,
-          "quoteTotalPLN": 4211,
-          "board": "Breakfast listed · confirm inclusions",
-          "datedUrl": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1658580288276311076/original/c7a9ffe1-e1c5-4c0f-bdb3-7d323f16a09a.jpeg?im_w=960",
-          "photoAlt": "Two separate single beds shown in the Airbnb listing",
-          "photoSource": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "photoCredit": "Serenite · Airbnb listing"
-        },
-        {
-          "id": "waterfall-view",
-          "name": "Ella Waterfall View",
-          "nightPLN": 313.5,
-          "quoteTotalPLN": 1881,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Superior Double Room · balcony · mountain view",
-          "board": "Check meal plan · no breakfast value assumed",
-          "url": "https://ie.hotels.com/ho3974756960/",
-          "datedUrl": "https://ie.hotels.com/ho3974756960/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-          "badge": "Best waterfall setting · flexible",
-          "reason": "Choose this for greenery and waterfall views. Request an exact balcony video. The photogenic A-frame and the best property viewpoint may belong to another category.",
-          "workspace": "Verify a backed chair, quiet workspace and signal in this specific room.",
-          "locationNote": "Arrival listed until 22:30. Ask for the final approach and midnight transport cost.",
-          "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
-          "rateEvidence": "US$453 for six nights with cancellation before 26 December. Check the local cutoff time.",
-          "photo": "https://images.trvl-media.com/lodging/125000000/124180000/124180000/124179905/241fbd46.jpg?impolicy=resizecrop&rw=598&ra=fit",
-          "photoAlt": "Property terrace with a leafy view toward the waterfall",
-          "photoCredit": "Ella Waterfall View · property gallery via Hotels.com · room assignment may vary",
-          "photoSource": "https://ie.hotels.com/ho3974756960/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
-        },
-        {
-          "id": "mountain-vibe",
-          "name": "Mountain Vibe Ella",
-          "nightPLN": 121.16666666666667,
-          "quoteTotalPLN": 727,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Luxury Double Room · patio · mountain view · king",
-          "board": "Check meal plan · no breakfast value assumed",
-          "url": "https://ie.hotels.com/ho3444130048/",
-          "datedUrl": "https://ie.hotels.com/ho3444130048/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-          "badge": "Lowest rate · prepaid risk",
-          "reason": "The open patio and big windows are exceptional for the price. Rough access and stairs make this a weaker choice for the midnight return.",
-          "workspace": "Confirm internet and furniture by video, plus hot water and pressure.",
-          "locationNote": "Check the pickup point and agree on a return driver before committing.",
-          "status": "Observed 16 December for two, displayed taxes included. Recheck availability, gala charges and cancellation time at checkout.",
-          "rateEvidence": "US$175 total, non-refundable. Double-check that all six nights and the Luxury room are still selected.",
-          "photo": "https://images.trvl-media.com/lodging/108000000/107600000/107597900/107597814/a5733efc.jpg?impolicy=resizecrop&rw=598&ra=fit",
-          "photoAlt": "Mountain Vibe outdoor table looking out past the pines",
-          "photoCredit": "Mountain Vibe Ella · property gallery via Hotels.com · room assignment may vary",
-          "photoSource": "https://ie.hotels.com/ho3444130048/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
-        },
-        {
-          "id": "rock-side-inn",
-          "name": "Rock Side Inn Ella",
-          "nightPLN": 166,
-          "quoteTotalPLN": 996,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Double Room · 35 m² · super king, fan, mountain-view balcony",
+          "roomType": "Deluxe Double · two adults",
           "board": "Breakfast included",
-          "url": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html",
-          "datedUrl": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
-          "badge": "Budget alternative · no pool",
-          "reason": "Stay in one room from Yala to the train. This keeps 30 December free and makes the afternoon safari possible if evening check-in is agreed. Add a separate Ravana swim for the infinity view.",
-          "workspace": "Laptop workspace listed. Verify upload speed and power backup with the hotel.",
-          "locationNote": "Passara Road. Arrange help with the steep approach, access after the safari and the post-midnight gate.",
-          "status": "Agoda showed about 166 zł a night for two with displayed taxes. Two rooms appeared at this price. No hold.",
-          "rateEvidence": "Payment from 22 December. Free cancellation before 24 December, then full stay charged. Check the cutoff locally. No mountain pool here.",
-          "photo": "https://pix8.agoda.net/hotelImages/730266/0/4403b6b0a4a7d1afece3239825ee8180.jpeg?ce=3&s=1024x768",
-          "photoAlt": "Rock Side Inn Ella property gallery",
-          "photoSource": "https://www.agoda.com/en-ie/rock-side-inn-ella/hotel/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN",
-          "photoCredit": "Rock Side Inn Ella · property gallery via Agoda"
-        },
-        {
-          "id": "samanpaya-tea-heaven",
-          "name": "Samanpaya → Ella Tea Heaven",
-          "nightPLN": 513.5,
-          "quoteTotalPLN": 3081,
-          "quoteVerified": true,
-          "extraTransportPLN": 150,
-          "badge": "Two live rates on 17 Dec · neither booked",
-          "roomType": "Three nights in a garden queen, then three nights in a mountain king with a balcony.",
-          "reason": "Start near the tea hills and sleep in Ella before and after the party. The first hotel has an outdoor pool surrounded by trees. Use Ravana for the wide valley view.",
-          "workspace": "Wi-Fi listed at both. Ask for a video-call test. On 30 December arrange a desk before 14:15 and a mobile backup.",
-          "locationNote": "Both map pins are approximate. Allow an extra 150 zł for onward rides to Bandarawela and back to Ella until a driver quotes.",
-          "status": "About 3,081 zł for rooms. An 84% cancellation fee applies at Samanpaya. Confirm midnight access at Tea Heaven. Check holiday supplements.",
-          "url": "#ella-pools",
-          "board": "Breakfast at Samanpaya only",
-          "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/768492948.jpg?k=4f31d070cf2d72a53e5a8df0d0531d875372463f54aabb2196a4004f72d586fc&o=&s=800x",
-          "photoAlt": "High glass doors in the Ella Tea Heaven hotel gallery",
-          "photoCredit": "Ella Tea Heaven · Agoda gallery",
-          "photoSource": "https://www.agoda.com/ella-tea-heaven-villa/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-30&currencyCode=PLN&los=3",
-          "stays": [
-            {
-              "name": "Samanpaya Luxury Boutique Villa",
-              "dates": "27–30 Dec",
-              "nights": 3,
-              "pricePLN": 2019,
-              "url": "https://www.agoda.com/samanpaya-luxury-boutique-villa/hotel/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=3",
-              "lat": 6.831,
-              "lon": 80.987,
-              "approximate": true
-            },
-            {
-              "name": "Ella Tea Heaven Resort",
-              "dates": "30 Dec–2 Jan",
-              "nights": 3,
-              "pricePLN": 1062,
-              "url": "https://www.agoda.com/ella-tea-heaven-villa/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-30&currencyCode=PLN&los=3",
-              "lat": 6.866,
-              "lon": 81.048,
-              "approximate": true
-            }
-          ]
-        },
-        {
-          "id": "ella-crest-executive",
-          "name": "Ella Crest by Aloft",
-          "nightPLN": 361,
-          "quoteTotalPLN": 2166,
-          "quoteVerified": true,
-          "roomType": "Executive Suite Rooms · two beds, attached bathroom, air conditioning and an outdoor pool.",
-          "badge": "Pool option · Wi-Fi concerns",
-          "reason": "Full-height doors look over a wooded slope. The suite on the hotel website has two king beds. Verify the exact Airbnb category and balcony with the property. No infinity edge verified.",
-          "workspace": "The hotel describes limited Wi-Fi. Hotels.com advertises 25+ Mbps with a five-device limit. Guests report unreliable internet and access codes. Check the cap, desk, event noise and backup power in the exact suite before booking.",
-          "locationNote": "Hettipola Estate. Allow for about 4.6 km or 14 min to Ravana before holiday traffic. Confirm the pin and agree on a pickup for the return.",
-          "status": "Airbnb showed 2,166 zł for two on 17 December with free cancellation before 26 December. The unit has no reviews. Confirm entry after midnight and any gala fees. No reservation.",
-          "url": "https://www.aloftgrand.com/view_chalet%20Executive%20Quadruple%20Suites.php",
-          "datedUrl": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "lat": 6.8763636,
-          "lon": 81.0331542,
-          "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1540406369004665850/original/b66dbdf7-2b29-463d-840b-26cfca681d10.jpeg?im_w=1680",
-          "photoAlt": "Executive Suite with two large beds, full-height glass and a balcony facing a wooded hillside",
-          "photoSource": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "photoCredit": "Ella Crest by Aloft · Airbnb"
-        },
-        {
-          "lat": 6.8831187,
-          "lon": 81.0330818,
-          "datedUrl": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-          "locationNote": "Kumbalwela. A guest reports about 10 min to town by tuk-tuk. The drive to Ravana is about 6.3 km or 18 min before holiday traffic. Confirm vehicle access to the gate and arrange the return.",
-          "status": "For two, including displayed taxes and fees on 17 December. Reserve now and pay later. Cancel before 18:00 Sri Lanka time on 26 December for a full refund. Recheck the terms and cash payment at checkout.",
-          "workspace": "100+ Mbps and a desk are advertised. Check the upload from this room in the afternoon and evening, a table with a backed chair, mobile coverage and backup power for the router and sockets.",
-          "id": "scenic-view-deluxe",
-          "name": "Scenic View · Deluxe Double",
-          "nightPLN": 242.66666666666666,
-          "quoteTotalPLN": 1456,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Deluxe Double Room, Balcony, Mountain View · 30 m² · king bed · private bathroom · AC",
-          "badge": "First choice for value · no pool",
-          "reason": "Bright room with mountain views and a private balcony. The hotel gallery shows lounge seating. Ask to see the desk and confirm the exact room, arrival after the safari and overnight access after the party.",
-          "rateEvidence": "US$348 for six nights on Hotels.com. Last room shown at this rate on 17 December. No room held.",
-          "url": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/",
-          "photo": "https://www.scenicviewella.com/img/deluxe-03.jpg",
-          "photoAlt": "Scenic View Deluxe Double with balcony doors and seating by the windows",
-          "photoSource": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/",
-          "photoCredit": "Scenic View · Deluxe Double gallery"
-        },
-        {
-          "lat": 6.8831187,
-          "lon": 81.0330818,
-          "datedUrl": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-          "locationNote": "Kumbalwela. A guest reports about 10 min to town by tuk-tuk. The drive to Ravana is about 6.3 km or 18 min before holiday traffic. Confirm vehicle access to the gate and arrange the return.",
-          "status": "For two, including displayed taxes and fees on 17 December. Reserve now and pay later. Cancel before 18:00 Sri Lanka time on 26 December for a full refund. Recheck the terms and cash payment at checkout.",
-          "workspace": "100+ Mbps and a desk are advertised. Check the upload from this room in the afternoon and evening, a table with a backed chair, mobile coverage and backup power for the router and sockets.",
-          "id": "scenic-view-comfort",
-          "name": "Scenic View · Comfort Double",
-          "nightPLN": 187,
-          "quoteTotalPLN": 1122,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Comfort Double Room, Balcony, Mountain View · private bathroom · confirm bed size and AC",
-          "badge": "Lowest price · check category",
-          "reason": "Hotels.com lists a king and AC. The hotel’s basic double has a queen and no AC. Confirm which room this rate buys and ask for a balcony photo before choosing it over the Deluxe.",
-          "rateEvidence": "US$268 for six nights on Hotels.com. Two rooms shown at this rate on 17 December. No room held.",
-          "url": "https://www.scenicviewella.com/rooms/mountain-view-double/",
-          "photo": "https://www.scenicviewella.com/img/comfort-01.jpg",
-          "photoAlt": "The hotel’s Mountain View Double, shown for comparison with the Comfort rate",
-          "photoSource": "https://www.scenicviewella.com/rooms/mountain-view-double/",
-          "photoCredit": "Scenic View · basic double for comparison"
-        },
-        {
-          "id": "bethel-ella-king",
-          "name": "Bethel Ella · King",
-          "nightPLN": 271.3333333333333,
-          "quoteTotalPLN": 1628,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "King bed · private bathroom · dedicated workspace",
-          "badge": "Closer to the party · no pool",
-          "reason": "The property has strong reviews on Booking.com. This particular Airbnb listing still has no reviews. Check whether the room looks over the mountains or the garden.",
-          "workspace": "A dedicated workspace is listed. Wi-Fi upload, desk height, call noise and backup power are unverified.",
-          "locationNote": "About 2.9 km or 11 min to Ravana by car in normal traffic.",
-          "status": "Airbnb showed free cancellation before 26 December for two on 17 December. Confirm all charges, late check-in and return after midnight. No booking.",
-          "url": "https://www.booking.com/hotel/lk/bethel-ella.html",
-          "datedUrl": "https://www.airbnb.com/rooms/1706979216257124179?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "lat": 6.8690096,
-          "lon": 81.0446771,
-          "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1706979216257124179/original/af232071-46b1-4ab7-8fa2-765f842ab467.jpeg?im_w=1680",
-          "photoAlt": "Bethel Ella King room listing photo",
-          "photoSource": "https://www.airbnb.com/rooms/1706979216257124179?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "photoCredit": "Bethel Ella · King listing on Airbnb"
-        },
-        {
-          "id": "mandakini-super-king",
-          "name": "Ella Mandakini · Super King",
-          "nightPLN": 462,
-          "quoteTotalPLN": 2772,
-          "quoteVerified": true,
-          "budgetOnly": false,
-          "roomType": "Super King · pool · hot tub",
-          "badge": "On-site pool · verify the view",
-          "reason": "Green outlook from the room and a pool on site. A mountain panorama and an infinity edge remain unverified. Ask for the exact room view before paying the premium.",
-          "workspace": "The unreviewed Airbnb listing describes high-speed Wi-Fi. Ask for a room test during call hours, a desk photo and the power backup plan.",
-          "locationNote": "Allow about 4.3 km or 14 min to Ravana by car in normal traffic.",
-          "status": "Airbnb showed free cancellation before 26 December for two on 17 December. Confirm all charges, late check-in and return after midnight. No booking.",
-          "url": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "datedUrl": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "lat": 6.8763063,
-          "lon": 81.0344437,
-          "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640438146326769301/original/67f1028e-997f-4fc1-96df-09c60564ee03.jpeg?im_w=1680",
-          "photoAlt": "Ella Mandakini Super King listing photo",
-          "photoSource": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-          "photoCredit": "Ella Mandakini · Airbnb listing"
+          "url": "https://www.booking.com/hotel/lk/tina-nature-villa.html",
+          "reason": "Close to the bridge approach, with an outdoor pool for after the walk.",
+          "workspace": "The confirmation lists free Wi-Fi in public areas only. Ask for the in-room test and a quiet fallback desk before the first call.",
+          "status": "Check in 13:00–midnight. Check out by 10:30. Cash or card.",
+          "badge": "Booking confirmed · two adults",
+          "rateEvidence": "US$348 total · 1,444 zł. Free cancellation through 25 Dec at 23:59 local, then US$116.",
+          "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/139165924.jpg?k=e2c52041aa9202a354f7d2451e2f2df5adac1c8c529d4f2dc25bba0bdef2c1d1&o=&a=2438770",
+          "photoAlt": "Tina Nature villa · property gallery",
+          "photoCredit": "Booking.com · Tina Nature villa",
+          "photoSource": "https://www.booking.com/hotel/lk/tina-nature-villa.html",
+          "locationNote": "Gatahewela Pathana, 3rd Mile Post. Confirm the last turn and a luggage handover if the safari car cannot reach reception."
         }
       ],
+      "defaultHotel": 0,
       "viaActivityIds": [
         "yala"
+      ]
+    },
+    {
+      "id": "verde",
+      "name": "Ella · 7th Mile Post",
+      "checkIn": "2026-12-30",
+      "checkOut": "2027-01-02",
+      "nights": 3,
+      "dates": "30 Dec–2 Jan",
+      "lat": 6.85515,
+      "lon": 81.079646,
+      "mood": "Villa Verde Ella · booked",
+      "drive": "Tina → Villa Verde with luggage",
+      "benefit": "Stay here through the countdown. The pool is the main viewpoint. The booked terrace is described as garden-facing. A mountain-facing room was requested.",
+      "hotels": [
+        {
+          "id": "villa-verde",
+          "name": "Villa Verde Ella",
+          "lat": 6.85515,
+          "lon": 81.079646,
+          "quoteTotalPLN": 900,
+          "nightPLN": 300.0,
+          "booked": true,
+          "quoteVerified": true,
+          "roomType": "Deluxe Double · garden-view terrace",
+          "board": "Breakfast included",
+          "url": "https://www.booking.com/hotel/lk/villa-verde-ella.html",
+          "reason": "Outdoor pool with a view. Confirm whether the allocated room also has a mountain outlook.",
+          "workspace": "Free in-room Wi-Fi is listed. Speed, desk, mobile backup and power are unverified. A workspace from 13:00 was requested.",
+          "status": "Check in 14:00–18:30. Regular checkout 10:00–12:00. Arrange early departure. Cash only.",
+          "badge": "Booking confirmed · two adults",
+          "rateEvidence": "US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee.",
+          "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/149175822.jpg?k=ab693f3f2ba2116c4467fbd41707f1adc1d420080e3ba613e0489a29c5ef8e56&o=&a=2438770",
+          "photoAlt": "Villa Verde Ella · property gallery",
+          "photoCredit": "Booking.com · Villa Verde Ella",
+          "photoSource": "https://www.booking.com/hotel/lk/villa-verde-ella.html",
+          "locationNote": "7th Mile Post, Passara Road. Arrange the final stretch with the hotel jeep, including the return after midnight. Get the meeting pin before departure."
+        }
       ],
-      "defaultHotel": 3,
-      "featuredHotels": [
-        10,
-        11,
-        12,
-        13,
-        9,
-        3
-      ],
-      "upgrade": {
-        "title": "Hide Ella · no online opening found",
-        "detail": "The hotel search showed no room for 27–30 December, 30 December–2 January or 3–6 January. A direct enquiry is pending. Only reconsider with a view guarantee and a full price.",
-        "url": "https://www.hideella.com/acommodations/deluxe-room/",
-        "premium": "https://www.hideella.com/acommodations/premium-room/"
-      }
+      "defaultHotel": 0,
+      "viaActivityIds": []
     },
     {
       "id": "nuwara",
@@ -672,16 +414,16 @@
     {
       "id": "yala",
       "name": "Yala · private jeep and park tickets",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Must do",
       "fit": "Weekend transfer",
       "duration": "4 hours in the park",
-      "travel": "Kathaluwa → Palatupana → Ella · 03:30 or 11:00 pickup",
+      "travel": "Liya at 11:00 → Palatupana → Tina Nature villa",
       "distance": "Road transfer plus jeep route inside the park",
       "pricePLN": 668,
       "why": "Keep the wildlife experience while combining it with the move inland. A private safari allows space for photography without adding a one-night hotel stop.",
       "shot": "Long-lens wildlife portraits and the jeep in the landscape.",
-      "downside": "US$294.86 for two including the connecting car to Ella. The morning option still needs a hotel handover quote. Budget 668 zł here and 556 zł for the road leg at the earlier exchange estimate. No sightings are guaranteed.",
+      "downside": "Safa’s US$294.86 offer for two accepted by email. Await written confirmation of the car, jeep, driver and final drop. Pay cash in USD, EUR or LKR when the safari starts. Free cancellation until 24 hours before pickup, about 11:00 on 26 December. Wildlife sightings vary.",
       "photo": "https://www.pelago.com/img/products/LK-Sri%20Lanka/leopard-safari-tour-in-yala-national-park/b7fb560e-9a3b-494d-b0b3-5d1a682d9670_leopard-safari-tour-in-yala-national-park.jpg",
       "source": "https://safa.lk/transfers/ahangama-yala-ella",
       "selected": true,
@@ -733,9 +475,9 @@
     {
       "id": "train",
       "name": "Backup bridge ride · Demodara to Ella",
-      "base": "Ella",
+      "base": "Ella · 7th Mile Post",
       "priority": "Optional",
-      "fit": "Before work",
+      "fit": "Optional if the bridge crossing is missed",
       "duration": "Train segment + 1h viewpoints",
       "travel": "Demodara → Ella; station drop-off ~20–30 min",
       "distance": "Choose train that crosses the bridge",
@@ -773,7 +515,7 @@
     {
       "id": "abseil",
       "name": "Pallewela waterfall abseiling",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Optional",
       "fit": "Leave / long outing",
       "duration": "~2–4 h including briefing",
@@ -791,21 +533,21 @@
     {
       "id": "nye",
       "name": "Lost Horizon · Ravana Pool Club NYE",
-      "base": "Ella",
+      "base": "Ella · 7th Mile Post",
       "priority": "NYE first choice · conditional",
-      "fit": "31 Dec · early finish or written late access",
+      "fit": "31 Dec · late entry requested",
       "duration": "17:00 opening to midnight fireworks and beyond",
-      "travel": "Prearrange a return ride from Ella and confirm the last lane with the host.",
+      "travel": "Villa Verde → Ravana → Villa Verde with hotel jeep access requested.",
       "distance": "Ravana Pool Club, near Little Adam’s Peak",
       "pricePLN": 500,
-      "why": "Catch the mountain view before sunset and stay for live performances, DJs and fireworks. The plan requires an earlier finish or written late access.",
-      "shot": "Sunset over the hills, then midnight fireworks from the club.",
-      "downside": "The last arrival shown at the earlier checkout was 20:00 with 15 minutes of grace. Aim to finish by 19:00 local (14:30 CET) for that slot or by 16:00 (11:30 CET) for sunset. A normal 20:45 finish works only with written permission for both guests to arrive at 21:15–21:30. Recheck the slot before paying.",
+      "why": "DJs and midnight fireworks after work. The planned first entry is 21:15–21:30.",
+      "shot": "Midnight fireworks above the pool and the lit terraces.",
+      "downside": "Two general admissions requested for first entry at 21:15–21:30. No tickets issued or payment made. Online entry ends at 20:00 with 15 minutes of grace. Get written late entry or arrange an earlier finish.",
       "source": "https://book.ravanapoolclub.com/",
       "selected": true,
       "lat": 6.8628,
       "lon": 81.0625,
-      "priceLabel": "500 zł allowance for two · includes about 250 zł for both tickets",
+      "priceLabel": "LKR 20,000 for two admissions · 500 zł budget including extras",
       "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
       "photoSource": "https://book.ravanapoolclub.com/",
       "photoCredit": "Ravana Pool Club · official 2026/27 event poster",
@@ -1016,9 +758,9 @@
     {
       "id": "diyaluma",
       "name": "Upper Diyaluma Falls",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Weather permitting",
-      "fit": "29 Dec · before work if dry",
+      "fit": "Alternative · needs a free morning",
       "duration": "Up to 2½ h on foot",
       "travel": "From Ella allow 1½–2 hours each way. Confirm the guide, trailhead and exact pickup the evening before.",
       "distance": "Guided out-and-back · leave by 10:30",
@@ -1028,7 +770,7 @@
       "downside": "Only go with confirmed access, dry conditions and a timed return. Stay away from pools and cliff edges. The 250 zł allowance covers the driver and guide pending a quote.",
       "photo": "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dcenter%2Cquality%3D60%2Cwidth%3D450%2Cheight%3D450%2Cdpr%3D2/tour_img/5ccc25bfb1ef4.jpeg",
       "source": "https://blog.reservations.lk/diyaluma-falls-guide/",
-      "selected": true,
+      "selected": false,
       "photoSource": "https://www.getyourguide.com/colombo-l112/diyaluma-falls-full-day-tour-with-lunch-t241422/",
       "lat": 6.728,
       "lon": 81.035,
@@ -1097,9 +839,9 @@
     {
       "id": "lipton",
       "name": "Lipton's Seat, Haputale",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Clear weather",
-      "fit": "28 Dec · before work",
+      "fit": "Alternative · needs a free morning",
       "duration": "45–75 min at viewpoint",
       "travel": "Via Haputale and Dambatenne. Confirm resort pickup and the last uphill stretch. Allow up to two hours each way from Ella.",
       "distance": "Tea estate access",
@@ -1108,7 +850,7 @@
       "shot": "Silhouette on a tea ridge.",
       "downside": "Only choose on a clear morning with a confirmed return. Leave the viewpoint by 09:30. Recheck the 100 zł allowance against the full car and entry quote.",
       "source": "https://www.google.com/maps/search/?api=1&query=Liptons+Seat+Haputale",
-      "selected": true,
+      "selected": false,
       "lat": 6.769,
       "lon": 81.029
     },
@@ -1235,16 +977,16 @@
     {
       "id": "littleadam",
       "name": "Little Adam's Peak",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Great value",
-      "fit": "31 Dec · before work",
+      "fit": "28 Dec · after the bridge",
       "duration": "1½–2 h",
-      "travel": "Allow 10–25 minutes to the trailhead from Ella and confirm the car.",
+      "travel": "Continue from the bridge area towards the 98 Acres trailhead.",
       "distance": "~2 km hike",
       "pricePLN": 0,
       "why": "A short ridge walk with a large view-to-effort payoff. Useful on a work morning and different in scale from the Sri Pada climb.",
       "shot": "Tea fields and green ridge.",
-      "downside": "Visit early and keep the exposed ridge for dry conditions. This stays in the default route even if you skip the larger pilgrimage.",
+      "downside": "Use the ridge only in good visibility. Skip the optional zipline if running late.",
       "photo": "assets/hill-littleadam.webp",
       "source": "https://www.google.com/maps/search/?api=1&query=Little+Adams+Peak+Ella",
       "selected": true,
@@ -1256,18 +998,18 @@
     {
       "id": "ravanafalls",
       "name": "Ravana Falls, Ella",
-      "base": "Ella",
+      "base": "Ella · 7th Mile Post",
       "priority": "Recommended",
-      "fit": "Before work",
+      "fit": "1 Jan · optional only",
       "duration": "15–25 min",
-      "travel": "20–30 min each way from Ella",
+      "travel": "Agree on a return ride from Villa Verde before setting out.",
       "distance": "Roadside viewpoint",
       "pricePLN": 0,
       "why": "An optional short roadside stop if rested on New Year’s Day.",
       "shot": "Include the trees to show the height of the cascade.",
       "downside": "Stop only at a legal pull-in. No rock scrambling or bathing.",
       "source": "https://www.google.com/maps/search/?api=1&query=Ravana+Falls+Ella",
-      "selected": true,
+      "selected": false,
       "mapQuery": "Ravana Falls Ella",
       "lat": 6.8409,
       "lon": 81.0545,
@@ -1278,16 +1020,16 @@
     {
       "id": "ellarock",
       "name": "Ella Rock",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Recommended",
-      "fit": "2 Jan · before the afternoon train",
+      "fit": "29 Dec · early start",
       "duration": "4–4½ h return",
-      "travel": "Allow 10–25 minutes to a permitted Kithalella approach from Ella. Confirm where to leave bags.",
+      "travel": "Arrange a road transfer from Tina to a legal Kithal Ella approach and back.",
       "distance": "Steep woodland climb · allow 6–9 km depending on access",
       "pricePLN": 120,
       "why": "A longer dawn hike through tea and woodland to a view over Ella Gap. Budget 120 zł for a guide and viewpoint fees for two.",
       "shot": "Frame the ridge between the trees from well back on level ground.",
-      "downside": "Agree on the route and full guide price in advance. Use road access and permitted paths away from railway tracks. Turn around by 08:45.",
+      "downside": "Use a local guide and stay off railway tracks. Cancel in poor conditions. Turn around by 08:45.",
       "source": "https://ella-srilanka.com/things-to-do/ella-rock",
       "selected": true,
       "mapQuery": "Ella Rock Kithalella",
@@ -1300,7 +1042,7 @@
     {
       "id": "acres",
       "name": "98 Acres terrace visit",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Optional",
       "fit": "Before work",
       "duration": "1 h",
@@ -1360,15 +1102,15 @@
     {
       "id": "ninearch",
       "name": "Nine Arch Bridge viewpoints",
-      "base": "Ella",
-      "fit": "31 Dec · after the ridge",
+      "base": "Ella · 3rd Mile Post",
+      "fit": "28 Dec · first light",
       "duration": "60–90 min",
-      "travel": "~10–25 min to trail access",
+      "travel": "Confirm the open viewpoint path with Tina.",
       "distance": "~2–3 km walk",
       "pricePLN": 0,
       "why": "Keep the famous bridge in the plan without an extra train journey or a car doubling back.",
       "shot": "Bridge arches framed by the tea-covered valley.",
-      "downside": "Only use paths and viewpoints away from the railway. Verify the crossing time locally and leave by 10:30 even if the train runs late.",
+      "downside": "Use public viewpoints off the tracks. Leave by 07:45 to keep the ridge walk cool.",
       "source": "https://up.gov.lk/new/activity?id=64&section=excursion",
       "lat": 6.8768,
       "lon": 81.0608,
@@ -1381,15 +1123,15 @@
     {
       "id": "hill-train",
       "name": "Demodara → Nanu Oya scenic transfer",
-      "base": "Ella",
+      "base": "Ella · 7th Mile Post",
       "fit": "Weekend transfer",
       "duration": "2 h 39 min published rail time plus station transfers",
-      "travel": "Car to Demodara, train via Ella, taxi from Nanu Oya",
+      "travel": "Villa Verde → Demodara by road, train via Ella, taxi from Nanu Oya.",
       "distance": "Demodara via Ella and Haputale to Nanu Oya",
       "pricePLN": 0,
       "why": "The train takes you from one overnight base to the next, through tea country, instead of being only an extra sightseeing loop.",
       "shot": "Tea slopes and stations from a safe seated/window position.",
-      "downside": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 31 December viewpoint visit gives a separate photograph of the train from outside.",
+      "downside": "Recheck the 09:37 service. If boarding at Ella, the bridge is already behind you. Have a car alternative.",
       "source": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya",
       "lat": 6.9435,
       "lon": 80.7445,
@@ -1588,15 +1330,15 @@
     {
       "id": "ravana-morning",
       "name": "Ravana Pool Club · morning swim",
-      "base": "Ella",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Optional",
-      "fit": "30 Dec · optional morning",
+      "fit": "Optional separate day pass",
       "duration": "Aim for 08:00–11:00. Compare the full-day price.",
-      "travel": "Short ride from Ella town. Confirm the ride, slot and exact bed.",
+      "travel": "Requires a separate trip from the hotel.",
       "distance": "Main Pool Lounge",
       "pricePLN": 315,
       "priceLabel": "315 zł allowance per bed for two",
-      "why": "A way to enjoy a mountain infinity pool even with a simpler hotel. Use the food credit towards early lunch.",
+      "why": "Both booked hotels have pools. Only add the club for a separate daytime visit.",
       "shot": "The infinity edge and the valley in morning light.",
       "downside": "The full-day page lists LKR 20,000 with LKR 10,000 credit, subject to dates and terms. Budget 315 zł for one bed until the live rate is confirmed. Count any food credit only once. The NYE ticket is separate.",
       "source": "https://bookings.ravanapoolclub.com/",
@@ -1658,11 +1400,11 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Sharjah → Colombo → Liya Beach",
       "type": "Transfer",
-      "summary": "Flight and hotel confirmed. Written confirmation of the airport car is pending.",
-      "detail": "Connect in Sharjah at 06:10 for the 07:50 flight. Land at 13:45. Check both exit dates at immigration, collect bags and find the name board after customs. Contact the driver by 15:15 if on time, even if delayed in the terminal. Use the expressway. Check in and test the connection before dinner.",
+      "summary": "Flights, car, ATM stop and Liya Beach confirmed.",
+      "detail": "Arrive in Sharjah at 06:10 and connect at 07:50. Land in Colombo at 13:45. Verify both exit dates, collect luggage and contact the driver after landing. Fabloos confirmed a private sedan for two, flight tracking, waiting, tolls and a short People’s Bank ATM stop. Meet the name board after customs. Pay LKR 19,500 cash to the driver at Liya. Test the desk and mobile signal on arrival.",
       "time": "13:45 at CMB · target hotel arrival 17:30–19:00",
       "work": "Weekend / no planned work block",
-      "risk": "Liya check-in closes at 22:00. Agree a delay plan with reception and a meeting point with the driver.",
+      "risk": "Save the assigned driver and vehicle details before pickup. Tell the driver of flight or immigration delays. Liya check-in closes at 22:00.",
       "activities": []
     },
     {
@@ -1766,7 +1508,7 @@
       "title": "Hiriketiya Bay and Blue Beach Island",
       "type": "Weekend",
       "summary": "Surf bay, sandbar and lunch, then an early night before Yala.",
-      "detail": "Leave at 06:15. Use a properly licensed and insured tuk-tuk or a driver. Visit Hiriketiya Bay and Nilwella in the order that suits low tide. After lunch start back by 14:00, return the rental, settle with Liya and pack for a pre-dawn pickup. With the afternoon safari you can extend the bay visit until 15:30.",
+      "detail": "Leave at 06:15. Use a licensed and insured tuk-tuk or a driver. Visit Hiriketiya Bay and Nilwella in the order that suits low tide. After lunch start back by 14:00, return the rental and pack for Yala. Verify the driver, hotel pin, late access and cash before dinner.",
       "time": "06:15–16:30 · allow up to 2 h each way by tuk-tuk",
       "work": "Weekend / no planned work block",
       "risk": "If the waves cover the sandbar or the tide could cut off the return, stay on shore. Whale watching replaces this day.",
@@ -1787,30 +1529,27 @@
       "isoDate": "2026-12-27",
       "weekday": "Sunday",
       "baseId": "ella",
-      "overnight": "Samanpaya Luxury Boutique Villa",
-      "title": "Liya Beach → Yala → Bandarawela",
+      "overnight": "Tina Nature villa",
+      "title": "Liya Beach → Yala → Tina Nature villa",
       "type": "Transfer",
-      "summary": "Use the morning jeep and keep the afternoon free.",
-      "detail": "Agree on a 03:30 key handover the night before. Leave bags with the driver for the 06:00–10:00 safari. Safa quotes an Ella drop around 12:15. Agree a price to continue to Bandarawela or arrange another car from Ella. Check in from 14:00, test the desk and take the afternoon by the pool.",
-      "time": "03:30 pickup · 06:00–10:00 safari · aim for the villa around 14:00",
+      "summary": "Afternoon safari on the way inland. Safa has been asked to reserve the quoted package.",
+      "detail": "Settle at Liya by 10:30. Leave at 11:00 by private car. Keep valuables with you and lock both bags in the car with the driver waiting. Switch at Palatupana to a private jeep for Block 1, 14:00–18:00. Continue to Tina, arrange the last stretch if necessary and test the desk, room signal and mobile backup.",
+      "time": "11:00 pickup · 14:00–18:00 safari · aim for Tina 20:00–21:00",
       "work": "Weekend / no planned work block",
-      "risk": "Confirm the extra leg before leaving. The quoted package ends in Ella.",
+      "risk": "Confirm final pickup and drop. Notify Tina if delayed. Check-in closes at midnight. Keep the agreed cash ready. If the park closes, confirm the alternative with Safa or cancel without charge.",
       "activities": [
         "yala"
       ],
       "links": [
         {
-          "label": "Yala schedules",
+          "label": "Safa itinerary",
           "url": "https://safa.lk/transfers/ahangama-yala-ella"
+        },
+        {
+          "label": "Arrival at Tina",
+          "url": "#hotel-base-ella"
         }
       ],
-      "singleStay": {
-        "title": "Liya Beach → Yala → Ella",
-        "summary": "Choose the morning safari while evening hotel access is uncertain.",
-        "detail": "Settle at Liya the evening before. Arrange the 03:30 key return, keep the bags with the driver and take the 06:00–10:00 jeep. The published arrival in Ella is around 12:15. Have lunch and check in. Test the desk, Wi-Fi and mobile backup.",
-        "time": "03:30 pickup · 06:00–10:00 Yala · Ella around 12:15",
-        "risk": "Confirm keys and pickup with Liya and the driver. If pre-dawn pickup fails, agree on late check-in beyond 21:00 before switching to the 11:00 car and afternoon safari."
-      },
       "open": true
     },
     {
@@ -1818,155 +1557,137 @@
       "isoDate": "2026-12-28",
       "weekday": "Monday",
       "baseId": "ella",
-      "overnight": "Samanpaya Luxury Boutique Villa",
-      "title": "Lipton’s Seat from Bandarawela",
+      "overnight": "Tina Nature villa",
+      "title": "Nine Arch Bridge → Little Adam’s Peak",
       "type": "Before work",
-      "summary": "Use the first morning in the hills for the tea ridge.",
-      "detail": "Leave at 05:15 for Dambatenne. Confirm access to the last uphill section and walk a permitted tea trail. Start down by 09:30, stop for tea and keep an hour at the pool after lunch if the road is clear.",
-      "time": "05:15 pickup · 09:30 descent · desk by 14:15",
+      "summary": "Start by Tina and see the bridge before the ridge walk.",
+      "detail": "Ask Tina for the open pedestrian route to the viewpoint. Start at daylight, allow 60–90 minutes for photographs and leave by 07:45 even if the train is late. Continue to the Little Adam’s Peak trailhead by the shortest open path or a short tuk-tuk. Walk the ridge and return around 10:30. Add Flying Ravana only if dry and the queue is short. Lunch near the trailhead, then test a video call at Tina.",
+      "time": "06:15 viewpoint · 08:15 ridge walk · 13:00 back at Tina",
       "work": "14:45–20:45 local",
-      "risk": "Check visibility before leaving. If the ridge is clouded in, swap with Tuesday only if the waterfall route is safe. Confirm the return time and fare.",
+      "risk": "Stay off the tracks and avoid wet exposed slopes. If the ridge is clouded in, try it tomorrow in place of Ella Rock. Arrange a quiet backup desk early if room Wi-Fi fails.",
       "activities": [
-        "lipton"
+        "ninearch",
+        "littleadam",
+        "acres"
       ],
       "links": [
         {
-          "label": "Lipton’s Seat",
-          "url": "https://www.google.com/maps/search/?api=1&query=Liptons+Seat+Haputale"
+          "label": "Tina to viewpoint area",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=6.874503,81.060973&destination=Nine+Arch+Bridge+Viewpoint+Ella"
+        },
+        {
+          "label": "Bridge to trailhead",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Nine+Arch+Bridge+Viewpoint+Ella&destination=Little+Adams+Peak+Trailhead+Ella"
+        },
+        {
+          "label": "Flying Ravana",
+          "url": "https://www.flyingravana.com/"
         }
-      ],
-      "singleStay": {
-        "title": "Lipton’s Seat from Ella",
-        "summary": "Allow a longer drive from town for the tea ridge.",
-        "detail": "Ask for a 05:00 car to Dambatenne and confirm the last uphill stretch. Walk a short permitted section through the tea hills. Leave the viewpoint by 09:30, have lunch and head back for a 14:15 desk check. If the ridge is clouded in, take a slower morning in town.",
-        "time": "05:00 pickup · 09:30 downhill · desk by 14:15"
-      }
+      ]
     },
     {
       "date": "29 Dec",
       "isoDate": "2026-12-29",
       "weekday": "Tuesday",
       "baseId": "ella",
-      "overnight": "Samanpaya Luxury Boutique Villa",
-      "title": "Upper Diyaluma or a slow pool morning",
+      "overnight": "Tina Nature villa",
+      "title": "Ella Rock from Kithal Ella",
       "type": "Before work",
-      "summary": "Allow for the drive back before work.",
-      "detail": "Ask the driver and guide whether a 05:45 start from Bandarawela leaves time for a short, dry approach. Be in the car by 10:30. If conditions are poor, use the villa pool and spend the morning in town. Arrange early checkout for tomorrow.",
-      "time": "05:45 departure · 10:30 return car · desk by 14:15",
+      "summary": "Use the second morning near Ella for the longest hike.",
+      "detail": "Prearrange a guide, a road approach without railway walking and a return pickup. Leave Tina at 05:45 and start in daylight around 06:15. Turn around by 08:45. Finish by 11:00 and head back for lunch. Keep the afternoon free of transfers.",
+      "time": "05:45 car · 06:15–11:00 hike · 13:00 at Tina",
       "work": "14:45–20:45 local",
-      "risk": "Check the guide, access and weather before setting out. Stay away from pools and cliff edges. Rest at the hotel if conditions are poor.",
+      "risk": "If there is rain or the route is unclear, skip the climb. Recover a missed bridge or Little Adam’s Peak visit if safe. Otherwise relax at Tina.",
       "activities": [
-        "diyaluma"
+        "ellarock"
       ],
       "links": [
         {
-          "label": "Upper falls area",
-          "url": "https://www.google.com/maps/search/?api=1&query=Upper%20Diyaluma%20Falls%20Poonagala%20Sri%20Lanka"
+          "label": "Road to Kithal Ella",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=6.874503,81.060973&destination=Kithal+Ella+Sri+Lanka"
         }
-      ],
-      "singleStay": {
-        "title": "Upper Diyaluma from Ella if dry",
-        "detail": "From Ella allow up to two hours each way. Confirm a 05:30 pickup and a guide at the upper trailhead. Keep the walk short and be in the car by 10:30. Skip if wet or the return is uncertain. A second Ravana swim from 08:00 to 11:00 can replace the falls in poor trail conditions if the pool is open and the rate works.",
-        "time": "05:30 departure · 10:30 return car · desk by 14:15"
-      }
+      ]
     },
     {
       "date": "30 Dec",
       "isoDate": "2026-12-30",
       "weekday": "Wednesday",
-      "baseId": "ella",
-      "overnight": "Ella Tea Heaven Resort",
-      "title": "Bandarawela → Ella → Ravana pool",
-      "type": "Before work",
-      "summary": "Move once, before the party day. Keep these keys until 2 January.",
-      "detail": "Arrange a 06:15 departure and secure luggage storage in Ella. With an agreed drop and a reserved bed, swim at Ravana from 08:00 to 11:00. Have lunch and check the party pickup point. Otherwise take a slower transfer and skip the swim. Tea Heaven lists check-in from 14:00 to 18:00. Arrange a usable desk from 13:30.",
-      "time": "06:15 car for the optional swim · 13:30 workspace · 14:45–20:45 calls",
+      "baseId": "verde",
+      "overnight": "Villa Verde Ella",
+      "title": "Tina → Villa Verde with luggage",
+      "type": "Transfer",
+      "summary": "Finish the short stay and test the new workspace well before calls.",
+      "detail": "Breakfast and a last swim at Tina. Pack by 09:45, settle the room and meet the requested 10:15 driver. Check out by 10:30. Arrange the jeep handover and take both bags to Villa Verde. Confirm the return plan for tomorrow. Get a desk by 13:00 and test Wi-Fi, upload, ping, power and mobile backup.",
+      "time": "10:15 pickup requested · 13:00 desk target · 14:00 standard check-in",
       "work": "14:45–20:45 local",
-      "risk": "Confirm the ride, luggage, desk and a backup connection first. No swim is reserved. The daytime ticket is separate. Check gate access after midnight.",
-      "activities": [
-        "ravana-morning",
-        "ravanafalls"
-      ],
+      "risk": "The room may open only 45 minutes before calls. Agree on a quiet workspace and backup signal before leaving Tina. Do not rely on early room access.",
+      "activities": [],
       "links": [
         {
-          "label": "Daytime calendar",
-          "url": "https://bookings.ravanapoolclub.com/"
+          "label": "Hotel to hotel",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=6.874503,81.060973&destination=6.85515,81.079646"
         },
         {
-          "label": "Published full-day rate",
-          "url": "https://www.ravanapoolclub.com/packages/main-pool-lounge-full-day"
+          "label": "Villa Verde details",
+          "url": "#hotel-base-verde"
         }
       ],
-      "singleStay": {
-        "title": "Ravana pool morning or Ravana Falls",
-        "summary": "An optional swim and a daytime check of the party pickup point.",
-        "detail": "Aim for 08:00–11:00 at Ravana. The full-day package may be better value if available. Check the final price and credit for two before paying. Have lunch, verify the party pickup point, then return to the desk by 14:15. Use Ravana Falls as a backup.",
-        "time": "Morning swim · lunch near town · desk by 14:15",
-        "risk": "Confirm the exact bed, hours, inclusions, payment and rain terms. Tick the swim in Experiences if you decide to buy it."
-      },
-      "open": true,
       "alsoBeforeWork": true
     },
     {
       "date": "31 Dec",
       "isoDate": "2026-12-31",
       "weekday": "Thursday",
-      "baseId": "ella",
-      "overnight": "Ella Tea Heaven Resort",
-      "title": "Little Adam’s Peak → Nine Arch Bridge → Lost Horizon",
+      "baseId": "verde",
+      "overnight": "Villa Verde Ella",
+      "title": "Villa Verde → Lost Horizon at Ravana",
       "type": "After work",
-      "summary": "Two nearby landmarks before work, then the countdown in Ella.",
-      "detail": "Start at 05:50. Return from the ridge by 08:00, then use an Ella-side viewpoint over Nine Arch Bridge by 09:00. Check for the morning train locally. Leave by 10:30 even if it runs late. If open, have an early terrace lunch at 98 Acres. Return by 13:30, rest, then work from 14:45. Arrange a 00:45 ride home with a 01:30 fallback.",
-      "time": "05:50 pickup · 09:00 bridge · 13:30 return · 19:00 work finish for 20:00 entry",
-      "work": "Target 19:00 local finish (14:30 CET) or 16:00 for sunset",
-      "risk": "Skip the ridge in bad weather and stay off railway tracks. The last arrival shown at the earlier checkout was 20:00 with 15 minutes of grace. Aim to finish by 19:00 local (14:30 CET) for that slot or by 16:00 (11:30 CET) for sunset. A normal 20:45 finish works only with written permission for both guests to arrive at 21:15–21:30. Recheck the slot before paying.",
+      "summary": "Keep the morning local and allow the full workday. Entry and transport still need confirmation.",
+      "detail": "Breakfast, mountain views by the pool and an easy morning at Villa Verde. Reconfirm both rides, door policy and hotel access before lunch. Arrange dinner and pack before calls. Leave at 20:45 only if the club accepts late arrivals. Aim for 21:15–21:30. Meet the driver at the agreed pin after midnight.",
+      "time": "14:45–20:45 work · 21:15–21:30 requested arrival · 00:45 return pickup",
+      "work": "14:45–20:45 local",
+      "risk": "An online 20:00 booking can lapse at 20:15. Get the time in writing. Save the driver, backup number and pin offline. Keep the 01:30 fallback by agreement only.",
       "activities": [
-        "littleadam",
-        "ninearch",
-        "acres",
         "nye"
       ],
       "links": [
         {
-          "label": "Ridge to bridge",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=Little+Adams+Peak+Ella&destination=Nine+Arch+Bridge+Viewpoint+Ella"
+          "label": "Entry and return",
+          "url": "#new-year"
         },
         {
-          "label": "Official event calendar",
-          "url": "https://book.ravanapoolclub.com/"
+          "label": "Villa Verde to Ravana",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=6.85515,81.079646&destination=Ravana+Pool+Club+Ella"
         }
       ],
-      "singleStay": {},
-      "alsoBeforeWork": true,
-      "open": true
+      "alsoBeforeWork": true
     },
     {
       "date": "1 Jan",
       "isoDate": "2027-01-01",
       "weekday": "Friday",
-      "baseId": "ella",
-      "overnight": "Ella Tea Heaven Resort",
-      "title": "Slow New Year morning and train check",
+      "baseId": "verde",
+      "overnight": "Villa Verde Ella",
+      "title": "Pool morning and departure checks",
       "type": "Before work",
-      "summary": "Choose Saturday’s train before packing.",
-      "detail": "Sleep in. If the roads are clear and you feel rested, take a short trip to the roadside view of Ravana Falls. Verify both Demodara trains, the guide and secure bag storage. Confirm the afternoon service only with a dry trail, a timed pickup, a road fallback and evening hotel check-in. Settle the bill before bed.",
-      "time": "Sleep in · confirm rail and driver by 13:30 · desk by 14:30",
+      "summary": "Rest at Villa Verde after the late return.",
+      "detail": "Leave the morning unscheduled. Recheck rail service, luggage, station pickup and the Nanu Oya taxi. Arrange early checkout, settle the cash bill and pack before work. Only consider a short Ravana Falls roadside stop if rested, dry and the return is guaranteed.",
+      "time": "Late breakfast · travel checks by 12:00 · desk by 14:15",
       "work": "14:45–20:45 local",
-      "risk": "Arrange the Nanu Oya taxi, dinner and the early Horton Plains car in advance.",
+      "risk": "A rough last lane can slow pickup. Confirm the jeep and a direct car fallback today. Carry enough cash before the holiday.",
       "activities": [
         "ravanafalls"
       ],
       "links": [
         {
-          "label": "Check Sri Lanka Railways",
+          "label": "Rail reservations",
           "url": "https://seatreservation.railway.gov.lk/mtktwebslr/"
         },
         {
-          "label": "Demodara departures",
-          "url": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya"
+          "label": "Transfer notes",
+          "url": "#transport"
         }
-      ],
-      "singleStay": {}
+      ]
     },
     {
       "date": "2 Jan",
@@ -1974,15 +1695,14 @@
       "weekday": "Saturday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya / Lake Gregory",
-      "title": "Ella Rock → scenic train to Nanu Oya",
+      "title": "Villa Verde → Demodara → Nanu Oya",
       "type": "Transfer",
-      "summary": "Hike locally before the afternoon train, or leave on the morning service for more rest before Horton Plains.",
-      "detail": "Arrange early checkout and secure luggage storage. Meet a guide at a permitted Kithalella approach for a 06:15 daylight start. Turn around by 08:45 and finish by 11:00. Collect bags, have lunch and reach Demodara by 14:30 for the scheduled 15:37–18:16 train over Nine Arch Bridge. Allow 20–40 minutes for the Nanu Oya taxi.",
-      "time": "06:15 hike · 14:30 station · 15:37–18:16 train · hotel around 19:00",
+      "summary": "Take the morning train over Nine Arch Bridge if operating. Rest before Horton Plains.",
+      "detail": "Agree early checkout and a pickup allowing for the jeep transfer. Aim for Demodara by 08:45 for the listed 09:37 departure. Cross the bridge before Ella and continue to Nanu Oya. Allow 20–40 minutes for the taxi to Nuwara Eliya. Check in, confirm the next morning’s driver and arrange breakfast to go.",
+      "time": "08:45 station target · 09:37–12:16 provisional rail · afternoon check-in",
       "work": "Weekend / no planned work block",
-      "risk": "Avoid the tracks. If the trail is wet, the party took its toll or the afternoon service looks uncertain, skip the hike and take the 09:37 train. If delayed on the day, use the direct car.",
+      "risk": "Service and seats are unconfirmed. Boarding at Ella skips the bridge crossing. Use a direct car if service fails or the station transfer runs late. Reconfirm the exact boarding station with the driver before the early departure.",
       "activities": [
-        "ellarock",
         "hill-train"
       ],
       "links": [
@@ -2348,13 +2068,13 @@
       "name": "Ella Fit Forward Gym",
       "baseId": "ella",
       "location": "Kithal Ella",
-      "travel": "Confirm the route once the hotel is selected",
-      "distanceLabel": "Depends on the chosen room",
+      "travel": "Use the Tina stay if a visit fits. Arrange both ways in advance.",
+      "distanceLabel": "Confirm the road route from Tina",
       "roadKm": 0,
       "costPLN": 0,
       "costLabel": "Day pass unverified",
       "equipment": "Ask for current free weights, bench and rack photos before buying several visits.",
-      "caveat": "Check holiday hours. Allow time for a short training session on 30 December or on 1 January if rested.",
+      "caveat": "Confirm hours and equipment. Skip a separate gym trip on the transfer and party days.",
       "source": "https://www.google.com/maps/search/?api=1&query=Ella+Fit+Forward+Gym",
       "destination": true
     },
@@ -2414,14 +2134,14 @@
       "destination": false
     }
   ],
-  "hotelIntro": "One room for two. Target 300–500 zł a night, up to 650 zł for a clear upgrade. Only Liya Beach is booked. Select a room to update the budget and route.",
-  "hotelNotes": "The Ella budget assumes 500 zł per night. Compare the exact room and final price for two, including holiday supplements. Check the cancellation cutoff in local time.",
+  "hotelIntro": "One double for two. Liya Beach and both Ella hotels are booked through the morning of 2 January. For later dates aim for 300–500 zł a night, up to 650 zł for an exceptional room.",
+  "hotelNotes": "Two confirmed Deluxe Doubles in Ella, each for three nights with breakfast. The total is 2,344 zł, about 391 zł a night. Verify calls at the actual desk, including upload, download, latency, mobile signal and backup power. Property photos do not guarantee a room view.",
   "transport": {
-    "intro": "31 nights. Combine Yala with the drive inland on 27 December. The split adds a ride to Bandarawela and a return to Ella on 30 December. Check the quoted drop and confirm a fare before buying.",
+    "intro": "Use the confirmed airport sedan. Safa has been asked to combine the inland transfer and Yala. One hotel move in Ella on 30 December needs a car and a final approach arranged by Villa Verde.",
     "trainTitle": "2 January · Demodara → Ella → Nanu Oya",
-    "trainDetail": "Check both services on 1 January. For a dry Ella Rock morning, finish the hike by 11:00 and reach Demodara by 14:30 for 1006SPL at 15:37–18:16. Expect the last part of the ride near dusk. If the hike or late train is uncertain, go directly to Demodara by 08:45 for 1016SPL at 09:37–12:16. Confirm luggage, tickets and the 20–40 minute taxi from Nanu Oya. Keep a direct car available if delayed.",
+    "trainDetail": "Agree early checkout and a pickup allowing for the jeep transfer. Aim for Demodara by 08:45 for the listed 09:37 departure. Cross the bridge before Ella and continue to Nanu Oya. Allow 20–40 minutes for the taxi to Nuwara Eliya. Check in, confirm the next morning’s driver and arrange breakfast to go.",
     "trainStatus": "The government confirmed Badulla–Nanu Oya services resumed in June 2026. Parliament’s 4 December update targets restoration of normal through Badulla services for 15 January 2027; that is a target, not a confirmed early-January through timetable. Recheck the shorter section and weather shortly before travelling.",
-    "bridgeNote": "Demodara boarding adds the Nine Arch Bridge crossing before Ella. If luggage or road conditions make that difficult, board at Ella and keep the scenic highland section. The 31 December viewpoint visit gives a separate photograph of the train from outside.",
+    "bridgeNote": "Demodara boarding adds the bridge crossing before Ella. The viewpoint on 28 December gives an outside view even if the rail plan changes.",
     "sources": [
       {
         "label": "Official reservations / current timetable",
@@ -2501,32 +2221,41 @@
         "date": "20 Dec · Sun",
         "leg": "CMB → Liya Beach, Kathaluwa",
         "mode": "Private car",
-        "distance": "~165–170 km via expressway",
+        "distance": "About 160 km including expressway",
         "time": "13:45 landing · 2½–3 h on the road after airport exit",
-        "work": "Get the name board and driver contact in advance. Message the driver if delayed, within 90 minutes of landing. Liya check-in closes at 22:00."
+        "work": "Fabloos confirmed a private sedan for two, flight tracking, waiting, tolls and a short People’s Bank ATM stop. Meet the name board after customs. Pay LKR 19,500 cash to the driver at Liya."
       },
       {
         "date": "27 Dec · Sun",
-        "leg": "Liya Beach → Yala → Ella → Bandarawela",
-        "mode": "Transfer safari and onward car",
-        "distance": "About 132 km to the Palatupana gate plus the jeep drive and onward car to Ella.",
-        "time": "03:30 pickup · 06:00–10:00 safari · Ella around 12:15 · villa from 14:00",
-        "work": "Confirm the Bandarawela supplement. Return to Ella on 30 December before work. The extra 150 zł is an allowance for both rides.",
-        "baseId": "ella",
-        "singleStay": {
-          "leg": "Liya Beach → Yala safari → Ella",
-          "mode": "Car or van + safari jeep + onward car",
-          "time": "03:30 pickup → 06:00–10:00 jeep → Ella around 12:15",
-          "work": "Confirm hotel access and the exact drop. Use the afternoon option only with a written plan for a delayed evening arrival."
-        }
+        "leg": "Liya → Yala → Tina",
+        "mode": "Private car and jeep",
+        "distance": "Palatupana · Yala Block 1",
+        "time": "11:00 pickup · 14:00–18:00 safari · aim for Tina 20:00–21:00",
+        "work": "Safa’s US$294.86 offer for two accepted by email. Await written confirmation of the car, jeep, driver and final drop. Pay cash in USD, EUR or LKR when the safari starts. Free cancellation until 24 hours before pickup, about 11:00 on 26 December."
+      },
+      {
+        "date": "30 Dec · Wed",
+        "leg": "Tina → Villa Verde",
+        "mode": "Hotel transfer requested",
+        "distance": "3rd to 7th Mile Post",
+        "time": "10:15 pickup requested · 13:00 desk target · 14:00 standard check-in",
+        "work": "The room may open only 45 minutes before calls. Agree on a quiet workspace and backup signal before leaving Tina. Do not rely on early room access."
+      },
+      {
+        "date": "31 Dec → 1 Jan",
+        "leg": "Villa Verde ↔ Ravana",
+        "mode": "Driver and jeep requested",
+        "distance": "Confirm the last lane both ways",
+        "time": "Leave 20:45 · return pickup 00:45 or 01:30 by agreement",
+        "work": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving."
       },
       {
         "date": "2 Jan · Sat",
-        "leg": "Ella → Demodara → Nanu Oya → Nuwara Eliya",
-        "mode": "Car, train and station taxi",
-        "distance": "2 h 39 min by train plus taxis at both ends. Agree on secure luggage storage for the hike.",
-        "time": "After Ella Rock 15:37–18:16 · direct 09:37–12:16",
-        "work": "Confirm the service, driver, luggage and hotel arrival on 1 January. If already on the road and running late, drive directly to the hotel."
+        "leg": "Villa Verde → Demodara → Nanu Oya → Nuwara Eliya",
+        "mode": "Jeep, station transfer, train and taxi",
+        "distance": "2 h 39 min scheduled rail plus road legs",
+        "time": "08:45 station target · 09:37–12:16 provisional rail · afternoon check-in",
+        "work": "Service and seats are unconfirmed. Boarding at Ella skips the bridge crossing. Use a direct car if service fails or the station transfer runs late."
       },
       {
         "date": "8 Jan · Fri",
@@ -2564,27 +2293,27 @@
     "decisions": [
       {
         "title": "Airport to Liya Beach",
-        "verdict": "Requested · confirmation pending",
-        "detail": "Sedan requested for two at up to LKR 19,500 total, cash at Liya Beach. Includes the expressway, parking, fuel and flight tracking. Awaiting written confirmation of the car, price and pickup time. Keep the driver updated within 90 minutes of landing. If unavailable, Ahangama Tours Taxi lists sedans from LKR 19,500. Avoid duplicate reservations.",
+        "verdict": "Confirmed",
+        "detail": "Fabloos confirmed a private sedan for two, flight tracking, waiting, tolls and a short People’s Bank ATM stop. Meet the name board after customs. Pay LKR 19,500 cash to the driver at Liya.",
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/"
       },
       {
         "title": "Yala on the way inland",
-        "verdict": "Morning published · afternoon quoted · neither booked",
-        "detail": "Safa lists US$294.86 for two to Ella for either time. The afternoon quote includes the connecting car, private jeep, four hours in Block I, entry, taxes, water, tolls and up to three bags. Passara Road and Waterfall Road were included. Cash at safari start, free cancellation until 24 hours before pickup. Reconfirm the morning schedule and the chosen hotel drop.",
+        "verdict": "Acceptance sent · awaiting Safa",
+        "detail": "Settle at Liya by 10:30. Leave at 11:00 by private car. Keep valuables with you and lock both bags in the car with the driver waiting. Switch at Palatupana to a private jeep for Block 1, 14:00–18:00. Continue to Tina, arrange the last stretch if necessary and test the desk, room signal and mobile backup. Includes entry for two foreign adults, jeep, car, tolls, water and taxes. Confirm the last turn with Tina.",
         "url": "https://safa.lk/transfers/ahangama-yala-ella"
       },
       {
-        "title": "Safari price comparison",
-        "verdict": "Save US$29 with a shorter safari or US$69 by sharing the transfer",
-        "detail": "Ajith’s three-hour drive and town drop-off work out to about US$266 private, US$226 with private jeep and shared shuttle or US$146 sharing both. Two US$30 fares plus about US$43 each for entry, then US$120, US$80 or zero extra. Ask for the final fare from Kathaluwa. Another private calculator totalled LKR 102,200 with the right endpoints, above Safa’s LKR 98,483.",
-        "url": "https://yalawild.com/tangalle-yalasafari-ella"
+        "title": "Villa Verde access",
+        "verdict": "Transfer and jeep requested",
+        "detail": "The hotel was asked to collect both guests and luggage at Tina at 10:15, provide a desk by 13:00 and arrange the final lane. Get the fare, driver and meeting pin in writing.",
+        "url": "https://villaverde.lk/"
       },
       {
-        "title": "If pre-dawn pickup fails",
-        "verdict": "Evening access required",
-        "detail": "The 11:00 car and 14:00–18:00 safari reach Ella around 20:00–21:00. Allow for delays. Confirm a later check-in in writing before using this option.",
-        "url": "https://safa.lk/transfers/ahangama-yala-ella"
+        "title": "Lost Horizon",
+        "verdict": "Awaiting late entry and round trip",
+        "detail": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving.",
+        "url": "https://book.ravanapoolclub.com/"
       },
       {
         "title": "Castlereagh / Dickoya",
@@ -2699,196 +2428,16 @@
       "url": "https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html"
     },
     {
-      "name": "Scenic View · balcony doubles",
-      "dates": "27 Dec–2 Jan · US$268 or US$348",
-      "result": "Comfort and Deluxe for six nights. Full refund before 18:00 local time on 26 December on the offers checked. Verify the cheaper room’s AC and bed. The advertised 100+ Mbps lacks an in-room upload test.",
-      "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
+      "name": "Tina Nature villa",
+      "dates": "27–30 Dec · confirmed",
+      "result": "US$348 total · 1,444 zł. Free cancellation through 25 Dec at 23:59 local, then US$116. The confirmation lists free Wi-Fi in public areas only. Ask for the in-room test and a quiet fallback desk before the first call.",
+      "url": "https://www.booking.com/hotel/lk/tina-nature-villa.html"
     },
     {
-      "name": "Bethel Ella · King",
-      "dates": "27 Dec–2 Jan · 1,628 zł",
-      "result": "The property has strong reviews on Booking.com. This particular Airbnb listing still has no reviews. Check whether the room looks over the mountains or the garden. A dedicated workspace is listed. Wi-Fi upload, desk height, call noise and backup power are unverified.",
-      "url": "https://www.airbnb.com/rooms/1706979216257124179?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
-    },
-    {
-      "name": "Ella Mandakini · Super King",
-      "dates": "27 Dec–2 Jan · 2,772 zł",
-      "result": "Green outlook from the room and a pool on site. A mountain panorama and an infinity edge remain unverified. Ask for the exact room view before paying the premium. The unreviewed Airbnb listing describes high-speed Wi-Fi. Ask for a room test during call hours, a desk photo and the power backup plan.",
-      "url": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
-    },
-    {
-      "name": "49 Ella · Deluxe Triple",
-      "dates": "27 Dec–2 Jan · US$326",
-      "result": "Mountain balcony, queen and single. About 4.1 km or 15 min to Ravana. Advertised 250+ Mbps needs an actual upload test. Check noise and housekeeping given mixed reviews. Cash payment. Check-in listed until 23:30.",
-      "url": "https://ie.hotels.com/ho4078799136/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
-    },
-    {
-      "name": "Misty Villas · family balcony",
-      "dates": "27 Dec–2 Jan · 1,655 zł",
-      "result": "About 4.2 km or 15 min to Ravana. The Airbnb summary indicated a shared bathroom. Confirm a private bathroom, locking door and room internet before considering either rate.",
-      "url": "https://www.airbnb.com/rooms/791853066196069878?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
-    },
-    {
-      "name": "Ella Crest by Aloft",
-      "dates": "27 Dec–2 Jan · 2,166 zł",
-      "result": "The hotel is established. The exact Airbnb listing has no reviews. Guests have reported connection problems and requests for additional Wi-Fi codes. Check the room category, access, signal and noise before choosing this for work.",
-      "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
-    },
-    {
-      "name": "Dolape Villa",
-      "dates": "27 Dec–2 Jan · US$529",
-      "result": "Mountain-view balcony suite with private hot tub, king bed and breakfast, about 2,204 zł. Free cancellation before 26 December. The 30 min drive to town puts it outside the target. The cheaper US$470 offer is a triple.",
-      "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2"
-    },
-    {
-      "name": "Ella Deck Resort",
-      "dates": "27 Dec–2 Jan · about 2,286 zł",
-      "result": "The 50 m² Triple Room with mountain balcony showed 381 zł per night with taxes. Free cancellation before 27 December. Two Agoda records have different addresses. The 9 min drive is for the No. 16 map pin. Verify the address before relying on it.",
-      "url": "https://www.agoda.com/hotel-budget-1st/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=6"
-    },
-    {
-      "name": "Romance Valley",
-      "dates": "27 Dec–2 Jan · US$1,235",
-      "result": "Clouds, a mountain-view king suite with breakfast. Free cancellation before 24 December. About 5,146 zł and 73 min to Ella town from Beragala. Too far for a late return.",
-      "url": "https://ie.hotels.com/ho1126575232/romance-valley-haputhale-sri-lanka/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2&selectedRoomType=221444903&selectedRatePlan=296182258"
-    },
-    {
-      "name": "Ella Tea Heaven Resort",
-      "dates": "30 Dec–2 Jan · 1,062 zł",
-      "result": "Deluxe Double with Balcony, 34 m², king bed, private bathroom, air conditioning and mountain view. Taxes included. Pay on arrival, free cancellation before 29 December. Breakfast raises the rate to 443 zł per night. The full six-night search showed no room.",
-      "url": "https://www.agoda.com/ella-tea-heaven-villa/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-30&currencyCode=PLN&los=3"
-    },
-    {
-      "name": "Samanpaya Luxury Boutique Villa",
-      "dates": "27–30 Dec · 2,019 zł",
-      "result": "Standard King, 16 m², one queen bed and a garden view. Breakfast and taxes included. Pay at the hotel. Cancelling costs 84% of the stay, about 1,696 zł. Direct quote requested for the Premier suites.",
-      "url": "https://www.agoda.com/samanpaya-luxury-boutique-villa/hotel/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=3"
-    },
-    {
-      "name": "Lipton View Villa",
-      "dates": "27–30 Dec · 402 zł",
-      "result": "Double Room with Mountain View, one king bed, breakfast included and free cancellation before 27 December. Verify private bathroom and reliable room internet before considering.",
-      "url": "https://www.agoda.com/lipton-view-villa/hotel/all/bandarawela-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=3"
-    },
-    {
-      "name": "Serenite · Airbnb twin room",
-      "dates": "27 Dec–2 Jan or 30 Dec–2 Jan",
-      "url": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-      "result": "4,211 zł or 2,106 zł for two. Separate beds. No uninterrupted pool view verified. Enquiry sent for a double."
-    },
-    {
-      "name": "Elevate Ella",
-      "dates": "27–30 Dec and 30 Dec–2 Jan",
-      "result": "Both the Standard and Deluxe rates were marked sold out on the direct calendar. Asked about cancellations.",
-      "url": "https://letsbook.me/booking/elevateellaresortandspa?checkin=2026-12-30&checkout=2027-01-02&adults=2&children=0"
-    },
-    {
-      "name": "Newburgh Ella",
-      "dates": "30 Dec–2 Jan",
-      "result": "All categories under the non-resident winter offer were unavailable.",
-      "url": "https://www.brownshotels.com/newburghella/offers/non-resident-offers/winter-offer-non-resident/"
-    },
-    {
-      "name": "Tip Top Ella",
-      "dates": "27 Dec–2 Jan or 30 Dec–2 Jan",
-      "result": "No six-night inventory on Agoda. Asked for a direct quote with views of Nine Arch Bridge and access to the rooftop pool.",
-      "url": "https://tiptopella.lk/"
-    },
-    {
-      "name": "Te Dalu Resort & Spa",
-      "dates": "27–30 Dec and 30 Dec–2 Jan",
-      "result": "Modern mountain-view rooms and heated infinity pool. Agoda showed sold out for both three-night blocks on 17 December. Requested direct prices and cancellations. No confirmed offer. Also sold out on Agoda for 3–6 January.",
-      "url": "https://www.agoda.com/en-ie/te-dalu-resort-spa/hotel/ella-lk.html?checkIn=2026-12-27&los=3&rooms=1&adults=2&children=0&currencyCode=PLN"
-    },
-    {
-      "name": "Wishing Tree Boutique Resort, Haputale",
-      "dates": "27–30 Dec",
-      "result": "Modern rooms with panoramic balconies and heated infinity pool. Hotels.com showed no rooms for these dates on 17 December. Requested a direct quote. A separate stay would move the Ella hikes and require revised transfers.",
-      "url": "https://www.hotels.com/ho4002783424/?chkin=2026-12-27&chkout=2026-12-30&rm1=a2"
-    },
-    {
-      "name": "Walaa Kulu",
-      "result": "Glass walls and a heated infinity edge overlooking the mountains. The property also sells whole-villa stays. Only consider a single suite or a two-person offer within budget. Check the return journey from the club. Quote pending.",
-      "url": "https://www.walaakulu.com/facilities/",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "The Pinnacle Ella",
-      "result": "Waterfall Road. The hotel gallery shows the pool looking straight down the valley. Request a high floor with the same view from bed, a clear balcony and confirmation that the pool is open. Quote pending.",
-      "url": "https://pinnacleella.com/gallery/",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "Ella Waterfall View",
-      "result": "Superior Double Room · balcony · mountain view. US$453 for six nights with cancellation before 26 December. Check the local cutoff time.",
-      "url": "https://ie.hotels.com/ho3974756960/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "Mountain Vibe Ella",
-      "result": "Luxury Double Room · patio · mountain view · king. US$175 total, non-refundable. Double-check that all six nights and the Luxury room are still selected.",
-      "url": "https://ie.hotels.com/ho3444130048/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "Hide Ella",
-      "result": "The hotel search showed no room for 27–30 December, 30 December–2 January or 3–6 January. A direct enquiry is pending. Only reconsider with a view guarantee and a full price.",
-      "url": "https://www.hideella.com/booking/",
-      "dates": "27–30 Dec, 30 Dec–2 Jan, 3–6 Jan"
-    },
-    {
-      "name": "98 Acres Resort & Spa",
-      "result": "Direct engine showed no room for all six nights. Agoda displayed 7,476 zł per night for 30 December–2 January. Skip at that price.",
-      "url": "https://www.resort98acres.com/",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "EKHO Ella",
-      "result": "No continuous six-night stay in the direct calendar.",
-      "url": "https://www.ekhohotels.com/ekhoella/",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "Hillcrest Ella",
-      "result": "No continuous six-night stay in the calendar.",
-      "url": "https://www.booking.com/searchresults.html?ss=Hillcrest+Ella&checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "Morning Dew Boutique Hotel",
-      "result": "The direct calendar now shows no rooms for the whole stay. Asked about rooms released by cancellations. An earlier third-party quote was US$3,456.",
-      "url": "https://morningdewboutiquehotel.com/contact",
-      "dates": "27 Dec–2 Jan · six nights"
-    },
-    {
-      "name": "Marino Beach Colombo",
-      "result": "US$432.39 including taxes for three nights. Superior King without an outside view was US$373.44. The partial view adds about 82 zł per night.",
-      "url": "https://reservation.marinobeach.com/?adult=2&arrive=2027-01-17&chain=10237&child=0&currency=USD&depart=2027-01-20&hotel=40812&level=hotel&locale=en-US&productcurrency=USD&rooms=1",
-      "dates": "17–20 Jan · three nights"
-    },
-    {
-      "name": "Su Casa Ella",
-      "dates": "27 Dec–2 Jan · six nights",
-      "result": "Six nights · 1,853 zł including displayed taxes and fees on 17 December. Verify the total and cutoff time zone at checkout. No room held.",
-      "url": "https://www.booking.com/hotel/lk/su-casa-ella.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Different View · Superior King",
-      "dates": "27 Dec–2 Jan",
-      "result": "Unavailable for these dates. Disregard the earlier rate.",
-      "url": "https://www.agoda.com/en-ie/different-view/hotel/all/ella-lk.html?checkIn=2026-12-27&los=6&rooms=1&adults=2&children=0&currencyCode=PLN"
-    },
-    {
-      "name": "MAYURA Ella 360 · Deluxe King Studio",
-      "dates": "27 Dec–2 Jan · six nights",
-      "result": "2,351 zł for two on 16 December. Check the view against the hotel’s Panorama Studio and ask for transport costs.",
-      "url": "https://www.booking.com/hotel/lk/mayura-ella-a-360-nature-retreat.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "MAYURA · location",
-      "dates": "Ella town access",
-      "result": "MakeMyTrip lists Ella Town Centre at 11.5 km. Confirm driving time to the venue and station directly.",
-      "url": "https://www.makemytrip.com/hotels-international/sri_lanka/ella-hotels/mayura_ella_360-details.html"
+      "name": "Villa Verde Ella",
+      "dates": "30 Dec–2 Jan · confirmed",
+      "result": "US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Free in-room Wi-Fi is listed. Speed, desk, mobile backup and power are unverified. A workspace from 13:00 was requested.",
+      "url": "https://www.booking.com/hotel/lk/villa-verde-ella.html"
     },
     {
       "name": "Premier Villa",
@@ -2903,139 +2452,19 @@
       "url": "https://www.brownshotels.com/hotelsigiriya/room/superior-room/"
     },
     {
-      "name": "Ceylon Sliders",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "No room for the full Christmas week in the official calendar.",
-      "url": "https://hotels.cloudbeds.com/reservation/rGpVAx"
-    },
-    {
-      "name": "Naomi Beach Resort",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "No availability on the checked public channel for the full stay.",
-      "url": "https://www.booking.com/hotel/lk/villa-naomi-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "South House Weligama",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "No availability on the checked public channel for the full stay.",
-      "url": "https://www.booking.com/hotel/lk/south-house-weligama.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Peacock Villa",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "No availability on the checked public channel for the full stay.",
-      "url": "https://www.booking.com/hotel/lk/peacock-villa-mirissa-south.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Outpost Weligama",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "Only a shared-bathroom room remained in the official engine; ensuite categories were unavailable. Its coworking may be a separate backup, subject to hours and space.",
-      "url": "https://letsbook.me/booking/outpostweligamabay?checkin=2026-12-20&checkout=2026-12-27&adults=2&children=0"
-    },
-    {
-      "name": "Bayfront Weligama",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "Sea-view balcony and photographed desk, but Wi-Fi guest subscore 5.0/10 and road exposure make this a poor work-led default. Flexible displayed base 2,672 zł excludes 3% city tax; final tax base unverified.",
-      "url": "https://www.booking.com/hotel/lk/bayfront.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Scenic Bay Weligama",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "Available sea-view room, but public search and later member-labelled room prices differed. A usable indoor desk was not established; not a clear upgrade over the current shortlist.",
-      "url": "https://www.booking.com/hotel/lk/scenic-bay-weligama.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Sigiriya Village",
-      "dates": "10–17 Jan · 7 nights",
-      "result": "Even member base price for nonrefundable room was PLN 4838 for 7 nights (PLN 691/night) before excluded VAT and taxes; therefore cannot meet PLN 650 all-in ceiling.",
-      "url": "https://www.booking.com/hotel/lk/sigiriya-village-colombo-1.html?checkin=2027-01-10&checkout=2027-01-17&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Lankapura Heritage",
-      "dates": "10–17 Jan · 7 nights",
-      "result": "Live public Booking page explicitly showed no availability on the exact dates in all seven categories, including Superior King. Attractive rock-view pool and good village access, but not a bookable dated option on this channel.",
-      "url": "https://www.booking.com/hotel/lk/lankapura-homestay-dambulla.html?checkin=2027-01-10&checkout=2027-01-17&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Lion’s Rest",
-      "dates": "20 December 2026 arrival",
-      "result": "Previous 3,731.33 zł seven-night offer withdrawn from the recommendation shortlist: room/style did not meet the revised brief. Breakfast adds no value. Existing enquiry does not constitute a reservation.",
-      "url": "https://lions-rest.com/"
-    },
-    {
-      "name": "Temple Tree · Weligama",
-      "dates": "20 December 2026 arrival",
-      "result": "Previous 14 m² room withdrawn from the shortlist. Its low price does not deliver the requested spacious room or polished beach-resort experience. No breakfast add-on is planned.",
-      "url": "https://www.booking.com/hotel/lk/temple-tree.html"
-    },
-    {
-      "name": "Suite Lanka",
-      "dates": "20 December 2026 arrival",
-      "result": "A 74 m² suite was offered for six nights at US$789.75 total, but inspected traditional furnishings and ground-floor terrace did not match the revised style. No room-only discount was shown.",
-      "url": "https://suitelanka.com/"
-    },
-    {
-      "name": "Golden Pearl · Superior Double",
-      "dates": "20–26 Dec · six nights",
-      "result": "Withdrawn from the first-hotel shortlist: the observed offer covered only six nights, had a garden view and did not meet the revised room brief.",
-      "url": "https://goldenpearl.lk/reservation/"
-    },
-    {
-      "name": "Mandala Beach · Double Sea View",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "3,603 zł displayed including taxes for two; 32 m², ocean balcony and outdoor bath. No indoor desk established; in-room work reliability unverified. Free cancellation shown to 20 December; cash only.",
-      "url": "https://www.booking.com/hotel/lk/mandala-beach-hikkaduwa-hikkaduwa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Sayura · Ocean View Super Deluxe",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "4,334 zł displayed including taxes for two, loyalty rate. 37 m², sea balcony and desk listed; older room finish. Non-refundable.",
-      "url": "https://www.booking.com/hotel/lk/sayura-beach.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "The Blue Water · Deluxe Sea View",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "6,556 zł displayed including taxes for two, room only, loyalty rate: about 937 zł/night. Above the 650 zł ceiling; excluded from the shortlist.",
-      "url": "https://www.booking.com/hotel/lk/the-blue-water.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Avani Kalutara · Superior Ocean View",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "6,685 zł displayed including taxes for two, loyalty rate: about 955 zł/night. Above the ceiling; excluded. A west-coast move would also change the first-week outings.",
-      "url": "https://www.booking.com/hotel/lk/kani-lanka-resort-and-spa.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Sunset Cove · King Room with Balcony",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "Availability found on recheck; displayed total about 4,272 zł. Exact available category has no established size, sea view or desk and Wi-Fi review score 6.3. Excluded as an insufficient room-quality upgrade.",
-      "url": "https://www.booking.com/hotel/lk/sunset-cove.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Lihinya Beach Villa",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "All three categories unavailable on the checked channel. The official site only offers an enquiry form.",
-      "url": "https://www.booking.com/hotel/lk/lihinya-beach-villa-ahangama.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
-    },
-    {
-      "name": "Hikka House",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "Official foreign-visitor booking engine returned no full-week availability.",
-      "url": "https://www.themacollection.com/hikka-house/accommodation/deluxe-double-sea-view/"
-    },
-    {
-      "name": "Garton’s Cape",
-      "dates": "20–27 Dec · 7 nights",
-      "result": "No full-week inventory on Booking or the official engine; the offered shorter stay does not fit the route.",
-      "url": "https://gartonscape.com/booking/"
+      "name": "Marino Beach Colombo",
+      "result": "US$432.39 including taxes for three nights. Superior King without an outside view was US$373.44. The partial view adds about 82 zł per night.",
+      "url": "https://reservation.marinobeach.com/?adult=2&arrive=2027-01-17&chain=10237&child=0&currency=USD&depart=2027-01-20&hotel=40812&level=hotel&locale=en-US&productcurrency=USD&rooms=1",
+      "dates": "17–20 Jan · three nights"
     }
   ],
-  "activitiesNote": "Aim for a tested desk by 14:15 local. Use the tea ridge on 28 December and a dry waterfall outing on 29 December. The 30 December Ravana swim is optional. Remove any skipped outing from the budget. Work starts at 14:45.",
+  "activitiesNote": "Keep 14:15 free for the connection test. Start near Tina on 28 December, hike Ella Rock on 29 December if dry and keep the move and party mornings light. Lipton’s Seat and Diyaluma are alternatives requiring extra driving.",
   "firstStay": {
     "title": "Seven nights at Liya Beach",
     "intro": "20–27 December · Kathaluwa, Ahangama. One beach base through Christmas, then straight to Ella via Yala.",
     "budgetLabel": "Booked for two.",
     "budgetRule": "Deluxe Double Room with Side Sea View · one room, seven nights.",
-    "status": "Check in 14:00–22:00 on 20 December. Regular checkout is 08:00–12:00 on 27 December. The early jeep needs a separate key arrangement.",
+    "status": "Check in 14:00–22:00 on 20 December. Regular checkout is 08:00–12:00 on 27 December. Settle by 10:30 for the 11:00 pickup.",
     "budgetNote": "The hotel is counted once at about 409 zł per night. The actual LKR amount depends on the hotel’s exchange rate on the day. The airport car and onward safari are separate.",
     "hotels": [
       {
@@ -3064,7 +2493,7 @@
           },
           {
             "label": "27 Dec · checkout",
-            "value": "Normal hours 08:00–12:00. A 03:30 departure requires advance agreement. Settle the evening before. For the afternoon jeep settle by 10:30."
+            "value": "08:00–12:00. Settle by 10:30 for the 11:00 safari car."
           },
           {
             "label": "Internet backup",
@@ -3116,7 +2545,7 @@
         "date": "20 Dec",
         "weekday": "Sunday",
         "title": "Sharjah → Colombo → Liya Beach",
-        "detail": "Connect in Sharjah at 06:10 for the 07:50 flight. Land at 13:45. Check both exit dates at immigration, collect bags and find the name board after customs. Contact the driver by 15:15 if on time, even if delayed in the terminal. Use the expressway. Check in and test the connection before dinner."
+        "detail": "Arrive in Sharjah at 06:10 and connect at 07:50. Land in Colombo at 13:45. Verify both exit dates, collect luggage and contact the driver after landing. Fabloos confirmed a private sedan for two, flight tracking, waiting, tolls and a short People’s Bank ATM stop. Meet the name board after customs. Pay LKR 19,500 cash to the driver at Liya. Test the desk and mobile signal on arrival."
       },
       {
         "date": "21 Dec",
@@ -3152,21 +2581,17 @@
         "date": "26 Dec",
         "weekday": "Saturday",
         "title": "Hiriketiya Bay and Blue Beach Island",
-        "detail": "Leave at 06:15. Use a properly licensed and insured tuk-tuk or a driver. Visit Hiriketiya Bay and Nilwella in the order that suits low tide. After lunch start back by 14:00, return the rental, settle with Liya and pack for a pre-dawn pickup. With the afternoon safari you can extend the bay visit until 15:30."
+        "detail": "Leave at 06:15. Use a licensed and insured tuk-tuk or a driver. Visit Hiriketiya Bay and Nilwella in the order that suits low tide. After lunch start back by 14:00, return the rental and pack for Yala. Verify the driver, hotel pin, late access and cash before dinner."
       },
       {
         "date": "27 Dec",
         "weekday": "Sunday",
-        "title": "Liya Beach → Yala → Bandarawela",
-        "detail": "Agree on a 03:30 key handover the night before. Leave bags with the driver for the 06:00–10:00 safari. Safa quotes an Ella drop around 12:15. Agree a price to continue to Bandarawela or arrange another car from Ella. Check in from 14:00, test the desk and take the afternoon by the pool.",
-        "singleStay": {
-          "title": "Liya Beach → Yala → Ella",
-          "detail": "Settle at Liya the evening before. Arrange the 03:30 key return, keep the bags with the driver and take the 06:00–10:00 jeep. The published arrival in Ella is around 12:15. Have lunch and check in. Test the desk, Wi-Fi and mobile backup. Confirm keys and pickup with Liya and the driver. If pre-dawn pickup fails, agree on late check-in beyond 21:00 before switching to the 11:00 car and afternoon safari."
-        },
+        "title": "Liya Beach → Yala → Tina Nature villa",
+        "detail": "Settle at Liya by 10:30. Leave at 11:00 by private car. Keep valuables with you and lock both bags in the car with the driver waiting. Switch at Palatupana to a private jeep for Block 1, 14:00–18:00. Continue to Tina, arrange the last stretch if necessary and test the desk, room signal and mobile backup.",
         "baseId": "ella"
       }
     ],
-    "daysNote": "All rides and experiences remain to be arranged. Recheck sea conditions and holiday opening times.",
+    "daysNote": "Fabloos is confirmed for arrival. Safa has the acceptance for 27 December. Recheck driver details, sea conditions and holiday opening times.",
     "sources": [
       {
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
@@ -3204,7 +2629,7 @@
   ],
   "areaPlan": {
     "title": "The dates that shape the trip",
-    "intro": "Keep Yala on the road inland and sleep in Ella town for the countdown. The two trailhead nights protect Sri Pada. Keep the last room for the evening before the 02:40 flight.",
+    "intro": "After a week on the coast, stop at Yala en route to Tina. Explore Ella from the 3rd Mile Post, then stay at Villa Verde through the countdown. Keep two nights at the Sri Pada trailhead and a room until the final evening in Colombo.",
     "anchors": [
       {
         "date": "24–27 Dec",
@@ -3212,9 +2637,14 @@
         "detail": "Galle Fort on Thursday, Turtle Beach on Friday and the Hiriketiya surf bay on Saturday. Return early, pack and agree the key handover the evening before the safari."
       },
       {
-        "date": "27 Dec–2 Jan",
-        "title": "Pool views and Lost Horizon",
-        "detail": "Use Ella for the tea ridge, waterfalls and Lost Horizon. The hotel is open. Keep the same keys through 2 January and arrange the post-party ride in advance."
+        "date": "27–30 Dec",
+        "title": "Yala, bridge and peaks",
+        "detail": "Use Tina for the two early hikes. The transfer to Villa Verde has its own morning."
+      },
+      {
+        "date": "30 Dec–2 Jan",
+        "title": "Villa Verde and Lost Horizon",
+        "detail": "Leave space for two pool mornings and a late return. Check on the next morning train before 1 January ends."
       },
       {
         "date": "2–3 Jan",
@@ -3238,47 +2668,43 @@
       }
     ],
     "weekdayRule": "10:15–16:15 in Poland is 14:45–20:45 in Sri Lanka. Use the morning for one main outing and lunch. Be at a tested desk by 14:15, or 14:30 on a short local day. Agree earlier access for hotel changes and confirm work permission separately.",
-    "eveningRule": "Normal evenings start at 20:45. On 31 December choose an earlier finish or secure written late entry. Pack before work on 19 January and be ready for the airport at 21:00."
+    "eveningRule": "Finish work at 20:45. On 31 December leave only with late entry and a return driver agreed. Pack before work on 19 January for the 21:00 airport transfer."
   },
   "newYear": {
     "title": "New Year’s Eve in Ella",
-    "intro": "Keep the same hotel for the nights of 30 and 31 December and 1 January. Arrange a driver and confirm late access before buying tickets.",
+    "intro": "Both guests are staying at Villa Verde Ella. Dinner before departure, then the ride to Ravana Pool Club after the final call.",
     "venue": "Ravana Pool Club · 2.5 km from central Ella",
     "event": "Lost Horizon",
-    "status": "Event listed · tickets and rides still open",
-    "experience": "Lost Horizon opens at 17:00. Start with the mountain backdrop in daylight, then stay for the DJs, live performances and midnight fireworks. Confirm outdoor access and the rain plan.",
+    "status": "Late entry and ride requested · awaiting confirmation",
+    "experience": "Lost Horizon opens at 17:00. The evening plan is music, live performances and midnight fireworks. Confirm the wet-weather arrangements.",
     "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
     "photoAlt": "Official Lost Horizon New Year’s Eve event poster from Ravana Pool Club’s 31 December 2026 booking calendar",
     "photoSource": "https://book.ravanapoolclub.com/",
     "photoCredit": "Ravana Pool Club · official event poster",
     "priceTitle": "Two general-admission tickets",
     "price": "LKR 20,000 total · about 250 zł for two",
-    "priceNote": "Select 31 December 2026 → Lost Horizon → Priority Entry → Lost Horizon General Admission × 2. The live form showed LKR 10,000 each. Check the arrival time and final terms. Budget separately for meals and drinks. Seating, swimming and transport are unconfirmed.",
-    "entryTitle": "Finish by 19:00 for a 20:00 arrival",
-    "entryNotice": "The last arrival shown at the earlier checkout was 20:00 with 15 minutes of grace. Aim to finish by 19:00 local (14:30 CET) for that slot or by 16:00 (11:30 CET) for sunset. A normal 20:45 finish works only with written permission for both guests to arrive at 21:15–21:30. Recheck the slot before paying.",
+    "priceNote": "The 19 December order review showed two general admissions at LKR 10,000 each, zero processing fee and one drink per person. No seats included. Treat swimming, meals and transport separately.",
+    "entryTitle": "20:00 online cutoff · work ends at 20:45",
+    "entryNotice": "The form warns of cancellation and loss of deposit after 15 minutes. The team previously indicated tickets could be bought at the door. A place at 21:15–21:30 still needs written confirmation. Avoid paying for the early slot without a valid exception.",
     "facts": [
       {
-        "label": "Timing",
-        "value": "For the opening leave town by 16:15. For the later slot be ready to leave at 19:00. Confirm the car, gate and ticket window before payment."
+        "label": "Before work",
+        "value": "Confirm late tickets, the return pickup point and the hotel gate. Screenshot confirmations and save both driver numbers offline."
       },
       {
-        "label": "Food",
-        "value": "Have dinner arranged separately. Late kitchen service at the venue is not confirmed."
+        "label": "20:45",
+        "value": "Be packed for pickup at the hotel after work. Allow 30–45 minutes as a target only. Confirm the drive time in holiday traffic."
       },
       {
-        "label": "Pool photos",
-        "value": "A separate Ravana morning swim is an option on 30 December. Check the bed, credit and exact slot on the pool calendar."
-      },
-      {
-        "label": "Getting back",
-        "value": "Agree on a landmark with a driver for 00:45 on 1 January, with a 01:30 fallback. Verify after-midnight entry and the last lane at the chosen hotel. Allow extra time for the holiday crowds."
+        "label": "After midnight",
+        "value": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving."
       },
       {
         "label": "Budget",
-        "value": "500 zł extra evening allowance for two is included in selected activities. This is a planning amount for admission and extras, not a quoted all-inclusive package. Ordinary meals and local transport already have their own budget lines."
+        "value": "500 zł for admission and extras for two. The transport allowance covers the ride separately."
       }
     ],
-    "confirmation": "Late entry beyond the published time is still unconfirmed. No tickets, seats or rides are reserved.",
+    "confirmation": "Two general admissions requested for first entry at 21:15–21:30. No tickets issued or payment made. Online entry ends at 20:00 with 15 minutes of grace. Get written late entry or arrange an earlier finish.",
     "sources": [
       {
         "label": "Official ticket calendar",
@@ -3287,36 +2713,24 @@
       {
         "label": "Venue and contact",
         "url": "https://www.ravanapoolclub.com/"
-      },
-      {
-        "label": "Second official calendar",
-        "url": "https://bookings.ravanapoolclub.com/"
       }
     ],
     "fallback": {
-      "title": "Café Chill dinner → One Love dancing",
-      "detail": "If staying in Ella, try a 21:15 Café Chill table and check the One Love programme. KAI Weligama is a separate coast plan. Liya cannot extend through New Year. KAI requires a new coastal room through 3 January, confirmed late entry and a new Yala date. Two tickets list at LKR 40,000 and are non-refundable. Moving Yala to 3 January would displace Horton Plains.",
-      "status": "Regular service advertised. No specific NYE programme or table confirmed.",
+      "title": "If entry or the return trip falls through",
+      "detail": "Only choose 20:00 with an agreed early finish and a confirmed pickup allowing time for traffic. Otherwise check capacity at the door before leaving. If the driver or late gate cannot be secured, arrange dinner at Villa Verde before the kitchen closes.",
+      "status": "No alternate table booked",
       "sources": [
         {
-          "label": "Café Chill hours",
-          "url": "https://www.cafechill.lk/"
-        },
-        {
-          "label": "One Love events",
-          "url": "https://www.cafeonelove.lk/events.php"
-        },
-        {
-          "label": "KAI Weligama · coast only",
-          "url": "https://discoverkai.com/events/nye-pool-party-2026/"
+          "label": "Villa Verde",
+          "url": "https://villaverde.lk/"
         }
       ]
     }
   },
-  "checkDate": "15–17 December 2026",
+  "checkDate": "15–19 December 2026",
   "bookingPlan": {
     "title": "Bookings and next steps",
-    "asOf": "17 December 2026",
+    "asOf": "19 December 2026",
     "confirmed": [
       {
         "label": "19–20 Dec · outbound confirmed",
@@ -3326,11 +2740,32 @@
         "action": "Air Arabia check-in"
       },
       {
+        "label": "20 Dec · airport car confirmed",
+        "title": "Colombo airport → Liya Beach",
+        "detail": "Fabloos confirmed a private sedan for two, flight tracking, waiting, tolls and a short People’s Bank ATM stop. Meet the name board after customs. Pay LKR 19,500 cash to the driver at Liya.",
+        "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
+        "action": "Fabloos transfer"
+      },
+      {
         "label": "20–27 Dec · hotel confirmed",
         "title": "Liya Beach Ahangama",
         "detail": "Seven nights in Kathaluwa. Deluxe Double with Side Sea View. Check in by 22:00 and check out by noon.",
         "url": "#first-hotel",
         "action": "First week at Liya"
+      },
+      {
+        "label": "27–30 Dec · hotel confirmed",
+        "title": "Tina Nature villa",
+        "detail": "Deluxe Double · two adults · breakfast. US$348 total · 1,444 zł. Free cancellation through 25 Dec at 23:59 local, then US$116. Check in 13:00–midnight. Check out by 10:30. Cash or card.",
+        "url": "#hotel-base-ella",
+        "action": "Room, location and work setup"
+      },
+      {
+        "label": "30 Dec–2 Jan · hotel confirmed",
+        "title": "Villa Verde Ella",
+        "detail": "Deluxe Double · garden-view terrace · breakfast. US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Check in 14:00–18:30. Regular checkout 10:00–12:00. Arrange early departure. Cash only.",
+        "url": "#hotel-base-verde",
+        "action": "Room, location and work setup"
       },
       {
         "label": "Both travellers · entry approved",
@@ -3349,39 +2784,39 @@
     ],
     "next": [
       {
-        "when": "First · 20 Dec",
-        "title": "Confirm the requested airport car",
-        "detail": "Sedan requested for two at up to LKR 19,500 total, cash at Liya Beach. Includes the expressway, parking, fuel and flight tracking. Awaiting written confirmation of the car, price and pickup time. Keep the driver updated within 90 minutes of landing.",
-        "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
-        "action": "Fabloos rate and contact"
-      },
-      {
-        "when": "27 Dec–2 Jan · check first",
-        "title": "Compare the two Scenic View doubles",
-        "detail": "The Deluxe with a king and mountain balcony showed US$348 for all six nights. Check the US$268 Comfort room for the same view and AC. Confirm internet, a real desk, check-in after Yala and the return after midnight before paying.",
-        "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-        "action": "Check both refundable rates"
-      },
-      {
-        "when": "Backup · 27 Dec–2 Jan",
-        "title": "Compare the two-hotel split",
-        "detail": "Samanpaya and Tea Heaven together cost 3,081 zł plus extra rides. Verify both rooms and check Samanpaya’s 84% cancellation fee before committing.",
-        "url": "#ella-pools",
-        "action": "Compare the rooms"
-      },
-      {
-        "when": "31 Dec · two tickets",
-        "title": "Choose a workable Ravana entry",
-        "detail": "Two general admissions total LKR 20,000. Finish by 19:00 for a 20:00 slot or by 16:00 for sunset. With a full workday wait for written permission to arrive at 21:15–21:30. Arrange the ride home.",
-        "url": "#new-year",
-        "action": "Tickets and entry times"
-      },
-      {
         "when": "27 Dec · safari",
-        "title": "Match safari and hotel access",
-        "detail": "Confirm hotel access and the exact drop. Use the afternoon option only with a written plan for a delayed evening arrival.",
+        "title": "11:00 Liya → Yala → Tina",
+        "detail": "Safa’s US$294.86 offer for two accepted by email. Await written confirmation of the car, jeep, driver and final drop. Pay cash in USD, EUR or LKR when the safari starts. Free cancellation until 24 hours before pickup, about 11:00 on 26 December.",
         "url": "#transport",
-        "action": "Compare Yala timings"
+        "action": "Safari and transfers"
+      },
+      {
+        "when": "Before 25 & 28 Dec",
+        "title": "Check both desks before cancellation deadlines",
+        "detail": "Tina lists public Wi-Fi only. Villa Verde lists room Wi-Fi and a garden terrace. Both hotels have been asked for work and room details. Verify the desk and evening signal.",
+        "url": "#ella-pools",
+        "action": "See the two stays"
+      },
+      {
+        "when": "30 Dec · 10:15 requested",
+        "title": "Move to Villa Verde",
+        "detail": "The hotel was asked to collect both guests and luggage at Tina at 10:15, provide a desk by 13:00 and arrange the final lane. Get the fare, driver and meeting pin in writing.",
+        "url": "#days",
+        "action": "Transfer day"
+      },
+      {
+        "when": "31 Dec · entry requested",
+        "title": "Lost Horizon at Ravana",
+        "detail": "Two general admissions requested for first entry at 21:15–21:30. No tickets issued or payment made. Online entry ends at 20:00 with 15 minutes of grace. Get written late entry or arrange an earlier finish.",
+        "url": "#new-year",
+        "action": "Entry conditions"
+      },
+      {
+        "when": "31 Dec → 1 Jan · ride requested",
+        "title": "Secure the return to Villa Verde",
+        "detail": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving.",
+        "url": "#new-year",
+        "action": "Ride and fallback"
       },
       {
         "when": "Before travel · check permissions",
@@ -3400,196 +2835,46 @@
     ]
   },
   "poolGuide": {
-    "title": "Ella for six nights · balcony or pool?",
-    "intro": "27 December–2 January · two adults. Start with Scenic View’s Deluxe for its mountain balcony, king bed and AC. The Comfort saves US$80 if the hotel confirms the same features. No hotel has yet demonstrated stable calls from the exact room. Prices checked 17 December. No room held.",
+    "title": "Six nights, two pools and one move",
+    "intro": "Start near the Nine Arch Bridge trails. Move before lunch on 30 December and keep the same keys through New Year’s Eve.",
     "cards": [
       {
-        "name": "Scenic View · Deluxe Double",
-        "tag": "Mountain balcony · 243 zł/night",
-        "detail": "US$348 for two. A 30 m² king room with AC and no hotel pool. Advertised Wi-Fi is 100+ Mbps. Ask to see the desk and a room speed test. Allow 18 min to Ravana before holiday traffic.",
-        "action": "Check all six nights",
-        "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-        "photo": "https://www.scenicviewella.com/img/deluxe-03.jpg",
-        "photoAlt": "Scenic View Deluxe Double with balcony doors and seating by the windows",
-        "photoCredit": "Scenic View · Deluxe Double gallery",
-        "photoSource": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/"
+        "name": "Tina Nature villa",
+        "tag": "27–30 Dec · 1,444 zł",
+        "detail": "Start with the bridge viewpoint and the Little Adam’s Peak trail. Use the second morning for Ella Rock with a guide. The confirmation lists free Wi-Fi in public areas only. Ask for the in-room test and a quiet fallback desk before the first call.",
+        "action": "See room and terms",
+        "url": "#hotel-base-ella",
+        "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/139165924.jpg?k=e2c52041aa9202a354f7d2451e2f2df5adac1c8c529d4f2dc25bba0bdef2c1d1&o=&a=2438770",
+        "photoAlt": "Tina Nature villa · property gallery",
+        "photoCredit": "Booking.com · Tina Nature villa",
+        "photoSource": "https://www.booking.com/hotel/lk/tina-nature-villa.html"
       },
       {
-        "name": "Scenic View · Comfort Double",
-        "tag": "Check the room type · 187 zł/night",
-        "detail": "US$268 for two. Confirm AC, king bed and view in writing. Both Scenic View rates showed a full refund before 18:00 local time on 26 December.",
-        "action": "Check all six nights",
-        "url": "https://au.hotels.com/ho4379447232/scenic-view-ella/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-        "photo": "https://www.scenicviewella.com/img/comfort-01.jpg",
-        "photoAlt": "The hotel’s Mountain View Double, shown for comparison with the Comfort rate",
-        "photoCredit": "Scenic View · basic double for comparison",
-        "photoSource": "https://www.scenicviewella.com/rooms/mountain-view-double/"
-      },
-      {
-        "name": "Ella Mandakini · Super King",
-        "tag": "Pool and hot tub · 462 zł/night",
-        "detail": "About 14 min to Ravana. Request the actual bedroom view and pool video. The listing has no reviews and gives no measured internet speed. Bethel is closer if the party matters most.",
-        "action": "Check all six nights",
-        "url": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-        "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640438146326769301/original/67f1028e-997f-4fc1-96df-09c60564ee03.jpeg?im_w=1680",
-        "photoAlt": "Ella Mandakini Super King listing photo",
-        "photoCredit": "Ella Mandakini · Airbnb listing",
-        "photoSource": "https://www.airbnb.com/rooms/1640438146326769301?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN"
-      },
-      {
-        "name": "Ella Crest by Aloft",
-        "tag": "Wi-Fi concerns · 361 zł/night",
-        "detail": "An outdoor pool and a wooded view from full-height doors. The Airbnb suite has no reviews. Guests elsewhere at the hotel report unreliable Wi-Fi and having to request additional codes. Verify the suite with the hotel and test the connection.",
-        "action": "Check all six nights",
-        "url": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-        "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1540406369004665850/original/b66dbdf7-2b29-463d-840b-26cfca681d10.jpeg?im_w=1680",
-        "photoAlt": "Executive Suite with two large beds, full-height glass and a balcony facing a wooded hillside",
-        "photoSource": "https://www.airbnb.com/rooms/1540406369004665850?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-        "photoCredit": "Ella Crest by Aloft · Airbnb"
-      },
-      {
-        "name": "Dolape Villa",
-        "tag": "Infinity pool · about 367 zł/night",
-        "detail": "Mountain-view balcony suite with private hot tub, king bed and breakfast, about 2,204 zł. Free cancellation before 26 December. The 30 min drive to town puts it outside the target. The cheaper US$470 offer is a triple.",
-        "action": "Check the balcony suite",
-        "url": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-        "photo": "https://images.trvl-media.com/lodging/128000000/127260000/127257400/127257396/32741c66.jpg",
-        "photoAlt": "Infinity edge and hill views at Dolape Villa",
-        "photoSource": "https://ie.hotels.com/ho4073236672/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2",
-        "photoCredit": "Dolape Villa · Hotels.com"
-      },
-      {
-        "name": "Serenite Ella",
-        "tag": "Best balcony view · 702 zł/night",
-        "detail": "The balcony has a clear view of Ella Gap. The available room has two single beds and includes breakfast. The hotel advertises 14 Mbps. Free cancellation before 26 December.",
-        "action": "See the twin room",
-        "url": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-        "photo": "https://a0.muscache.com/im/pictures/hosting/Hosting-1658580288276311076/original/aec8cedd-f863-4624-bb2b-768c3b4a8598.jpeg?im_w=960",
-        "photoAlt": "Ella Gap from the balcony at Serenite",
-        "photoSource": "https://www.airbnb.com/rooms/1658580288276311076?adults=2&check_in=2026-12-27&check_out=2027-01-02&currency=PLN",
-        "photoCredit": "Serenite · Airbnb"
-      },
-      {
-        "name": "Samanpaya Luxury Boutique Villa",
-        "tag": "27–30 Dec · 673 zł/night · 2,019 zł",
-        "detail": "Standard King, 16 m², one queen bed and a garden view. Breakfast and taxes included. Pay at the hotel. Cancelling costs 84% of the stay, about 1,696 zł.",
-        "url": "https://www.agoda.com/samanpaya-luxury-boutique-villa/hotel/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=3",
-        "action": "Check 27–30 December",
-        "photo": "https://q-xx.bstatic.com/xdata/images/hotel/840x460/896084561.jpg?k=48a300220625594290e46c0540057ab8b023f7cf25ff5e33bb22f50bd86b0053&o=&s=1024x",
-        "photoAlt": "Standard King bedroom with a queen bed and garden window",
-        "photoSource": "https://www.agoda.com/samanpaya-luxury-boutique-villa/hotel/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=3",
-        "photoCredit": "Samanpaya · Agoda room photo"
-      },
-      {
-        "name": "Pool and upper-floor suites",
-        "tag": "Bandarawela · upgrade enquiry",
-        "detail": "Trees frame the outdoor pool. There is a gap towards the hills, with no verified panoramic infinity edge. The upper-floor Ginger and Lemongrass suites have the most promising outlook. Their holiday rate is pending.",
-        "url": "https://samanpaya.com/rooms.html",
-        "action": "Compare the four suite types",
-        "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/896084833.jpg?k=e537401ac1f9d296e839a978d3b5bde308a552d09673ce9f0a3b00e1223d3e30&o=&s=375x",
-        "photoAlt": "Outdoor pool with loungers and trees partially screening the hills",
-        "photoSource": "https://www.agoda.com/samanpaya-luxury-boutique-villa/hotel/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=3",
-        "photoCredit": "Samanpaya · Agoda pool photo"
-      },
-      {
-        "name": "Ella Tea Heaven Resort",
-        "tag": "30 Dec–2 Jan · 354 zł/night · 1,062 zł",
-        "detail": "Deluxe Double with Balcony, 34 m², king bed, private bathroom, air conditioning and mountain view. Taxes included. Pay on arrival, free cancellation before 29 December. Breakfast raises the rate to 443 zł per night.",
-        "url": "https://www.agoda.com/ella-tea-heaven-villa/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-30&currencyCode=PLN&los=3",
-        "action": "Check the three New Year nights",
-        "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/768492948.jpg?k=4f31d070cf2d72a53e5a8df0d0531d875372463f54aabb2196a4004f72d586fc&o=&s=800x",
-        "photoAlt": "Hotel gallery showing a high window and open balcony at Ella Tea Heaven",
-        "photoSource": "https://www.agoda.com/ella-tea-heaven-villa/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-30&currencyCode=PLN&los=3",
-        "photoCredit": "Ella Tea Heaven · Agoda gallery"
+        "name": "Villa Verde Ella",
+        "tag": "30 Dec–2 Jan · 900 zł",
+        "detail": "Stay here through the countdown. The pool is the main viewpoint. The booked terrace is described as garden-facing. A mountain-facing room was requested. Free in-room Wi-Fi is listed. Speed, desk, mobile backup and power are unverified. A workspace from 13:00 was requested.",
+        "action": "See room and terms",
+        "url": "#hotel-base-verde",
+        "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/149175822.jpg?k=ab693f3f2ba2116c4467fbd41707f1adc1d420080e3ba613e0489a29c5ef8e56&o=&a=2438770",
+        "photoAlt": "Villa Verde Ella · property gallery",
+        "photoCredit": "Booking.com · Villa Verde Ella",
+        "photoSource": "https://www.booking.com/hotel/lk/villa-verde-ella.html"
       }
     ],
-    "note": "30 December · aim for 08:00–11:00 at Ravana. One main pool lounge at the published full-day rate of LKR 20,000 includes LKR 10,000 in food and drink credit. The Deluxe plus one lounge would cost about 1,708 zł for two. Check festive rates and inclusions. Party tickets and rides are separate.",
-    "other": "Keep 29 December for Upper Diyaluma if dry. Before the first call, test the room connection and a hotspot on a different network. The new dollar estimates use 4.185 zł per US dollar and about 79.5 rupees per zł. Older comparisons use their original exchange rates.",
+    "note": "The six nights total 2,344 zł for two with breakfast, 656 zł below the former 3,000 zł room allowance. Local rides are budgeted separately.",
+    "other": "The hotel was asked to collect both guests and luggage at Tina at 10:15, provide a desk by 13:00 and arrange the final lane. Get the fare, driver and meeting pin in writing.",
     "alternatives": [
       {
-        "label": "Deluxe gallery",
-        "url": "https://www.scenicviewella.com/rooms/deluxe-double-balcony/"
+        "label": "Move and work schedule",
+        "url": "#days"
       },
       {
-        "label": "Compare the basic double",
-        "url": "https://www.scenicviewella.com/rooms/mountain-view-double/"
-      },
-      {
-        "label": "Scenic View to Ravana",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Scenic%20View%20Ella%2C%20Mahamewanawa%20Road%2C%20Kumbalwela%2C%20Ella%2C%20Sri%20Lanka&destination=Ravana%20Pool%20Club%2C%20Ella%2C%20Sri%20Lanka&travelmode=driving"
-      },
-      {
-        "label": "Ella Crest guest reports",
-        "url": "https://gateera.com/hotels/ellacrest-by-aloft"
-      },
-      {
-        "label": "Executive suite details",
-        "url": "https://www.aloftgrand.com/view_chalet%20Executive%20Quadruple%20Suites.php"
-      },
-      {
-        "label": "Ella Crest via town to Ravana",
-        "url": "https://www.google.com/maps/dir/Ella+Crest+by+Aloft,+Ella,+Sri+Lanka/Ella+Railway+Station,+Ella,+Sri+Lanka/Ravana+Pool+Club,+Ella,+Sri+Lanka/"
-      },
-      {
-        "label": "Ella Deck · verify address",
-        "url": "https://www.agoda.com/hotel-budget-1st/hotel/all/ella-lk.html?adults=2&children=0&rooms=1&checkIn=2026-12-27&currencyCode=PLN&los=6"
-      },
-      {
-        "label": "Romance Valley · Clouds",
-        "url": "https://ie.hotels.com/ho1126575232/romance-valley-haputhale-sri-lanka/?chkin=2026-12-27&chkout=2027-01-02&rm1=a2&selectedRoomType=221444903&selectedRatePlan=296182258"
-      },
-      {
-        "label": "Day pass and credit",
-        "url": "https://www.ravanapoolclub.com/packages/main-pool-lounge-full-day"
-      },
-      {
-        "label": "Ravana calendar",
-        "url": "https://bookings.ravanapoolclub.com/"
-      },
-      {
-        "label": "Event entry",
+        "label": "Party transport",
         "url": "#new-year"
-      },
-      {
-        "label": "Compare all quotes",
-        "url": "#hotel-base-ella"
       }
     ],
-    "baseId": "ella",
-    "options": [
-      {
-        "index": 10,
-        "label": "Deluxe · 1,456 zł"
-      },
-      {
-        "index": 11,
-        "label": "Comfort · 1,122 zł"
-      },
-      {
-        "index": 12,
-        "label": "Bethel · 1,628 zł"
-      },
-      {
-        "index": 13,
-        "label": "Mandakini · 2,772 zł"
-      },
-      {
-        "index": 9,
-        "label": "Ella Crest · 2,166 zł"
-      },
-      {
-        "index": 8,
-        "label": "3 + 3 nights · 3,081 zł"
-      },
-      {
-        "index": 4,
-        "label": "Serenite · 4,211 zł"
-      },
-      {
-        "index": 3,
-        "label": "One hotel · 3,000 zł target"
-      }
-    ]
+    "eyebrow": "Ella · confirmed hotels",
+    "noteTitle": "What the two stays cost"
   },
   "money": {
     "tips": [
@@ -3608,6 +2893,10 @@
       [
         "Everyday spending",
         "Pay by card in LKR where there is no surcharge. Carry 10,000–20,000 LKR for two in small notes for rides, meals and tips. Add confirmed cash bills separately. Exchange spare euros only at a bank or authorised counter. Spend down rupees before departure."
+      ],
+      [
+        "Cash for confirmed stays and safari",
+        "Set aside LKR 19,500 for the airport car. Agree the cash currency for Safa’s US$294.86 and check the local amount for Villa Verde’s US$216.75 before leaving central Ella. Keep ride money separate."
       ]
     ],
     "refs": {

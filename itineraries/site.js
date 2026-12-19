@@ -13,7 +13,10 @@
    const migrationKey=stateKey+"-rooms-"+document.body.dataset.roomRevision;
    try {
      if(!localStorage.getItem(migrationKey)){
-       if(slug==="sri-lanka"&&[3,4,8,9].includes(Number(hotelChoices.ella)))delete hotelChoices.ella;
+       if(slug==="sri-lanka"&&document.body.dataset.roomRevision==="20261219-ella-confirmed"){
+         delete hotelChoices.ella;
+         delete hotelChoices.verde;
+       }else if(slug==="sri-lanka"&&[3,4,8,9].includes(Number(hotelChoices.ella)))delete hotelChoices.ella;
        store();
        localStorage.setItem(migrationKey,"1");
      }
@@ -50,7 +53,7 @@
  const title=(k,t,desc)=>`<div class="section-head"><div><div class="caps">${esc(k)}</div><h2>${esc(t)}</h2>${desc?`<p>${esc(desc)}</p>`:""}</div></div>`;
  const head=()=>`<div class="sitebar"><a class="brand" href="../"><span>TRAVEL</span> PROTOCOL</a><div class="switch"><a href="../itineraries/">Compare destinations</a><a href="../">Packing checklist</a>${slug==="sri-lanka"?'<a href="previous.html">Earlier Sri Lanka plan</a>':""}</div></div>
  <div class="hero"><div class="hero-copy"><span class="eyebrow">${esc(data.dateLabel)} · For two</span><h1>${esc(data.title)}</h1><p>${esc(data.tagline)}</p><p class="hero-quote">${esc(data.workLabel)}</p></div><div class="hero-photo"><img src="${esc(data.hero.photo)}" alt="${esc(data.hero.alt||data.name)}"><div class="credit">${link(data.hero.source,"Representative photo")}</div></div></div>
- <nav class="nav" id="guide-nav">${[...(data.bookingPlan?["bookings"]:[]),"route",...(data.money?["money"]:[]),...(data.newYear?["new-year"]:[]),...(data.poolGuide?["ella-pools"]:[]),...(data.bases.some(b=>b.featuredHotels)?["hotel-base-ella"]:[]),...(data.firstStay?["first-hotel"]:[]),"days","experiences","hotels",...(data.transport?["transport"]:[]),"gyms","budget"].map(k=>`<a href="#${k}">${k==="money"?"Money & ATMs":k==="first-hotel"?"First hotel":k==="new-year"?"New Year’s Eve":k==="ella-pools"?"Mountain pools":k==="hotel-base-ella"?"Ella rooms":k[0].toUpperCase()+k.slice(1)}</a>`).join("")}<a href="../itineraries/">Compare 6</a></nav>`;
+ <nav class="nav" id="guide-nav">${[...(data.bookingPlan?["bookings"]:[]),"route",...(data.money?["money"]:[]),...(data.newYear?["new-year"]:[]),...(data.poolGuide?["ella-pools"]:[]),...(data.bases.some(b=>b.featuredHotels||b.id==="ella"&&currentHotel(b).booked)?["hotel-base-ella"]:[]),...(data.firstStay?["first-hotel"]:[]),"days","experiences","hotels",...(data.transport?["transport"]:[]),"gyms","budget"].map(k=>`<a href="#${k}">${k==="money"?"Money & ATMs":k==="first-hotel"?"First hotel":k==="new-year"?"New Year’s Eve":k==="ella-pools"?"Mountain pools":k==="hotel-base-ella"?"Ella rooms":k[0].toUpperCase()+k.slice(1)}</a>`).join("")}<a href="../itineraries/">Compare 6</a></nav>`;
  const bookings=()=>{
    const p=data.bookingPlan;
    if(!p)return "";
@@ -88,9 +91,9 @@
      <div class="caps">${esc(c.tag)}</div><h3 class="title">${esc(c.name)}</h3>
      <p>${esc(c.detail)}</p><div class="links">${link(c.url,esc(c.action))}</div>
    </div></article>`).join("");
-   return `<section class="section" id="ella-pools">${title("Ella · pool comparison",p.title,p.intro)}
+   return `<section class="section" id="ella-pools">${title(p.eyebrow||"Ella · pool comparison",p.title,p.intro)}
      ${comparison}<div class="grid">${cards}</div><div class="panel" style="margin-top:16px">
-     <h3>How much is the view worth?</h3><p>${esc(p.note)}</p><p class="small">${esc(p.other)}</p>
+     <h3>${esc(p.noteTitle||"How much is the view worth?")}</h3><p>${esc(p.note)}</p><p class="small">${esc(p.other)}</p>
      <div class="links">${p.alternatives.map(q=>link(q.url,esc(q.label))).join(" · ")}</div></div></section>`;
  };
  const newYearGuide=()=>{const n=data.newYear;if(!n)return "";return title("31 December 2026 → 1 January 2027",n.title,n.intro)+`<div class="nye-layout"><article class="card nye-poster">${photobox(n)}<div class="inside"><div class="caps">${esc(n.venue)}</div><h3>${esc(n.event)}</h3>${tags(n.status)}<p>${esc(n.experience)}</p><div class="links">${n.sources.map(s=>link(s.url,s.label)).join(" · ")}</div></div></article><div><div class="panel nye-details"><h3>${esc(n.priceTitle)}</h3><p class="nye-price">${esc(n.price)}</p><p>${esc(n.priceNote)}</p><div class="warntext"><b>${esc(n.entryTitle)}</b><p>${esc(n.entryNotice)}</p></div><dl class="first-hotel-facts">${n.facts.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join("")}</dl><details><summary>What to confirm before paying</summary><p class="rowline">${esc(n.confirmation)}</p></details></div><div class="panel nye-backup"><div class="caps">If late admission is declined</div><h3>${esc(n.fallback.title)}</h3><p>${esc(n.fallback.detail)}</p><p class="small">${esc(n.fallback.status)}</p><div class="links">${n.fallback.sources.map(s=>link(s.url,s.label)).join(" · ")}</div></div></div></div>`;};
