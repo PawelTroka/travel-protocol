@@ -106,6 +106,12 @@
 
  const hotelOption=(b,i,h=b.hotels[i])=>`<div class="hotel-option">${h.photo?photobox(h):""}<label class="hotel-choice"><input type="radio" name="hotel-${b.id}" data-hotel="${b.id}" value="${i}" ${currentHotel(b)===h?"checked":""}> <b>${esc(h.name)}</b><span class="hotel-price">${data.kind==="agency"?fmt(h.packagePLN||data.budget.packagePLN)+" complete two-person package":`${h.booked?"Booked · ≈ ":h.budgetOnly?"Planning allowance · ":h.quoteVerified?"Observed quote · ":""}${fmt(h.nightPLN)} / room night for two${h.quoteTotalPLN?" · "+fmt(h.quoteTotalPLN)+" for this stay":""}`}</span></label>${h.badge?tags(h.badge):""}<p>${esc(h.reason)}</p>${h.roomType?`<p class="small"><b>${h.booked?"Booked room":"Room to compare"}</b> ${esc(h.roomType)}</p>`:""}${h.workspace?`<p class="small"><b>Work setup:</b> ${esc(h.workspace)}</p>`:""}${h.locationNote?`<p class="small"><b>Location:</b> ${esc(h.locationNote)}</p>`:""}<p class="small">${h.board?"Board: "+esc(h.board)+". ":""}Price / availability: ${esc(h.status||"Planning budget, not an available quote")}</p>${h.rateEvidence?`<div class="rate-evidence">${esc(h.rateEvidence)}</div>`:""}<div class="links">${h.stays?.length?h.stays.map(x=>link(x.url,esc(x.name+" · "+x.dates))).join(" · "):link(h.url,"Official hotel / evidence")+(h.datedUrl?" · "+link(h.datedUrl,"Search these dates for two"):"")}${h.offerUrl?" · "+link(h.offerUrl,"Offer terms"):""}</div></div>`;
  const roomList=b=>{
+   if(b.stayOptions){
+     const opt=b.stayOptions,main=b.defaultHotel??0;
+     const other=b.hotels.map((_,i)=>i).filter(i=>i!==main);
+     return hotelOption(b,main)+`<div class="panel"><h3>${esc(opt.title)}</h3><p>${esc(opt.split)}</p><p>${esc(opt.premium)}</p><p class="small">${esc(opt.schedule)}</p><div class="links">${opt.links.map(item=>link(item.url,item.label)).join(" · ")}</div></div>
+       <details ${currentHotel(b)!==b.hotels[main]?"open":""}><summary>Earlier comparisons · ${other.map(i=>esc(b.hotels[i].name)).join(" · ")}</summary>${other.map(i=>hotelOption(b,i)).join("")}</details>`;
+   }
    const featured=b.featuredHotels;
    if(!featured)return b.hotels.map((_,i)=>hotelOption(b,i)).join("");
    const more=b.hotels.map((_,i)=>i).filter(i=>!featured.includes(i));

@@ -25,7 +25,7 @@
   },
   "routeNote": "31 nights. Use Tina for Nine Arch Bridge, Little Adam’s Peak and Ella Rock. Move on 30 December for three quieter nights at Villa Verde. Travel to Nuwara Eliya on 2 January, then continue to Adam’s Peak, Sigiriya and Colombo.",
   "critical": "Both entry approvals received. Check that the stay covers 20 January, day 32. For 30-day permissions, arrange extensions early. Sri Lanka lists US$100 per Polish passport. Verify work permission separately before travel.",
-  "disclaimer": "Updated 19 December 2026 · All times local. Prices are for two. Bookings through 2 January cover the rooms. Safa, the local drivers and Ravana still need to confirm arrangements. Recheck road, weather and rail conditions before travel.",
+  "disclaimer": "Updated 20 December 2026 · All times local. Prices are for two. Bookings through 2 January cover the rooms. Safa, the local drivers and Ravana still need to confirm arrangements. Recheck road, weather and rail conditions before travel.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
   "costConclusion": "Flights and three stays are included. Ella costs 2,344 zł for six nights. January rooms from 2 January are estimates. The budget counts the safari and the connecting car once. It includes a Colombo room for the evening before departure.",
   "budget": {
@@ -207,7 +207,7 @@
       "lon": 80.77,
       "drive": "Nanu Oya station → about 20–40 min by car",
       "mood": "Scenic train, Horton Plains and a settled workweek",
-      "benefit": "Stay in town or near Lake Gregory for six nights. Take the train on Saturday, hike Horton Plains on Sunday and save 6 January for the tea trail if conditions allow. Premier Villa is in town.",
+      "benefit": "Use Lake Gregory for Horton Plains and the tea trail. Six nights at Montagna keep one desk all week. For a pool overlooking the hills, compare two final nights at Floating Mountain Villa once access and Wi-Fi are verified.",
       "hotels": [
         {
           "id": "premier-villa",
@@ -219,11 +219,11 @@
           "board": "Breakfast included",
           "url": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c",
           "datedUrl": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-e415a7de0d1fc122&highlighted_blocks=1368490804_417912051_2_1_0",
-          "reason": "Best value for six nights in town. A heated 37 m² room with balcony and mountain and town views. Rated 8.9 from 333 reviews in the dated search. Check which floor and direction the room faces.",
+          "reason": "A heated 37 m² room with balcony and mountain and town views. Rated 8.9 from 333 reviews in the dated search. Check which floor and direction the room faces.",
           "workspace": "Desk listed. The room photo shows a narrow worktop and a backed armchair. Ask for usable depth, an in-room upload and download test, latency during calls and power backup.",
           "locationNote": "Town-area property on Sir Jayathilake Mawatha. The host claims a five-minute walk to restaurants, not independently measured. Upper rooms require stairs; Lake Gregory road route and time are unverified.",
           "status": "2–8 Jan for two. Listed free cancellation through 29 December at 23:59 Sri Lanka time. Verify at checkout.",
-          "badge": "19 Dec · room rate found · unbooked",
+          "badge": "Earlier comparison only · 19 Dec",
           "rateEvidence": "1,512.30 zł for six nights with displayed taxes and breakfast. No hold or written hotel confirmation.",
           "photo": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933924930.jpg?k=ab9441c603ca46b4b2bdff60edb72e7d0839c245817a7958224674140fc1a547&o=",
           "photoAlt": "Premier Villa Deluxe Double showing its narrow worktop and backed armchair",
@@ -273,9 +273,54 @@
           "url": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c",
           "datedUrl": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-3a79914be44d693f&highlighted_blocks=1272184703_408146814_2_41_0",
           "board": "Breakfast included",
-          "badge": "19 Dec · room rate found · unbooked"
+          "badge": "Earlier comparison only · 19 Dec"
+        },
+        {
+          "id": "montagna-luxury",
+          "name": "Montagna Luxury Hotel",
+          "nightPLN": 490.7616666666667,
+          "quoteVerified": true,
+          "budgetOnly": false,
+          "roomType": "Deluxe Double · 21 m² · balcony, mountain view and heating",
+          "board": "Breakfast included",
+          "url": "https://www.booking.com/hotel/lk/montagna-luxury.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-bdc2e962cfa5d792",
+          "datedUrl": "https://www.booking.com/hotel/lk/montagna-luxury.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-bdc2e962cfa5d792&highlighted_blocks=1526163301_424228236_2_1_0",
+          "reason": "A modern four-star base near Lake Gregory, rated 8.6 from 210 reviews in the dated search. The room is compact. Choose this for six nights without a midweek move. No infinity pool verified.",
+          "workspace": "Desk listed. Check chair, usable desk depth, upload, download, latency and backup power in the assigned room during 14:45–20:45 calls.",
+          "locationNote": "Confirm vehicle access and the 04:45 pickup for Horton Plains. The lake is nearby. A lake view from the room is not guaranteed.",
+          "status": "2–8 January for two. Free cancellation listed through 30 December at 23:59 Sri Lanka time. Recheck at checkout.",
+          "badge": "20 Dec · six-night estimate · unbooked",
+          "rateEvidence": "2,944.57 zł for two including displayed service charge and breakfast. No hold or written confirmation.",
+          "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/776470146.jpg?k=6eaafedede8175e686b63da3ffc6b01df30e60b90e0876b809062dd36504952a&o=&a=2438770",
+          "photoAlt": "Montagna Luxury Hotel in Nuwara Eliya, property listing photo",
+          "photoSource": "https://www.booking.com/hotel/lk/montagna-luxury.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-bdc2e962cfa5d792",
+          "photoCredit": "Montagna Luxury Hotel via Booking.com · property image",
+          "quoteTotalPLN": 2944.57,
+          "lat": 6.959186,
+          "lon": 80.76873
         }
-      ]
+      ],
+      "defaultHotel": 3,
+      "stayOptions": {
+        "title": "Keep one desk or change hotels for the pool?",
+        "split": "Montagna for 2–6 January (2,040.65 zł) and Floating Mountain Villa for 6–8 January (1,173.56 zł, room only) total 3,214.21 zł before transfers. The hilltop infinity pool costs 269.64 zł extra in room rates. Confirm the 4×4 from the tea factory, a desk by 13:00, evening Wi-Fi and backup power first. The villa rate has special conditions.",
+        "premium": "The Argyle near Hatton has a heated outdoor pool with mountain views. A Superior Double with balcony for 6–8 January adds 2,260.90 zł room only after Montagna, or 4,301.55 zł combined. Above the nightly limit.",
+        "schedule": "If moving, walk the tea trail on 5 January and leave early on the 6th. The budget uses only the selected six-night room. Transfers for the alternatives are extra.",
+        "links": [
+          {
+            "label": "Montagna · 2–6 Jan",
+            "url": "https://www.booking.com/hotel/lk/montagna-luxury.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-06&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-59f5f0bc72757ad7"
+          },
+          {
+            "label": "Floating Mountain Villa · 6–8 Jan",
+            "url": "https://www.booking.com/hotel/lk/floating-mountain-villa.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-894e0bda4398f573"
+          },
+          {
+            "label": "The Argyle · 6–8 Jan",
+            "url": "https://www.booking.com/hotel/lk/argyle-villas.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-874c3fcdc186e150"
+          }
+        ]
+      }
     },
     {
       "id": "nallathanniya",
@@ -1150,14 +1195,14 @@
       "id": "hill-train",
       "name": "Demodara → Nanu Oya scenic transfer",
       "base": "Ella · 7th Mile Post",
-      "fit": "Weekend transfer",
-      "duration": "2 h 39 min published rail time plus station transfers",
+      "fit": "2 January · seats pending",
+      "duration": "About 2 h 40 min plus road transfers",
       "travel": "Villa Verde → Demodara by road, train via Ella, taxi from Nanu Oya.",
       "distance": "Demodara via Ella and Haputale to Nanu Oya",
       "pricePLN": 0,
       "why": "The train takes you from one overnight base to the next, through tea country, instead of being only an extra sightseeing loop.",
       "shot": "Tea slopes and stations from a safe seated/window position.",
-      "downside": "Recheck the 09:37 service. If boarding at Ella, the bridge is already behind you. Have a car alternative.",
+      "downside": "No seats booked. Try Galle station. Boarding in Ella skips the bridge. Keep a direct car option.",
       "source": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya",
       "lat": 6.9435,
       "lon": 80.7445,
@@ -1489,10 +1534,10 @@
       "weekday": "Thursday",
       "baseId": "coast",
       "overnight": "Liya Beach Ahangama · Kathaluwa",
-      "title": "Dalawella palms → Galle Fort lighthouse",
+      "title": "Dalawella → Galle station → Galle Fort",
       "type": "Before work",
       "summary": "An early visit to the fort frees up Saturday for Hiriketiya.",
-      "detail": "Leave Liya at 06:30. Spend 45 minutes on Dalawella Beach for Frog Rock and the palm swing, then continue to Galle Fort. Walk from the lighthouse to Flag Rock and along the ramparts. Explore the lanes around Pedlar Street and have lunch. Leave by 12:30, earlier if traffic builds.",
+      "detail": "Leave Liya at 06:30. Stop at Dalawella for Frog Rock and the palms. Bring both passports to the Galle reservation counter if seats are still needed. Ask for two reserved seats together on 2 January, train 1016 from Demodara to Nanu Oya. Walk the fort ramparts from the lighthouse to Flag Rock. Leave by 12:30. Shorten the beach stop if necessary.",
       "time": "06:30 departure · leave Galle by 12:30 · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "If traffic builds, shorten the beach stop. The swing may be closed or charge extra. For a Galle sunset, use Saturday instead of Hiriketiya.",
@@ -1501,6 +1546,10 @@
         "galle"
       ],
       "links": [
+        {
+          "label": "Galle mTicket counter · 06:00–18:00",
+          "url": "https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations"
+        },
         {
           "label": "Dalawella to Galle Fort",
           "url": "https://www.google.com/maps/dir/?api=1&origin=Dalawella+Beach+Sri+Lanka&destination=Galle+Fort+Lighthouse+Sri+Lanka"
@@ -1669,10 +1718,10 @@
       "title": "Villa Verde → Lost Horizon at Ravana",
       "type": "After work",
       "summary": "Keep the morning local and allow the full workday. Entry and transport still need confirmation.",
-      "detail": "Breakfast, mountain views by the pool and an easy morning at Villa Verde. Reconfirm both rides, door policy and hotel access before lunch. Arrange dinner and pack before calls. Leave at 20:45 only if the club accepts late arrivals. Aim for 21:15–21:30. Meet the driver at the agreed pin after midnight.",
-      "time": "14:45–20:45 work · 21:15–21:30 requested arrival · 00:45 return pickup",
+      "detail": "Breakfast, mountain views by the pool and an easy morning at Villa Verde. Reconfirm both rides, door policy and hotel access before lunch. Arrange dinner and pack before calls. Leave at 20:45 only if the club accepts late arrivals. Aim for 21:15–21:30. Stay for the final set if the driver and hotel can cover the return. Meet at the agreed pin.",
+      "time": "14:45–20:45 work · 21:15–21:30 requested arrival · around 03:00 return requested",
       "work": "14:45–20:45 local",
-      "risk": "An online 20:00 booking can lapse at 20:15. Get the time in writing. Save the driver, backup number and pin offline. Keep the 01:30 fallback by agreement only.",
+      "risk": "An online 20:00 booking can lapse at 20:15. Get the time in writing. Save the driver, backup number and pin offline. Agree how to move the pickup if the DJ finishes earlier or later.",
       "activities": [
         "nye"
       ],
@@ -1694,11 +1743,11 @@
       "weekday": "Friday",
       "baseId": "verde",
       "overnight": "Villa Verde Ella",
-      "title": "Pool morning and departure checks",
+      "title": "Sleep in and check the transfer",
       "type": "Before work",
       "summary": "Rest at Villa Verde after the late return.",
-      "detail": "Leave the morning unscheduled. Recheck rail service, luggage, station pickup and the Nanu Oya taxi. Arrange early checkout, settle the cash bill and pack before work. Only consider a short Ravana Falls roadside stop if rested, dry and the return is guaranteed.",
-      "time": "Late breakfast · travel checks by 12:00 · desk by 14:15",
+      "detail": "Leave the morning unscheduled. Recheck rail service, luggage, station pickup and the Nanu Oya taxi. Arrange early checkout, settle the cash bill and pack before work. Keep the day clear of sightseeing after the late return.",
+      "time": "Sleep in · early afternoon travel checks · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "A rough last lane can slow pickup. Confirm the jeep and a direct car fallback today. Carry enough cash before the holiday.",
       "activities": [
@@ -1724,10 +1773,10 @@
       "title": "Villa Verde → Demodara → Nanu Oya",
       "type": "Transfer",
       "summary": "Take the morning train over Nine Arch Bridge if operating. Rest before Horton Plains.",
-      "detail": "Agree early checkout and a pickup allowing for the jeep transfer. Aim for Demodara by 08:45 for the listed 09:37 departure. Cross the bridge before Ella and continue to Nanu Oya. Allow 20–40 minutes for the taxi to Nuwara Eliya. Check in, confirm the next morning’s driver and arrange breakfast to go.",
-      "time": "08:45 station target · 09:37–12:16 provisional rail · afternoon check-in",
+      "detail": "Agree early checkout and a pickup allowing for the jeep transfer. Aim for Demodara by 08:45 for train 1016, provisionally around 09:37. Confirm the final time at the station. Cross the bridge before Ella and continue to Nanu Oya. Allow 20–40 minutes for the taxi to Nuwara Eliya. Check in, confirm the next morning’s driver and arrange breakfast to go.",
+      "time": "08:45 station target · around 09:37–12:20 provisional rail · afternoon check-in",
       "work": "Weekend / no planned work block",
-      "risk": "Service and seats are unconfirmed. Boarding at Ella skips the bridge crossing. Use a direct car if service fails or the station transfer runs late. Reconfirm the exact boarding station with the driver before the early departure.",
+      "risk": "No seats booked. Check the service with the station. Boarding at Ella skips the bridge crossing. Use a direct car if service fails or the station transfer runs late. Reconfirm the exact boarding station with the driver before the early departure.",
       "activities": [
         "hill-train"
       ],
@@ -1739,6 +1788,14 @@
         {
           "label": "Demodara departures",
           "url": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya"
+        },
+        {
+          "label": "Galle mTicket counter · 06:00–18:00",
+          "url": "https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations"
+        },
+        {
+          "label": "Pravesha · unreserved only",
+          "url": "https://pravesha.lk/"
         }
       ]
     },
@@ -2165,8 +2222,8 @@
   "transport": {
     "intro": "Use the confirmed airport sedan. Safa has been asked to combine the inland transfer and Yala. One hotel move in Ella on 30 December needs a car and a final approach arranged by Villa Verde.",
     "trainTitle": "2 January · Demodara → Ella → Nanu Oya",
-    "trainDetail": "Agree early checkout and a pickup allowing for the jeep transfer. Aim for Demodara by 08:45 for the listed 09:37 departure. Cross the bridge before Ella and continue to Nanu Oya. Allow 20–40 minutes for the taxi to Nuwara Eliya. Check in, confirm the next morning’s driver and arrange breakfast to go.",
-    "trainStatus": "The government confirmed Badulla–Nanu Oya services resumed in June 2026. Parliament’s 4 December update targets restoration of normal through Badulla services for 15 January 2027; that is a target, not a confirmed early-January through timetable. Recheck the shorter section and weather shortly before travelling.",
+    "trainDetail": "Agree early checkout and a pickup allowing for the jeep transfer. Aim for Demodara by 08:45 for train 1016, provisionally around 09:37. Confirm the final time at the station. Cross the bridge before Ella and continue to Nanu Oya. Allow 20–40 minutes for the taxi to Nuwara Eliya. Check in, confirm the next morning’s driver and arrange breakfast to go. On 20 December Sri Lanka Railways showed no online seats for two on 2 January from Demodara, Badulla or Ella to Nanu Oya. The train may still run. No reservation or payment.",
+    "trainStatus": "On 20 December Sri Lanka Railways showed no online seats for two on 2 January from Demodara, Badulla or Ella to Nanu Oya. The train may still run. No reservation or payment. Ask Galle station as soon as possible or stop on 24 December with both passports. Request two seats together in first or second class on 1016 from Demodara via Nine Arch Bridge to Nanu Oya. Confirm the departure time. Check unreserved tickets from 26 December only if this service accepts them. Seats are not guaranteed.",
     "bridgeNote": "Demodara boarding adds the bridge crossing before Ella. The viewpoint on 28 December gives an outside view even if the rail plan changes.",
     "sources": [
       {
@@ -2242,12 +2299,24 @@
         "url": "https://www.immigration.gov.lk/pages_e.php?id=45"
       },
       {
-        "label": "Premier Villa · 2–6 Jan comparison",
-        "url": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-06&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-fbedce252215285e"
+        "label": "Montagna · 2–6 Jan",
+        "url": "https://www.booking.com/hotel/lk/montagna-luxury.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-06&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-59f5f0bc72757ad7"
       },
       {
-        "label": "Hatton Summer House · 6–8 Jan comparison",
-        "url": "https://www.booking.com/hotel/lk/hatton-summer-house.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-d5da56368492b4da"
+        "label": "Floating Mountain Villa · 6–8 Jan",
+        "url": "https://www.booking.com/hotel/lk/floating-mountain-villa.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-894e0bda4398f573"
+      },
+      {
+        "label": "The Argyle · 6–8 Jan",
+        "url": "https://www.booking.com/hotel/lk/argyle-villas.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-874c3fcdc186e150"
+      },
+      {
+        "label": "Galle mTicket counter · 06:00–18:00",
+        "url": "https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations"
+      },
+      {
+        "label": "Pravesha · unreserved only",
+        "url": "https://pravesha.lk/"
       }
     ],
     "transfers": [
@@ -2280,16 +2349,16 @@
         "leg": "Villa Verde ↔ Ravana",
         "mode": "Driver and jeep requested",
         "distance": "Confirm the last lane both ways",
-        "time": "Leave 20:45 · return pickup 00:45 or 01:30 by agreement",
-        "work": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving."
+        "time": "20:45 departure · flexible 03:00 pickup requested",
+        "work": "Leave Villa Verde at 20:45 if late entry is guaranteed. A flexible pickup around 03:00 on 1 January was requested, adjustable to the end of the music. Verify closing time, total fare, meeting pin, driver, backup number, final jeep and gate access. No ride confirmed."
       },
       {
         "date": "2 Jan · Sat",
         "leg": "Villa Verde → Demodara → Nanu Oya → Nuwara Eliya",
         "mode": "Jeep, station transfer, train and taxi",
         "distance": "2 h 39 min scheduled rail plus road legs",
-        "time": "08:45 station target · 09:37–12:16 provisional rail · afternoon check-in",
-        "work": "Service and seats are unconfirmed. Boarding at Ella skips the bridge crossing. Use a direct car if service fails or the station transfer runs late."
+        "time": "08:45 station target · around 09:37–12:20 provisional rail · afternoon check-in",
+        "work": "On 20 December Sri Lanka Railways showed no online seats for two on 2 January from Demodara, Badulla or Ella to Nanu Oya. The train may still run. No reservation or payment. Boarding at Ella skips the bridge. Keep a direct car available if needed."
       },
       {
         "date": "8 Jan · Fri",
@@ -2346,7 +2415,7 @@
       {
         "title": "Lost Horizon",
         "verdict": "Awaiting late entry and round trip",
-        "detail": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving.",
+        "detail": "Leave Villa Verde at 20:45 if late entry is guaranteed. A flexible pickup around 03:00 on 1 January was requested, adjustable to the end of the music. Verify closing time, total fare, meeting pin, driver, backup number, final jeep and gate access. No ride confirmed.",
         "url": "https://book.ravanapoolclub.com/"
       },
       {
@@ -2357,9 +2426,9 @@
       },
       {
         "title": "One base or two in tea country?",
-        "verdict": "Prefer six nights in Nuwara Eliya",
-        "detail": "Four nights at Premier Villa (1,000.38 zł) plus two at Hatton Summer House in Dickoya (456.52 zł) save just 55.40 zł before transport. The 6 January move would displace the tea walk and require another work setup. Keep six nights together.",
-        "url": "https://www.booking.com/hotel/lk/hatton-summer-house.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-d5da56368492b4da"
+        "verdict": "One base unless the pool stay passes the work and access checks",
+        "detail": "Montagna for 2–6 January (2,040.65 zł) and Floating Mountain Villa for 6–8 January (1,173.56 zł, room only) total 3,214.21 zł before transfers. The hilltop infinity pool costs 269.64 zł extra in room rates. Confirm the 4×4 from the tea factory, a desk by 13:00, evening Wi-Fi and backup power first. The villa rate has special conditions. For the split, move the tea walk to 5 January and travel early on 6 January.",
+        "url": "https://www.booking.com/hotel/lk/floating-mountain-villa.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-894e0bda4398f573"
       },
       {
         "title": "Castlereagh / Dickoya",
@@ -2486,16 +2555,22 @@
       "url": "https://www.booking.com/hotel/lk/villa-verde-ella.html"
     },
     {
-      "name": "Premier Villa",
+      "name": "Montagna Luxury Hotel",
       "dates": "2–8 Jan · six nights",
-      "result": "1,512.30 zł for six nights with displayed taxes and breakfast. No hold or written hotel confirmation. 2–8 Jan for two. Listed free cancellation through 29 December at 23:59 Sri Lanka time. Verify at checkout.",
-      "url": "https://www.booking.com/hotel/lk/premier-villa.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c"
+      "result": "2,944.57 zł for two including displayed service charge and breakfast. No hold or written confirmation. 2–8 January for two. Free cancellation listed through 30 December at 23:59 Sri Lanka time. Recheck at checkout.",
+      "url": "https://www.booking.com/hotel/lk/montagna-luxury.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-bdc2e962cfa5d792"
     },
     {
-      "name": "Hills by Kubura",
-      "dates": "2–8 Jan · six nights",
-      "result": "2,169.39 zł including displayed charges and breakfast. No hold or written hotel confirmation. 2–8 Jan for two. The flexible rate shows free cancellation until 17:59 on 2 January local time. Recheck the terms at checkout.",
-      "url": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c"
+      "name": "Montagna + Floating Mountain Villa",
+      "dates": "2–6 and 6–8 Jan · alternative",
+      "result": "Montagna for 2–6 January (2,040.65 zł) and Floating Mountain Villa for 6–8 January (1,173.56 zł, room only) total 3,214.21 zł before transfers. The hilltop infinity pool costs 269.64 zł extra in room rates. Confirm the 4×4 from the tea factory, a desk by 13:00, evening Wi-Fi and backup power first. The villa rate has special conditions.",
+      "url": "https://www.booking.com/hotel/lk/floating-mountain-villa.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-894e0bda4398f573"
+    },
+    {
+      "name": "Montagna + The Argyle",
+      "dates": "2–6 and 6–8 Jan · premium alternative",
+      "result": "The Argyle near Hatton has a heated outdoor pool with mountain views. A Superior Double with balcony for 6–8 January adds 2,260.90 zł room only after Montagna, or 4,301.55 zł combined. Above the nightly limit.",
+      "url": "https://www.booking.com/hotel/lk/argyle-villas.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-874c3fcdc186e150"
     },
     {
       "name": "Hotel Sigiriya",
@@ -2620,8 +2695,8 @@
       {
         "date": "24 Dec",
         "weekday": "Thursday",
-        "title": "Dalawella palms → Galle Fort lighthouse",
-        "detail": "Leave Liya at 06:30. Spend 45 minutes on Dalawella Beach for Frog Rock and the palm swing, then continue to Galle Fort. Walk from the lighthouse to Flag Rock and along the ramparts. Explore the lanes around Pedlar Street and have lunch. Leave by 12:30, earlier if traffic builds."
+        "title": "Dalawella → Galle station → Galle Fort",
+        "detail": "Leave Liya at 06:30. Stop at Dalawella for Frog Rock and the palms. Bring both passports to the Galle reservation counter if seats are still needed. Ask for two reserved seats together on 2 January, train 1016 from Demodara to Nanu Oya. Walk the fort ramparts from the lighthouse to Flag Rock. Leave by 12:30. Shorten the beach stop if necessary."
       },
       {
         "date": "25 Dec",
@@ -2701,7 +2776,7 @@
       {
         "date": "2–3 Jan",
         "title": "Morning train and Horton Plains",
-        "detail": "Check the 09:37 Demodara train and the jeep pickup on 1 January. Use the afternoon in Nuwara Eliya to prepare for the 04:45 departure to Horton Plains on Sunday."
+        "detail": "Request seats at Galle before leaving the coast. On 1 January recheck the timetable, jeep and taxi. Use Saturday afternoon to prepare for the 04:45 Horton Plains pickup on Sunday."
       },
       {
         "date": "9–10 Jan",
@@ -2728,7 +2803,7 @@
     "venue": "Ravana Pool Club · 2.5 km from central Ella",
     "event": "Lost Horizon",
     "status": "Late entry and ride requested · awaiting confirmation",
-    "experience": "Lost Horizon opens at 17:00. The evening plan is music, live performances and midnight fireworks. Confirm the wet-weather arrangements.",
+    "experience": "Lost Horizon opens at 17:00. The evening plan is music, live performances and midnight fireworks. Confirm the wet-weather arrangements. The venue has been asked when the final DJ set ends.",
     "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
     "photoAlt": "Official Lost Horizon New Year’s Eve event poster from Ravana Pool Club’s 31 December 2026 booking calendar",
     "photoSource": "https://book.ravanapoolclub.com/",
@@ -2748,8 +2823,8 @@
         "value": "Be packed for pickup at the hotel after work. Allow 30–45 minutes as a target only. Confirm the drive time in holiday traffic."
       },
       {
-        "label": "After midnight",
-        "value": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving."
+        "label": "Final set · timing pending",
+        "value": "Leave Villa Verde at 20:45 if late entry is guaranteed. A flexible pickup around 03:00 on 1 January was requested, adjustable to the end of the music. Verify closing time, total fare, meeting pin, driver, backup number, final jeep and gate access. No ride confirmed."
       },
       {
         "label": "Budget",
@@ -2787,10 +2862,10 @@
       ]
     }
   },
-  "checkDate": "15–19 December 2026",
+  "checkDate": "15–20 December 2026",
   "bookingPlan": {
     "title": "Bookings and next steps",
-    "asOf": "19 December 2026",
+    "asOf": "20 December 2026",
     "confirmed": [
       {
         "label": "19–20 Dec · outbound confirmed",
@@ -2844,6 +2919,13 @@
     ],
     "next": [
       {
+        "when": "Now or 24 Dec in Galle",
+        "title": "Two reserved seats for 2 January",
+        "detail": "On 20 December Sri Lanka Railways showed no online seats for two on 2 January from Demodara, Badulla or Ella to Nanu Oya. The train may still run. No reservation or payment. Ask Galle station as soon as possible or stop on 24 December with both passports. Request two seats together in first or second class on 1016 from Demodara via Nine Arch Bridge to Nanu Oya. Confirm the departure time. Check unreserved tickets from 26 December only if this service accepts them. Seats are not guaranteed.",
+        "url": "https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations",
+        "action": "Station numbers and hours"
+      },
+      {
         "when": "27 Dec · safari",
         "title": "11:00 Liya → Yala → Tina",
         "detail": "Safa’s US$294.86 offer for two accepted by email. Await written confirmation of the car, jeep, driver and final drop. Pay cash in USD, EUR or LKR when the safari starts. Free cancellation until 24 hours before pickup, about 11:00 on 26 December.",
@@ -2874,7 +2956,7 @@
       {
         "when": "31 Dec → 1 Jan · ride requested",
         "title": "Secure the return to Villa Verde",
-        "detail": "Villa Verde was asked for a 20:45 departure, a 00:45 return on 1 January or 01:30 fallback, the last jeep leg and late gate access. Confirm the full fare, driver, backup number and pickup pin before leaving. Ella Cabs has a separate quote request only.",
+        "detail": "Leave Villa Verde at 20:45 if late entry is guaranteed. A flexible pickup around 03:00 on 1 January was requested, adjustable to the end of the music. Verify closing time, total fare, meeting pin, driver, backup number, final jeep and gate access. No ride confirmed. Ella Cabs has a separate quote request only.",
         "url": "#new-year",
         "action": "Ride and fallback"
       },
@@ -2888,7 +2970,7 @@
       {
         "when": "2–20 Jan",
         "title": "Secure the January bases",
-        "detail": "Check Premier Villa first for 2–8 January. Secure a desk near Adam’s Peak for 8 January and compare the seven Sigiriya nights. Keep Colombo until 21:00 on 19 January.",
+        "detail": "Check Montagna for 2–8 January. Only switch to the hilltop villa on 6 January with confirmed access and a tested workspace. Secure a desk near Adam’s Peak on 8 January, then seven Sigiriya nights. Keep Colombo until 21:00 on 19 January.",
         "url": "#hotel-base-nuwara",
         "action": "January rooms"
       }
