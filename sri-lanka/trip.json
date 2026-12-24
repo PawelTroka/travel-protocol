@@ -3,7 +3,7 @@
   "name": "Sri Lanka",
   "country": "Sri Lanka",
   "title": "Beach life, wild elephants, tea-country trains.",
-  "tagline": "Mirissa and Weligama done. Next up are Galle Fort, a paddle on Koggala Lake and a possible day at sea. The rooms through 2 January and Sunday’s Yala transfer are confirmed.",
+  "tagline": "Two train tickets bought in Galle. Next up are Koggala Lake, a possible afternoon at sea and the Japanese Peace Pagoda if time allows. The rooms through 2 January and Sunday’s Yala transfer are confirmed.",
   "dateLabel": "19 Dec 2026 – 20 Jan 2027",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
@@ -23,9 +23,9 @@
     ],
     "zoom": 8
   },
-  "routeNote": "31 nights. Use Tina for Nine Arch Bridge, Little Adam’s Peak and Ella Rock. Move on 30 December for three quieter nights at Villa Verde. Travel to Nuwara Eliya on 2 January, then continue to Adam’s Peak, Sigiriya and Colombo.",
+  "routeNote": "31 nights. Use Tina for Nine Arch Bridge, Little Adam’s Peak and Ravana Falls. Move on 30 December for three quieter nights at Villa Verde. Travel to Nuwara Eliya on 2 January, then continue to Adam’s Peak, Sigiriya and Colombo.",
   "critical": "Check both entry stamps now. The flight on 20 January is on day 32. A 30-day admission from 20 December covers through 18 January. Extend early if needed. Check work permission separately with Immigration.",
-  "disclaimer": "Updated 24 December 2026 · Sri Lanka time · Prices for two. The hotel bookings run through 2 January. Safa confirmed the safari. Local rides, boats, event admission, rail seats and January rooms still need confirmation. Check weather, road and rail conditions before departure.",
+  "disclaimer": "Updated 24 December 2026 · Sri Lanka time · Prices for two. The hotel bookings run through 2 January. Safa confirmed the safari. Boats, event admission and January rooms are pending. Verify the printed train details. Check weather, road and rail conditions before departure.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
   "costConclusion": "Flights and three stays are included. Ella costs 2,344 zł for six nights. January rooms from 2 January are estimates. The budget counts the safari and the connecting car once. It includes a Colombo room for the evening before departure.",
   "budget": {
@@ -74,7 +74,7 @@
       },
       {
         "name": "Extra outings for two",
-        "note": "Selected estimates include 249 zł for the kayak, 1,287 zł for the proposed seven-hour sail at the published starting rate, 120 zł for Ella Rock and 500 zł for admission and extras at Lost Horizon. Rides stay in transport."
+        "note": "Selected estimates include 249 zł for the kayak, 1,287 zł as a boat allowance before extras and 500 zł for admission and extras at Lost Horizon. Rides stay in transport."
       }
     ],
     "flightLabel": "Confirmed outbound and return flights for two"
@@ -125,7 +125,7 @@
       "lon": 81.060973,
       "mood": "Tina Nature villa · booked",
       "drive": "Liya Beach → Yala → Tina",
-      "benefit": "Start with the bridge viewpoint and the Little Adam’s Peak trail. Use the second morning for Ella Rock with a guide.",
+      "benefit": "Walk to Nine Arch Bridge from Tina. Fit Little Adam’s Peak around the weather and use PickMe or Uber for Ravana Falls.",
       "hotels": [
         {
           "id": "tina-nature",
@@ -183,7 +183,7 @@
           "url": "https://www.booking.com/hotel/lk/villa-verde-ella.html",
           "reason": "Outdoor pool with a view. Confirm whether the allocated room also has a mountain outlook.",
           "workspace": "Free in-room Wi-Fi is listed. Speed, desk, mobile backup and power are unverified. A workspace from 13:00 was requested.",
-          "status": "Check in 14:00–18:30. Regular checkout 10:00–12:00. Arrange early departure. Cash only.",
+          "status": "Check in 14:00–18:30. Regular checkout 10:00–12:00. Request secure luggage storage after checkout. Cash only.",
           "badge": "Booking confirmed · two adults",
           "rateEvidence": "US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee.",
           "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/149175822.jpg?k=ab693f3f2ba2116c4467fbd41707f1adc1d420080e3ba613e0489a29c5ef8e56&o=&a=2438770",
@@ -303,24 +303,24 @@
         {
           "id": "galaxy-grand",
           "name": "Galaxy Grand Hotel",
-          "nightPLN": 377.65000000000003,
+          "nightPLN": 431.6000000000001,
           "quoteVerified": true,
           "budgetOnly": false,
           "roomType": "Double Room with Lake View · balcony · 22 m²",
           "board": "Room rate",
           "url": "https://www.booking.com/hotel/lk/galaxy-grand.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-c3d20b28eeb58fe6",
-          "datedUrl": "https://www.booking.com/hotel/lk/galaxy-grand.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-6e1fdfe123460744&highlighted_blocks=239368101_397740000_0_2_0",
+          "datedUrl": "https://www.booking.com/hotel/lk/galaxy-grand.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-8972ec8de14f48c1&highlighted_blocks=239368101_397740000_0_2_0",
           "reason": "Lake view, balcony and a desk in the exact room. Keep one base for all six nights and the early Horton Plains trip. Rated 8.3/10 from 67 reviews.",
           "workspace": "Desk listed in this room. Free Wi-Fi at the property. Verify speed at the desk, a backed chair and backup power.",
           "locationNote": "82/1 Mahagasthota, Nuwara Eliya",
           "status": "Free cancellation shown until 31 Dec 2026 at 23:59 local time. Recheck the selected rate and total at checkout.",
-          "badge": "23 Dec · available when checked · no hold",
-          "rateEvidence": "US$546.00 for 6 nights for two. PLN estimates use 4.15 zł per US dollar.",
+          "badge": "24 Dec · available when checked · no hold",
+          "rateEvidence": "US$624.00 for 6 nights for two. PLN estimates use 4.15 zł per US dollar.",
           "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/207279892.jpg?k=79a860e2f8058efeff9f09c3ec789818c00cabff176d8679e9b26820d37c0131&o=&a=2438770",
           "photoAlt": "Galaxy Grand Hotel · property photo",
           "photoSource": "https://www.booking.com/hotel/lk/galaxy-grand.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-c3d20b28eeb58fe6",
           "photoCredit": "Booking.com · property gallery",
-          "quoteTotalPLN": 2265.9,
+          "quoteTotalPLN": 2589.6,
           "lat": 6.953531,
           "lon": 80.782994
         },
@@ -333,12 +333,12 @@
           "roomType": "Family Room with Partial Mountain View · 21 m²",
           "board": "Breakfast included",
           "url": "https://www.booking.com/hotel/lk/misty-paradise-of-lake-gregory.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-c3d20b28eeb58fe6",
-          "datedUrl": "https://www.booking.com/hotel/lk/misty-paradise-of-lake-gregory.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-46ab24a41668961d&highlighted_blocks=241690605_364966237_6_1_0",
+          "datedUrl": "https://www.booking.com/hotel/lk/misty-paradise-of-lake-gregory.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-5848cfe8824ab1e5&highlighted_blocks=241690605_364966237_6_1_0",
           "reason": "Partial mountain outlook and a desk at a lower price. Check the room layout and heating. Rated 8.5/10 from 290 reviews.",
           "workspace": "Desk listed in this room. Free Wi-Fi at the property. Verify speed at the desk, a backed chair and backup power.",
           "locationNote": "33, Abepura Rd, Kalukale,",
           "status": "Free cancellation shown until 31 Dec 2026 at 23:59 local time. Recheck the selected rate and total at checkout.",
-          "badge": "23 Dec · available when checked · no hold",
+          "badge": "24 Dec · available when checked · no hold",
           "rateEvidence": "US$319.20 for 6 nights for two. PLN estimates use 4.15 zł per US dollar.",
           "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/100314294.jpg?k=431712eda5d94f1f7ede2657cf53578b9c0bcf6b09206ce7bfeb2d8f9f952852&o=&a=2438770",
           "photoAlt": "Misty Paradise of Lake Gregory · property photo",
@@ -683,11 +683,11 @@
       "name": "Koggala Lake · guided kayaking",
       "base": "Kathaluwa / Ahangama",
       "fit": "25 Dec · requested",
-      "duration": "~2 h on water",
-      "travel": "Get the exact launch pin first. Arrive by 06:15 for a 06:30 start.",
+      "duration": "1 h requested",
+      "travel": "Get the launch pin first. Aim for 11:00 after a 10:00 wake-up.",
       "distance": "Lake area only · confirm launch point with guide",
       "pricePLN": 249,
-      "why": "Two hours on the lake before the day heats up. Request a guide and open water, with no island walks.",
+      "why": "Short private trip on open water, with no island walks. Request pending.",
       "shot": "Water-level reflections and small islands.",
       "downside": "Guide, launch point and holiday operation pending. Wear a fitted life jacket and clothes that can get wet. Cancel for thunder or unsafe conditions.",
       "source": "https://www.galleexperience.com/kayak",
@@ -695,7 +695,7 @@
       "priority": "Weather permitting",
       "photo": "assets/coast-koggala.webp",
       "photoSource": "https://www.kkcollection.com/kahanda-kanda/experiences/koggala-lake-boat-trip",
-      "priceLabel": "US$60 for two · about 249 zł",
+      "priceLabel": "Earlier 2 h rate · US$60 for two",
       "mapQuery": "Koggala Lake",
       "lat": 5.999,
       "lon": 80.329,
@@ -703,23 +703,23 @@
     },
     {
       "id": "whales",
-      "name": "Mirissa · whale watching by catamaran",
+      "name": "Mirissa · whale watching",
       "base": "Kathaluwa / Ahangama",
       "priority": "Weather permitting",
       "fit": "26 Dec · request pending",
-      "duration": "7 hours aboard",
-      "travel": "Arrange a car only after the crew confirms check-in and the harbour pin.",
+      "duration": "3½ hours on the private option",
+      "travel": "Use PickMe or Uber once the crew confirms the harbour pin. A predawn alternative would require advance planning and approval.",
       "distance": "Mirissa Fisheries Harbour · approximate",
       "pricePLN": 1287,
-      "why": "Sail Lanka offers a shared catamaran with breakfast, lunch and time on deck. Two places requested for Saturday.",
+      "why": "The afternoon private boat suits a late start. Check the full price. The seven-hour shared sail is an early alternative only with approval.",
       "shot": "Use a longer lens from the boat for dolphins and surfacing whales.",
       "downside": "No confirmed seats yet. Whale sightings depend on the conditions. Ask about sea state and cancellation terms. Swimming is optional.",
-      "source": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail",
+      "source": "https://www.whalewatchingclub.com/private-whale-watching.php",
       "selected": true,
       "mapQuery": "Mirissa Fisheries Harbour",
       "lat": 5.94851,
       "lon": 80.45,
-      "priceLabel": "From US$310 for two before transfers",
+      "priceLabel": "Estimate for two · government tickets and car extra",
       "approximate": true
     },
     {
@@ -734,7 +734,7 @@
       "pricePLN": 668,
       "why": "Keep the wildlife experience while combining it with the move inland. A private safari allows space for photography without adding a one-night hotel stop.",
       "shot": "Long-lens wildlife portraits and the jeep in the landscape.",
-      "downside": "Safa confirmed 11:00 at Liya for two, private air-conditioned car, private jeep and both foreign park tickets, then Tina Nature villa. US$294.86 cash when the safari starts, roughly LKR 98,483. Confirm the exact amount and recipient. Use 11:00 on 26 December as the safe cancellation cutoff. Driver details are due by 20:00 that evening.",
+      "downside": "Safa confirmed an 11:00 pickup, private car, private Block 1 jeep and park tickets for two, then a direct ride to Tina. Pay LKR 98,483 cash to the jeep driver at the start of the safari. Nothing is due to the car driver. Get driver details by 20:00 Saturday.",
       "photo": "https://www.pelago.com/img/products/LK-Sri%20Lanka/leopard-safari-tour-in-yala-national-park/b7fb560e-9a3b-494d-b0b3-5d1a682d9670_leopard-safari-tour-in-yala-national-park.jpg",
       "source": "https://safa.lk/transfers/ahangama-yala-ella",
       "selected": true,
@@ -747,14 +747,14 @@
       "id": "ninearch",
       "name": "Nine Arch Bridge viewpoints",
       "base": "Ella · 3rd Mile Post",
-      "fit": "28 Dec · first light",
+      "fit": "28 Dec · 10:45 walk",
       "duration": "60–90 min",
       "travel": "Confirm the open viewpoint path with Tina.",
       "distance": "~2–3 km walk",
       "pricePLN": 0,
       "why": "Keep the famous bridge in the plan without an extra train journey or a car doubling back.",
       "shot": "Bridge arches framed by the tea-covered valley.",
-      "downside": "Use public viewpoints off the tracks. Leave by 07:45 to keep the ridge walk cool.",
+      "downside": "Use public viewpoints off the tracks. Skip the ridge if hot or wet.",
       "source": "https://up.gov.lk/new/activity?id=64&section=excursion",
       "lat": 6.8768,
       "lon": 81.0608,
@@ -774,7 +774,7 @@
       "travel": "Continue from the bridge area towards the 98 Acres trailhead.",
       "distance": "~2 km hike",
       "pricePLN": 0,
-      "why": "A short ridge walk with a large view-to-effort payoff. Useful on a work morning and different in scale from the Sri Pada climb.",
+      "why": "A short ridge walk with wide views of Ella Gap. Check the weather and the return time first.",
       "shot": "Tea fields and green ridge.",
       "downside": "Use the ridge only in good visibility. Skip the optional zipline if running late.",
       "photo": "assets/hill-littleadam.webp",
@@ -789,17 +789,17 @@
       "id": "ellarock",
       "name": "Ella Rock",
       "base": "Ella · 3rd Mile Post",
-      "priority": "Recommended",
-      "fit": "29 Dec · early start",
-      "duration": "4–4½ h return",
+      "priority": "Optional",
+      "fit": "Optional · early start requires approval",
+      "duration": "5 h quoted",
       "travel": "Arrange a road transfer from Tina to a legal Kithal Ella approach and back.",
       "distance": "Steep woodland climb · allow 6–9 km depending on access",
-      "pricePLN": 120,
-      "why": "A longer dawn hike through tea and woodland to a view over Ella Gap. Budget 120 zł for a guide and viewpoint fees for two.",
+      "pricePLN": 100,
+      "why": "Tina quoted LKR 8,000 for a guide and a return tuk-tuk. The five-hour trip clashes with work after a 10:00 wake-up.",
       "shot": "Frame the ridge between the trees from well back on level ground.",
       "downside": "Use a local guide and stay off railway tracks. Cancel in poor conditions. Turn around by 08:45.",
       "source": "https://ella-srilanka.com/things-to-do/ella-rock",
-      "selected": true,
+      "selected": false,
       "mapQuery": "Ella Rock Kithalella",
       "lat": 6.853,
       "lon": 81.051,
@@ -819,7 +819,7 @@
       "pricePLN": 500,
       "why": "DJs and midnight fireworks after work. Aim for 21:30 arrival with a confirmed ride back.",
       "shot": "Midnight fireworks above the pool and the lit terraces.",
-      "downside": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
+      "downside": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. The door manager was asked to confirm whether a 20:00 ticket works for first arrival at 21:30. No tickets issued.",
       "source": "https://book.ravanapoolclub.com/",
       "selected": true,
       "lat": 6.8628,
@@ -834,14 +834,14 @@
       "id": "hill-train",
       "name": "Demodara → Nanu Oya scenic transfer",
       "base": "Ella · 7th Mile Post",
-      "fit": "2 January · seats pending",
+      "fit": "2 January · verify printed tickets",
       "duration": "About 2 h 40 min plus road transfers",
       "travel": "Villa Verde → Demodara by road, train via Ella, taxi from Nanu Oya.",
       "distance": "Demodara via Ella and Haputale to Nanu Oya",
       "pricePLN": 0,
       "why": "The train takes you from one overnight base to the next, through tea country, instead of being only an extra sightseeing loop.",
       "shot": "Tea slopes and stations from a safe seated/window position.",
-      "downside": "No seats booked. Try Galle station. Boarding in Ella skips the bridge. Keep a direct car option.",
+      "downside": "Verify the departure station and whether seats are assigned. Boarding at Ella skips Nine Arch Bridge.",
       "source": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya",
       "lat": 6.9435,
       "lon": 80.7445,
@@ -1254,18 +1254,18 @@
     {
       "id": "ravanafalls",
       "name": "Ravana Falls, Ella",
-      "base": "Ella · 7th Mile Post",
+      "base": "Ella · 3rd Mile Post",
       "priority": "Recommended",
-      "fit": "1 Jan · optional only",
+      "fit": "29 Dec · 11:00 by app",
       "duration": "15–25 min",
-      "travel": "Agree on a return ride from Villa Verde before setting out.",
+      "travel": "Use PickMe or Uber from Tina. Allow time to get back for work.",
       "distance": "Roadside viewpoint",
       "pricePLN": 0,
-      "why": "An optional short roadside stop if rested on New Year’s Day.",
+      "why": "Short photo stop at the public roadside viewpoint.",
       "shot": "Include the trees to show the height of the cascade.",
       "downside": "Stop only at a legal pull-in. No rock scrambling or bathing.",
       "source": "https://www.google.com/maps/search/?api=1&query=Ravana+Falls+Ella",
-      "selected": false,
+      "selected": true,
       "mapQuery": "Ravana Falls Ella",
       "lat": 6.8409,
       "lon": 81.0545,
@@ -1614,11 +1614,11 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Frog Rock → Galle station → Galle Fort",
       "type": "Before work",
-      "summary": "Wear everyday clothes. Check at reception before calling a car. Frog Rock and Flag Rock are separate stops.",
-      "detail": "Check at reception for a car, then try PickMe or Uber. Spend 10 minutes at Frog Rock if the sand is dry. Bring both passports to Galle station. Ask for two seats together on train 1016 from Demodara to Nanu Oya on 2 January. Allow 15 minutes at the counter. Walk from the lighthouse to Flag Rock and back via Pedlar Street. If delayed, skip Dalawella.",
-      "time": "10:00 start · leave Galle by 12:30 · aim home 13:30",
+      "summary": "Galle station visit completed. The Japanese Peace Pagoda is still on the list.",
+      "detail": "Two third-class tickets bought at Galle. Keep the originals and photograph the details. Leave the Japanese Peace Pagoda for another day.",
+      "time": "Galle visit · station stop completed",
       "work": "14:45–20:45 local",
-      "risk": "Wear light everyday clothes and grippy shoes. Use sandals on the sand. The tide is rising after a low around 08:40. Stay above the wave line and skip the climb. Check the return time in the app and be at the desk by 14:15.",
+      "risk": "Verify the departure station, date, train and seat numbers before booking the station car.",
       "activities": [
         "dalawella",
         "galle"
@@ -1646,11 +1646,11 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Koggala Lake · guided kayak",
       "type": "Before work",
-      "summary": "A private guided morning for two. The operator has been asked to hold places.",
-      "detail": "Confirm the exact launch pin, fare, weather and ride on Thursday. Aim to leave Liya about 05:45 once the guide confirms. Choose open water, with no shore walks or low branches. Wear a fitted life jacket, swimwear or light shorts, a quick-drying top and strapped sandals. Bring a dry bag, hat, water, towel and dry clothes.",
-      "time": "06:15 at launch · 06:30–08:30 requested · back by noon",
+      "summary": "One short guided paddle if the operator agrees and conditions allow.",
+      "detail": "Confirm the guide, launch point and rate before ordering PickMe or Uber. Ask for open water, no shore walks or low branches. Wear a fitted life jacket, quick-drying clothes and strapped sandals. Take water, a hat, a dry bag and a dry change.",
+      "time": "11:00–12:00 requested · back by 13:30",
       "work": "14:45–20:45 local",
-      "risk": "No swimming required. Expect wet seats. Skip the water in thunder or if the guide cannot confirm safe conditions. Use the Koggala folk museum from 09:00 instead.",
+      "risk": "Expect wet seats. Skip the lake in thunder or strong wind. If there is no suitable paddle, take a car to the Japanese Peace Pagoda at Rumassala around 10:45. Leave by 12:30 and check the return estimate. Cover shoulders and knees and remove shoes.",
       "activities": [
         "koggala"
       ],
@@ -1662,6 +1662,14 @@
         {
           "label": "Museum alternative",
           "url": "https://www.martinwickramasinghe.com/museum.html"
+        },
+        {
+          "label": "Japanese Peace Pagoda by road",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Liya+Beach+Ahangama+Kathaluwa&destination=Japanese+Peace+Pagoda+Rumassala+Unawatuna&travelmode=driving"
+        },
+        {
+          "label": "Flexible kayak rental · unguided",
+          "url": "https://www.lakpura.com/products/self-guided-kayak-rental-on-koggala-lake"
         }
       ]
     },
@@ -1673,15 +1681,23 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Mirissa · whale watching",
       "type": "Weekend",
-      "summary": "Raja and Whale Watching Club are full. Sail Lanka has been contacted. Keep the day open until the crew confirms.",
-      "detail": "Sail Lanka offers a shared morning catamaran from Mirissa with breakfast and lunch. A free hold has been requested. Wait for written confirmation and the exact harbour pin before arranging the car. Keep the return flexible. Pack a light spray layer, non-slip shoes, sunscreen and a waterproof pouch.",
-      "time": "Seven hours aboard · departure and car pending",
+      "summary": "Seek a late whale-watching trip with a weather check before leaving.",
+      "detail": "Check the private Mirissa departure for two. The listed fare excludes government tickets. Get confirmation from the crew, including pickup time, offshore conditions and refund terms. The 06:00 shared trip at US$140 for two lists pickup around Mirissa. Free cancellation ends at 06:00 on 25 December. It requires explicit approval. No reservation made. Bring non-slip shoes, sun protection and a spray layer.",
+      "time": "14:30–18:00 private option · awaiting reply",
       "work": "Weekend / no planned work block",
-      "risk": "Stay aboard during the optional swim. If the boat falls through, visit the Martin Wickramasinghe Folk Museum in Koggala. Decide on the safari by Friday and check driver details by 20:00 Saturday.",
+      "risk": "If the afternoon stays free, drive to the Japanese Peace Pagoda at Rumassala around 16:15. Use the road approach. Check the Sunday driver details by 20:00.",
       "activities": [
         "whales"
       ],
       "links": [
+        {
+          "label": "Private boat · request only",
+          "url": "https://www.whalewatchingclub.com/private-whale-watching.php"
+        },
+        {
+          "label": "06:00 boat · approval required",
+          "url": "https://www.booking.com/attractions/lk/pr6hspd2a3dc-whale-watching-experience-in-mirissa.en-gb.html?start_date=2026-12-26&end_date=2026-12-27"
+        },
         {
           "label": "Sail Lanka · availability pending",
           "url": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail"
@@ -1697,6 +1713,10 @@
         {
           "label": "Weather advisories",
           "url": "https://was.meteo.gov.lk/"
+        },
+        {
+          "label": "Japanese Peace Pagoda by road",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Liya+Beach+Ahangama+Kathaluwa&destination=Japanese+Peace+Pagoda+Rumassala+Unawatuna&travelmode=driving"
         }
       ]
     },
@@ -1709,7 +1729,7 @@
       "title": "Liya Beach → Yala → Tina Nature villa",
       "type": "Transfer",
       "summary": "Safa confirmed the private car and Block 1 jeep. Tina expects the evening arrival.",
-      "detail": "Settle at Liya by 10:30. Leave at 11:00. Lock the two cases in the waiting car and carry valuables. Pay at the safari start. Use Palatupana gate, then continue to Tina by car.",
+      "detail": "Settle at Liya by 10:45. Leave at 11:00. Verify the car driver will stay with the locked vehicle and both cases are out of sight. Take valuables with you. Pay the jeep driver at Yala and continue directly to Tina after the safari.",
       "time": "11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina",
       "work": "Weekend / no planned work block",
       "risk": "Notify Tina if delayed. Test the desk and connection on arrival.",
@@ -1736,11 +1756,11 @@
       "overnight": "Tina Nature villa",
       "title": "Nine Arch Bridge → Little Adam’s Peak",
       "type": "Before work",
-      "summary": "Start by Tina and see the bridge before the ridge walk.",
-      "detail": "Ask Tina for the open pedestrian route to the viewpoint. Start at daylight, allow 60–90 minutes for photographs and leave by 07:45 even if the train is late. Continue to the Little Adam’s Peak trailhead by the shortest open path or a short tuk-tuk. Walk the ridge and return around 10:30. Add Flying Ravana only if dry and the queue is short. Lunch near the trailhead, then test a video call at Tina.",
-      "time": "06:15 viewpoint · 08:15 ridge walk · 13:00 back at Tina",
+      "summary": "Walk from Tina to the bridge and add the ridge only if time allows.",
+      "detail": "Tina estimates a 15–20 minute walk from the hotel road. Use the public viewpoint and stay off the tracks. Check conditions before the ridge. Try PickMe or Uber for the trailhead. Check the return estimate and turn back in time for work.",
+      "time": "10:45 walk · 11:45 decision · 13:30 at Tina",
       "work": "14:45–20:45 local",
-      "risk": "Ask Tina about the public approach and local rides. Avoid the tracks and wet slopes. Skip the ridge in poor weather.",
+      "risk": "Skip the ridge if wet or running late. Save the zipline for another visit.",
       "activities": [
         "ninearch",
         "littleadam",
@@ -1767,20 +1787,20 @@
       "weekday": "Tuesday",
       "baseId": "ella",
       "overnight": "Tina Nature villa",
-      "title": "Ella Rock from Kithal Ella",
+      "title": "Ravana Falls roadside viewpoint",
       "type": "Before work",
-      "summary": "Use the second morning near Ella for the longest hike.",
-      "detail": "Prearrange a guide, a road approach without railway walking and a return pickup. Leave Tina at 05:45 and start in daylight around 06:15. Turn around by 08:45. Finish by 11:00 and head back for lunch. Keep the afternoon free of transfers.",
-      "time": "05:45 car · 06:15–11:00 hike · 13:00 at Tina",
+      "summary": "Short roadside photo stop before work.",
+      "detail": "Order a ride on PickMe or Uber. Plan 20 minutes for photos at a safe pull-in. Check the return options before getting out. The public roadside viewpoint needs no ticket. Stay off wet rocks and out of the water.",
+      "time": "11:00 by app · return by 13:00",
       "work": "14:45–20:45 local",
-      "risk": "Guide and return price requested. Only go if comfortable with the trail. If it is wet, overgrown or unclear, use a café and viewpoints in town or stay at Tina.",
+      "risk": "Skip the stop if traffic or rain makes access unsafe. The five-hour Ella Rock outing would need an early start and is off the schedule.",
       "activities": [
-        "ellarock"
+        "ravanafalls"
       ],
       "links": [
         {
-          "label": "Road to Kithal Ella",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=6.874503,81.060973&destination=Kithal+Ella+Sri+Lanka"
+          "label": "To Ravana Falls",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Tina+Nature+Villa+Ella&destination=Ravana+Falls+Ella"
         }
       ]
     },
@@ -1793,8 +1813,8 @@
       "title": "Tina → Villa Verde with luggage",
       "type": "Transfer",
       "summary": "Finish the short stay and test the new workspace well before calls.",
-      "detail": "Pack by 09:45 and check out of Tina by 10:30. Villa Verde shuttle requested from Tina at 10:15 for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Get desk access by 13:00 or stay near a tested workspace until after calls by agreement.",
-      "time": "10:15 pickup requested · 13:00 desk target · 14:00 standard check-in",
+      "detail": "Pack the night before and check out of Tina by 10:30. Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving.",
+      "time": "10:30 pickup requested · 13:00 desk target · 14:00 standard check-in",
       "work": "14:45–20:45 local",
       "risk": "Agree on a backup workspace and the final approach before checking out. Villa Verde takes cash.",
       "activities": [],
@@ -1819,10 +1839,10 @@
       "title": "Villa Verde → Lost Horizon at Ravana",
       "type": "After work",
       "summary": "Keep the morning local and allow the full workday. Entry and transport still need confirmation.",
-      "detail": "Prepare for the party before calls. Check capacity before setting out. Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending.",
+      "detail": "Prepare for the party before calls. Check capacity before setting out. Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Flexible confirmation requested. Driver assignment pending.",
       "time": "20:45 out · 21:30 target · 02:15 notify · 03:00 return",
       "work": "14:45–20:45 local",
-      "risk": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
+      "risk": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. The door manager was asked to confirm whether a 20:00 ticket works for first arrival at 21:30. No tickets issued.",
       "activities": [
         "nye"
       ],
@@ -1847,13 +1867,11 @@
       "title": "Sleep in and check the transfer",
       "type": "Before work",
       "summary": "Rest at Villa Verde after the late return.",
-      "detail": "Leave the morning unscheduled. Recheck rail service, luggage, station pickup and the Nanu Oya taxi. Arrange early checkout, settle the cash bill and pack before work. Keep the day clear of sightseeing after the late return.",
+      "detail": "Keep the morning clear after the party. Verify the afternoon train, secure bag storage and the shuttle down the Villa Verde road. Settle the cash bill and pack before work.",
       "time": "Sleep in · early afternoon travel checks · desk by 14:15",
       "work": "14:45–20:45 local",
-      "risk": "Check the hotel shuttle, early checkout and station pickup. Carry enough cash and keep the direct car as an alternative.",
-      "activities": [
-        "ravanafalls"
-      ],
+      "risk": "Keep a direct car as a fallback. Check the new hotel accepts evening arrivals.",
+      "activities": [],
       "links": [
         {
           "label": "Rail reservations",
@@ -1873,11 +1891,11 @@
       "overnight": "Nuwara Eliya / Lake Gregory",
       "title": "Villa Verde → Demodara → Nanu Oya",
       "type": "Transfer",
-      "summary": "Take the morning train over Nine Arch Bridge if operating. Rest before Horton Plains.",
-      "detail": "Request early checkout and the hotel shuttle with two bags. Reach Demodara by 08:45. Train 1016 is provisional at about 09:37. Verify the service and arrival time at the station. Take a taxi from Nanu Oya to Lake Gregory. Confirm the early Horton Plains car on arrival.",
-      "time": "08:45 station target · around 09:37 provisional departure · afternoon check-in",
+      "summary": "Two third-class tickets purchased. Check all details on the printed tickets.",
+      "detail": "Check out by noon and store both bags securely. Confirm the departure station and time on the tickets before accepting a hotel shuttle down the rough road. Board at Demodara for the bridge if the tickets allow it. Check PickMe or Uber at Nanu Oya for the ride to Lake Gregory. Use the taxi rank if coverage is poor.",
+      "time": "13:15 ride requested · aim for 14:00 at the station · train around 15:00",
       "work": "Weekend / no planned work block",
-      "risk": "No seats booked. Check the service with Galle station. Boarding at Ella skips Nine Arch Bridge. Use a car if the service fails or tickets are unavailable.",
+      "risk": "Check whether seats are assigned. Third class can still offer open-window views. Check the service and delay status. Carry a hotel contact and keep a direct car option.",
       "activities": [
         "hill-train"
       ],
@@ -1910,7 +1928,7 @@
       "type": "Weekend",
       "summary": "A full hiking morning without a work deadline.",
       "detail": "Ask for a 04:45 car for a 06:00 park opening, subject to access. Go to World’s End before the cloud builds, then Baker’s Falls on the loop. Agree a return ride and keep the afternoon free.",
-      "time": "04:45 departure · allow the full morning plus driving",
+      "time": "Early option · approval needed · 04:45 departure · allow the full morning plus driving",
       "work": "Weekend / no planned work block",
       "risk": "Confirm current park access and weather. Keep the afternoon free.",
       "activities": [
@@ -1927,7 +1945,7 @@
       "type": "Before work",
       "summary": "Walk through the tea fields to the waterfall.",
       "detail": "Ask Pedro about factory hours and the permitted walking route. Allow up to two hours for the 5 km return walk to Lover’s Leap and visit the factory if open. Save Lake Gregory for Tuesday.",
-      "time": "07:00–12:00 tea and falls · town lunch · desk by 14:15",
+      "time": "Early option · approval needed · 07:00–12:00 tea and falls · town lunch · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Stay on public paths. If rain makes the approach slippery, take the tea tour and skip the falls.",
       "activities": [
@@ -1945,7 +1963,7 @@
       "type": "Before work",
       "summary": "A weather-dependent viewpoint above town.",
       "detail": "In clear weather start with the viewpoint, then walk the lakefront and have lunch. If the path is misty or slippery, keep the waterfront and gym only.",
-      "time": "06:45 hill · 10:30 lakeside walk · lunch · desk by 14:15",
+      "time": "Early option · approval needed · 06:45 hill · 10:30 lakeside walk · lunch · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Use the lakeside alternative if the trail is wet.",
       "activities": [
@@ -1962,7 +1980,7 @@
       "type": "Before work",
       "summary": "Walk from Kandapola to Pedro Estate if the route is clear.",
       "detail": "Check the trail bulletin, passes and weather the night before. Arrange separate drop-off and pickup points. Start in Kandapola by 06:30 and follow the marked 11.3 km route through tea estates to Pedro. Meet the driver there around 11:15.",
-      "time": "05:50 pickup · 06:30–11:00 walk · lunch and desk by 14:15",
+      "time": "Early option · approval needed · 05:50 pickup · 06:30–11:00 walk · lunch and desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Allow 4½ hours and 345 m of ascent. If access, rain or pickup is uncertain, choose a short permitted visit to Edinburgh Estate or stay by Lake Gregory.",
       "activities": [
@@ -1989,10 +2007,10 @@
       "title": "Tea-country buffer and a quiet evening",
       "type": "Before work",
       "summary": "A final settled day before the trailhead move.",
-      "detail": "Use the morning for a missed tea-country outing or enjoy the hotel. Keep the evening simple and pack after work for Friday’s early departure.",
+      "detail": "Use the day for a short local outing or enjoy the hotel. Check the workspace and plan the Friday transfer around calls.",
       "time": "Flexible local morning · desk by 14:30",
       "work": "14:45–20:45 local",
-      "risk": "No extra full-day excursion is scheduled. Confirm Friday’s driver, early room access and work setup today.",
+      "risk": "Check Friday’s work access, transfer time and late arrival before committing.",
       "activities": []
     },
     {
@@ -2003,11 +2021,11 @@
       "overnight": "Nallathanniya / Adam’s Peak",
       "title": "Nuwara Eliya → Adam’s Peak trailhead",
       "type": "Transfer",
-      "summary": "Reach the trailhead with a quiet place to work.",
-      "detail": "Leave by 07:00. Stop briefly by Castlereagh only if comfortably ahead. Plan early room access by 13:30 and test a call by 14:15. Pack hiking gear before work, have dinner and sleep locally.",
-      "time": "07:00 departure · aim for 13:30 room access",
+      "summary": "Protect the work block before changing hotels.",
+      "detail": "Stay at a verified desk in Nuwara Eliya until 20:45. Arrange a professional driver and a late check-in only if the road, arrival and weather are suitable. The other option is an earlier transfer with explicit approval and a confirmed destination desk. Allow a full night of rest before deciding on the climb.",
+      "time": "Transfer after work · arrival subject to agreement",
       "work": "14:45–20:45 local",
-      "risk": "Confirm the desk, power, mobile backup and arrival instructions before leaving Nuwara Eliya.",
+      "risk": "Confirm workspace access and check-in before committing. Leave out detours. A late arrival rules out an early climb the next day.",
       "activities": [
         "tea"
       ]
@@ -2022,7 +2040,7 @@
       "type": "Weekend",
       "summary": "Sleep after Friday’s calls and climb from Nallathanniya in daylight.",
       "detail": "Check weather, local access and queues the evening before. Start near first light with layers, water, food and headlamps. Allow 7–9 hours or longer for the round trip, with breaks for the steps. Descend with daylight in hand. Keep the same room on Saturday night.",
-      "time": "06:30 start · aim back 14:00–16:00 · no onward drive",
+      "time": "Early option · approval needed · 06:30 start · aim back 14:00–16:00 · no onward drive",
       "work": "Weekend / no planned work block",
       "risk": "A 01:00 sunrise start after a 20:45 finish leaves little sleep. Turn back if weather, fatigue or queues threaten a safe return.",
       "activities": [
@@ -2039,7 +2057,7 @@
       "type": "Transfer",
       "summary": "Add the Temple of the Tooth and a lakeside walk if the driver can route through Kandy.",
       "detail": "Ask for a through-car quote with a Kandy stop and luggage supervision. Leave by 07:00. If traffic allows, visit the Temple of the Sacred Tooth Relic and walk along Kandy Lake. Leave the city by 13:30. If delayed, continue directly to Sigiriya.",
-      "time": "Direct drive around 6–7½ h · add 90–120 min plus any detour for Kandy",
+      "time": "Early option · approval needed · Direct drive around 6–7½ h · add 90–120 min plus any detour for Kandy",
       "work": "Weekend / no planned work block",
       "risk": "Cover knees and shoulders. Allow time for shoes, bags and screening. Skip the stop if it would jeopardise a daylight arrival.",
       "activities": [
@@ -2062,7 +2080,7 @@
       "type": "Before work",
       "summary": "The main fortress near opening.",
       "detail": "See the water gardens, climb via the lion paws and descend before peak heat. Add the site museum if open, then lunch and a hotel swim.",
-      "time": "07:00–11:30 · lunch and swim · desk by 14:15",
+      "time": "Early option · approval needed · 07:00–11:30 · lunch and swim · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
       "activities": [
@@ -2079,7 +2097,7 @@
       "type": "Before work",
       "summary": "The view of Lion Rock itself.",
       "detail": "Climb for the first light on Lion Rock if access and weather allow. Bring a light and keep both hands free for the final boulders. Return for a long brunch and an easy training session.",
-      "time": "05:00–09:00 climb · brunch and gym · desk by 14:15",
+      "time": "Early option · approval needed · 05:00–09:00 climb · brunch and gym · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
       "activities": [
@@ -2096,7 +2114,7 @@
       "type": "Before work",
       "summary": "One focused cultural outing.",
       "detail": "Allow time for the five painted cave shrines, the terrace view and Golden Temple exterior. Cover shoulders and knees. Stop for lunch on the return.",
-      "time": "07:00–11:30 caves and Golden Temple · lunch · desk by 14:15",
+      "time": "Early option · approval needed · 07:00–11:30 caves and Golden Temple · lunch · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Allow a traffic/weather buffer and return to the confirmed workspace before calls.",
       "activities": [
@@ -2113,7 +2131,7 @@
       "type": "Before work",
       "summary": "Wildlife without changing hotels.",
       "detail": "Agree a private pickup around 06:00–06:30 and return by noon. Choose the operating park with the guide according to conditions and elephant movement.",
-      "time": "06:00 pickup · noon return · lunch and desk by 14:15",
+      "time": "Early option · approval needed · 06:00 pickup · noon return · lunch and desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "No guaranteed sightings. Confirm the complete price, park access and fixed return before booking.",
       "activities": [
@@ -2130,7 +2148,7 @@
       "type": "Before work",
       "summary": "Weather backup for the rocks, or a premium balloon flight for two.",
       "detail": "Use the morning for a missed climb or the hotel pool. If both viewpoints are already covered, consider a sunrise balloon from Kandalama. Confirm hotel pickup, cancellation terms and a return before lunch. Check the holiday schedule and Saturday’s Polonnaruwa driver.",
-      "time": "Dawn to late morning · desk by 14:15",
+      "time": "Early option · approval needed · Dawn to late morning · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Flights depend on wind and visibility. The route over Lion Rock is never guaranteed. The flight is excluded from the standard budget.",
       "activities": [
@@ -2147,7 +2165,7 @@
       "type": "Weekend",
       "summary": "A full heritage day at a comfortable pace.",
       "detail": "Use a car to the site, then a bicycle or local tuk-tuk for the spread-out ruins. Include lunch and heat breaks.",
-      "time": "~07:00–16:30",
+      "time": "Early option · approval needed · ~07:00–16:30",
       "work": "Weekend / no planned work block",
       "risk": "Allow a traffic/weather buffer. Keep meal and rest breaks in the day.",
       "activities": [
@@ -2179,7 +2197,7 @@
       "type": "Before work",
       "summary": "A full city day before the final evening.",
       "detail": "Go to Pettah and the Red Mosque exterior early. Return for lunch and gym before the afternoon. Confirm onward transport and online check-in when available.",
-      "time": "07:30 Pettah · lunch and rooftop pool · desk by 14:15",
+      "time": "Early option · approval needed · 07:30 Pettah · lunch and rooftop pool · desk by 14:15",
       "work": "14:45–20:45 local",
       "risk": "Check the authorised stay well before this date. Count 18 January as day 30 for a 20 December arrival.",
       "activities": []
@@ -2321,10 +2339,10 @@
   "hotelIntro": "One double for two. Liya Beach and both Ella hotels are booked through the morning of 2 January. For later dates aim for 300–500 zł a night, up to 650 zł for an exceptional room.",
   "hotelNotes": "Two confirmed Deluxe Doubles in Ella, each for three nights with breakfast. The total is 2,344 zł, about 391 zł a night. Verify calls at the actual desk, including upload, download, latency, mobile signal and backup power. Property photos do not guarantee a room view.",
   "transport": {
-    "intro": "Safa confirmed the private transfer via Yala. Villa Verde needs to coordinate the last stretch of road, the late party return and early checkout. All January fares below are estimates or published examples.",
+    "intro": "Safa confirmed the private transfer via Yala. Villa Verde needs to coordinate the last stretch of road, the late party return and the afternoon station ride. Use PickMe or Uber for ordinary rides. Arrange hotel vehicles only for difficult access or journeys where distance or late hours make the apps unreliable. January transfer fares remain estimates.",
     "trainTitle": "2 January · Demodara → Ella → Nanu Oya",
-    "trainDetail": "Request early checkout and the hotel shuttle with two bags. Reach Demodara by 08:45. Train 1016 is provisional at about 09:37. Verify the service and arrival time at the station. Take a taxi from Nanu Oya to Lake Gregory. Confirm the early Horton Plains car on arrival.",
-    "trainStatus": "The 23 December search for two on 2 January showed no reserved seats online from Demodara to Nanu Oya. Bring both passports to Galle station on 24 December. Ask for train 1016, first or second class together, and check departure time, luggage and unreserved rules. Boarding at Demodara includes Nine Arch Bridge. Boarding at Ella skips it.",
+    "trainDetail": "Check out by noon and store both bags securely. Confirm the departure station and time on the tickets before accepting a hotel shuttle down the rough road. Board at Demodara for the bridge if the tickets allow it. Check PickMe or Uber at Nanu Oya for the ride to Lake Gregory. Use the taxi rank if coverage is poor.",
+    "trainStatus": "Third class, around 15:00. Keep the tickets. Check date, train number, origin, destination, coach and seat numbers on paper. The intended route starts in Demodara and crosses Nine Arch Bridge before Ella. Confirm the timing before committing to either taxi.",
     "bridgeNote": "Demodara boarding adds the bridge crossing before Ella. The viewpoint on 28 December gives an outside view even if the rail plan changes.",
     "sources": [
       {
@@ -2455,15 +2473,15 @@
         "mode": "Private car and jeep",
         "distance": "Palatupana · Yala Block 1",
         "time": "11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina",
-        "work": "Safa confirmed 11:00 at Liya for two, private air-conditioned car, private jeep and both foreign park tickets, then Tina Nature villa. US$294.86 cash when the safari starts, roughly LKR 98,483. Confirm the exact amount and recipient. Use 11:00 on 26 December as the safe cancellation cutoff. Driver details are due by 20:00 that evening."
+        "work": "Safa confirmed an 11:00 pickup, private car, private Block 1 jeep and park tickets for two, then a direct ride to Tina. Pay LKR 98,483 cash to the jeep driver at the start of the safari. Nothing is due to the car driver. Get driver details by 20:00 Saturday."
       },
       {
         "date": "30 Dec · Wed",
         "leg": "Tina → Villa Verde",
         "mode": "Hotel transfer requested",
         "distance": "3rd to 7th Mile Post",
-        "time": "10:15 pickup requested · 13:00 desk target · 14:00 standard check-in",
-        "work": "Villa Verde shuttle requested from Tina at 10:15 for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Get desk access by 13:00 or stay near a tested workspace until after calls by agreement."
+        "time": "10:30 pickup requested · 13:00 desk target · 14:00 standard check-in",
+        "work": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving."
       },
       {
         "date": "31 Dec → 1 Jan",
@@ -2471,23 +2489,23 @@
         "mode": "Hotel tuk-tuk · quote",
         "distance": "About 45 minutes each way",
         "time": "20:45 out · 02:15 notify driver · 03:00 return",
-        "work": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending."
+        "work": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Flexible confirmation requested. Driver assignment pending."
       },
       {
         "date": "2 Jan · Sat",
         "leg": "Villa Verde → Demodara → Nanu Oya → Nuwara Eliya",
         "mode": "Hotel shuttle, rail and taxi",
-        "distance": "Rail schedule provisional",
-        "time": "08:45 station target · around 09:37 provisional departure · afternoon check-in",
-        "work": "Station ride requested. No seats booked. A local ride to Lake Gregory is roughly LKR 1,000–1,500 before any luggage premium. Direct car fallback from Ella starts at LKR 14,600. Confirm access from Villa Verde."
+        "distance": "Two tickets bought · verify time",
+        "time": "13:15 ride requested · aim for 14:00 at the station · train around 15:00",
+        "work": "Use the Villa Verde shuttle for the rough approach to the main road. Confirm the printed time before booking. At Nanu Oya try PickMe, Uber or a station taxi with space for both cases."
       },
       {
         "date": "8 Jan · Fri",
         "leg": "Nuwara Eliya → Nallathanniya",
         "mode": "Private car; brief viewpoint only if time permits",
         "distance": "~70–90 km, route-dependent",
-        "time": "Allow 3–4 h; leave around 07:00",
-        "work": "Published Economy car from LKR 21,000. Confirm luggage space and desk access before leaving. Skip stops unless well ahead."
+        "time": "Allow 3–4 h · coordinate around work",
+        "work": "Check a late arrival and a workspace in Nuwara Eliya first. A pre-10:00 move needs separate approval. A late morning departure offers insufficient margin before calls."
       },
       {
         "date": "10 Jan · Sun",
@@ -2495,7 +2513,7 @@
         "mode": "Private car",
         "distance": "~200–230 km, route-dependent",
         "time": "Allow 6–7½ h including a break",
-        "work": "Request a through car for 07:00 with luggage supervision. Compare a direct quote with a Kandy stop. Add up to two hours plus any detour. No fixed fare verified."
+        "work": "An early through car at 07:00 needs explicit approval. Verify luggage supervision. Compare a direct quote with a Kandy stop. Add up to two hours plus any detour. No fixed fare verified."
       },
       {
         "date": "17 Jan · Sun",
@@ -2524,19 +2542,19 @@
       {
         "title": "Yala on the way inland",
         "verdict": "Confirmed · 11:00 pickup",
-        "detail": "Safa confirmed 11:00 at Liya for two, private air-conditioned car, private jeep and both foreign park tickets, then Tina Nature villa. US$294.86 cash when the safari starts, roughly LKR 98,483. Confirm the exact amount and recipient. Use 11:00 on 26 December as the safe cancellation cutoff. Driver details are due by 20:00 that evening.",
+        "detail": "Safa confirmed an 11:00 pickup, private car, private Block 1 jeep and park tickets for two, then a direct ride to Tina. Pay LKR 98,483 cash to the jeep driver at the start of the safari. Nothing is due to the car driver. Get driver details by 20:00 Saturday.",
         "url": "https://safa.lk/transfers/ahangama-yala-ella"
       },
       {
         "title": "Villa Verde access",
         "verdict": "Shuttle requested",
-        "detail": "Villa Verde shuttle requested from Tina at 10:15 for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Get desk access by 13:00 or stay near a tested workspace until after calls by agreement.",
+        "detail": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving.",
         "url": "https://villaverde.lk/"
       },
       {
         "title": "Lost Horizon",
         "verdict": "Door sales offered · tuk-tuk quoted",
-        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued. Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending.",
+        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. The door manager was asked to confirm whether a 20:00 ticket works for first arrival at 21:30. No tickets issued. Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Flexible confirmation requested. Driver assignment pending.",
         "url": "https://book.ravanapoolclub.com/"
       },
       {
@@ -2548,13 +2566,13 @@
       {
         "title": "One base or two in tea country?",
         "verdict": "Prefer one six-night room",
-        "detail": "The 23 December check returned a lake-view double at Galaxy Grand. Keep the full stay in town to avoid a Wednesday move and another connection test.",
+        "detail": "The 24 December check returned a lake-view double at Galaxy Grand for US$624. Keep the full stay in town to avoid a Wednesday move and another connection test.",
         "url": "https://www.booking.com/hotel/lk/floating-mountain-villa.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-894e0bda4398f573"
       },
       {
         "title": "Castlereagh / Dickoya",
         "verdict": "Optional transfer stop · no overnight booking",
-        "detail": "Consider one brief permitted viewpoint on 8 January only if the driver’s route and timing preserve the early Nallathanniya room/work buffer. Otherwise continue directly. No separate lake stay, boat trip or tea tour is included.",
+        "detail": "Keep the Friday move direct. A detour needs spare daylight and a reliable desk arranged around work.",
         "url": "https://www.sripada.org/adams-peak-ascent.htm"
       },
       {
@@ -2566,7 +2584,7 @@
       {
         "title": "Nuwara Eliya",
         "verdict": "Stay · 2–8 January",
-        "detail": "Saturday rail arrival, Sunday Horton Plains, then four settled work mornings before Friday’s move. The separate Castlereagh booking is removed. Stay around town / Lake Gregory; Nanu Oya is the station.",
+        "detail": "Saturday evening arrival, then a choice between a slow Sunday and an early hike with approval. The separate Castlereagh booking is removed. Stay around town / Lake Gregory; Nanu Oya is the station.",
         "url": "https://www.srilanka.travel/places/nuwara-eliya"
       },
       {
@@ -2678,14 +2696,14 @@
     {
       "name": "Galaxy Grand Hotel",
       "dates": "2 Jan–8 Jan",
-      "result": "US$546.00 for 6 nights for two. PLN estimates use 4.15 zł per US dollar. Free cancellation shown until 31 Dec 2026 at 23:59 local time. Recheck the selected rate and total at checkout.",
-      "url": "https://www.booking.com/hotel/lk/galaxy-grand.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-6e1fdfe123460744&highlighted_blocks=239368101_397740000_0_2_0"
+      "result": "US$624.00 for 6 nights for two. PLN estimates use 4.15 zł per US dollar. Free cancellation shown until 31 Dec 2026 at 23:59 local time. Recheck the selected rate and total at checkout.",
+      "url": "https://www.booking.com/hotel/lk/galaxy-grand.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-8972ec8de14f48c1&highlighted_blocks=239368101_397740000_0_2_0"
     },
     {
       "name": "Misty Paradise of Lake Gregory",
       "dates": "2 Jan–8 Jan",
       "result": "US$319.20 for 6 nights for two. PLN estimates use 4.15 zł per US dollar. Free cancellation shown until 31 Dec 2026 at 23:59 local time. Recheck the selected rate and total at checkout.",
-      "url": "https://www.booking.com/hotel/lk/misty-paradise-of-lake-gregory.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-46ab24a41668961d&highlighted_blocks=241690605_364966237_6_1_0"
+      "url": "https://www.booking.com/hotel/lk/misty-paradise-of-lake-gregory.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&label=mcp_rid-5848cfe8824ab1e5&highlighted_blocks=241690605_364966237_6_1_0"
     },
     {
       "name": "Water Side Residence",
@@ -2773,7 +2791,7 @@
         "checks": [
           "Ask for a quiet room with a usable table and backed chair. Test video calls and a mobile hotspot on arrival.",
           "Dates are fixed. Check the reservation terms before any change. Agree the local-currency total with reception.",
-          "Agree on Sunday’s pickup, payment and key handover. Confirm who looks after the bags during the safari. The confirmed departure remains 27 December. Liya cannot extend through New Year."
+          "Settle the bill and return the keys before 11:00 Sunday. Verify luggage arrangements with the Safa driver."
         ],
         "quoteUrl": "https://www.google.com/maps/search/?api=1&query=Liya+Beach+Kathaluwa+Ahangama+Sri+Lanka",
         "quoteAction": "Open Liya on the map",
@@ -2835,29 +2853,29 @@
         "date": "24 Dec",
         "weekday": "Thursday",
         "title": "Frog Rock → Galle station → Galle Fort",
-        "detail": "10:00 start · leave Galle by 12:30 · aim home 13:30. Check at reception for a car, then try PickMe or Uber. Spend 10 minutes at Frog Rock if the sand is dry. Bring both passports to Galle station. Ask for two seats together on train 1016 from Demodara to Nanu Oya on 2 January. Allow 15 minutes at the counter. Walk from the lighthouse to Flag Rock and back via Pedlar Street. If delayed, skip Dalawella. Wear light everyday clothes and grippy shoes. Use sandals on the sand. The tide is rising after a low around 08:40. Stay above the wave line and skip the climb. Check the return time in the app and be at the desk by 14:15."
+        "detail": "Galle visit · station stop completed. Two third-class tickets bought at Galle. Keep the originals and photograph the details. Leave the Japanese Peace Pagoda for another day. Verify the departure station, date, train and seat numbers before booking the station car."
       },
       {
         "date": "25 Dec",
         "weekday": "Friday",
         "title": "Koggala Lake · guided kayak",
-        "detail": "06:15 at launch · 06:30–08:30 requested · back by noon. Confirm the exact launch pin, fare, weather and ride on Thursday. Aim to leave Liya about 05:45 once the guide confirms. Choose open water, with no shore walks or low branches. Wear a fitted life jacket, swimwear or light shorts, a quick-drying top and strapped sandals. Bring a dry bag, hat, water, towel and dry clothes. No swimming required. Expect wet seats. Skip the water in thunder or if the guide cannot confirm safe conditions. Use the Koggala folk museum from 09:00 instead."
+        "detail": "11:00–12:00 requested · back by 13:30. Confirm the guide, launch point and rate before ordering PickMe or Uber. Ask for open water, no shore walks or low branches. Wear a fitted life jacket, quick-drying clothes and strapped sandals. Take water, a hat, a dry bag and a dry change. Expect wet seats. Skip the lake in thunder or strong wind. If there is no suitable paddle, take a car to the Japanese Peace Pagoda at Rumassala around 10:45. Leave by 12:30 and check the return estimate. Cover shoulders and knees and remove shoes."
       },
       {
         "date": "26 Dec",
         "weekday": "Saturday",
         "title": "Mirissa · whale watching",
-        "detail": "Seven hours aboard · departure and car pending. Sail Lanka offers a shared morning catamaran from Mirissa with breakfast and lunch. A free hold has been requested. Wait for written confirmation and the exact harbour pin before arranging the car. Keep the return flexible. Pack a light spray layer, non-slip shoes, sunscreen and a waterproof pouch. Stay aboard during the optional swim. If the boat falls through, visit the Martin Wickramasinghe Folk Museum in Koggala. Decide on the safari by Friday and check driver details by 20:00 Saturday."
+        "detail": "14:30–18:00 private option · awaiting reply. Check the private Mirissa departure for two. The listed fare excludes government tickets. Get confirmation from the crew, including pickup time, offshore conditions and refund terms. The 06:00 shared trip at US$140 for two lists pickup around Mirissa. Free cancellation ends at 06:00 on 25 December. It requires explicit approval. No reservation made. Bring non-slip shoes, sun protection and a spray layer. If the afternoon stays free, drive to the Japanese Peace Pagoda at Rumassala around 16:15. Use the road approach. Check the Sunday driver details by 20:00."
       },
       {
         "date": "27 Dec",
         "weekday": "Sunday",
         "title": "Liya Beach → Yala → Tina Nature villa",
-        "detail": "11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina. Settle at Liya by 10:30. Leave at 11:00. Lock the two cases in the waiting car and carry valuables. Pay at the safari start. Use Palatupana gate, then continue to Tina by car. Notify Tina if delayed. Test the desk and connection on arrival.",
+        "detail": "11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina. Settle at Liya by 10:45. Leave at 11:00. Verify the car driver will stay with the locked vehicle and both cases are out of sight. Take valuables with you. Pay the jeep driver at Yala and continue directly to Tina after the safari. Notify Tina if delayed. Test the desk and connection on arrival.",
         "baseId": "ella"
       }
     ],
-    "daysNote": "Confirm the kayak, whale boat and early rides before setting out. Safa confirmed Sunday. Check the vehicle details on Saturday evening.",
+    "daysNote": "Use PickMe or Uber for routine trips. Reserve hotel transport only where road access, length or late hours make an app ride unreliable. Check the Safa driver details on Saturday evening.",
     "sources": [
       {
         "url": "https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/",
@@ -2926,8 +2944,8 @@
       },
       {
         "date": "2–3 Jan",
-        "title": "Morning train and Horton Plains",
-        "detail": "Request seats at Galle before leaving the coast. On 1 January recheck the timetable, jeep and taxi. Use Saturday afternoon to prepare for the 04:45 Horton Plains pickup on Sunday."
+        "title": "Afternoon train and Sunday options",
+        "detail": "Keep the third-class tickets and check the print. Recheck the service on 1 January. The 04:45 start for Horton Plains on Sunday requires explicit approval. Otherwise keep the morning free and visit Lake Gregory after 10:00."
       },
       {
         "date": "9–10 Jan",
@@ -2945,7 +2963,7 @@
         "detail": "Pack before the afternoon. Leave Colombo at 21:00 on 19 January for the 02:40 international departure on 20 January."
       }
     ],
-    "weekdayRule": "10:15–16:15 in Poland is 14:45–20:45 in Sri Lanka. Use the morning for one main outing and lunch. Be at a tested desk by 14:15, or 14:30 on a short local day. Agree earlier access for hotel changes and confirm work permission separately.",
+    "weekdayRule": "Protect sleep until 10:00 local. Every earlier departure or wake-up needs a separate yes before booking. Work runs 14:45–20:45 local on weekdays. Be at a tested desk by 14:15. Arrange access before hotel changes and check work permission separately.",
     "eveningRule": "Prepare before calls. Leave at 20:45 on 31 December only once the ride and admission are settled. Use 02:15 to notify the driver for a 03:00 return."
   },
   "newYear": {
@@ -2961,9 +2979,9 @@
     "photoCredit": "Ravana Pool Club · official event poster",
     "priceTitle": "Two general admissions · checkout reviewed",
     "price": "LKR 20,000 total · about 250 zł for two",
-    "priceNote": "The 23 December checkout showed two general admissions for LKR 20,000, one drink each and no reserved seats. Both guests must be 20 or older. Take ID.",
+    "priceNote": "The 24 December checkout showed two general admissions for LKR 20,000, one drink each and no reserved seats. Both guests must be 20 or older. Take ID.",
     "entryTitle": "Door sales after work · online cutoff 20:00",
-    "entryNotice": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
+    "entryNotice": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. The door manager was asked to confirm whether a 20:00 ticket works for first arrival at 21:30. No tickets issued.",
     "facts": [
       {
         "label": "Before work",
@@ -2975,7 +2993,7 @@
       },
       {
         "label": "02:15 reminder · 03:00 pickup",
-        "value": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending."
+        "value": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Flexible confirmation requested. Driver assignment pending."
       },
       {
         "label": "Budget",
@@ -2986,7 +3004,7 @@
         "value": "Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare."
       }
     ],
-    "confirmation": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending.",
+    "confirmation": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Flexible confirmation requested. Driver assignment pending.",
     "sources": [
       {
         "label": "Official ticket calendar",
@@ -3042,7 +3060,7 @@
       {
         "label": "27 Dec · safari confirmed",
         "title": "Liya → Yala → Tina Nature villa",
-        "detail": "Safa confirmed 11:00 at Liya for two, private air-conditioned car, private jeep and both foreign park tickets, then Tina Nature villa. US$294.86 cash when the safari starts, roughly LKR 98,483. Confirm the exact amount and recipient. Use 11:00 on 26 December as the safe cancellation cutoff. Driver details are due by 20:00 that evening.",
+        "detail": "Safa confirmed an 11:00 pickup, private car, private Block 1 jeep and park tickets for two, then a direct ride to Tina. Pay LKR 98,483 cash to the jeep driver at the start of the safari. Nothing is due to the car driver. Get driver details by 20:00 Saturday.",
         "url": "https://safa.lk/transfers/ahangama-yala-ella",
         "action": "Safari route"
       },
@@ -3056,7 +3074,7 @@
       {
         "label": "30 Dec–2 Jan · hotel confirmed",
         "title": "Villa Verde Ella",
-        "detail": "Deluxe Double · garden-view terrace · breakfast. US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Check in 14:00–18:30. Regular checkout 10:00–12:00. Arrange early departure. Cash only.",
+        "detail": "Deluxe Double · garden-view terrace · breakfast. US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Check in 14:00–18:30. Regular checkout 10:00–12:00. Request secure luggage storage after checkout. Cash only.",
         "url": "#hotel-base-verde",
         "action": "Room, location and work setup"
       },
@@ -3084,24 +3102,24 @@
         "action": "Official visa extension"
       },
       {
-        "when": "24 Dec · Galle station",
-        "title": "Ask for two seats on 2 January",
-        "detail": "The 23 December search for two on 2 January showed no reserved seats online from Demodara to Nanu Oya. Bring both passports to Galle station on 24 December. Ask for train 1016, first or second class together, and check departure time, luggage and unreserved rules. Boarding at Demodara includes Nine Arch Bridge. Boarding at Ella skips it.",
+        "when": "2 Jan · tickets bought",
+        "title": "Verify the two printed tickets",
+        "detail": "Third class, around 15:00. Keep the tickets. Check date, train number, origin, destination, coach and seat numbers on paper. The intended route starts in Demodara and crosses Nine Arch Bridge before Ella. Confirm the timing before committing to either taxi.",
         "url": "https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations",
         "action": "Station numbers and hours"
       },
       {
-        "when": "24 Dec · confirm for Friday",
+        "when": "25 Dec · awaiting guide",
         "title": "Koggala Lake kayaking",
-        "detail": "Private 06:30–08:30 paddle requested. Confirm the launch point and ride. Published US$60 for two.",
+        "detail": "A shorter guided paddle from 11:00 to noon was requested. Check price, weather and launch point. The previous US$60 quote covered two hours for two. The 06:30 launch is not agreed.",
         "url": "https://www.galleexperience.com/kayak",
         "action": "Tour details"
       },
       {
-        "when": "Before Friday night",
-        "title": "Sail Lanka · two seats from Mirissa",
-        "detail": "Raja and Whale Watching Club are full. A free hold was requested from Sail Lanka for two on 26 December. Seats are unconfirmed. The seven-hour shared trip starts at US$310 for two. Confirm the total, cancellation terms, meeting point and both rides before leaving.",
-        "url": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail",
+        "when": "26 Dec · availability pending",
+        "title": "Mirissa · afternoon boat",
+        "detail": "The 14:30 private departure is listed at LKR 100,000 before government tickets and transport. Availability and the full fare are pending. Shared morning departures require explicit approval. Check weather, pickup, refund terms and the all-in fare before paying.",
+        "url": "https://www.whalewatchingclub.com/private-whale-watching.php",
         "action": "Check the sailing"
       },
       {
@@ -3113,36 +3131,36 @@
       },
       {
         "when": "26 Dec · by 20:00",
-        "title": "Get the driver and payment details",
-        "detail": "Keep the existing safari. Check the car, jeep and driver contacts by 20:00. The confirmed Sunday pickup is 11:00. Both bags stay locked in the car with the driver. Verify continuous supervision, covered storage and the direct onward ride to Ella. Compare only full prices with the jeep and both tickets included. Decide by Friday evening.",
+        "title": "Verify the two driver contacts",
+        "detail": "Keep Safa. Check names, registrations and pickup details by Saturday evening. Safa will ask the driver to stay with the locked car and keep the cases out of sight. Verify this at the handover and keep valuables with you.",
         "url": "#transport",
         "action": "Safari and transfers"
       },
       {
-        "when": "30 Dec · 10:15 requested",
+        "when": "30 Dec · 10:30 requested",
         "title": "Move to Villa Verde",
-        "detail": "Villa Verde shuttle requested from Tina at 10:15 for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Get desk access by 13:00 or stay near a tested workspace until after calls by agreement.",
+        "detail": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving.",
         "url": "#days",
         "action": "Transfer day"
       },
       {
         "when": "31 Dec · two tickets pending",
         "title": "Lost Horizon at Ravana",
-        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
+        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. The door manager was asked to confirm whether a 20:00 ticket works for first arrival at 21:30. No tickets issued.",
         "url": "#new-year",
         "action": "Entry conditions"
       },
       {
         "when": "31 Dec → 1 Jan · quoted",
         "title": "Secure the return to Villa Verde",
-        "detail": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending.",
+        "detail": "Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Flexible confirmation requested. Driver assignment pending.",
         "url": "#new-year",
         "action": "Ride and fallback"
       },
       {
         "when": "2–20 Jan · rooms unbooked",
         "title": "Secure the January bases",
-        "detail": "Compare Galaxy Grand, Water Side Residence, Sigiri Resort and Sofia Colombo. All four list desks. Verify connections, power backup and early Friday access before reserving. No room is held.",
+        "detail": "Check Galaxy Grand and Misty Paradise for room internet, power backup and late arrival. Check replies before choosing. Water Side Residence, Sigiri Resort and Sofia Colombo remain candidates for later stays. No January room is held.",
         "url": "#hotel-base-nuwara",
         "action": "January rooms"
       }
@@ -3176,7 +3194,7 @@
       }
     ],
     "note": "The six nights total 2,344 zł for two with breakfast, 656 zł below the former 3,000 zł room allowance. Local rides are budgeted separately.",
-    "other": "Villa Verde shuttle requested from Tina at 10:15 for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Get desk access by 13:00 or stay near a tested workspace until after calls by agreement.",
+    "other": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving.",
     "alternatives": [
       {
         "label": "Move and work schedule",
@@ -3210,7 +3228,7 @@
       ],
       [
         "Cash for confirmed stays and safari",
-        "Safa accepts cash at the start. Check the precise LKR total or bring US$294.86 equivalent. Villa Verde is cash only, US$216.75 equivalent. Keep fares and admission money separate."
+        "Pay LKR 98,483 cash to the jeep driver at Yala. Villa Verde is cash only, US$216.75 equivalent. Keep fares and admission money separate."
       ]
     ],
     "refs": {
@@ -3233,7 +3251,7 @@
         "bank": "People’s Bank",
         "lat": 5.9725225,
         "lon": 80.3642986,
-        "note": "Top up in Ahangama before the 27 Dec safari transfer. Confirm the cash balance and currency with the driver.",
+        "note": "Top up in Ahangama before the 27 Dec safari transfer. Keep the safari cash separate for the jeep driver.",
         "source": "https://lk.near-place.com/peoples-bank-atm-ahangama/pl"
       },
       {
