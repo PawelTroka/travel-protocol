@@ -3,7 +3,7 @@
   "name": "Sri Lanka",
   "country": "Sri Lanka",
   "title": "Beach life, wild elephants, tea-country trains.",
-  "tagline": "Mirissa and Weligama done. Next up are Galle Fort, a paddle on Koggala Lake and a morning at sea. The rooms through 2 January and Sunday’s Yala transfer are confirmed.",
+  "tagline": "Mirissa and Weligama done. Next up are Galle Fort, a paddle on Koggala Lake and a possible day at sea. The rooms through 2 January and Sunday’s Yala transfer are confirmed.",
   "dateLabel": "19 Dec 2026 – 20 Jan 2027",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
@@ -25,7 +25,7 @@
   },
   "routeNote": "31 nights. Use Tina for Nine Arch Bridge, Little Adam’s Peak and Ella Rock. Move on 30 December for three quieter nights at Villa Verde. Travel to Nuwara Eliya on 2 January, then continue to Adam’s Peak, Sigiriya and Colombo.",
   "critical": "Check both entry stamps now. The flight on 20 January is on day 32. A 30-day admission from 20 December covers through 18 January. Extend early if needed. Check work permission separately with Immigration.",
-  "disclaimer": "Updated 23 December 2026 · Sri Lanka time · Prices for two. The hotel bookings run through 2 January. Safa confirmed the safari. Local rides, boats, event admission, rail seats and January rooms still need confirmation. Check weather, road and rail conditions before departure.",
+  "disclaimer": "Updated 24 December 2026 · Sri Lanka time · Prices for two. The hotel bookings run through 2 January. Safa confirmed the safari. Local rides, boats, event admission, rail seats and January rooms still need confirmation. Check weather, road and rail conditions before departure.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
   "costConclusion": "Flights and three stays are included. Ella costs 2,344 zł for six nights. January rooms from 2 January are estimates. The budget counts the safari and the connecting car once. It includes a Colombo room for the evening before departure.",
   "budget": {
@@ -74,7 +74,7 @@
       },
       {
         "name": "Extra outings for two",
-        "note": "Selected estimates include 249 zł for the kayak, 400 zł for the boat, 120 zł for Ella Rock and 500 zł for admission and extras at Lost Horizon. Rides stay in transport."
+        "note": "Selected estimates include 249 zł for the kayak, 1,287 zł for the proposed seven-hour sail at the published starting rate, 120 zł for Ella Rock and 500 zł for admission and extras at Lost Horizon. Rides stay in transport."
       }
     ],
     "flightLabel": "Confirmed outbound and return flights for two"
@@ -641,7 +641,7 @@
       "base": "Kathaluwa / Ahangama",
       "priority": "Recommended",
       "fit": "24 Dec · on the way to Galle",
-      "duration": "15–20 min",
+      "duration": "10 min",
       "travel": "Allow 20–35 min from Liya, then 20–30 min to Galle",
       "distance": "Brief stop from dry sand",
       "pricePLN": 0,
@@ -663,20 +663,20 @@
       "base": "Kathaluwa / Ahangama",
       "priority": "Great value",
       "fit": "24 Dec · before work",
-      "duration": "1½–2 h",
+      "duration": "45–60 min",
       "travel": "Allow 35–60 min each way from Liya, longer with a Dalawella stop",
-      "distance": "2–3 km walk",
+      "distance": "Short loop inside the fort",
       "pricePLN": 0,
-      "why": "Walk from the clock tower via Church Street and Pedlar Street to the lighthouse and Flag Rock.",
+      "why": "Walk from the lighthouse to Flag Rock. Loop through Pedlar Street if time permits.",
       "shot": "A couple walking under arched doorways, lighthouse framed by palms.",
-      "downside": "Leave by 12:15 for the 14:15 desk check. Shorten lunch if traffic builds.",
+      "downside": "Leave by 12:30 for the 14:15 desk check. Return earlier in heavy traffic.",
       "photo": "assets/coast-galle.webp",
       "source": "https://galleheritage.gov.lk/",
       "selected": true,
       "photoSource": "https://galleheritage.gov.lk/",
-      "lat": 6.0266,
-      "lon": 80.217,
-      "mapQuery": "Galle Fort Clock Tower"
+      "lat": 6.02455,
+      "lon": 80.21937,
+      "mapQuery": "Galle Fort Lighthouse"
     },
     {
       "id": "koggala",
@@ -703,23 +703,24 @@
     },
     {
       "id": "whales",
-      "name": "Mirissa whale watching",
+      "name": "Mirissa · whale watching by catamaran",
       "base": "Kathaluwa / Ahangama",
       "priority": "Weather permitting",
       "fit": "26 Dec · request pending",
-      "duration": "Keep the day free",
-      "travel": "Book a pre-dawn ride to the operator’s office in Mirissa. Confirm a flexible return time.",
-      "distance": "Mirissa Harbour area · confirm exact office",
-      "pricePLN": 400,
-      "why": "Whale Watching Club lists a low-disturbance shared trip with breakfast. Meet at the ticket office by 06:00. Raja’s online calendar shows sold out.",
+      "duration": "7 hours aboard",
+      "travel": "Arrange a car only after the crew confirms check-in and the harbour pin.",
+      "distance": "Mirissa Fisheries Harbour · approximate",
+      "pricePLN": 1287,
+      "why": "Sail Lanka offers a shared catamaran with breakfast, lunch and time on deck. Two places requested for Saturday.",
       "shot": "Use a longer lens from the boat for dolphins and surfacing whales.",
-      "downside": "Wait for written confirmation. Check weather, office pin and return transport before leaving. The operator estimates a 50% chance of seeing whales and 90% for dolphins. The optional swim can be skipped.",
-      "source": "https://whalewatchingclub.com/booking.php",
+      "downside": "No confirmed seats yet. Whale sightings depend on the conditions. Ask about sea state and cancellation terms. Swimming is optional.",
+      "source": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail",
       "selected": true,
-      "mapQuery": "Whale Watching Club Mirissa",
+      "mapQuery": "Mirissa Fisheries Harbour",
       "lat": 5.94851,
       "lon": 80.45,
-      "priceLabel": "LKR 32,000 for two before transfers"
+      "priceLabel": "From US$310 for two before transfers",
+      "approximate": true
     },
     {
       "id": "yala",
@@ -818,7 +819,7 @@
       "pricePLN": 500,
       "why": "DJs and midnight fireworks after work. Aim for 21:30 arrival with a confirmed ride back.",
       "shot": "Midnight fireworks above the pool and the lit terraces.",
-      "downside": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. A late-entry request is with the venue. No tickets issued.",
+      "downside": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
       "source": "https://book.ravanapoolclub.com/",
       "selected": true,
       "lat": 6.8628,
@@ -1613,11 +1614,11 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Frog Rock → Galle station → Galle Fort",
       "type": "Before work",
-      "summary": "Wear everyday clothes. The ride was requested from Liya. Frog Rock and Flag Rock are separate stops.",
-      "detail": "Confirm the driver first. Leave Liya at 06:30. Photograph Frog Rock from dry sand at Dalawella around 07:00. Take both passports to the Galle rail counter around 08:00. Ask about two seats on train 1016 from Demodara to Nanu Oya on 2 January. From 09:00 walk Clock Tower → Dutch Reformed Church → Pedlar Street → lighthouse → Flag Rock. Lunch around 11:30.",
-      "time": "06:30 out · 12:15 leave Galle · aim home 13:30",
+      "summary": "Wear everyday clothes. Check at reception before calling a car. Frog Rock and Flag Rock are separate stops.",
+      "detail": "Check at reception for a car, then try PickMe or Uber. Spend 10 minutes at Frog Rock if the sand is dry. Bring both passports to Galle station. Ask for two seats together on train 1016 from Demodara to Nanu Oya on 2 January. Allow 15 minutes at the counter. Walk from the lighthouse to Flag Rock and back via Pedlar Street. If delayed, skip Dalawella.",
+      "time": "10:00 start · leave Galle by 12:30 · aim home 13:30",
       "work": "14:45–20:45 local",
-      "risk": "Wear light everyday clothes and grippy walking shoes. Galle low tide is forecast around 08:38. Skip the sand if waves cover the approach. Leave by 12:15, earlier in traffic. Test the desk at 14:15.",
+      "risk": "Wear light everyday clothes and grippy shoes. Use sandals on the sand. The tide is rising after a low around 08:40. Stay above the wave line and skip the climb. Check the return time in the app and be at the desk by 14:15.",
       "activities": [
         "dalawella",
         "galle"
@@ -1625,7 +1626,7 @@
       "links": [
         {
           "label": "Drive via Frog Rock and the station",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=Liya+Beach+Ahangama+Kathaluwa&waypoints=Frog+Rock+Dalawella+Sri+Lanka%7CGalle+Railway+Station&destination=Galle+Fort+Clock+Tower"
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Liya+Beach+Ahangama+Kathaluwa&waypoints=Frog+Rock+Dalawella+Sri+Lanka%7CGalle+Railway+Station&destination=Galle+Fort+Lighthouse+Sri+Lanka"
         },
         {
           "label": "Galle counter · 06:00–18:00",
@@ -1672,21 +1673,21 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Mirissa · whale watching",
       "type": "Weekend",
-      "summary": "Allow a full day. Whale Watching Club received the request. Two seats still need confirmation. The museum is optional if back early.",
-      "detail": "Get the crew’s confirmation and arrange a return ride before leaving. Whale Watching Club lists a 06:30 sailing. Use its own office pin. Keep the return flexible. Bring a light spray layer, non-slip shoes, sun protection and a waterproof pouch. If back in time, visit the Martin Wickramasinghe Folk Museum in Koggala by 15:30. It closes at 17:00.",
-      "time": "04:50 target pickup · 06:00 office · 06:30 sailing if confirmed",
+      "summary": "Raja and Whale Watching Club are full. Sail Lanka has been contacted. Keep the day open until the crew confirms.",
+      "detail": "Sail Lanka offers a shared morning catamaran from Mirissa with breakfast and lunch. A free hold has been requested. Wait for written confirmation and the exact harbour pin before arranging the car. Keep the return flexible. Pack a light spray layer, non-slip shoes, sunscreen and a waterproof pouch.",
+      "time": "Seven hours aboard · departure and car pending",
       "work": "Weekend / no planned work block",
-      "risk": "An optional swim stop can be skipped. No fixed afternoon booking. If the boat is cancelled, visit the museum instead. Settle any safari change on Friday. Collect cash and pack for Yala. Check driver details by 20:00.",
+      "risk": "Stay aboard during the optional swim. If the boat falls through, visit the Martin Wickramasinghe Folk Museum in Koggala. Decide on the safari by Friday and check driver details by 20:00 Saturday.",
       "activities": [
         "whales"
       ],
       "links": [
         {
-          "label": "Whale Watching Club",
-          "url": "https://whalewatchingclub.com/booking.php"
+          "label": "Sail Lanka · availability pending",
+          "url": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail"
         },
         {
-          "label": "Raja · sold out online",
+          "label": "Raja · full",
           "url": "https://rajaandthewhales.com/booking/"
         },
         {
@@ -1821,7 +1822,7 @@
       "detail": "Prepare for the party before calls. Check capacity before setting out. Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending.",
       "time": "20:45 out · 21:30 target · 02:15 notify · 03:00 return",
       "work": "14:45–20:45 local",
-      "risk": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. A late-entry request is with the venue. No tickets issued.",
+      "risk": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
       "activities": [
         "nye"
       ],
@@ -2535,7 +2536,7 @@
       {
         "title": "Lost Horizon",
         "verdict": "Door sales offered · tuk-tuk quoted",
-        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. A late-entry request is with the venue. No tickets issued. Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending.",
+        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued. Villa Verde quoted LKR 11,500 total by tuk-tuk, leaving at 20:45 on 31 December. Return from Ravana Pool Club Parking at 03:00 on 1 January. Contact the driver at 02:15 for 45 minutes’ notice. Hotel gate access agreed. Driver assignment and flexibility still pending.",
         "url": "https://book.ravanapoolclub.com/"
       },
       {
@@ -2834,7 +2835,7 @@
         "date": "24 Dec",
         "weekday": "Thursday",
         "title": "Frog Rock → Galle station → Galle Fort",
-        "detail": "06:30 out · 12:15 leave Galle · aim home 13:30. Confirm the driver first. Leave Liya at 06:30. Photograph Frog Rock from dry sand at Dalawella around 07:00. Take both passports to the Galle rail counter around 08:00. Ask about two seats on train 1016 from Demodara to Nanu Oya on 2 January. From 09:00 walk Clock Tower → Dutch Reformed Church → Pedlar Street → lighthouse → Flag Rock. Lunch around 11:30. Wear light everyday clothes and grippy walking shoes. Galle low tide is forecast around 08:38. Skip the sand if waves cover the approach. Leave by 12:15, earlier in traffic. Test the desk at 14:15."
+        "detail": "10:00 start · leave Galle by 12:30 · aim home 13:30. Check at reception for a car, then try PickMe or Uber. Spend 10 minutes at Frog Rock if the sand is dry. Bring both passports to Galle station. Ask for two seats together on train 1016 from Demodara to Nanu Oya on 2 January. Allow 15 minutes at the counter. Walk from the lighthouse to Flag Rock and back via Pedlar Street. If delayed, skip Dalawella. Wear light everyday clothes and grippy shoes. Use sandals on the sand. The tide is rising after a low around 08:40. Stay above the wave line and skip the climb. Check the return time in the app and be at the desk by 14:15."
       },
       {
         "date": "25 Dec",
@@ -2846,7 +2847,7 @@
         "date": "26 Dec",
         "weekday": "Saturday",
         "title": "Mirissa · whale watching",
-        "detail": "04:50 target pickup · 06:00 office · 06:30 sailing if confirmed. Get the crew’s confirmation and arrange a return ride before leaving. Whale Watching Club lists a 06:30 sailing. Use its own office pin. Keep the return flexible. Bring a light spray layer, non-slip shoes, sun protection and a waterproof pouch. If back in time, visit the Martin Wickramasinghe Folk Museum in Koggala by 15:30. It closes at 17:00. An optional swim stop can be skipped. No fixed afternoon booking. If the boat is cancelled, visit the museum instead. Settle any safari change on Friday. Collect cash and pack for Yala. Check driver details by 20:00."
+        "detail": "Seven hours aboard · departure and car pending. Sail Lanka offers a shared morning catamaran from Mirissa with breakfast and lunch. A free hold has been requested. Wait for written confirmation and the exact harbour pin before arranging the car. Keep the return flexible. Pack a light spray layer, non-slip shoes, sunscreen and a waterproof pouch. Stay aboard during the optional swim. If the boat falls through, visit the Martin Wickramasinghe Folk Museum in Koggala. Decide on the safari by Friday and check driver details by 20:00 Saturday."
       },
       {
         "date": "27 Dec",
@@ -2880,7 +2881,7 @@
       },
       {
         "label": "Whale watching",
-        "url": "https://whalewatchingclub.com/booking.php"
+        "url": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail"
       },
       {
         "label": "Folk museum",
@@ -2962,7 +2963,7 @@
     "price": "LKR 20,000 total · about 250 zł for two",
     "priceNote": "The 23 December checkout showed two general admissions for LKR 20,000, one drink each and no reserved seats. Both guests must be 20 or older. Take ID.",
     "entryTitle": "Door sales after work · online cutoff 20:00",
-    "entryNotice": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. A late-entry request is with the venue. No tickets issued.",
+    "entryNotice": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
     "facts": [
       {
         "label": "Before work",
@@ -3012,10 +3013,10 @@
       ]
     }
   },
-  "checkDate": "23 December 2026",
+  "checkDate": "24 December 2026",
   "bookingPlan": {
     "title": "Bookings and next steps",
-    "asOf": "23 December 2026",
+    "asOf": "24 December 2026",
     "confirmed": [
       {
         "label": "19–20 Dec · outbound confirmed",
@@ -3098,9 +3099,9 @@
       },
       {
         "when": "Before Friday night",
-        "title": "Two seats from Mirissa",
-        "detail": "Whale Watching Club received the request for two at the published LKR 32,000 total. Seats pending. Raja sold out online. Confirm one boat only, the exact office and a 04:50 ride.",
-        "url": "https://whalewatchingclub.com/booking.php",
+        "title": "Sail Lanka · two seats from Mirissa",
+        "detail": "Raja and Whale Watching Club are full. A free hold was requested from Sail Lanka for two on 26 December. Seats are unconfirmed. The seven-hour shared trip starts at US$310 for two. Confirm the total, cancellation terms, meeting point and both rides before leaving.",
+        "url": "https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail",
         "action": "Check the sailing"
       },
       {
@@ -3113,7 +3114,7 @@
       {
         "when": "26 Dec · by 20:00",
         "title": "Get the driver and payment details",
-        "detail": "Keep the existing safari. Check the car, jeep and driver contacts by 20:00. The personal confirmation specifies 11:00 on Sunday despite the later automated estimate. Resolve any change by Friday evening before going out to sea.",
+        "detail": "Keep the existing safari. Check the car, jeep and driver contacts by 20:00. The confirmed Sunday pickup is 11:00. Both bags stay locked in the car with the driver. Verify continuous supervision, covered storage and the direct onward ride to Ella. Compare only full prices with the jeep and both tickets included. Decide by Friday evening.",
         "url": "#transport",
         "action": "Safari and transfers"
       },
@@ -3127,7 +3128,7 @@
       {
         "when": "31 Dec · two tickets pending",
         "title": "Lost Horizon at Ravana",
-        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. A late-entry request is with the venue. No tickets issued.",
+        "detail": "Ravana accepts arrivals around 21:00–21:30 for door sales. Capacity is unconfirmed. Online times end at 20:00 with only 15 minutes’ grace and a non-refundable deposit. Get a written late-entry guarantee before prepaying. On 24 December the venue referred us to its website without guaranteeing that an earlier ticket would work at 21:30. No tickets issued.",
         "url": "#new-year",
         "action": "Entry conditions"
       },
