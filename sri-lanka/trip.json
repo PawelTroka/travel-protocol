@@ -74,7 +74,7 @@
       },
       {
         "name": "Extra outings for two",
-        "note": "Planning amounts for two include 560 zł for whale watching, 249 zł each for the paddle and the abseil, 13 zł for the swing and 500 zł for Lost Horizon including extras. None of these quotes is proof of payment."
+        "note": "Planning amounts for two include 560 zł for whale watching, 100 zł for the paddle, 249 zł for the abseil, 13 zł for the swing and 500 zł for Lost Horizon including extras. None of these quotes is proof of payment."
       }
     ],
     "flightLabel": "Confirmed outbound and return flights for two"
@@ -684,20 +684,20 @@
       "name": "Koggala Lake · guided kayaking",
       "base": "Kathaluwa / Ahangama",
       "fit": "26 Dec · 16:00 optional",
-      "duration": "1–2 h",
+      "duration": "1 h",
       "travel": "Get the exact launch pin before ordering a ride.",
       "distance": "Lake area only · confirm launch point with guide",
-      "pricePLN": 249,
-      "why": "Look for birds from open water with a local guide. Avoid narrow tunnels and shore walks.",
+      "pricePLN": 100,
+      "why": "Look for birds from open water with a guide and turn back on request. Avoid narrow tunnels and shore walks.",
       "shot": "Water-level reflections and small islands.",
-      "downside": "16:00 guided kayaking is optional. Check price, weather and launch pin. Stay in open water away from overhanging banks. Wildlife encounters are possible. Wear a fitted life jacket. Skip for thunder, fatigue or a late return.",
-      "source": "https://www.galleexperience.com/kayak",
+      "downside": "Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking.",
+      "source": "https://www.google.com/maps/search/?api=1&query=Tortuga+Kayaking+Koggala+Lake+Angulugaha+Sri+Lanka",
       "selected": true,
       "priority": "Weather permitting",
       "photo": "assets/coast-koggala.webp",
       "photoSource": "https://www.kkcollection.com/kahanda-kanda/experiences/koggala-lake-boat-trip",
-      "priceLabel": "US$60 earlier two-hour quote for two · Saturday price pending",
-      "mapQuery": "Koggala Lake",
+      "priceLabel": "LKR 8,000 for two · one hour with Tortuga",
+      "mapQuery": "Tortuga Kayaking Koggala Lake Angulugaha",
       "lat": 5.999,
       "lon": 80.329,
       "approximate": true
@@ -1700,7 +1700,7 @@
       "detail": "The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved.",
       "time": "09:20 pickup needs approval · 16:00 optional paddle",
       "work": "Weekend / no planned work block",
-      "risk": "16:00 guided kayaking is optional. Check price, weather and launch pin. Stay in open water away from overhanging banks. Wildlife encounters are possible. Wear a fitted life jacket. Skip for thunder, fatigue or a late return.",
+      "risk": "Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking.",
       "activities": [
         "whales",
         "koggala"
@@ -1719,8 +1719,8 @@
           "url": "https://www.whalewatchingclub.com/private-whale-watching.php"
         },
         {
-          "label": "Paddle details",
-          "url": "https://www.galleexperience.com/kayak"
+          "label": "Tortuga · verify launch pin",
+          "url": "https://www.google.com/maps/search/?api=1&query=Tortuga+Kayaking+Koggala+Lake+Angulugaha+Sri+Lanka"
         }
       ]
     },
@@ -2873,7 +2873,7 @@
         "date": "26 Dec",
         "weekday": "Saturday",
         "title": "Mirissa whales · optional Koggala paddle",
-        "detail": "09:20 pickup needs approval · 16:00 optional paddle. The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved. 16:00 guided kayaking is optional. Check price, weather and launch pin. Stay in open water away from overhanging banks. Wildlife encounters are possible. Wear a fitted life jacket. Skip for thunder, fatigue or a late return."
+        "detail": "09:20 pickup needs approval · 16:00 optional paddle. The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved. Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking."
       },
       {
         "date": "27 Dec",
@@ -3126,7 +3126,7 @@
       {
         "when": "26 Dec · both pending",
         "title": "Mirissa and Koggala",
-        "detail": "The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved. 16:00 guided kayaking is optional. Check price, weather and launch pin. Stay in open water away from overhanging banks. Wildlife encounters are possible. Wear a fitted life jacket. Skip for thunder, fatigue or a late return.",
+        "detail": "The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved. Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking.",
         "url": "https://mirissawatersports.lk/sightings",
         "action": "Sighting log"
       },
