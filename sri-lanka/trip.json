@@ -3,7 +3,7 @@
   "name": "Sri Lanka",
   "country": "Sri Lanka",
   "title": "Beach life, wild elephants, tea-country trains.",
-  "tagline": "Friday at the Japanese Peace Pagoda and Dalawella. Saturday at sea is still an option. Yala and rooms through 2 January are confirmed. Two train tickets bought in Galle.",
+  "tagline": "Yala, the Pallewela abseil and rooms through 2 January are confirmed. Decide on Saturday’s boat and verify New Year’s Eve entry and transport.",
   "dateLabel": "19 Dec 2026 – 20 Jan 2027",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
@@ -23,9 +23,9 @@
     ],
     "zoom": 8
   },
-  "routeNote": "31 nights. Use Tina for Nine Arch Bridge, Little Adam’s Peak and the requested Pallewela abseil. Move on 30 December for three quieter nights at Villa Verde. Travel to Nuwara Eliya on 2 January, then continue to Adam’s Peak, Sigiriya and Colombo.",
-  "critical": "Check both entry stamps now. The flight on 20 January is on day 32. A 30-day admission from 20 December covers through 18 January. Extend early if needed. Check work permission separately with Immigration.",
-  "disclaimer": "Updated 24 December 2026 · Sri Lanka time · Prices for two. The hotel bookings run through 2 January. Safa confirmed the safari. Boats, event admission and January rooms are pending. Verify the printed train details. Check weather, road and rail conditions before departure.",
+  "routeNote": "31 nights. Use Tina for Nine Arch Bridge, Little Adam’s Peak and the confirmed Pallewela abseil. Move on 30 December for three quieter nights at Villa Verde. Travel to Nuwara Eliya on 2 January, then continue to Adam’s Peak, Sigiriya and Colombo.",
+  "critical": "Saturday’s 09:20 pickup needs explicit approval. Check the boat licence, weather and refund terms first. The 20:00 Lost Horizon tickets and revised ride are still pending.",
+  "disclaimer": "Updated 25 December 2026 · Sri Lanka time · Prices for two. The hotel bookings run through 2 January. Safa confirmed the safari and the park confirmed abseiling. Boats, event admission and January rooms are pending. Verify the printed train details. Check weather, road and rail conditions before departure.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
   "costConclusion": "Flights and three stays are included. Ella costs 2,344 zł for six nights. January rooms from 2 January are estimates. The budget counts the safari and the connecting car once. It includes a Colombo room for the evening before departure.",
   "budget": {
@@ -125,7 +125,7 @@
       "lon": 81.060973,
       "mood": "Tina Nature villa · booked",
       "drive": "Liya Beach → Yala → Tina",
-      "benefit": "Walk to Nine Arch Bridge from Tina. Fit Little Adam’s Peak around the weather. Confirm the Pallewela meeting point before leaving on Tuesday.",
+      "benefit": "Walk to Nine Arch Bridge from Tina. Fit Little Adam’s Peak around the weather. Use the park’s meeting pin for Tuesday’s 11:00 abseil.",
       "hotels": [
         {
           "id": "tina-nature",
@@ -256,25 +256,25 @@
           "id": "hills-by-kubura",
           "name": "Hills by Kubura",
           "roomType": "Deluxe Double Room · 46 m² · balcony and mountain view",
-          "reason": "More room to spread out. The 9 m² gain costs an extra 657.09 zł for six nights. Rated 8.5 from 121 reviews in the dated search.",
-          "workspace": "Desk listed. Confirm a quiet room, chair, heating, backup power and an evening Wi-Fi test before paying more.",
+          "reason": "A 46 m² room with a desk and a mountain-view balcony. Allow extra travel time into town.",
+          "workspace": "Desk listed. Still waiting for a room Wi-Fi test and confirmation of backup power. Check the chair, heating and noise.",
           "status": "2–8 Jan for two. The flexible rate shows free cancellation until 17:59 on 2 January local time. Recheck the terms at checkout.",
           "locationNote": "Windermere Park, Katumana. Plan for more driving for town dinners and the gym.",
-          "rateEvidence": "2,169.39 zł including displayed charges and breakfast. No hold or written hotel confirmation.",
+          "rateEvidence": "US$205.22 for two including taxes for six nights on 25 December. About 852 zł at the planning rate. No reservation.",
           "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/628430121.jpg?k=8b223610e98bca965c46754ec9cca8218abccfd11d792f698c518bbbdb8f60b2&o=&a=2438770",
           "photoSource": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c",
           "photoAlt": "Hills by Kubura · property gallery",
           "photoCredit": "Booking.com · Hills by Kubura",
           "lat": 6.943633,
           "lon": 80.797191,
-          "quoteTotalPLN": 2169.39,
-          "nightPLN": 361.565,
+          "quoteTotalPLN": 851.66,
+          "nightPLN": 141.94333333333333,
           "quoteVerified": true,
           "budgetOnly": false,
           "url": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-798d6214e499129c",
-          "datedUrl": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-3a79914be44d693f&highlighted_blocks=1272184703_408146814_2_41_0",
-          "board": "Breakfast included",
-          "badge": "Earlier comparison · recheck availability"
+          "datedUrl": "https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-08&no_rooms=1&group_adults=2&highlighted_blocks=1272184703_408146814_0_42_0",
+          "board": "Room only",
+          "badge": "Flexible rate · check Wi-Fi and backup power"
         },
         {
           "id": "montagna-luxury",
@@ -685,13 +685,13 @@
       "base": "Kathaluwa / Ahangama",
       "fit": "26 Dec · 16:00 optional",
       "duration": "1 h",
-      "travel": "Get the exact launch pin before ordering a ride.",
-      "distance": "Lake area only · confirm launch point with guide",
+      "travel": "Check the weather before ordering a ride to the launch point.",
+      "distance": "Use Tortuga’s launch pin",
       "pricePLN": 100,
       "why": "Look for birds from open water with a guide and turn back on request. Avoid narrow tunnels and shore walks.",
       "shot": "Water-level reflections and small islands.",
-      "downside": "Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking.",
-      "source": "https://www.google.com/maps/search/?api=1&query=Tortuga+Kayaking+Koggala+Lake+Angulugaha+Sri+Lanka",
+      "downside": "Tortuga offered a 16:00 guided paddle for two at LKR 8,000 for an hour with life jackets. Stay on open water away from branches and turn back on request. Wildlife encounters remain possible. Storms are forecast in the afternoon. Skip if conditions are uncertain or the boat returns late. No booking.",
+      "source": "https://maps.app.goo.gl/aWpjYAqHtAvMVs377",
       "selected": true,
       "priority": "Weather permitting",
       "photo": "assets/coast-koggala.webp",
@@ -707,14 +707,14 @@
       "name": "Mirissa · whale watching",
       "base": "Kathaluwa / Ahangama",
       "priority": "Weather permitting",
-      "fit": "26 Dec · awaiting captain",
+      "fit": "26 Dec · 10:00 offered",
       "duration": "3–4 h at sea",
       "travel": "Pickup offered at Liya at 09:20. Needs explicit approval.",
       "distance": "Mirissa Fisheries Harbour · approximate",
       "pricePLN": 560,
       "why": "Early boats may provide location reports. Check how long the crew can search offshore.",
       "shot": "Use a longer lens from the boat for dolphins and surfacing whales.",
-      "downside": "The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved.",
+      "downside": "Mirissa offered US$135 for two including permits and return transport. Pickup at 09:20 needs explicit approval. Sail at 10:00 and expect to return around 14:00. The captain’s 90% estimate concerns whale presence. No sighting counts by departure time were supplied. Verify the licence, search time, sea conditions and refund terms before paying. No seats held.",
       "source": "https://mirissawatersports.lk/sightings",
       "selected": true,
       "mapQuery": "Mirissa Fisheries Harbour",
@@ -820,7 +820,7 @@
       "pricePLN": 500,
       "why": "DJs and midnight fireworks. Aim for 19:45 at the gate. Arrange an early work finish.",
       "shot": "Midnight fireworks above the pool and the lit terraces.",
-      "downside": "Two 20:00 general admissions requested for LKR 20,000 total. The international checkout failed before card entry. Await official payment instructions and guaranteed admission. No tickets issued. The 15-minute grace period ends at 20:15. Late arrival forfeits the deposit.",
+      "downside": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
       "source": "https://book.ravanapoolclub.com/",
       "selected": true,
       "lat": 6.8628,
@@ -934,24 +934,6 @@
       "photoSource": "https://ccf.gov.lk/is/index.php",
       "lat": 7.94,
       "lon": 81
-    },
-    {
-      "id": "abseil",
-      "name": "Pallewela waterfall abseiling",
-      "base": "Ella · 3rd Mile Post",
-      "priority": "Optional",
-      "fit": "Leave / long outing",
-      "duration": "~2–4 h including briefing",
-      "travel": "Operator location / transfer ~1–1½ h",
-      "distance": "~26 m guided waterfall descent",
-      "pricePLN": 248,
-      "why": "Properly supervised rope descent down a flowing waterfall, much more unusual than a routine viewpoint or zipline.",
-      "shot": "Ask for a photographer on dry ground, not a handheld camera on rope.",
-      "downside": "The operator’s published starting price is not an all-in date quote. Confirm the exact waterfall, pickup point, insurance and total duration. Replace the 5 January easy morning only with enough leave and safe water conditions; do not promise a return before calls.",
-      "photo": "https://bookings.ravanaadventurepark.com/public/storage/files/1751525901/486740644_18004330109742510_5164922806589190653_n.jpg",
-      "source": "https://www.ravanaadventurepark.com/",
-      "selected": false,
-      "photoSource": "https://www.ravanaadventurepark.com/"
     },
     {
       "id": "sigiriya",
@@ -1544,19 +1526,21 @@
       "id": "pallewela",
       "name": "Pallewela waterfall abseiling",
       "base": "Ella · 3rd Mile Post",
-      "priority": "Requested",
+      "priority": "Confirmed",
       "fit": "29 Dec · 11:00",
       "duration": "About 35 min on the ropes plus trek and briefing",
-      "travel": "Confirm the meeting point and return time first.",
+      "travel": "Use the park’s meeting pin for 11:00. Allow time for changing and the ride back.",
       "distance": "Approach includes a challenging trek",
       "pricePLN": 249,
-      "why": "The park offered 11:00 for two. Requested the standard package for US$60 total, with 25 ft practice followed by the 85 ft (25.9 m) main Pallewela descent. Await confirmation, meeting pin and finish time including the trek. The zipline is a separate option.",
+      "why": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) main Pallewela waterfall. The optional 80 ft zipline costs another US$60 for two. With both activities and the trek, the park estimates a 12:30–13:00 finish.",
       "shot": "Ask the guide about photos from a dry viewpoint.",
-      "downside": "Use the park’s meeting pin. Check weather and water levels. Pack grippy shoes, a towel and dry clothes. If unavailable, the public Ravana Falls viewpoint is a separate outing.",
+      "downside": "Wear grippy water shoes or strapped sandals and bring dry clothes. Snake encounters are possible. The park may cancel or reschedule for unsafe water levels. Leave time to get back for work at 14:45.",
       "source": "https://ravanaadventurepark.com/activities?id=2",
       "mapQuery": "Ravana Adventure Park Pallewela",
       "selected": true,
-      "priceLabel": "US$60 for two · zipline excluded"
+      "priceLabel": "US$60 for two · zipline excluded",
+      "photo": "https://bookings.ravanaadventurepark.com/public/storage/files/1751525901/486740644_18004330109742510_5164922806589190653_n.jpg",
+      "photoSource": "https://www.ravanaadventurepark.com/"
     }
   ],
   "days": [
@@ -1696,11 +1680,11 @@
       "overnight": "Liya Beach Ahangama · Kathaluwa",
       "title": "Mirissa whales · optional Koggala paddle",
       "type": "Weekend",
-      "summary": "Compare the captain’s reply with other offers before booking.",
-      "detail": "The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved.",
+      "summary": "Decide on the boat first. Keep the paddle optional and check the weather again.",
+      "detail": "Mirissa offered US$135 for two including permits and return transport. Pickup at 09:20 needs explicit approval. Sail at 10:00 and expect to return around 14:00. The captain’s 90% estimate concerns whale presence. No sighting counts by departure time were supplied. Verify the licence, search time, sea conditions and refund terms before paying. No seats held.",
       "time": "09:20 pickup needs approval · 16:00 optional paddle",
       "work": "Weekend / no planned work block",
-      "risk": "Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking.",
+      "risk": "Tortuga offered a 16:00 guided paddle for two at LKR 8,000 for an hour with life jackets. Stay on open water away from branches and turn back on request. Wildlife encounters remain possible. Storms are forecast in the afternoon. Skip if conditions are uncertain or the boat returns late. No booking.",
       "activities": [
         "whales",
         "koggala"
@@ -1719,8 +1703,8 @@
           "url": "https://www.whalewatchingclub.com/private-whale-watching.php"
         },
         {
-          "label": "Tortuga · verify launch pin",
-          "url": "https://www.google.com/maps/search/?api=1&query=Tortuga+Kayaking+Koggala+Lake+Angulugaha+Sri+Lanka"
+          "label": "Tortuga · launch point",
+          "url": "https://maps.app.goo.gl/aWpjYAqHtAvMVs377"
         }
       ]
     },
@@ -1794,14 +1778,18 @@
       "title": "Pallewela · main waterfall abseil",
       "type": "Before work",
       "summary": "Allow for the approach hike and changing clothes.",
-      "detail": "The park offered 11:00 for two. Requested the standard package for US$60 total, with 25 ft practice followed by the 85 ft (25.9 m) main Pallewela descent. Await confirmation, meeting pin and finish time including the trek. The zipline is a separate option.",
-      "time": "11:00 requested · back in Ella by 13:30",
+      "detail": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) main Pallewela waterfall. The optional 80 ft zipline costs another US$60 for two. With both activities and the trek, the park estimates a 12:30–13:00 finish.",
+      "time": "11:00 confirmed · aim to arrive by 10:45",
       "work": "14:45–20:45 local",
-      "risk": "Use the park’s meeting pin. Check weather and water levels. Pack grippy shoes, a towel and dry clothes. If unavailable, the public Ravana Falls viewpoint is a separate outing.",
+      "risk": "Wear grippy water shoes or strapped sandals and bring dry clothes. Snake encounters are possible. The park may cancel or reschedule for unsafe water levels. Leave time to get back for work at 14:45.",
       "activities": [
         "pallewela"
       ],
       "links": [
+        {
+          "label": "Park meeting point",
+          "url": "https://maps.app.goo.gl/BLebJsAoW2yz2edy8?g_st=ac"
+        },
         {
           "label": "Park and equipment",
           "url": "https://ravanaadventurepark.com/activities?id=2"
@@ -1847,10 +1835,10 @@
       "title": "Villa Verde → Lost Horizon at Ravana",
       "type": "After work",
       "summary": "Finish work early enough for the proposed 19:00 departure. Have dinner and get ready beforehand.",
-      "detail": "Two 20:00 general admissions requested for LKR 20,000 total. The international checkout failed before card entry. Await official payment instructions and guaranteed admission. No tickets issued. The 15-minute grace period ends at 20:15. Late arrival forfeits the deposit.",
+      "detail": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
       "time": "19:00 requested · 19:45 target · 20:00 entry pending",
       "work": "Early finish needed before 19:00",
-      "risk": "Villa Verde quoted LKR 11,500 for one round trip. Requested 19:00 from reception for a 19:45 arrival and 03:00 on 1 January from Ravana Pool Club Parking. Message the driver at 02:15. Gate access agreed. Get written confirmation of the revised pickup and driver contact.",
+      "risk": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
       "activities": [
         "nye"
       ],
@@ -2497,7 +2485,7 @@
         "mode": "Hotel tuk-tuk · confirmation pending",
         "distance": "About 45 minutes each way",
         "time": "19:00 requested · 02:15 notify driver · 03:00 return",
-        "work": "Villa Verde quoted LKR 11,500 for one round trip. Requested 19:00 from reception for a 19:45 arrival and 03:00 on 1 January from Ravana Pool Club Parking. Message the driver at 02:15. Gate access agreed. Get written confirmation of the revised pickup and driver contact."
+        "work": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15."
       },
       {
         "date": "2 Jan · Sat",
@@ -2562,7 +2550,7 @@
       {
         "title": "Lost Horizon",
         "verdict": "20:00 requested · tickets and ride pending",
-        "detail": "Two 20:00 general admissions requested for LKR 20,000 total. The international checkout failed before card entry. Await official payment instructions and guaranteed admission. No tickets issued. The 15-minute grace period ends at 20:15. Late arrival forfeits the deposit. Villa Verde quoted LKR 11,500 for one round trip. Requested 19:00 from reception for a 19:45 arrival and 03:00 on 1 January from Ravana Pool Club Parking. Message the driver at 02:15. Gate access agreed. Get written confirmation of the revised pickup and driver contact.",
+        "detail": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit. Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
         "url": "https://book.ravanapoolclub.com/"
       },
       {
@@ -2574,7 +2562,7 @@
       {
         "title": "One base or two in tea country?",
         "verdict": "Prefer Lake Gregory for 2–8 January",
-        "detail": "Use Lake Gregory for the six nights if the room internet and desk check out. Google Maps estimates on 24 December for Horton Plains, Pedro, Single Tree and the Stage 22 drop-off and pickup add up to 3 h 37 from Royal Lake, 4 h 02 from Heidi’s Home and 13 h from Floating Mountain. The villa suits a separate retreat if skipping the trail and moving after work arrangements are confirmed. Recheck roads before travel.",
+        "detail": "Use Lake Gregory for the six nights if the room internet and desk check out. Google Maps estimates on 24 December for Horton Plains, Pedro, Single Tree and the Stage 22 drop-off and pickup add up to 3 h 37 from Royal Lake, 4 h 02 from Heidi’s Home (unavailable) and 13 h from Floating Mountain. The villa suits a separate retreat if skipping the trail and moving after work arrangements are confirmed. Recheck roads before travel.",
         "url": "https://www.booking.com/hotel/lk/floating-mountain-villa.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-894e0bda4398f573"
       },
       {
@@ -2873,7 +2861,7 @@
         "date": "26 Dec",
         "weekday": "Saturday",
         "title": "Mirissa whales · optional Koggala paddle",
-        "detail": "09:20 pickup needs approval · 16:00 optional paddle. The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved. Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking."
+        "detail": "Mirissa offered US$135 for two including permits and return transport. Pickup at 09:20 needs explicit approval. Sail at 10:00 and expect to return around 14:00. The captain’s 90% estimate concerns whale presence. No sighting counts by departure time were supplied. Verify the licence, search time, sea conditions and refund terms before paying. No seats held. Tortuga offered a 16:00 guided paddle for two at LKR 8,000 for an hour with life jackets. Stay on open water away from branches and turn back on request. Wildlife encounters remain possible. Storms are forecast in the afternoon. Skip if conditions are uncertain or the boat returns late. No booking."
       },
       {
         "date": "27 Dec",
@@ -2902,8 +2890,8 @@
         "label": "Safari transfer"
       },
       {
-        "label": "Guided kayaking",
-        "url": "https://www.galleexperience.com/kayak"
+        "label": "Tortuga · launch point",
+        "url": "https://maps.app.goo.gl/aWpjYAqHtAvMVs377"
       },
       {
         "label": "Whale watching",
@@ -2989,7 +2977,7 @@
     "price": "LKR 20,000 total · about 250 zł for two",
     "priceNote": "The 24 December checkout showed two general admissions for LKR 20,000, one drink each and no reserved seats. Both guests must be 20 or older. Take ID.",
     "entryTitle": "Aim for 19:45 at the entrance",
-    "entryNotice": "Two 20:00 general admissions requested for LKR 20,000 total. The international checkout failed before card entry. Await official payment instructions and guaranteed admission. No tickets issued. The 15-minute grace period ends at 20:15. Late arrival forfeits the deposit.",
+    "entryNotice": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
     "facts": [
       {
         "label": "Before work",
@@ -3001,7 +2989,7 @@
       },
       {
         "label": "02:15 reminder · 03:00 pickup",
-        "value": "Villa Verde quoted LKR 11,500 for one round trip. Requested 19:00 from reception for a 19:45 arrival and 03:00 on 1 January from Ravana Pool Club Parking. Message the driver at 02:15. Gate access agreed. Get written confirmation of the revised pickup and driver contact."
+        "value": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15."
       },
       {
         "label": "Budget",
@@ -3012,7 +3000,7 @@
         "value": "Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare."
       }
     ],
-    "confirmation": "Villa Verde quoted LKR 11,500 for one round trip. Requested 19:00 from reception for a 19:45 arrival and 03:00 on 1 January from Ravana Pool Club Parking. Message the driver at 02:15. Gate access agreed. Get written confirmation of the revised pickup and driver contact.",
+    "confirmation": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
     "sources": [
       {
         "label": "Official ticket calendar",
@@ -3039,10 +3027,10 @@
       ]
     }
   },
-  "checkDate": "24 December 2026",
+  "checkDate": "25 December 2026",
   "bookingPlan": {
     "title": "Bookings and next steps",
-    "asOf": "24 December 2026",
+    "asOf": "25 December 2026",
     "confirmed": [
       {
         "label": "19–20 Dec · outbound confirmed",
@@ -3080,6 +3068,13 @@
         "action": "Room, location and work setup"
       },
       {
+        "label": "29 Dec · 11:00 confirmed",
+        "title": "Pallewela waterfall abseiling",
+        "detail": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) main Pallewela waterfall. The optional 80 ft zipline costs another US$60 for two. With both activities and the trek, the park estimates a 12:30–13:00 finish.",
+        "url": "https://maps.app.goo.gl/BLebJsAoW2yz2edy8?g_st=ac",
+        "action": "Park meeting point"
+      },
+      {
         "label": "30 Dec–2 Jan · hotel confirmed",
         "title": "Villa Verde Ella",
         "detail": "Deluxe Double · garden-view terrace · breakfast. US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Check in 14:00–18:30. Regular checkout 10:00–12:00. Request secure luggage storage after checkout. Cash only.",
@@ -3103,11 +3098,53 @@
     ],
     "next": [
       {
-        "when": "Now · entry stamps",
-        "title": "Check both authorised exit dates",
-        "detail": "Check both passport stamps. If admitted for 30 days on 20 December, day 30 is 18 January. Cover the 02:40 departure on 20 January. The published extension fee for Polish passports is US$100 each. Check remote-work permission separately with Immigration.",
-        "url": "https://eservices.immigration.gov.lk/vs/login.php",
-        "action": "Official visa extension"
+        "when": "Decide today · 26 Dec",
+        "title": "Mirissa and Koggala",
+        "detail": "Mirissa offered US$135 for two including permits and return transport. Pickup at 09:20 needs explicit approval. Sail at 10:00 and expect to return around 14:00. The captain’s 90% estimate concerns whale presence. No sighting counts by departure time were supplied. Verify the licence, search time, sea conditions and refund terms before paying. No seats held. Tortuga offered a 16:00 guided paddle for two at LKR 8,000 for an hour with life jackets. Stay on open water away from branches and turn back on request. Wildlife encounters remain possible. Storms are forecast in the afternoon. Skip if conditions are uncertain or the boat returns late. No booking.",
+        "url": "https://maps.app.goo.gl/aWpjYAqHtAvMVs377",
+        "action": "Kayak launch point"
+      },
+      {
+        "when": "Follow up today · 31 Dec",
+        "title": "Lost Horizon at Ravana",
+        "detail": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
+        "url": "https://www.ravanapoolclub.com/",
+        "action": "Venue and reservations"
+      },
+      {
+        "when": "31 Dec → 1 Jan · revised pickup pending",
+        "title": "Confirm the earlier departure and return",
+        "detail": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
+        "url": "#new-year",
+        "action": "Ride and fallback"
+      },
+      {
+        "when": "25 & 28 Dec · 23:59 local",
+        "title": "Keep the Ella rooms",
+        "detail": "No action if keeping both stays. Free cancellation ends 25 Dec for Tina and 28 Dec for Villa Verde. Tina confirmed a table, chair, Wi-Fi and generator. Test a call on arrival.",
+        "url": "#ella-pools",
+        "action": "See the two stays"
+      },
+      {
+        "when": "26 Dec · by 20:00",
+        "title": "Verify the two driver contacts",
+        "detail": "Keep Safa. Check driver names, plates, road conditions and Sunday’s 11:00 pickup by Saturday evening. Confirm at handover that the driver stays with the locked car and keeps the bags out of sight. Carry valuables.",
+        "url": "#transport",
+        "action": "Safari and transfers"
+      },
+      {
+        "when": "30 Dec · 10:30 requested",
+        "title": "Move to Villa Verde",
+        "detail": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm the fare, pickup, room Wi-Fi speed and desk access by 13:00. Regular check-in starts at 14:00.",
+        "url": "#days",
+        "action": "Transfer day"
+      },
+      {
+        "when": "2–20 Jan · rooms unbooked",
+        "title": "Secure the January bases",
+        "detail": "For 2–8 Jan, Hills by Kubura showed a refundable Deluxe Double at US$205.22 total including taxes. Royal Lake quoted LKR 25,000 per night for a balcony. Verify its full total and cancellation terms. Get an in-room speed test and power backup details before committing. Heidi’s Home is unavailable. No rooms held after Ella.",
+        "url": "#hotel-base-nuwara",
+        "action": "January rooms"
       },
       {
         "when": "2 Jan · tickets bought",
@@ -3115,69 +3152,6 @@
         "detail": "Third class, around 15:00. Keep the tickets. Check date, train number, origin, destination, coach and seat numbers on paper. The intended route starts in Demodara and crosses Nine Arch Bridge before Ella. Confirm the timing before committing to either taxi.",
         "url": "https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations",
         "action": "Station numbers and hours"
-      },
-      {
-        "when": "25 Dec · self-guided",
-        "title": "Pagoda and Dalawella loop",
-        "detail": "10:30 from Liya by app. Around 11:00 visit the pagoda. Cover shoulders and knees and leave shoes outside. At 11:45 try Dream Cabana’s swing if open. Swap shoes for sandals and keep valuables dry. Take Frog Rock photos from the sand. At 12:30 visit the Habaraduwa hatchery only if on time, observing without handling wildlife. At 13:00 stop by the Koggala fishing stilts. Ask the fee before photos.",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Liya+Beach+Ahangama%2C+Kathaluwa%2C+Sri+Lanka&destination=Liya+Beach+Ahangama%2C+Kathaluwa%2C+Sri+Lanka&waypoints=Japanese+Peace+Pagoda%2C+Rumassala%2C+Sri+Lanka%7CDream+Cabana%2C+Dalawella%2C+Unawatuna%2C+Sri+Lanka%7CSea+Turtle+Farm+%26+Hatchery%2C+Habaraduwa%2C+Sri+Lanka%7CStilt+Fisherman%2C+Koggala%2C+Sri+Lanka&travelmode=driving",
-        "action": "Full driving route"
-      },
-      {
-        "when": "26 Dec · both pending",
-        "title": "Mirissa and Koggala",
-        "detail": "The US$135 offer for two includes a 09:20 pickup, 10:00 sailing and estimated 14:00 return. Check the licensed boat, government tickets, search time and cancellation policy. Approval for the early pickup is still needed. No seats reserved. Tortuga offered 16:00 for an hour on open water at LKR 8,000 total for two with a guide, life jackets and immediate return on request. Get the launch pin. Wildlife encounters are possible. Keep clear of branches and banks. Skip for thunder, fatigue or a late return. No booking.",
-        "url": "https://mirissawatersports.lk/sightings",
-        "action": "Sighting log"
-      },
-      {
-        "when": "Before 25 & 28 Dec",
-        "title": "Check the two work setups",
-        "detail": "Tina confirmed a table, chair, Wi-Fi and generator. Test a call on arrival. Get Villa Verde’s speed test and a desk by 13:00 for the move. Free cancellation ends at 23:59 on 25 December for Tina and 28 December for Villa Verde.",
-        "url": "#ella-pools",
-        "action": "See the two stays"
-      },
-      {
-        "when": "26 Dec · by 20:00",
-        "title": "Verify the two driver contacts",
-        "detail": "Keep Safa. Check names, registrations and pickup details by Saturday evening. Safa will ask the driver to stay with the locked car and keep the cases out of sight. Verify this at the handover and keep valuables with you.",
-        "url": "#transport",
-        "action": "Safari and transfers"
-      },
-      {
-        "when": "29 Dec · 11:00 requested",
-        "title": "Confirm Pallewela abseiling",
-        "detail": "The park offered 11:00 for two. Requested the standard package for US$60 total, with 25 ft practice followed by the 85 ft (25.9 m) main Pallewela descent. Await confirmation, meeting pin and finish time including the trek. The zipline is a separate option.",
-        "url": "https://ravanaadventurepark.com/activities?id=2",
-        "action": "Park details"
-      },
-      {
-        "when": "30 Dec · 10:30 requested",
-        "title": "Move to Villa Verde",
-        "detail": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving.",
-        "url": "#days",
-        "action": "Transfer day"
-      },
-      {
-        "when": "31 Dec · two tickets pending",
-        "title": "Lost Horizon at Ravana",
-        "detail": "Two 20:00 general admissions requested for LKR 20,000 total. The international checkout failed before card entry. Await official payment instructions and guaranteed admission. No tickets issued. The 15-minute grace period ends at 20:15. Late arrival forfeits the deposit.",
-        "url": "#new-year",
-        "action": "Entry conditions"
-      },
-      {
-        "when": "31 Dec → 1 Jan · revised pickup pending",
-        "title": "Secure the return to Villa Verde",
-        "detail": "Villa Verde quoted LKR 11,500 for one round trip. Requested 19:00 from reception for a 19:45 arrival and 03:00 on 1 January from Ravana Pool Club Parking. Message the driver at 02:15. Gate access agreed. Get written confirmation of the revised pickup and driver contact.",
-        "url": "#new-year",
-        "action": "Ride and fallback"
-      },
-      {
-        "when": "2–20 Jan · rooms unbooked",
-        "title": "Secure the January bases",
-        "detail": "Compare Royal Lake’s balcony offer and Heidi’s Home. Confirm the room speed test, power backup, desk, total and cancellation before booking. Keep Floating Mountain as a retreat option. No January room is held.",
-        "url": "#hotel-base-nuwara",
-        "action": "January rooms"
       }
     ]
   },
