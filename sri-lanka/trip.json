@@ -24,8 +24,8 @@
     "zoom": 8
   },
   "routeNote": "31 nights. Rooms are confirmed to 2 January. Proposed next stops are one night near Horton Plains, six in Kandy, seven in Dambulla only with verified internet, and four in Colombo. Keep January intercity moves on weekends.",
-  "critical": "Check sailing clearance at reception. The guide says US$50 is at risk if the boat cannot go. Verify Lost Horizon entry and the 19:00 pickup. Keep the Sunday safari cash ready.",
-  "disclaimer": "Updated 25 December 2026 · evening in Sri Lanka. Prices cover two. Mirissa is arranged through the hotel, subject to clearance. Safa and the abseil are confirmed. Lost Horizon admission, revised transfer times and all January stays after Ella still need confirmation.",
+  "critical": "Lost Horizon is paid for two. Check the selected arrival slot against the 19:00 pickup. Save the PDF offline and get the return driver’s number at Villa Verde.",
+  "disclaimer": "Ella update · 27 December 2026. Prices cover two. Lost Horizon is paid and Villa Verde confirmed the hotel transfer and party rides. The arrival hour is missing from the confirmation. January options after Ella reflect the 25 December check.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
   "costConclusion": "The current budget uses observed room offers for January. Tours awaiting a price are excluded. Safa’s fare is counted once, split between the safari and the car. The last night in Colombo protects the final workday.",
   "budget": {
@@ -182,7 +182,7 @@
           "board": "Breakfast included",
           "url": "https://www.booking.com/hotel/lk/villa-verde-ella.html",
           "reason": "Outdoor pool with a view. Confirm whether the allocated room also has a mountain outlook.",
-          "workspace": "Free in-room Wi-Fi is listed. Speed, desk, mobile backup and power are unverified. A workspace from 13:00 was requested.",
+          "workspace": "Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.",
           "status": "Check in 14:00–18:30. Regular checkout 10:00–12:00. Request secure luggage storage after checkout. Cash only.",
           "badge": "Booking confirmed · two adults",
           "rateEvidence": "US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee.",
@@ -190,7 +190,7 @@
           "photoAlt": "Villa Verde Ella · property gallery",
           "photoCredit": "Booking.com · Villa Verde Ella",
           "photoSource": "https://www.booking.com/hotel/lk/villa-verde-ella.html",
-          "locationNote": "7th Mile Post, Passara Road. Ordinary cars may struggle on the access lane. Arrange the Villa Verde shuttle with luggage."
+          "locationNote": "7th Mile Post, Passara Road. Ordinary cars may struggle on the access lane. The hotel tuk-tuk is confirmed for the move from Tina."
         }
       ],
       "defaultHotel": 0,
@@ -655,20 +655,20 @@
       "id": "nye",
       "name": "Lost Horizon · Ravana Pool Club NYE",
       "base": "Ella · 7th Mile Post",
-      "priority": "NYE first choice · conditional",
-      "fit": "31 Dec · 20:00 requested",
+      "priority": "NYE · booked",
+      "fit": "31 Dec · 19:45 arrival target",
       "duration": "17:00 opening to midnight fireworks and beyond",
-      "travel": "Villa Verde ↔ Ravana by hotel-arranged tuk-tuk, subject to confirmation.",
+      "travel": "Villa Verde confirmed the tuk-tuk both ways. Leave at 19:00 and return from Ravana parking at 03:00.",
       "distance": "Ravana Pool Club, near Little Adam’s Peak",
       "pricePLN": 500,
       "why": "DJs and midnight fireworks. Aim for 19:45 at the gate. Arrange an early work finish.",
       "shot": "Midnight fireworks above the pool and the lit terraces.",
-      "downside": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
+      "downside": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward.",
       "source": "https://book.ravanapoolclub.com/",
       "selected": true,
       "lat": 6.8628,
       "lon": 81.0625,
-      "priceLabel": "LKR 20,000 for two admissions · 500 zł budget including extras",
+      "priceLabel": "Two admissions paid · 500 zł budget including extras",
       "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
       "photoSource": "https://book.ravanapoolclub.com/",
       "photoCredit": "Ravana Pool Club · official 2026/27 event poster",
@@ -1647,10 +1647,10 @@
       "title": "Tina → Villa Verde with luggage",
       "type": "Transfer",
       "summary": "Finish the short stay and test the new workspace well before calls.",
-      "detail": "Pack the night before and check out of Tina by 10:30. Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving.",
-      "time": "10:30 pickup requested · 13:00 desk target · 14:00 standard check-in",
+      "detail": "Pack the night before. Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving.",
+      "time": "10:30 pickup · 13:00 workspace · 14:00 standard check-in",
       "work": "14:45–20:45 local",
-      "risk": "Agree on a backup workspace and the final approach before checking out. Villa Verde takes cash.",
+      "risk": "Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls. Villa Verde takes cash.",
       "activities": [],
       "links": [
         {
@@ -1672,11 +1672,11 @@
       "overnight": "Villa Verde Ella",
       "title": "Villa Verde → Lost Horizon at Ravana",
       "type": "After work",
-      "summary": "Finish work early enough for the proposed 19:00 departure. Have dinner and get ready beforehand.",
-      "detail": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
-      "time": "19:00 requested · 19:45 target · 20:00 entry pending",
+      "summary": "Finish work early on 31 December. Eat and get ready before the 19:00 pickup at Villa Verde.",
+      "detail": "Both tickets are paid. The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward.",
+      "time": "19:00 pickup · 19:45 arrival target · 03:00 return",
       "work": "Early finish needed before 19:00",
-      "risk": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
+      "risk": "Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.",
       "activities": [
         "nye"
       ],
@@ -2374,18 +2374,18 @@
       {
         "date": "30 Dec · Wed",
         "leg": "Tina → Villa Verde",
-        "mode": "Hotel transfer requested",
+        "mode": "Hotel tuk-tuk · confirmed",
         "distance": "3rd to 7th Mile Post",
-        "time": "10:30 pickup requested · 13:00 desk target · 14:00 standard check-in",
-        "work": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving."
+        "time": "10:30 pickup · 13:00 workspace · 14:00 standard check-in",
+        "work": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving."
       },
       {
         "date": "31 Dec → 1 Jan",
         "leg": "Villa Verde ↔ Ravana",
-        "mode": "Hotel tuk-tuk · confirmation pending",
+        "mode": "Hotel tuk-tuk · confirmed",
         "distance": "About 45 minutes each way",
-        "time": "19:00 requested · 02:15 notify driver · 03:00 return",
-        "work": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15."
+        "time": "19:00 pickup · 02:15 notify driver · 03:00 return",
+        "work": "Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back."
       },
       {
         "date": "2 Jan · Sat",
@@ -2443,20 +2443,20 @@
       },
       {
         "title": "Villa Verde access",
-        "verdict": "Shuttle requested",
-        "detail": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm the fare, pickup, room Wi-Fi speed and desk access by 13:00. Regular check-in starts at 14:00.",
+        "verdict": "10:30 pickup confirmed",
+        "detail": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving. Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.",
         "url": "https://villaverde.lk/"
       },
       {
         "title": "Lost Horizon",
-        "verdict": "20:00 requested · tickets and ride pending",
-        "detail": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit. Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
+        "verdict": "Two tickets paid · round trip confirmed",
+        "detail": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward. Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.",
         "url": "https://book.ravanapoolclub.com/"
       },
       {
         "title": "NYE backup driver",
-        "verdict": "Quote requested",
-        "detail": "Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare.",
+        "verdict": "Hotel ride confirmed",
+        "detail": "Use the backup dispatch only if the hotel ride falls through. No second ride is booked.",
         "url": "https://www.ellacabs.lk/contact"
       },
       {
@@ -2580,7 +2580,7 @@
     {
       "name": "Villa Verde Ella",
       "dates": "30 Dec–2 Jan · confirmed",
-      "result": "US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Free in-room Wi-Fi is listed. Speed, desk, mobile backup and power are unverified. A workspace from 13:00 was requested.",
+      "result": "US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.",
       "url": "https://www.booking.com/hotel/lk/villa-verde-ella.html"
     },
     {
@@ -2840,7 +2840,7 @@
       {
         "date": "30 Dec–2 Jan",
         "title": "Villa Verde and Lost Horizon",
-        "detail": "Keep the pool mornings flexible. Confirm tickets, late return and the 2 January station ride."
+        "detail": "Keep the pool mornings flexible. Save the party confirmation offline and check the 2 January station ride."
       },
       {
         "date": "2–3 Jan",
@@ -2864,47 +2864,47 @@
       }
     ],
     "weekdayRule": "Keep mornings free until 10:00 unless specifically approved. Return by 13:30 for a connection check at 14:15. Protect 14:45–20:45 on weekdays except the proposed early finish on 31 December.",
-    "eveningRule": "Finish work early on 31 December for a requested 19:00 departure. Check admission and driver confirmation. Notify the driver at 02:15 for the 03:00 pickup."
+    "eveningRule": "Finish work early on 31 December. Eat and get ready before the 19:00 pickup at Villa Verde. Message the driver at 02:15 for the 03:00 return."
   },
   "newYear": {
     "title": "New Year’s Eve in Ella",
-    "intro": "Finish work early enough for the proposed 19:00 departure. Have dinner and get ready beforehand.",
+    "intro": "Finish work early on 31 December. Eat and get ready before the 19:00 pickup at Villa Verde.",
     "venue": "Ravana Pool Club · 2.5 km from central Ella",
     "event": "Lost Horizon",
-    "status": "20:00 requested · tickets and ride pending",
+    "status": "Two tickets paid · round trip confirmed",
     "experience": "The event starts at 17:00 with DJs, live performances and fireworks at midnight. The final music time has not been confirmed.",
     "photo": "https://assets.clubtechcdn.com/4747dbbe-a179-4561-bd0f-8b0f8aae490f/media/3896/1793782476_95ec23fe976d70d12492fd5e46cba1607614818297ad86640cb5256bc91feec1.jpg",
     "photoAlt": "Official Lost Horizon New Year’s Eve event poster from Ravana Pool Club’s 31 December 2026 booking calendar",
     "photoSource": "https://book.ravanapoolclub.com/",
     "photoCredit": "Ravana Pool Club · official event poster",
-    "priceTitle": "Two general admissions · checkout reviewed",
-    "price": "LKR 20,000 total · about 250 zł for two",
-    "priceNote": "The 24 December checkout showed two general admissions for LKR 20,000, one drink each and no reserved seats. Both guests must be 20 or older. Take ID.",
-    "entryTitle": "Aim for 19:45 at the entrance",
-    "entryNotice": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
+    "priceTitle": "Lost Horizon · two general admissions",
+    "price": "Paid in full · one drink each",
+    "priceNote": "Seating is unreserved. Bring ID for the 20+ age check.",
+    "entryTitle": "Check the arrival slot",
+    "entryNotice": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward.",
     "facts": [
       {
         "label": "Before work",
-        "value": "Confirm entry, driver contact and latest return before work. Save the gate and pickup instructions offline. Eat and get ready before calls."
+        "value": "Save the confirmation PDF offline and get the driver’s number from Villa Verde. Keep the parking location handy."
       },
       {
-        "label": "19:00 pickup requested",
-        "value": "Meet at reception after an early work finish. Allow 45 minutes for the drive and monitor holiday traffic."
+        "label": "19:00 pickup confirmed",
+        "value": "Meet at Villa Verde reception. Allow 45 minutes to reach the entrance and check traffic before leaving."
       },
       {
         "label": "02:15 reminder · 03:00 pickup",
-        "value": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15."
+        "value": "On 1 January, message the driver at 02:15. Meet at Ravana Pool Club Parking at 03:00. Villa Verde confirmed gate access."
       },
       {
         "label": "Budget",
         "value": "500 zł for admission and extras for two. The transport allowance covers the ride separately."
       },
       {
-        "label": "Backup driver",
-        "value": "Ella Cabs was asked for a backup quote including the last road. No second ride reserved. Confirm which driver will cover the full return before accepting a fare."
+        "label": "Round trip",
+        "value": "LKR 11,500 all-in for both rides."
       }
     ],
-    "confirmation": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
+    "confirmation": "Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.",
     "sources": [
       {
         "label": "Official ticket calendar",
@@ -2920,21 +2920,23 @@
       }
     ],
     "fallback": {
-      "title": "If entry or the return trip falls through",
-      "detail": "Check with the venue before setting off. Door sales depend on available space. Keep a local backup if admission or the ride falls through.",
-      "status": "No alternate table booked",
+      "title": "If you’re running late",
+      "detail": "Call Ravana before the selected arrival time if traffic delays you. Check any revised pickup directly with Villa Verde.",
+      "status": "Use the backup dispatch only if the hotel ride falls through. No second ride is booked.",
       "sources": [
         {
           "label": "Villa Verde",
           "url": "https://villaverde.lk/"
         }
       ]
-    }
+    },
+    "confirmationTitle": "Round trip and pickup point",
+    "fallbackLabel": "If plans change"
   },
   "checkDate": "25 December 2026",
   "bookingPlan": {
     "title": "Bookings and next steps",
-    "asOf": "25 December 2026",
+    "asOf": "27 December 2026",
     "confirmed": [
       {
         "label": "19–20 Dec · outbound confirmed",
@@ -2986,6 +2988,27 @@
         "action": "Room, location and work setup"
       },
       {
+        "label": "30 Dec · 10:30 confirmed",
+        "title": "Tina → Villa Verde",
+        "detail": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving.",
+        "url": "#days",
+        "action": "Transfer day"
+      },
+      {
+        "label": "31 Dec · paid",
+        "title": "Lost Horizon at Ravana",
+        "detail": "Two general admissions are paid. Each includes one drink. Seating is unreserved. Bring ID for the 20+ age check.",
+        "url": "#new-year",
+        "action": "Entry details"
+      },
+      {
+        "label": "31 Dec → 1 Jan · confirmed",
+        "title": "Villa Verde ↔ Ravana",
+        "detail": "Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.",
+        "url": "#new-year",
+        "action": "Party transport"
+      },
+      {
         "label": "Both travellers · entry approved",
         "title": "Arrival approvals received",
         "detail": "Carry both approvals. Check the permitted exit date against 20 January and extend early if necessary. Verify any permission needed for working separately.",
@@ -3016,20 +3039,6 @@
         "action": "Cooking class"
       },
       {
-        "when": "31 Dec · payment pending",
-        "title": "Lost Horizon at Ravana",
-        "detail": "Two 20:00 general admissions requested for LKR 20,000 total. Checkout stopped before card entry. No payment link, receipt or ticket found. Ask the venue to check the existing order and confirm guaranteed entry before paying. Arrive by 19:45. The 20:15 cutoff carries a risk of losing the deposit.",
-        "url": "https://www.ravanapoolclub.com/",
-        "action": "Venue and reservations"
-      },
-      {
-        "when": "31 Dec → 1 Jan · revised pickup pending",
-        "title": "Confirm the earlier departure and return",
-        "detail": "Villa Verde quoted LKR 11,500 round trip with a 20:45 pickup, too late for entry. Get written confirmation of the requested 19:00 departure and 03:00 return on 1 January from Ravana Pool Club Parking. Gate access agreed. Confirm the driver and send a reminder at 02:15.",
-        "url": "#new-year",
-        "action": "Ride and fallback"
-      },
-      {
         "when": "25 & 28 Dec · 23:59 local",
         "title": "Keep the Ella rooms",
         "detail": "No action if keeping both stays. Free cancellation ends 25 Dec for Tina and 28 Dec for Villa Verde. Tina confirmed a table, chair, Wi-Fi and generator. Test a call on arrival.",
@@ -3044,11 +3053,18 @@
         "action": "Safari and transfers"
       },
       {
-        "when": "30 Dec · 10:30 requested",
-        "title": "Move to Villa Verde",
-        "detail": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm the fare, pickup, room Wi-Fi speed and desk access by 13:00. Regular check-in starts at 14:00.",
+        "when": "30 Dec · before work",
+        "title": "Test the Villa Verde workspace",
+        "detail": "Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.",
         "url": "#days",
         "action": "Transfer day"
+      },
+      {
+        "when": "31 Dec · before departure",
+        "title": "Check the arrival slot",
+        "detail": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward. Save the confirmation PDF offline and get the driver’s number from Villa Verde. Keep the parking location handy.",
+        "url": "#new-year",
+        "action": "Entry and return"
       },
       {
         "when": "2 Jan · tickets bought",
@@ -3098,7 +3114,7 @@
       {
         "name": "Villa Verde Ella",
         "tag": "30 Dec–2 Jan · 900 zł",
-        "detail": "Stay here through the countdown. The pool is the main viewpoint. The booked terrace is described as garden-facing. A mountain-facing room was requested. Free in-room Wi-Fi is listed. Speed, desk, mobile backup and power are unverified. A workspace from 13:00 was requested.",
+        "detail": "Stay here through the countdown. The pool is the main viewpoint. The booked terrace is described as garden-facing. A mountain-facing room was requested. Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.",
         "action": "See room and terms",
         "url": "#hotel-base-verde",
         "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/149175822.jpg?k=ab693f3f2ba2116c4467fbd41707f1adc1d420080e3ba613e0489a29c5ef8e56&o=&a=2438770",
@@ -3108,7 +3124,7 @@
       }
     ],
     "note": "The six nights total 2,344 zł for two with breakfast, 656 zł below the former 3,000 zł room allowance. Local rides are budgeted separately.",
-    "other": "Villa Verde was asked for one 10:30 shuttle from Tina for two with luggage. Confirm fare and pickup. Normal check-in is 14:00. Request a desk and Wi-Fi by 13:00 and confirm a fallback before moving.",
+    "other": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving.",
     "alternatives": [
       {
         "label": "Move and work schedule",
