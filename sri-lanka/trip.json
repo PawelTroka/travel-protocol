@@ -2,8 +2,8 @@
   "slug": "sri-lanka",
   "name": "Sri Lanka",
   "country": "Sri Lanka",
-  "title": "Whales, waterfall ropes and the highlands.",
-  "tagline": "Mirissa on Saturday, Yala on Sunday, then Ella. January proposal for two with one night near Horton Plains, a workweek in Kandy, elephant country and Colombo.",
+  "title": "Ella, the highlands and wildlife.",
+  "tagline": "Ella before work, Lost Horizon on Thursday and a choice of routes from 2 January. The January schedule shows the longer option.",
   "dateLabel": "19 Dec 2026 – 20 Jan 2027",
   "dateStart": "2026-12-20",
   "dateEnd": "2027-01-20",
@@ -24,8 +24,8 @@
     "zoom": 8
   },
   "routeNote": "31 nights. Rooms are confirmed to 2 January. Proposed next stops are one night near Horton Plains, six in Kandy, seven in Dambulla only with verified internet, and four in Colombo. Keep January intercity moves on weekends.",
-  "critical": "Lost Horizon is paid for two. Check the selected arrival slot against the 19:00 pickup. Save the PDF offline and get the return driver’s number at Villa Verde.",
-  "disclaimer": "Ella update · 27 December 2026. Prices cover two. Lost Horizon is paid and Villa Verde confirmed the hotel transfer and party rides. The arrival hour is missing from the confirmation. January options after Ella reflect the 25 December check.",
+  "critical": "Check vehicle capacity for 30 December. The 20:00 party slot is selected and both rides are confirmed. Decide on the early hike before choosing a January route.",
+  "disclaimer": "Ella update · 28 December 2026. Prices cover two. Rooms after 2 January and onward transfers are proposals. The original return flight remains booked. Recheck prices and work connections before committing.",
   "planningSource": "https://seatreservation.railway.gov.lk/mtktwebslr/",
   "costConclusion": "The current budget uses observed room offers for January. Tours awaiting a price are excluded. Safa’s fare is counted once, split between the safari and the car. The last night in Colombo protects the final workday.",
   "budget": {
@@ -49,8 +49,8 @@
         "note": "Around 3,500 zł for long drives, including about 243 zł for arrival, 556 zł for the road part of the safari package and the final Colombo transfer. Confirm any surcharge outside town."
       },
       {
-        "name": "Scenic rail / road fallback",
-        "note": "About 400 zł within transport for two rail tickets and station taxis, with a road alternative if the service is disrupted. No duplicate train fee in activities."
+        "name": "Hill country transfer",
+        "note": "The transport budget is provisional. Request an all-in van price for the chosen route before relying on the estimate."
       },
       {
         "name": "Yala safari-transfer accounting",
@@ -190,7 +190,7 @@
           "photoAlt": "Villa Verde Ella · property gallery",
           "photoCredit": "Booking.com · Villa Verde Ella",
           "photoSource": "https://www.booking.com/hotel/lk/villa-verde-ella.html",
-          "locationNote": "7th Mile Post, Passara Road. Ordinary cars may struggle on the access lane. The hotel tuk-tuk is confirmed for the move from Tina."
+          "locationNote": "7th Mile Post, Passara Road. The steep final approach needs a suitable vehicle. Pickup time agreed, capacity under review."
         }
       ],
       "defaultHotel": 0,
@@ -205,9 +205,9 @@
       "dates": "2–3 Jan",
       "lat": 6.943633,
       "lon": 80.797191,
-      "drive": "Ella → Nanu Oya or road",
+      "drive": "Ella → Nuwara Eliya by van if hiking",
       "mood": "One night · proposed",
-      "benefit": "Weekend stop for World’s End. Verify the train, bag storage and the early start before relying on the hike.",
+      "benefit": "One night only for World’s End. Skip this move unless the early start and hike are agreed.",
       "hotels": [
         {
           "id": "hills-by-kubura",
@@ -656,14 +656,14 @@
       "name": "Lost Horizon · Ravana Pool Club NYE",
       "base": "Ella · 7th Mile Post",
       "priority": "NYE · booked",
-      "fit": "31 Dec · 19:45 arrival target",
+      "fit": "31 Dec · 20:00 selected",
       "duration": "17:00 opening to midnight fireworks and beyond",
       "travel": "Villa Verde confirmed the tuk-tuk both ways. Leave at 19:00 and return from Ravana parking at 03:00.",
       "distance": "Ravana Pool Club, near Little Adam’s Peak",
       "pricePLN": 500,
       "why": "DJs and midnight fireworks. Aim for 19:45 at the gate. Arrange an early work finish.",
       "shot": "Midnight fireworks above the pool and the lit terraces.",
-      "downside": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward.",
+      "downside": "20:00 selected at checkout. Aim for 19:45 at the entrance. Save the confirmation offline and bring ID.",
       "source": "https://book.ravanapoolclub.com/",
       "selected": true,
       "lat": 6.8628,
@@ -676,21 +676,21 @@
     },
     {
       "id": "hill-train",
-      "name": "Demodara → Nanu Oya scenic transfer",
+      "name": "Hill country train · optional only",
       "base": "Ella · 7th Mile Post",
-      "fit": "2 January · verify printed tickets",
+      "fit": "2 January · road preferred",
       "duration": "About 2 h 40 min plus road transfers",
-      "travel": "Use the station ride only after verifying the printed destination. Transfer by car if the train is unsuitable.",
+      "travel": "Use a private van with room for all luggage. Check door access, help with bags and the total price first. Keep valuables with you. For sightseeing stops, use secure hotel storage or a locked vehicle with the driver present.",
       "distance": "Demodara via Ella and Haputale to Nanu Oya",
       "pricePLN": 0,
-      "why": "The train takes you from one overnight base to the next, through tea country, instead of being only an extra sightseeing loop.",
+      "why": "The scenic line is worth considering on a light day trip. Nine Arch Bridge is already in the Ella plan.",
       "shot": "Tea slopes and stations from a safe seated/window position.",
-      "downside": "Verify the departure station and whether seats are assigned. Boarding at Ella skips Nine Arch Bridge.",
+      "downside": "Leave the tickets unused unless a separate luggage plan is agreed. Third class allows 25 kg free per adult. Passengers load their own bags, space is limited and the railway prohibits heavy luggage.",
       "source": "https://www.slrailwayforum.com/timetables/demodara-to-nanuoya",
       "lat": 6.9435,
       "lon": 80.7445,
-      "selected": true,
-      "priority": "Recommended",
+      "selected": false,
+      "priority": "Skip with luggage",
       "priceLabel": "Counted in transport",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Train_ride_thru_Sri_Lanka_Upcountry_tea_garden.JPG/1280px-Train_ride_thru_Sri_Lanka_Upcountry_tea_garden.JPG",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Train_ride_thru_Sri_Lanka_Upcountry_tea_garden.JPG",
@@ -750,7 +750,7 @@
       "pricePLN": 70,
       "why": "Consider this only if boarding at Ella on 2 January and the bridge crossing matters enough for a separate outing.",
       "shot": "Film from an open window only when safely seated; frame a second train from the viewpoint.",
-      "downside": "The main 2 January plan already crosses the bridge from Demodara. Avoid paying for a duplicate trip.",
+      "downside": "Choose the viewpoint instead if carrying luggage. A separate train ride would cut into the work buffer.",
       "photo": "assets/hill-ninearch.webp",
       "source": "https://seatreservation.railway.gov.lk/mtktwebslr/faq",
       "selected": false,
@@ -1372,12 +1372,12 @@
       "priority": "Confirmed",
       "fit": "29 Dec · 11:00",
       "duration": "About 35 min on the ropes plus trek and briefing",
-      "travel": "Use the park’s meeting pin for 11:00. Allow time for changing and the ride back.",
+      "travel": "Leave Tina at 10:00 for the park meeting point. Allow 45 minutes for the 12.5 km ride.",
       "distance": "Approach includes a challenging trek",
       "pricePLN": 249,
-      "why": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) main Pallewela waterfall. The optional 80 ft zipline costs another US$60 for two. With both activities and the trek, the park estimates a 12:30–13:00 finish.",
+      "why": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) Pallewela descent. Allow 30–45 minutes for abseiling plus the approach, briefing and changing. Leave the zipline optional and start back by 12:30.",
       "shot": "Ask the guide about photos from a dry viewpoint.",
-      "downside": "Wear grippy water shoes or strapped sandals and bring dry clothes. Snake encounters are possible. The park may cancel or reschedule for unsafe water levels. Leave time to get back for work at 14:45.",
+      "downside": "Check the park’s weather message before leaving. Wear quick-drying clothes and grippy water shoes or strapped sandals. Bring a towel and dry clothes. Ask about wildlife before the trail and skip the descent if there is thunder or high water.",
       "source": "https://ravanaadventurepark.com/activities?id=2",
       "mapQuery": "Ravana Adventure Park Pallewela",
       "selected": true,
@@ -1464,7 +1464,7 @@
       "detail": "Two third-class tickets bought at Galle. Keep the originals and photograph the details. Leave the Japanese Peace Pagoda for another day.",
       "time": "Galle visit · station stop completed",
       "work": "14:45–20:45 local",
-      "risk": "Verify the departure station, date, train and seat numbers before booking the station car.",
+      "risk": "Keep the original tickets. Plan to travel by road with luggage.",
       "activities": [
         "dalawella",
         "galle"
@@ -1555,7 +1555,7 @@
       "title": "Liya Beach → Yala → Tina Nature villa",
       "type": "Transfer",
       "summary": "Safa confirmed the private car and Block 1 jeep. Tina expects the evening arrival.",
-      "detail": "Settle at Liya by 10:45. Leave at 11:00. Verify the car driver will stay with the locked vehicle and both cases are out of sight. Take valuables with you. Pay the jeep driver at Yala and continue directly to Tina after the safari.",
+      "detail": "Settle at Liya by 10:45. Leave at 11:00. Verify the car driver will stay with the locked vehicle and all bags are out of sight. Take valuables with you. Pay the jeep driver at Yala and continue directly to Tina after the safari.",
       "time": "11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina",
       "work": "Weekend / no planned work block",
       "risk": "Watch for monkeys from the jeep. Avoid reptile stops. Confirm the bags stay locked, attended and out of sight. Test the connection at Tina.",
@@ -1572,7 +1572,8 @@
           "url": "#hotel-base-ella"
         }
       ],
-      "open": true
+      "open": true,
+      "fullDay": true
     },
     {
       "date": "28 Dec",
@@ -1615,11 +1616,11 @@
       "overnight": "Tina Nature villa",
       "title": "Pallewela · main waterfall abseil",
       "type": "Before work",
-      "summary": "Allow for the approach hike and changing clothes.",
-      "detail": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) main Pallewela waterfall. The optional 80 ft zipline costs another US$60 for two. With both activities and the trek, the park estimates a 12:30–13:00 finish.",
-      "time": "11:00 confirmed · aim to arrive by 10:45",
+      "summary": "Ravana Adventure Park in Pallewela. No Pool Club ticket stop.",
+      "detail": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) Pallewela descent. Allow 30–45 minutes for abseiling plus the approach, briefing and changing. Leave the zipline optional and start back by 12:30.",
+      "time": "10:00 leave Tina · 10:45 check-in · 11:00 abseil · 13:30 back",
       "work": "14:45–20:45 local",
-      "risk": "Wear grippy water shoes or strapped sandals and bring dry clothes. Snake encounters are possible. The park may cancel or reschedule for unsafe water levels. Leave time to get back for work at 14:45.",
+      "risk": "Check the park’s weather message before leaving. Wear quick-drying clothes and grippy water shoes or strapped sandals. Bring a towel and dry clothes. Ask about wildlife before the trail and skip the descent if there is thunder or high water.",
       "activities": [
         "pallewela"
       ],
@@ -1633,8 +1634,8 @@
           "url": "https://ravanaadventurepark.com/activities?id=2"
         },
         {
-          "label": "Backup only · Ravana Falls",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=Tina+Nature+Villa+Ella&destination=Ravana+Falls+Ella"
+          "label": "Tina to the adventure park",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Tina+Nature+villa+Ella+Sri+Lanka&destination=Ravana+Adventure+Park+Pallewela+Uva+Karandagolla+Ella+Sri+Lanka&travelmode=driving"
         }
       ]
     },
@@ -1646,8 +1647,8 @@
       "overnight": "Villa Verde Ella",
       "title": "Tina → Villa Verde with luggage",
       "type": "Transfer",
-      "summary": "Finish the short stay and test the new workspace well before calls.",
-      "detail": "Pack the night before. Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving.",
+      "summary": "Before work · hotel move and connection test only.",
+      "detail": "Pack the night before. Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes.",
       "time": "10:30 pickup · 13:00 workspace · 14:00 standard check-in",
       "work": "14:45–20:45 local",
       "risk": "Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls. Villa Verde takes cash.",
@@ -1673,8 +1674,8 @@
       "title": "Villa Verde → Lost Horizon at Ravana",
       "type": "After work",
       "summary": "Finish work early on 31 December. Eat and get ready before the 19:00 pickup at Villa Verde.",
-      "detail": "Both tickets are paid. The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward.",
-      "time": "19:00 pickup · 19:45 arrival target · 03:00 return",
+      "detail": "Both tickets are paid. 20:00 selected at checkout. Aim for 19:45 at the entrance. Save the confirmation offline and bring ID.",
+      "time": "19:00 pickup · 19:45 target · 20:00 entry slot · 03:00 return",
       "work": "Early finish needed before 19:00",
       "risk": "Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.",
       "activities": [
@@ -1690,7 +1691,7 @@
           "url": "https://www.google.com/maps/dir/?api=1&origin=6.85515,81.079646&destination=Ravana+Pool+Club+Ella"
         }
       ],
-      "alsoBeforeWork": true
+      "alsoBeforeWork": false
     },
     {
       "date": "1 Jan",
@@ -1701,16 +1702,12 @@
       "title": "Sleep in and check the transfer",
       "type": "Before work",
       "summary": "Rest at Villa Verde after the late return.",
-      "detail": "Rest after NYE. Check the train against the printed tickets, road access to the station, secure bag storage and late arrival in Nuwara Eliya. Pack before work.",
+      "detail": "Rest after the party. Confirm luggage help, pickup point and vehicle size before packing for the weekend.",
       "time": "Sleep in · early afternoon travel checks · desk by 14:15",
       "work": "14:45–20:45 local",
-      "risk": "Keep a direct car as a fallback. Check the new hotel accepts evening arrivals.",
+      "risk": "Keep the morning flexible and protect the 14:45 work start.",
       "activities": [],
       "links": [
-        {
-          "label": "Rail reservations",
-          "url": "https://seatreservation.railway.gov.lk/mtktwebslr/"
-        },
         {
           "label": "Transfer notes",
           "url": "#transport"
@@ -1723,26 +1720,25 @@
       "weekday": "Saturday",
       "baseId": "nuwara",
       "overnight": "Nuwara Eliya · Horton Plains",
-      "title": "Villa Verde → Nuwara Eliya",
+      "title": "Ella → Nuwara Eliya if hiking",
       "type": "Transfer",
-      "summary": "Verify the printed station pair before relying on the train.",
-      "detail": "Keep both tickets. Verify origin, destination, seat, train number and service. Use Demodara if the train serves Nanu Oya or a sensible connection. Confirm luggage storage and the rough-road shuttle only after reading the tickets. Continue by taxi to the hotel.",
-      "time": "After 10:00 · train time on paper governs",
+      "summary": "Weekend transfer only. Skip this stop unless Sunday’s early hike is agreed.",
+      "detail": "Use a private van with room for all luggage. Check door access, help with bags and the total price first. Keep valuables with you. For sightseeing stops, use secure hotel storage or a locked vehicle with the driver present.",
+      "time": "Weekend transfer · 10:30 proposed · allow 2–3 hours door to door",
       "work": "Weekend / no planned work block",
-      "risk": "Use a direct car if the route is wrong or the arrival leaves too little rest. Check hot water and pre-arrange bag storage for Sunday.",
-      "activities": [
-        "hill-train"
-      ],
+      "risk": "Keep the afternoon light. Confirm secure luggage storage during the hike and a dry route before committing.",
+      "activities": [],
       "links": [
         {
-          "label": "Rail reservations",
-          "url": "https://seatreservation.railway.gov.lk/mtktwebslr/"
+          "label": "Onward transport",
+          "url": "#transport"
         },
         {
-          "label": "Nanu Oya to hotel",
-          "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Nanu%20Oya%20Railway%20Station%2C%20Sri%20Lanka&destination=Hills%20by%20Kubura%20Nuwara%20Eliya%2C%20Sri%20Lanka"
+          "label": "Horton Plains",
+          "url": "https://www.srilanka.travel/attractions/horton-plains"
         }
-      ]
+      ],
+      "weekendTransfer": true
     },
     {
       "date": "3 Jan",
@@ -1754,7 +1750,7 @@
       "type": "Transfer",
       "summary": "Hike only with an agreed early start and suitable conditions.",
       "detail": "World’s End is the priority. A 05:30 pickup is only a proposal requiring explicit approval. The main loop is roughly 9 km with grassland and forest. Check weather, guide, path and safe luggage storage first. No outdoor trail can guarantee zero snakes.",
-      "time": "05:30 proposal · early approval needed · afternoon transfer",
+      "time": "Full day · 05:30 proposal · early approval needed · afternoon transfer",
       "work": "Weekend / no planned work block",
       "risk": "Take layers, rain protection and grip shoes. If cloud or heavy rain closes in, skip the cliff. Retrieve bags and leave for Kandy after lunch via Ramboda. No work today.",
       "activities": [
@@ -1769,7 +1765,8 @@
           "label": "Road to Kandy",
           "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Nuwara%20Eliya%2C%20Sri%20Lanka&destination=Kandy%2C%20Sri%20Lanka"
         }
-      ]
+      ],
+      "fullDay": true
     },
     {
       "date": "4 Jan",
@@ -1890,7 +1887,7 @@
       "type": "Transfer",
       "summary": "Check in first, then follow recent herd locations.",
       "detail": "Allow about 2–3 hours to Dambulla, leave the bags securely and transfer to a private jeep. Choose Hurulu or the operating park with recent wild herds. Stay in the vehicle and avoid crowding the elephants.",
-      "time": "10:30 car · target 14:00–14:30 jeep",
+      "time": "Full day · 10:30 car · target 14:00–14:30 jeep",
       "work": "Weekend / no planned work block",
       "risk": "No jeep reserved. Confirm pickup, tickets and weather. Swap to Sunday if delayed and the monkey programme is unavailable.",
       "activities": [
@@ -1905,7 +1902,8 @@
           "label": "Dambulla",
           "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Kandy%2C%20Sri%20Lanka&destination=Dambulla%2C%20Sri%20Lanka"
         }
-      ]
+      ],
+      "fullDay": true
     },
     {
       "date": "10 Jan",
@@ -1917,7 +1915,7 @@
       "type": "Weekend",
       "summary": "Research visit requested with a sheltered option.",
       "detail": "Allow around 1½–2 hours each way. Break for lunch near the reservoir. Asked the Primate Center for a private introduction to a macaque family, individual identification and observation from a vehicle, shelter or broad paved areas. Standard tours include forest walking. Wait for an adapted route and price. Keep a distance with no feeding or touching.",
-      "time": "Leave 10:30 · proposed 14:00–18:30",
+      "time": "Full day · Leave 10:30 · proposed 14:00–18:30",
       "work": "Weekend / no planned work block",
       "risk": "Combine with a short visit to Gal Vihara if practical and confirm one ticket covers both. No night walk. If access is unsuitable, use the indoor research presentation or a vehicle-based outing only.",
       "activities": [
@@ -1936,7 +1934,8 @@
           "label": "Archaeological site",
           "url": "https://ccf.gov.lk/heritage-sites/polonnaruwa/"
         }
-      ]
+      ],
+      "fullDay": true
     },
     {
       "date": "11 Jan",
@@ -2050,7 +2049,7 @@
       "type": "Transfer",
       "summary": "Main stairs if dry, then the drive to Colombo.",
       "detail": "Use the main stairs only if dry and comfortable. Plan for shade breaks and water. Keep luggage in a locked, attended car or with hotel reception. Drive to Colombo after lunch.",
-      "time": "10:15 departure · 2½–3 h at the site · afternoon drive",
+      "time": "Full day · 10:15 departure · 2½–3 h at the site · afternoon drive",
       "work": "Weekend / no planned work block",
       "risk": "No outdoor site is snake-free. If the steps or weather are unsuitable, take the road view and leave earlier. Allow around 4–5½ hours for Colombo.",
       "activities": [
@@ -2065,7 +2064,8 @@
           "label": "Tickets",
           "url": "https://ccf.gov.lk/is/index.php"
         }
-      ]
+      ],
+      "fullDay": true
     },
     {
       "date": "17 Jan",
@@ -2075,7 +2075,7 @@
       "overnight": "Colombo · districts 3 and 4",
       "title": "Port City karting and dinner",
       "type": "Weekend",
-      "summary": "A timed race at Port City if the track is open.",
+      "summary": "Optional weekend outing after workdays. Keep the afternoon free for karting.",
       "detail": "Try SpeedBay’s 562 m circuit for a timed session together. Plan a proper indoor dinner afterwards. No sand or beach visit required.",
       "time": "After 10:30 · karting in the late afternoon",
       "work": "Weekend / no planned work block",
@@ -2118,10 +2118,10 @@
       "title": "Last swim, pack and leave for CMB",
       "type": "Transfer",
       "summary": "Tuesday night airport run for Wednesday’s flight.",
-      "detail": "Pack, settle the bill and shower before afternoon calls. Keep the room through the evening. Have the airport car ready at 21:00. Allow 45–90 minutes and aim to be in departures by 22:40, four hours before takeoff.",
+      "detail": "Pack, settle the bill and shower before afternoon calls. Keep the room through the evening. Have the airport van ready at 21:00. Allow 45–90 minutes and aim to be in departures by 22:40, four hours before takeoff.",
       "time": "21:00 hotel pickup · 22:40 latest arrival target",
       "work": "14:45–20:45 local · avoid a late finish",
-      "risk": "Check traffic earlier today. Move the car and finish time forward if the driver expects delays.",
+      "risk": "Check traffic earlier today. Move the van and finish time forward if the driver expects delays.",
       "activities": []
     },
     {
@@ -2248,10 +2248,10 @@
   "hotelNotes": "Before committing to a workweek, get a room speed test during 14:45–20:45, generator coverage for the router and outlets, a real desk and a quiet backup. Aim for 25 Mbps down and 10 up as a planning target. Test a call and a second network on arrival. Confirm gym AC, weights and bench by photo. Hotel stars and Wi-Fi ratings cannot verify these.",
   "transport": {
     "intro": "Use PickMe or Uber for local rides. Reserve special transfers for the Villa Verde access road, the late party return, long intercity drives and the airport. January prices still need confirmation.",
-    "trainTitle": "2 January · check the Demodara tickets",
-    "trainDetail": "Keep both tickets. Verify origin, destination, seat, train number and service. Use Demodara if the train serves Nanu Oya or a sensible connection. Confirm luggage storage and the rough-road shuttle only after reading the tickets. Continue by taxi to the hotel.",
-    "trainStatus": "Third class, around 15:00. Keep the tickets. Check date, train number, origin, destination, coach and seat numbers on paper. The intended route starts in Demodara and crosses Nine Arch Bridge before Ella. Confirm the timing before committing to either taxi.",
-    "bridgeNote": "Demodara boarding adds the bridge crossing before Ella. The viewpoint on 28 December gives an outside view even if the rail plan changes.",
+    "trainTitle": "2 January · van recommended",
+    "trainDetail": "Use a private van with room for all luggage. Check door access, help with bags and the total price first. Keep valuables with you. For sightseeing stops, use secure hotel storage or a locked vehicle with the driver present.",
+    "trainStatus": "Leave the tickets unused unless a separate luggage plan is agreed. Third class allows 25 kg free per adult. Passengers load their own bags, space is limited and the railway prohibits heavy luggage.",
+    "bridgeNote": "Use the public viewpoint at Nine Arch Bridge on 28 December. No station transfer is needed for the road plan.",
     "sources": [
       {
         "label": "Official reservations / current timetable",
@@ -2374,10 +2374,10 @@
       {
         "date": "30 Dec · Wed",
         "leg": "Tina → Villa Verde",
-        "mode": "Hotel tuk-tuk · confirmed",
+        "mode": "Hotel pickup · vehicle capacity pending",
         "distance": "3rd to 7th Mile Post",
         "time": "10:30 pickup · 13:00 workspace · 14:00 standard check-in",
-        "work": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving."
+        "work": "Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes."
       },
       {
         "date": "31 Dec → 1 Jan",
@@ -2389,16 +2389,16 @@
       },
       {
         "date": "2 Jan · Sat",
-        "leg": "Villa Verde → Nuwara Eliya",
-        "mode": "Rail if verified or car",
-        "distance": "Check paper tickets",
-        "time": "After 10:00 · train time on paper governs",
-        "work": "Keep both tickets. Verify origin, destination, seat, train number and service. Use Demodara if the train serves Nanu Oya or a sensible connection. Confirm luggage storage and the rough-road shuttle only after reading the tickets. Continue by taxi to the hotel."
+        "leg": "Ella → Nuwara Eliya if hiking",
+        "mode": "Private van · proposed",
+        "distance": "Via Welimada",
+        "time": "10:30 proposed · allow 2–3 hours door to door",
+        "work": "Use a private van with room for all luggage. Check door access, help with bags and the total price first. Keep valuables with you. For sightseeing stops, use secure hotel storage or a locked vehicle with the driver present."
       },
       {
         "date": "3 Jan · Sun",
         "leg": "Nuwara Eliya → Kandy",
-        "mode": "Private car via Ramboda",
+        "mode": "Private van via Ramboda",
         "distance": "Allow 3–4 h with stops",
         "time": "After the hike and luggage collection",
         "work": "Check the driving time after the hike. Choose a short tea stop only if rested."
@@ -2406,15 +2406,15 @@
       {
         "date": "9 Jan · Sat",
         "leg": "Kandy → Dambulla",
-        "mode": "Private car",
+        "mode": "Private van",
         "distance": "Allow 2–3 h",
         "time": "10:30 proposed",
-        "work": "Secure both cases before a separate afternoon jeep."
+        "work": "Leave all luggage at the hotel before the afternoon jeep."
       },
       {
         "date": "16 Jan · Sat",
         "leg": "Dambulla → Sigiriya → Colombo",
-        "mode": "Through car with locked boot",
+        "mode": "Van with secure luggage space",
         "distance": "Allow 4–5½ h after the climb",
         "time": "After lunch",
         "work": "Confirm luggage stays locked and attended, plus the cost of waiting at the rock. Fabloos was asked for a quote covering this stop and the other long drives."
@@ -2422,10 +2422,10 @@
       {
         "date": "19 Jan · Tue evening",
         "leg": "Colombo → CMB",
-        "mode": "Airport car to arrange",
+        "mode": "Airport van to arrange",
         "distance": "~35–45 km",
         "time": "21:00 pickup · allow 45–90 min · reach CMB by 22:40",
-        "work": "Indicative sedan LKR 6,000. Confirm tolls and book for Tuesday evening, 19 January. Flight on Wednesday at 02:40."
+        "work": "Confirm capacity and tolls for the current return flight. Revisit only if the flight changes."
       }
     ],
     "decisions": [
@@ -2443,14 +2443,14 @@
       },
       {
         "title": "Villa Verde access",
-        "verdict": "10:30 pickup confirmed",
-        "detail": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving. Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.",
+        "verdict": "10:30 agreed · check capacity",
+        "detail": "Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes.",
         "url": "https://villaverde.lk/"
       },
       {
         "title": "Lost Horizon",
         "verdict": "Two tickets paid · round trip confirmed",
-        "detail": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward. Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.",
+        "detail": "20:00 selected at checkout. Aim for 19:45 at the entrance. Save the confirmation offline and bring ID. Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.",
         "url": "https://book.ravanapoolclub.com/"
       },
       {
@@ -2749,7 +2749,7 @@
         "date": "24 Dec",
         "weekday": "Thursday",
         "title": "Frog Rock → Galle station → Galle Fort",
-        "detail": "Galle visit · station stop completed. Two third-class tickets bought at Galle. Keep the originals and photograph the details. Leave the Japanese Peace Pagoda for another day. Verify the departure station, date, train and seat numbers before booking the station car."
+        "detail": "Galle visit · station stop completed. Two third-class tickets bought at Galle. Keep the originals and photograph the details. Leave the Japanese Peace Pagoda for another day. Keep the original tickets. Plan to travel by road with luggage."
       },
       {
         "date": "25 Dec",
@@ -2767,7 +2767,7 @@
         "date": "27 Dec",
         "weekday": "Sunday",
         "title": "Liya Beach → Yala → Tina Nature villa",
-        "detail": "11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina. Settle at Liya by 10:45. Leave at 11:00. Verify the car driver will stay with the locked vehicle and both cases are out of sight. Take valuables with you. Pay the jeep driver at Yala and continue directly to Tina after the safari. Notify Tina if delayed. Test the desk and connection on arrival.",
+        "detail": "11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina. Settle at Liya by 10:45. Leave at 11:00. Verify the car driver will stay with the locked vehicle and all bags are out of sight. Take valuables with you. Pay the jeep driver at Yala and continue directly to Tina after the safari. Notify Tina if delayed. Test the desk and connection on arrival.",
         "baseId": "ella"
       }
     ],
@@ -2840,7 +2840,7 @@
       {
         "date": "30 Dec–2 Jan",
         "title": "Villa Verde and Lost Horizon",
-        "detail": "Keep the pool mornings flexible. Save the party confirmation offline and check the 2 January station ride."
+        "detail": "Keep mornings flexible. Get the party driver’s contact at check-in and confirm onward transport once the route is chosen."
       },
       {
         "date": "2–3 Jan",
@@ -2880,8 +2880,8 @@
     "priceTitle": "Lost Horizon · two general admissions",
     "price": "Paid in full · one drink each",
     "priceNote": "Seating is unreserved. Bring ID for the 20+ age check.",
-    "entryTitle": "Check the arrival slot",
-    "entryNotice": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward.",
+    "entryTitle": "20:00 arrival selected",
+    "entryNotice": "20:00 selected at checkout. Aim for 19:45 at the entrance. Save the confirmation offline and bring ID.",
     "facts": [
       {
         "label": "Before work",
@@ -2936,7 +2936,7 @@
   "checkDate": "25 December 2026",
   "bookingPlan": {
     "title": "Bookings and next steps",
-    "asOf": "27 December 2026",
+    "asOf": "28 December 2026",
     "confirmed": [
       {
         "label": "19–20 Dec · outbound confirmed",
@@ -2976,7 +2976,7 @@
       {
         "label": "29 Dec · 11:00 confirmed",
         "title": "Pallewela waterfall abseiling",
-        "detail": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) main Pallewela waterfall. The optional 80 ft zipline costs another US$60 for two. With both activities and the trek, the park estimates a 12:30–13:00 finish.",
+        "detail": "Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) Pallewela descent. Allow 30–45 minutes for abseiling plus the approach, briefing and changing. Leave the zipline optional and start back by 12:30.",
         "url": "https://maps.app.goo.gl/BLebJsAoW2yz2edy8?g_st=ac",
         "action": "Park meeting point"
       },
@@ -2988,16 +2988,16 @@
         "action": "Room, location and work setup"
       },
       {
-        "label": "30 Dec · 10:30 confirmed",
+        "label": "30 Dec · 10:30 pickup agreed",
         "title": "Tina → Villa Verde",
-        "detail": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving.",
+        "detail": "Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes.",
         "url": "#days",
         "action": "Transfer day"
       },
       {
         "label": "31 Dec · paid",
         "title": "Lost Horizon at Ravana",
-        "detail": "Two general admissions are paid. Each includes one drink. Seating is unreserved. Bring ID for the 20+ age check.",
+        "detail": "20:00 selected. Two general admissions are paid. Each includes one drink. Seating is unreserved. Bring ID for the 20+ age check.",
         "url": "#new-year",
         "action": "Entry details"
       },
@@ -3025,32 +3025,18 @@
     ],
     "next": [
       {
-        "when": "26 Dec · arranged via Liya",
-        "title": "Mirissa · check clearance and receipt",
-        "detail": "The hotel guide quoted US$150 total for two with return car, permits, boat tickets, life jackets and water. Meet at Liya at 09:20 for Mirissa at 10:00, aiming to return around 14:00. Keep the receipt. The guide says Navy clearance is required and quotes a US$100 refund for weather or refused permission, with US$50 retained as taxes. Check clearance and the boat name before leaving.",
-        "url": "https://was.meteo.gov.lk/",
-        "action": "Official weather advisories"
-      },
-      {
-        "when": "26 Dec · choose one",
-        "title": "Dinner class or Quan Spa",
-        "detail": "Storms are forecast around 13:00–14:00. Confirm the skipper’s weather plan. After a rest choose Karu’s 18:00 cooking class or a 16:00–17:00 spa appointment with indoor dinner. Both are enquiries only. Skip the lake paddle.",
-        "url": "https://karuskitchen.com/contact-us",
-        "action": "Cooking class"
-      },
-      {
-        "when": "25 & 28 Dec · 23:59 local",
-        "title": "Keep the Ella rooms",
-        "detail": "No action if keeping both stays. Free cancellation ends 25 Dec for Tina and 28 Dec for Villa Verde. Tina confirmed a table, chair, Wi-Fi and generator. Test a call on arrival.",
+        "when": "28 Dec · 23:59 local",
+        "title": "Keep Villa Verde",
+        "detail": "No action to keep the booking. Free cancellation ends tonight. Check the vehicle plan separately.",
         "url": "#ella-pools",
         "action": "See the two stays"
       },
       {
-        "when": "26 Dec · by 20:00",
-        "title": "Verify the two driver contacts",
-        "detail": "Keep Safa. Check driver names, plates, road conditions and Sunday’s 11:00 pickup by Saturday evening. Confirm at handover that the driver stays with the locked car and keeps the bags out of sight. Carry valuables. Ask the guide to look for monkeys from the jeep and skip reptile stops.",
+        "when": "Before 30 Dec",
+        "title": "Check luggage capacity",
+        "detail": "Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes.",
         "url": "#transport",
-        "action": "Safari and transfers"
+        "action": "Transport"
       },
       {
         "when": "30 Dec · before work",
@@ -3061,17 +3047,17 @@
       },
       {
         "when": "31 Dec · before departure",
-        "title": "Check the arrival slot",
-        "detail": "The booking confirms 31 December but gives no arrival time. Check the slot selected at checkout. For 20:00 entry, aim to arrive by 19:45. If the slot is earlier, move the pickup forward. Save the confirmation PDF offline and get the driver’s number from Villa Verde. Keep the parking location handy.",
+        "title": "Save the driver’s details",
+        "detail": "Save the confirmation PDF offline and get the driver’s number from Villa Verde. Keep the parking location handy.",
         "url": "#new-year",
         "action": "Entry and return"
       },
       {
-        "when": "2 Jan · tickets bought",
-        "title": "Verify the two printed tickets",
-        "detail": "Third class, around 15:00. Keep the tickets. Check date, train number, origin, destination, coach and seat numbers on paper. The intended route starts in Demodara and crosses Nine Arch Bridge before Ella. Confirm the timing before committing to either taxi.",
-        "url": "https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations",
-        "action": "Station numbers and hours"
+        "when": "2 January onward · unbooked",
+        "title": "Choose the route before booking hotels",
+        "detail": "Only stop in Nuwara Eliya for the early World’s End hike. For fewer moves, go straight to the Sigiriya area for Lion Rock and an afternoon elephant safari. Keep long moves on weekends. Check the fare before shortening the trip.",
+        "url": "#hotel-base-kandy",
+        "action": "January rooms"
       },
       {
         "when": "3 Jan · conditional",
@@ -3079,13 +3065,6 @@
         "detail": "World’s End is the priority. A 05:30 pickup is only a proposal requiring explicit approval. The main loop is roughly 9 km with grassland and forest. Check weather, guide, path and safe luggage storage first. No outdoor trail can guarantee zero snakes.",
         "url": "https://www.srilanka.travel/attractions/horton-plains",
         "action": "Trail and fog guidance"
-      },
-      {
-        "when": "2–20 Jan · rooms unbooked",
-        "title": "Choose the January stays",
-        "detail": "Hills by Kubura on 2 Jan, Kandy Myst on 3–9 Jan, Moi Dambulla on 9–16 Jan only if the connection is proven, then Marino or Sofia in Colombo. No rooms held. Check the cancellation times shown with each rate. The two leading Kandy offers show free cancellation only until 26 December at 23:59. A separate LKR 13,000 offer includes breakfast. Confirm the room category, taxes, heating, bag storage and cancellation deadline before comparing.",
-        "url": "#hotel-base-kandy",
-        "action": "January rooms"
       },
       {
         "when": "10 Jan · 14:00 enquiry",
@@ -3124,7 +3103,7 @@
       }
     ],
     "note": "The six nights total 2,344 zł for two with breakfast, 656 zł below the former 3,000 zł room allowance. Local rides are budgeted separately.",
-    "other": "Villa Verde confirmed the 10:30 tuk-tuk from Tina Nature Villa for two with two suitcases. The quoted fare is LKR 6,000. Check the meeting point and total before leaving.",
+    "other": "Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes.",
     "alternatives": [
       {
         "label": "Move and work schedule",
