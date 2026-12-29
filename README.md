@@ -1,8 +1,8 @@
 # Travel Protocol
 
-## Sri Lanka · 19 December 2026 – 20 January 2027 · flights and first 13 nights booked
+## Sri Lanka · 19 December 2026 – 3 January 2027 · 13 nights booked
 
-**[Open the Sri Lanka trip website](https://paweltroka.github.io/travel-protocol/sri-lanka/)** — Liya Beach → Yala → Tina Nature villa → Villa Verde Ella, with daily plans, hotel comparisons, gyms, interactive maps, New Year’s Eve and a complete editable budget for two.
+**[Open the Sri Lanka trip website](https://paweltroka.github.io/travel-protocol/sri-lanka/)** — Liya Beach → Yala → Tina Nature villa → Villa Verde Ella → Sigiriya → CMB. [Ella on 30 December](https://paweltroka.github.io/travel-protocol/sri-lanka/#ella-plan) · [Nearby options](https://paweltroka.github.io/travel-protocol/sri-lanka/#experiences) · [NYE](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year) · [Transfer day](https://paweltroka.github.io/travel-protocol/sri-lanka/#transport)
 
 [Bookings and next steps](https://paweltroka.github.io/travel-protocol/sri-lanka/#bookings) · [Read the itinerary in Markdown](sri-lanka/README.md) · [Hotel comparison](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotels) · [Map](https://paweltroka.github.io/travel-protocol/sri-lanka/#route) · [Budget](https://paweltroka.github.io/travel-protocol/sri-lanka/#budget)
 

@@ -2,34 +2,96 @@
 
 **[Open the interactive guide](https://paweltroka.github.io/travel-protocol/sri-lanka/)** · [Money and ATMs](https://paweltroka.github.io/travel-protocol/sri-lanka/#money) · [Bookings and next steps](https://paweltroka.github.io/travel-protocol/sri-lanka/#bookings) · [New Year’s Eve](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year) · [First hotel](https://paweltroka.github.io/travel-protocol/sri-lanka/#first-hotel) · [Compare destinations](https://paweltroka.github.io/travel-protocol/itineraries/)
 
-Ella update · 28 December 2026. Prices cover two. Rooms after 2 January and onward transfers are proposals. The original return flight remains booked. Recheck prices and work connections before committing.
+Updated 29 December 2026. All times are local. Status reflects the last check. Allow for traffic, weather and the steep access road.
 
 ## Bookings and next steps
 
+[30 December plan](https://paweltroka.github.io/travel-protocol/sri-lanka/#ella-plan) · [Nearby experiences](https://paweltroka.github.io/travel-protocol/sri-lanka/#experiences) · [Airport route](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=Bandaranaike+International+Airport+Departures%2C+Katunayake%2C+Sri+Lanka&travelmode=driving&waypoints=Sigiriya+Lion+Rock%2C+Sigiriya%2C+Sri+Lanka%7CSigiriya+Lake%2C+Sigiriya%2C+Sri+Lanka%7CGolden+Temple+of+Dambulla%2C+Dambulla%2C+Sri+Lanka)
+
+### Next actions
+
+- **30 Dec · waiting for HairPort · [11:00 preferred, 11:30 backup](https://paweltroka.github.io/travel-protocol/sri-lanka/#ella-plan)** — Wait for explicit confirmation before moving the 12:30 appointment. Allow about one hour for both services.
+- **30 Dec · Villa Verde · [Bags and cash](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-verde)** — Ask reception to secure all six bags before check-in. If storage is unavailable, stay with the bags and meet at the hotel. Cash only. The room total is US$216.75 including city tax. USD banknotes, change and the exact LKR equivalent are still unconfirmed.
+- **30 Dec · 98 Acres · [Terrace after the trim](https://paweltroka.github.io/travel-protocol/sri-lanka/#exp-acres)** — Asked about drinks and personal photos for two on the mountain-view terrace without a meal or day pass. Visitor access, minimum spend, fees and drop-off point are pending.
+- **30 Dec – 1 Jan · Majentra · [Viewpoint or pool](https://paweltroka.github.io/travel-protocol/sri-lanka/#exp-majentra)** — Asked about drinks and photos at Ahasa and the viewpoint, with a separate quote for the infinity pool. Access, all-in prices for two, towels, changing facilities and times are pending.
+- **30 Dec · before work · [Test the Villa Verde workspace](https://paweltroka.github.io/travel-protocol/sri-lanka/#days)** — Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.
+- **31 Dec · before departure · [Save the driver’s details](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year)** — Save the confirmation PDF offline and get the driver’s number from Villa Verde. Keep the parking location handy.
+- **1 Jan · before packing · [Airport car and checkout](https://paweltroka.github.io/travel-protocol/sri-lanka/#transport)** — Confirm the driver, plate and payment method in private. The driver stays with the locked vehicle at stops. Keep valuables with you. Arrange to settle the bill before the approved 09:40 pickup.
+
+### Confirmed
+
+- **30 Dec · 11:00 confirmed · [Tina → Villa Verde](https://paweltroka.github.io/travel-protocol/sri-lanka/#ella-plan)** — The hotel confirmed the 11:00 jeep from 3rd Mile Post for LKR 10,000 total. Verify the exact meeting point with reception and get help loading all six bags.
+- **30 Dec · 12:30 confirmed · [HairPort Ella](https://www.google.com/maps/dir/?api=1&origin=Tina+Nature+Villa%2C+Gatahewela+Pathana%2C+3rd+Mile+Post%2C+Ella%2C+Sri+Lanka&destination=Salon+HairPort+Ella+%28Barber%29%2C+8+Police+Station+Rd%2C+Ella%2C+Sri+Lanka&travelmode=driving)** — Haircut and beard trim for one at HairPort, LKR 5,000. The 12:30 appointment stands until the salon confirms an earlier start.
+- **30 Dec–2 Jan · hotel confirmed · [Villa Verde Ella](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-verde)** — Deluxe Double with breakfast. Check-in starts at 14:00. Cash only. The room total is US$216.75 including city tax. USD banknotes, change and the exact LKR equivalent are still unconfirmed.
+- **27–30 Dec · hotel confirmed · [Tina Nature villa](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-ella)** — Tina confirmed free late checkout until 11:30. Plan to leave the room together at 10:30.
+- **31 Dec · paid · [Lost Horizon at Ravana](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year)** — Two paid general admissions, LKR 20,000 total. 20:00 selected. Each includes one drink. Seating is unreserved. Bring ID for the 20+ age check.
+- **31 Dec → 1 Jan · confirmed · [Villa Verde ↔ Ravana](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year)** — Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.
+- **2 Jan · 09:40 confirmed · [Ella → Sigiriya → CMB](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=Bandaranaike+International+Airport+Departures%2C+Katunayake%2C+Sri+Lanka&travelmode=driving&waypoints=Sigiriya+Lion+Rock%2C+Sigiriya%2C+Sri+Lanka%7CSigiriya+Lake%2C+Sigiriya%2C+Sri+Lanka%7CGolden+Temple+of+Dambulla%2C+Dambulla%2C+Sri+Lanka)** — R.P. Travels confirmed a 09:40 pickup at Villa Verde reception. The private Prius fits six bags and two belted passengers. LKR 46,000 includes fuel, tolls, parking and waiting. Site admission is extra.
+- **3 Jan · confirmed · [Colombo → Sharjah → Gdańsk](https://www.airport.lk/passenger_guide/departure_info/procedures)** — CMB 02:40 → SHJ 05:50 · SHJ 08:15 → GDN 12:15. Times are local. Reach the airport on 2 January.
 - **19–20 Dec · outbound confirmed · [Gdańsk → Sharjah → Colombo](https://www.airarabia.com/check-in/online-check-in)** — 20:50 GDN → 06:10 SHJ the next morning. Connect in 1 h 40 min. Depart 07:50 and land at CMB at 13:45. All times local.
 - **20 Dec · airport car confirmed · [Colombo airport → Liya Beach](https://fablooslankatravel.com/transfers/colombo-airport-to-ahangama/)** — Fabloos confirmed a private sedan for two, flight tracking, waiting, tolls and a short People’s Bank ATM stop. Meet the name board after customs. Pay LKR 19,500 cash to the driver at Liya.
 - **20–27 Dec · hotel confirmed · [Liya Beach Ahangama](https://paweltroka.github.io/travel-protocol/sri-lanka/#first-hotel)** — Seven nights in Kathaluwa. Deluxe Double with Side Sea View. Check in by 22:00 and check out by noon.
 - **27 Dec · safari confirmed · [Liya → Yala → Tina Nature villa](https://safa.lk/transfers/ahangama-yala-ella)** — Safa confirmed an 11:00 pickup, private car, private Block 1 jeep and park tickets for two, then a direct ride to Tina. Pay LKR 98,483 cash to the jeep driver at the start of the safari. Nothing is due to the car driver. Get driver details by 20:00 Saturday.
-- **27–30 Dec · hotel confirmed · [Tina Nature villa](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-ella)** — Deluxe Double · two adults · breakfast. US$348 total · 1,444 zł. Free cancellation through 25 Dec at 23:59 local, then US$116. Check in 13:00–midnight. Check out by 10:30. Cash or card.
 - **29 Dec · 11:00 confirmed · [Pallewela waterfall abseiling](https://maps.app.goo.gl/BLebJsAoW2yz2edy8?g_st=ac)** — Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) Pallewela descent. Allow 30–45 minutes for abseiling plus the approach, briefing and changing. Leave the zipline optional and start back by 12:30.
-- **30 Dec–2 Jan · hotel confirmed · [Villa Verde Ella](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-verde)** — Deluxe Double · garden-view terrace · breakfast. US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. Check in 14:00–18:30. Regular checkout 10:00–12:00. Request secure luggage storage after checkout. Cash only.
-- **30 Dec · 10:30 pickup agreed · [Tina → Villa Verde](https://paweltroka.github.io/travel-protocol/sri-lanka/#days)** — Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes.
-- **31 Dec · paid · [Lost Horizon at Ravana](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year)** — 20:00 selected. Two general admissions are paid. Each includes one drink. Seating is unreserved. Bring ID for the 20+ age check.
-- **31 Dec → 1 Jan · confirmed · [Villa Verde ↔ Ravana](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year)** — Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back.
-- **Both travellers · entry approved · [Arrival approvals received](https://www.immigration.gov.lk/pages_e.php?id=58)** — Carry both approvals. Check the permitted exit date against 20 January and extend early if necessary. Verify any permission needed for working separately.
-- **20 Jan · return confirmed · [Colombo → Sharjah → Gdańsk](https://www.airport.lk/passenger_guide/departure_info/procedures)** — CMB 02:40 → SHJ 05:50. Connect for 2 h 25 min. SHJ 08:15 → GDN 12:15 on Wednesday. Leave the hotel on Tuesday night.
 
-### Next actions
+## Ella · Wednesday 30 December
 
-- **28 Dec · 23:59 local · [Keep Villa Verde](https://paweltroka.github.io/travel-protocol/sri-lanka/#ella-pools)** — No action to keep the booking. Free cancellation ends tonight. Check the vehicle plan separately.
-- **Before 30 Dec · [Check luggage capacity](https://paweltroka.github.io/travel-protocol/sri-lanka/#transport)** — Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes.
-- **30 Dec · before work · [Test the Villa Verde workspace](https://paweltroka.github.io/travel-protocol/sri-lanka/#days)** — Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls.
-- **31 Dec · before departure · [Save the driver’s details](https://paweltroka.github.io/travel-protocol/sri-lanka/#new-year)** — Save the confirmation PDF offline and get the driver’s number from Villa Verde. Keep the parking location handy.
-- **2 January onward · unbooked · [Choose the route before booking hotels](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-kandy)** — Only stop in Nuwara Eliya for the early World’s End hike. For fewer moves, go straight to the Sigiriya area for Lion Rock and an afternoon elephant safari. Keep long moves on weekends. Check the fare before shortening the trip.
-- **3 Jan · conditional · [Horton Plains and World’s End](https://www.srilanka.travel/attractions/horton-plains)** — World’s End is the priority. A 05:30 pickup is only a proposal requiring explicit approval. The main loop is roughly 9 km with grassland and forest. Check weather, guide, path and safe luggage storage first. No outdoor trail can guarantee zero snakes.
-- **10 Jan · 14:00 enquiry · [Polonnaruwa monkey families](https://www.primates.lk/tour-programs-and-schedules/)** — Asked the Primate Center for a private introduction to a macaque family, individual identification and observation from a vehicle, shelter or broad paved areas. Standard tours include forest walking. Wait for an adapted route and price. Keep a distance with no feeding or touching.
+Check out together at 10:30. The jeep and the barber are separate bookings. Terrace photos come after the trim.
 
-If the Dambulla work setup fails, keep just 9 Jan at Moi (549.95 zł), then return on Sunday to a proven Kandy desk. Mirage showed 2,418 zł for 10–16 Jan. Allow for backtracking and choose one Sunday highlight. Recheck the route before committing.
+- **10:30** — Check out at Tina. The room is available until 11:30 at no extra cost.
+- **11:00** — One person takes the confirmed jeep with all six bags. Meet at 3rd Mile Post. The fare is LKR 10,000.
+- **11:45** — Only head to 98 Acres if the bags are secure, the terrace is open to visitors and the earlier trim is confirmed. Allow about 26 minutes from Villa Verde.
+- **13:30** — Leave the salon or terrace by 13:30. Aim for Villa Verde by 14:05. Check in and test the connection by 14:15 for work at 14:45.
+
+| HairPort | Status | After the trim | Plan |
+|---|---|---|---|
+| 11:00 | Requested | 12:20–13:30 | Leave Tina for HairPort at 10:35. Allow an hour at the salon and 20 minutes to reach 98 Acres. Meet there for drinks and photos if access is approved. |
+| 11:30 | Requested | 12:50–13:30 | Leave Tina by 11:00. If finished by 12:30, meet on the terrace for a short visit. Skip it if the salon runs late. |
+| 12:30 | Confirmed | Direct to Villa Verde | Go from the salon straight to the hotel. Aim to finish by 13:30. Allow 35 minutes to return. Move the photos to another morning after the trim. |
+
+[Tina → HairPort](https://www.google.com/maps/dir/?api=1&origin=Tina+Nature+Villa%2C+Gatahewela+Pathana%2C+3rd+Mile+Post%2C+Ella%2C+Sri+Lanka&destination=Salon+HairPort+Ella+%28Barber%29%2C+8+Police+Station+Rd%2C+Ella%2C+Sri+Lanka&travelmode=driving) · [Jeep to Villa Verde](https://www.google.com/maps/dir/?api=1&origin=Tina+Nature+Villa%2C+Gatahewela+Pathana%2C+3rd+Mile+Post%2C+Ella%2C+Sri+Lanka&destination=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&travelmode=driving) · [HairPort → 98 Acres → hotel](https://www.google.com/maps/dir/?api=1&origin=Salon+HairPort+Ella+%28Barber%29%2C+8+Police+Station+Rd%2C+Ella%2C+Sri+Lanka&destination=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&travelmode=driving&waypoints=98+Acres+Resort+%26+Spa%2C+Greenland+Estate%2C+Ella%2C+Sri+Lanka) · [Hotel → 98 Acres](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=98+Acres+Resort+%26+Spa%2C+Greenland+Estate%2C+Ella%2C+Sri+Lanka&travelmode=driving) · [Salon → hotel](https://www.google.com/maps/dir/?api=1&origin=Salon+HairPort+Ella+%28Barber%29%2C+8+Police+Station+Rd%2C+Ella%2C+Sri+Lanka&destination=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&travelmode=driving)
+
+### Nearby experiences from Villa Verde
+
+#### [Majentra · Ahasa and the viewpoint](https://majentra.lk/experiences/)
+
+**7 min on foot uphill · Both quotes pending**
+
+Asked about drinks and photos at Ahasa and the viewpoint, with a separate quote for the infinity pool. Access, all-in prices for two, towels, changing facilities and times are pending. Private resort. The guided spice garden and hands-on cinnamon making are a separate option. Ask about a short route that avoids vegetation.
+
+[Walk from Villa Verde](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=Majentra+Ella%2C+7th+Mile+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&travelmode=walking) · [Cinnamon making](https://majentra.lk/spicy-garden/) · [Ahasa](https://majentra.lk/dinning/)
+
+#### [98 Acres · drinks and terrace photos](https://www.resort98acres.com/dining/98-restaurant-bar/)
+
+**15 min from HairPort · 26 min from Villa Verde · Visitor terms pending**
+
+Asked about drinks and personal photos for two on the mountain-view terrace without a meal or day pass. Visitor access, minimum spend, fees and drop-off point are pending. Allow about an hour for HairPort, subject to the salon. Arrival at 12:20 or 12:50 is conditional. Leave by 13:30. Skip this visit if the trim starts at 12:30.
+
+[Salon → terrace → hotel](https://www.google.com/maps/dir/?api=1&origin=Salon+HairPort+Ella+%28Barber%29%2C+8+Police+Station+Rd%2C+Ella%2C+Sri+Lanka&destination=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&travelmode=driving&waypoints=98+Acres+Resort+%26+Spa%2C+Greenland+Estate%2C+Ella%2C+Sri+Lanka) · [Hotel → terrace](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=98+Acres+Resort+%26+Spa%2C+Greenland+Estate%2C+Ella%2C+Sri+Lanka&travelmode=driving)
+
+#### [Kombukara Waterfall](https://www.attractionsinsrilanka.com/travel-directory/kombukara-nature-pool-and-secret-waterfall/)
+
+**18 min to the map pin · Access cost unknown**
+
+A small waterfall with a natural pool off Nahavila Road near Balleketuwa. Check the final stretch locally before leaving. Skip if access involves brush, wet rocks or high water. No outdoor location can guarantee zero snakes. Choose the hotel view when in doubt.
+
+[From Villa Verde](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=Kombukara+Waterfall%2C+Nahavila+Road%2C+Balleketuwa%2C+Sri+Lanka&travelmode=driving)
+
+#### [Newburgh · tea factory tour](https://exploresrilanka.lk/walk-through-the-story-of-ceylon-tea-at-newburgh-ella/)
+
+**26 min by road · Ask for visitor rate**
+
+Follow tea from plucking to processing and a guided tasting. Outside visitors need advance reservations. Published starts are 10:30, 14:30 and 16:30. The 10:30 tour may need a departure before 10:00. Only go with explicit approval. Later tours overlap work. Ask about an indoor alternative to the plantation walk.
+
+[From Villa Verde](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=Newburgh+Ella+-+The+Tea+Factory+Resort%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&travelmode=driving) · [Resort](https://www.brownshotels.com/newburghella/)
+
+#### [Ella Swing and Photo Sky Deck](https://www.flyingravana.com/activities/ella-swing.html)
+
+**35 min by road · Swing LKR 7,500 per couple**
+
+Swing above tea slopes. The separate Sky Deck package for a couple includes dress hire at LKR 9,500. Listed extras are LKR 2,000 for photography and LKR 4,000 for drone video. The mapped approach includes restricted roads. Confirm the entrance, combined weight limit and weather. Budget toggle covers only the couple swing.
+
+[From Villa Verde](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=Flying+Ravana+Adventure+Park%2C+Little+Adams+Peak%2C+Ella%2C+Sri+Lanka&travelmode=driving) · [Sky Deck prices](https://www.flyingravana.com/activities/photo-sky-deck.html) · [Park rates](https://www.flyingravana.com/rates.html)
 
 ## Money and ATMs
 
@@ -40,7 +102,7 @@ If the Dambulla work setup fails, keep just 9 Jan at Moi (549.95 zł), then retu
 - **Polish Ultra limits** — Revolut waives its debit withdrawal fee up to 7,500 PLN per plan month. Check the reset date before January. Beyond the allowance the fee is 2% (minimum 5 PLN). Credit withdrawals cost 5.99% plus any applicable plan fees, with no interest-free period.
 - **Everyday spending** — Pay by card in LKR where there is no surcharge. Carry 10,000–20,000 LKR for two in small notes for rides, meals and tips. Add confirmed cash bills separately. Exchange spare euros only at a bank or authorised counter. Spend down rupees before departure.
 
-- **Cash for hotels and safari** — Pay LKR 98,483 cash to the jeep driver at Yala. Villa Verde is cash only, US$216.75 equivalent. Keep fares and admission money separate.
+- **Cash in Ella** — Cash only. The room total is US$216.75 including city tax. USD banknotes, change and the exact LKR equivalent are still unconfirmed. Keep the separate LKR 10,000 jeep, LKR 5,000 barber and LKR 11,500 NYE round trip in mind.
 
 [Ultra fees](https://www.revolut.com/pl-PL/legal/ultra-fees/) · [Reset date](https://help.revolut.com/en-PL/help/card-payments-withdrawals/withdrawing-cash-issues/when-does-my-atm-withdrawal-limit-reset/) · [Credit interest](https://help.revolut.com/pl-PL/help/credit-products/credit-cards/credit-card-interest-and-fees/) · [People’s Bank locator](https://www.peoplesbank.lk/atm-locator/)
 
@@ -67,19 +129,15 @@ Pins use published listings. Check access, card acceptance and fees on arrival. 
 
 ## The areas and dates
 
-31 nights. Rooms are confirmed to 2 January. Proposed next stops are one night near Horton Plains, six in Kandy, seven in Dambulla only with verified internet, and four in Colombo. Keep January intercity moves on weekends.
+13 hotel nights across three stays. On 2 January, travel from Ella via Sigiriya to CMB for the early flight on 3 January. No extra hotel night.
 
-Keep mornings free until 10:00 unless specifically approved. Return by 13:30 for a connection check at 14:15. Protect 14:45–20:45 on weekdays except the proposed early finish on 31 December.
+Protect mornings until 10:00. Only use explicitly approved earlier starts. Test the connection at 14:15 for work at 14:45.
 
 | Stay | Base | Nights | Plan |
 | --- | --- | --- | --- |
 | 20 Dec–27 Dec | [Kathaluwa / Ahangama](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-coast) | 7 | Mirissa with the hotel on Saturday. Keep the afternoon flexible and check the safari details by 20:00. |
 | 27–30 Dec | [Ella · 3rd Mile Post](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-ella) | 3 | Walk to Nine Arch Bridge from Tina. Fit Little Adam’s Peak around the weather. Use the park’s meeting pin for Tuesday’s 11:00 abseil. |
 | 30 Dec–2 Jan | [Ella · 7th Mile Post](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-verde) | 3 | Stay here through the countdown. The pool is the main viewpoint. The booked terrace is described as garden-facing. A mountain-facing room was requested. |
-| 2–3 Jan | [Nuwara Eliya · Horton Plains](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-nuwara) | 1 | One night only for World’s End. Skip this move unless the early start and hike are agreed. |
-| 3–9 Jan | [Kandy · central hills](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-kandy) | 6 | Choose the room with the best measured connection, gym and quiet desk. Use the city for tea, hillside lunches and a backup workspace. |
-| 9–16 Jan | [Dambulla · Cultural Triangle](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-dambulla) | 7 | Keep the full week only if a room test, backup power and an independent data connection check out. Use the weekends for elephants, primates and Lion Rock. |
-| 16–20 Jan | [Colombo · districts 3 and 4](https://paweltroka.github.io/travel-protocol/sri-lanka/#hotel-base-colombo) | 4 | Rooftop pool, weights and city dining. Keep the last room night to work until 20:45 on 19 January and leave for the airport at 21:00. |
 
 ## New Year’s Eve · Lost Horizon in Ella
 
@@ -117,33 +175,19 @@ Check upload, download, ping and mobile data at the desk. Confirm backup power b
 
 ## Hotels for the full route
 
-Through 2 January the rooms are booked. After Ella these are proposals for two, targeting 400–500 zł a night with a 650 zł limit for a clear upgrade. Lower quotes are welcome where they meet the brief. Before committing to a workweek, get a room speed test during 14:45–20:45, generator coverage for the router and outlets, a real desk and a quiet backup. Aim for 25 Mbps down and 10 up as a planning target. Test a call and a second network on arrival. Confirm gym AC, weights and bench by photo. Hotel stars and Wi-Fi ratings cannot verify these.
+Three confirmed stays through 2 January. The trip ends with an airport transfer via Sigiriya.
 
 | Dates | Default budget choice | Stay cost for two | Room or booking status |
 | --- | --- | --- | --- |
 | 20 Dec–27 Dec | [Liya Beach Ahangama](https://www.booking.com/hotel/lk/liya-beach-kathaluwa.html) | 2 863 zł | Deluxe Double Room with Side Sea View · 23 m² · Confirmed for 20–27 December. The PLN figure is approximate. Payment at the property in LKR. |
-| 27–30 Dec | [Tina Nature villa](https://www.booking.com/hotel/lk/tina-nature-villa.html) | 1 444 zł | Confirmed · Deluxe Double · two adults · breakfast. Check in 13:00–midnight. Check out by 10:30. Cash or card. US$348 total · 1,444 zł. Free cancellation through 25 Dec at 23:59 local, then US$116. |
-| 30 Dec–2 Jan | [Villa Verde Ella](https://www.booking.com/hotel/lk/villa-verde-ella.html) | 900 zł | Confirmed · Deluxe Double · garden-view terrace · breakfast. Check in 14:00–18:30. Regular checkout 10:00–12:00. Request secure luggage storage after checkout. Cash only. US$216.75 including city tax · 900 zł. Free cancellation through 28 Dec at 23:59 local, then US$216.75. Check for any festive fee. |
-| 2–3 Jan | [Hills by Kubura](https://www.booking.com/hotel/lk/rathna-grand-nuwaraeliya.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-03&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1272184703_408146814_0_42_0) | 151.99 zł | Deluxe Double · mountain balcony · 46 m². Room only. Free cancellation shown through 02 Jan at 17:59 local. Verify the latest terms before paying. Desk listed. There are no scheduled calls during this stay. |
-| 3–9 Jan | [Kandy Myst by Cinnamon](https://www.booking.com/hotel/lk/kandy-myst-by-cinnamon.html?aid=2438770&checkin=2027-01-03&checkout=2027-01-09&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1274479801_423750741_2_1_0_1153696) | 3439.75 zł | Superior City View King · 28 m². Breakfast included. Free cancellation shown through 26 Dec at 23:59 local. Verify the latest terms before paying. Quiet floor, desk, evening upload, gym AC and weights requested. Check late access at Office One on the same road. |
-| 9–16 Jan | [Moi Dambulla by DBI](https://www.booking.com/hotel/lk/moi-dambulla.html?aid=2438770&checkin=2027-01-09&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1286797601_439587656_2_42_0) | 3849.64 zł | Deluxe Room · 32 m². Room only. Free cancellation shown through 01 Jan at 23:59 local. Verify the latest terms before paying. Desk and AC listed. No gym listed. Require an evening speed test, backup power and mobile signal in the actual room before a full workweek. |
-| 16–20 Jan | [Marino Beach Colombo](https://www.booking.com/hotel/lk/marino-beach-colombo.html?aid=2438770&checkin=2027-01-16&checkout=2027-01-20&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=376535101_388521095_0_0_0_238706) | 2058.37 zł | Superior King · 35 m². Room only. Free cancellation shown through 14 Jan at 23:59 local. Verify the latest terms before paying. Desk, AC and soundproofing listed. A slow internet report makes an evening test essential. Confirm gym AC and weights. |
-
-### January alternatives · 25 December evening
-
-| Dates | Also checked | Stay for two | Room and trade-off |
-| --- | --- | --- | --- |
-| 2–3 Jan | [Hotel Grand Turf](https://www.booking.com/hotel/lk/grand-turf-by-gsp.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-03&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1190741920_392530760_2_34_0) | 458.64 zł | Suite with Lake View · 33 m². Room only. Free cancellation shown through 02 Jan at 23:59 local. Verify the latest terms before paying. Desk listed. Leave by 11:00 or arrange luggage storage. |
-| 3–9 Jan | [Radisson Hotel Kandy](https://www.booking.com/hotel/lk/ozo-kandy.html?aid=2438770&checkin=2027-01-03&checkout=2027-01-09&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=131238324_397215135_2_2_0) | 2992.72 zł | Deluxe Room · 27 m². Room only. Free cancellation shown through 26 Dec at 23:59 local. Verify the latest terms before paying. A desk and AC are listed. Verify room upload, backup power, gym AC and weights. |
-| 3–9 Jan | [Mirage Kandyan Heights](https://www.booking.com/hotel/lk/mirage-kandyan-heights.html?aid=2438770&checkin=2027-01-03&checkout=2027-01-09&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1459192901_441138023_2_42_0) | 2418.00 zł | Deluxe Double or Twin · 32 m². Room only. Free cancellation shown through 30 Dec at 23:59 local. Verify the latest terms before paying. AC and desk listed. Confirm quiet room, stable Wi-Fi, backup power and fitness equipment. |
-| 9–16 Jan | [Sundaras Infinity Jungle Resort](https://www.booking.com/hotel/lk/sundaras-infinity-jungle-resort.html?aid=2438770&checkin=2027-01-09&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1286301403_406011399_0_41_0) | 3394.01 zł | King Room with Pool View · 35 m². Breakfast included. Free cancellation shown through 25 Dec at 23:59 local. Verify the latest terms before paying. A desk is listed. Wi-Fi and gym AC need verification. The observed cancellation window is very short. |
-| 16–20 Jan | [Sofia Colombo City Hotel](https://www.booking.com/hotel/lk/sofia-colombo-city.html?aid=2438770&checkin=2027-01-16&checkout=2027-01-20&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1135409002_425288665_1_0_0) | 1368.63 zł | Deluxe King · city view · 21 m². Room only. Free cancellation shown through 14 Jan at 23:59 local. Verify the latest terms before paying. Desk and AC listed. Request the actual room speed and a quiet floor away from traffic. Check working gym AC. |
+| 27–30 Dec | [Tina Nature villa](https://www.booking.com/hotel/lk/tina-nature-villa.html) | 1 444 zł | Cash or card. Free late checkout until 11:30 on 30 December. Aim for 10:30. |
+| 30 Dec–2 Jan | [Villa Verde Ella](https://www.booking.com/hotel/lk/villa-verde-ella.html) | 900 zł | Check-in 14:00–18:30. Arrange checkout before the 09:40 airport pickup. Cash only. The room total is US$216.75 including city tax. USD banknotes, change and the exact LKR equivalent are still unconfirmed. |
 
 ## Date-by-date plan
 
 [Open the calendar](https://paweltroka.github.io/travel-protocol/sri-lanka/#days) · [See the activity map](https://paweltroka.github.io/travel-protocol/sri-lanka/#route) · [Adjust the budget](https://paweltroka.github.io/travel-protocol/sri-lanka/#budget)
 
-Confirmed experiences and plans appear together. Check booking status before setting out. Wet-weather alternatives are optional. Keep 14:15 for the connection test on workdays.
+Ella choices come first. Times start at Villa Verde unless another starting point is shown. Unquoted visits have no budget amount yet. Check access before setting out.
 
 Finish work early on 31 December. Eat and get ready before the 19:00 pickup at Villa Verde. Message the driver at 02:15 for the 03:00 return.
 
@@ -159,30 +203,13 @@ Finish work early on 31 December. Eat and get ready before the 19:00 pickup at V
 | 27 Dec · Sun | Liya Beach → Yala → Tina Nature villa | 11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina | Settle at Liya by 10:45. Leave at 11:00. Verify the car driver will stay with the locked vehicle and all bags are out of sight. Take valuables with you. Pay the jeep driver at Yala and continue directly to Tina after the safari. Watch for monkeys from the jeep. Avoid reptile stops. Confirm the bags stay locked, attended and out of sight. Test the connection at Tina. |
 | 28 Dec · Mon | Nine Arch Bridge → Little Adam’s Peak | 10:45 walk · 11:45 decision · 13:30 at Tina | Tina estimates a 15–20 minute walk from the hotel road. Use the public viewpoint and stay off the tracks. Check conditions before the ridge. Try PickMe or Uber for the trailhead. Check the return estimate and turn back in time for work. Skip the ridge if wet or running late. Save the zipline for another visit. |
 | 29 Dec · Tue | Pallewela · main waterfall abseil | 10:00 leave Tina · 10:45 check-in · 11:00 abseil · 13:30 back | Ravana Adventure Park confirmed 11:00 for two. Pay US$60 total on arrival for the 25 ft practice and 85 ft (25.9 m) Pallewela descent. Allow 30–45 minutes for abseiling plus the approach, briefing and changing. Leave the zipline optional and start back by 12:30. Check the park’s weather message before leaving. Wear quick-drying clothes and grippy water shoes or strapped sandals. Bring a towel and dry clothes. Ask about wildlife before the trail and skip the descent if there is thunder or high water. |
-| 30 Dec · Wed | Tina → Villa Verde with luggage | 10:30 pickup · 13:00 workspace · 14:00 standard check-in | Pack the night before. Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes. Villa Verde agreed to a workspace by 13:00 and backup power. Test the room Wi-Fi and mobile hotspot before the 14:45 calls. Villa Verde takes cash. |
-| 31 Dec · Thu | Villa Verde → Lost Horizon at Ravana | 19:00 pickup · 19:45 target · 20:00 entry slot · 03:00 return | Both tickets are paid. 20:00 selected at checkout. Aim for 19:45 at the entrance. Save the confirmation offline and bring ID. Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back. |
-| 1 Jan · Fri | Sleep in and check the transfer | Sleep in · early afternoon travel checks · desk by 14:15 | Rest after the party. Confirm luggage help, pickup point and vehicle size before packing for the weekend. Keep the morning flexible and protect the 14:45 work start. |
-| 2 Jan · Sat | Ella → Nuwara Eliya if hiking | Weekend transfer · 10:30 proposed · allow 2–3 hours door to door | Use a private van with room for all luggage. Check door access, help with bags and the total price first. Keep valuables with you. For sightseeing stops, use secure hotel storage or a locked vehicle with the driver present. Keep the afternoon light. Confirm secure luggage storage during the hike and a dry route before committing. |
-| 3 Jan · Sun | World’s End → tea country → Kandy | Full day · 05:30 proposal · early approval needed · afternoon transfer | World’s End is the priority. A 05:30 pickup is only a proposal requiring explicit approval. The main loop is roughly 9 km with grassland and forest. Check weather, guide, path and safe luggage storage first. No outdoor trail can guarantee zero snakes. Take layers, rain protection and grip shoes. If cloud or heavy rain closes in, skip the cliff. Retrieve bags and leave for Kandy after lunch via Ramboda. No work today. |
-| 4 Jan · Mon | Set up the workweek | 10:30 gym · 12:00 lunch · 13:30 test call | Trial a real call at the desk, then test a second mobile network. Check room noise, outlets and the gym. Keep the first morning free for changing rooms or arranging a backup. Office One lists cabins. Confirm availability until 20:45 before relying on one. |
-| 5 Jan · Tue | Hanthana tea tasting with a hill view | 10:30–13:30 | Take an app car to the Ceylon Tea Museum. See the old tea equipment, taste the tea and get the hill view from the building. Skip forest paths. Allow the return before lunch. Check Tuesday opening and weather. |
-| 6 Jan · Wed | Lunch above Kandy | 10:30 gym · early lunch · leave by 12:45 | Try a reserved table at Theva Cuisine for a view across the valley. Ask about dairy-free dishes. Check the journey back before ordering. If the restaurant cannot serve early, move the meal to the weekend or after work. |
-| 7 Jan · Thu | Hill views or a slow morning | 10:30–13:15 | Choose a short car stop at Kandy View Point if clear, followed by lunch near the hotel. Keep to the paved overlook. Use the pool or gym in rain. Avoid a long drive or a narrow forest trail between calls. |
-| 8 Jan · Fri | Confirm the wildlife weekend | 10:30 gym · lunch by 13:00 | Verify the next room’s Wi-Fi, mobile signal, power and cancellation terms ahead of time. Check which park has recent elephant activity and confirm a responsible private jeep only after agreeing the fare. If the work backup is uncertain use the one-night plan decided before the cancellation deadline. |
-| 9 Jan · Sat | Kandy → Dambulla → wild elephants | Full day · 10:30 car · target 14:00–14:30 jeep | Allow about 2–3 hours to Dambulla, leave the bags securely and transfer to a private jeep. Choose Hurulu or the operating park with recent wild herds. Stay in the vehicle and avoid crowding the elephants. No jeep reserved. Confirm pickup, tickets and weather. Swap to Sunday if delayed and the monkey programme is unavailable. |
-| 10 Jan · Sun | Polonnaruwa · meet a monkey family | Full day · Leave 10:30 · proposed 14:00–18:30 | Allow around 1½–2 hours each way. Break for lunch near the reservoir. Asked the Primate Center for a private introduction to a macaque family, individual identification and observation from a vehicle, shelter or broad paved areas. Standard tours include forest walking. Wait for an adapted route and price. Keep a distance with no feeding or touching. Combine with a short visit to Gal Vihara if practical and confirm one ticket covers both. No night walk. If access is unsuitable, use the indoor research presentation or a vehicle-based outing only. |
-| 11 Jan · Mon | Work setup and pool | 10:30–13:30 | Test the actual video-call setup at the desk. Check the hotel gym or visit Power Gym only after checking AC and equipment. Leave time for a proper lunch. Keep an independent mobile line ready. Change work location immediately if unstable. |
-| 12 Jan · Tue | Kandalama reservoir drive | 10:30–13:00 | Choose a driver-accessible public lake view with a clear turnaround. Observe water birds from the car. Ask about road access before leaving. Stay off the banks and out of brush. Skip in heavy rain. |
-| 13 Jan · Wed | Dambulla caves · optional | 10:30–13:15 | Visit only if interested in the painted caves and comfortable with open outdoor steps. Cover shoulders and knees. Keep food packed away from monkeys. Skip if wildlife on the approach would make the visit stressful. No separate tour needed. |
-| 14 Jan · Thu | Sigiriya paddy views | 10:30–13:00 | Use an app ride for views of the rock over rice fields from a metalled road. Ask the driver for a legal pull-off and stay in the car. Save the main climb for the weekend. Wet fields and village paths are optional scenery from the road. Leave ample time for the return. |
-| 15 Jan · Fri | Slow morning and weekend checks | 10:30–13:30 | Pool, weights and lunch. Arrange safe luggage storage and check weather, entry and the through-car price for Saturday. No sunrise climb or balloon booked. Both would require separate early approval. |
-| 16 Jan · Sat | Lion Rock → Colombo | Full day · 10:15 departure · 2½–3 h at the site · afternoon drive | Use the main stairs only if dry and comfortable. Plan for shade breaks and water. Keep luggage in a locked, attended car or with hotel reception. Drive to Colombo after lunch. No outdoor site is snake-free. If the steps or weather are unsuitable, take the road view and leave earlier. Allow around 4–5½ hours for Colombo. |
-| 17 Jan · Sun | Port City karting and dinner | After 10:30 · karting in the late afternoon | Try SpeedBay’s 562 m circuit for a timed session together. Plan a proper indoor dinner afterwards. No sand or beach visit required. Check current opening, track conditions, footwear and a session for two before travelling. |
-| 18 Jan · Mon | Colombo gym and pool | 10:30–13:30 | Use the best equipped gym available. Check the last two workdays’ desk, Wi-Fi and mobile backup. Have lunch near the hotel. Verify the late airport pickup and settle any unexpected hotel charges before Tuesday. |
-| 19 Jan · Tue | Last swim, pack and leave for CMB | 21:00 hotel pickup · 22:40 latest arrival target | Pack, settle the bill and shower before afternoon calls. Keep the room through the evening. Have the airport van ready at 21:00. Allow 45–90 minutes and aim to be in departures by 22:40, four hours before takeoff. Check traffic earlier today. Move the van and finish time forward if the driver expects delays. |
-| 20 Jan · Wed | Fly home via Sharjah | CMB 02:40 → SHJ 05:50 · SHJ 08:15 → GDN 12:15 | Depart Colombo at 02:40. Arrive in Sharjah at 05:50 and depart at 08:15 after a 2 h 25 min connection. Arrive in Gdańsk at 12:15. Local times at each airport. Check the departure board and airline updates before both flights. |
+| 30 Dec · Wed | Tina → HairPort and Villa Verde | 10:30 checkout · 11:00 jeep · 13:30 leave terrace at latest · 14:05 hotel | The hotel confirmed the 11:00 jeep from 3rd Mile Post for LKR 10,000 total. Verify the exact meeting point with reception and get help loading all six bags. Haircut and beard trim for one at HairPort, LKR 5,000. The 12:30 appointment stands until the salon confirms an earlier start. Meet at 98 Acres after the trim only with an early start, secure storage and permission to visit. Otherwise go directly to the hotel. Test room Wi-Fi and a hotspot by 14:15. Work starts at 14:45. The hotel agreed to a workspace from 13:00 and backup power. Cash only. The room total is US$216.75 including city tax. USD banknotes, change and the exact LKR equivalent are still unconfirmed. |
+| 31 Dec · Thu | Villa Verde → Lost Horizon at Ravana | 19:00 pickup · 19:45 target · 20:00 entry slot · 03:00 return | If rested, pick one morning outing. For the swing and Sky Deck, confirm the entrance and photo queue first. Leave by 13:15 for work. Both tickets are paid. 20:00 selected at checkout. Aim for 19:45 at the entrance. Save the confirmation offline and bring ID. Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back. |
+| 1 Jan · Fri | Sleep in · Majentra if available | After the 03:00 return, sleep in · optional noon visit · back by 13:30 | Asked about drinks and photos at Ahasa and the viewpoint, with a separate quote for the infinity pool. Access, all-in prices for two, towels, changing facilities and times are pending. If access is unavailable, use Villa Verde’s own pool and viewpoint. Keep the afternoon free for work. Prepare for the morning departure. Confirm the driver, plate and payment method in private. The driver stays with the locked vehicle at stops. Keep valuables with you. |
+| 2 Jan · Sat | Sigiriya → Dambulla roadside stop → CMB | 09:40 pickup · target 15:00 Sigiriya and 22:30 CMB · flight 02:40 next day | R.P. Travels confirmed a 09:40 pickup at Villa Verde reception. The private Prius fits six bags and two belted passengers. LKR 46,000 includes fuel, tolls, parking and waiting. Site admission is extra. Allow time for the Sigiriya climb and photos first. Add the tank viewpoint and roadside Golden Buddha in Dambulla only if on schedule. Skip the caves and Polonnaruwa. Keep breaks short and allow driver rest. Arrival times are targets. Check last entry and conditions on the day. Drop secondary stops if delayed. Confirm the driver, plate and payment method in private. The driver stays with the locked vehicle at stops. Keep valuables with you. |
+| 3 Jan · Sun | Fly home via Sharjah | CMB 02:40 → SHJ 05:50 · SHJ 08:15 → GDN 12:15 | Depart Colombo at 02:40. Arrive in Sharjah at 05:50 and depart at 08:15 after a 2 h 25 min connection. Arrive in Gdańsk at 12:15. Local times at each airport. Check the departure board and airline updates before both flights. |
 
-[Karu’s Kitchen](https://karuskitchen.com/contact-us) · [Weligama Marriott](https://www.marriott.com/en-us/hotels/cmbmc-weligama-bay-marriott-resort-and-spa/overview/) · [Horton Plains](https://www.srilanka.travel/attractions/horton-plains) · [Office One Kandy](https://officeone.lk/office-one-kandy/) · [Monkey families](https://www.primates.lk/tour-programs-and-schedules/) · [Port City](https://www.portcitycolombo.lk/about-port-city-colombo/experience/)
+[Karu’s Kitchen](https://karuskitchen.com/contact-us) · [Weligama Marriott](https://www.marriott.com/en-us/hotels/cmbmc-weligama-bay-marriott-resort-and-spa/overview/)
 
 [Friday coastal loop](https://www.google.com/maps/dir/?api=1&origin=Liya+Beach+Ahangama%2C+Kathaluwa%2C+Sri+Lanka&destination=Liya+Beach+Ahangama%2C+Kathaluwa%2C+Sri+Lanka&waypoints=Japanese+Peace+Pagoda%2C+Rumassala%2C+Sri+Lanka%7CDream+Cabana%2C+Dalawella%2C+Unawatuna%2C+Sri+Lanka%7CSea+Turtle+Farm+%26+Hatchery%2C+Habaraduwa%2C+Sri+Lanka%7CStilt+Fisherman%2C+Koggala%2C+Sri+Lanka&travelmode=driving) · [Drive via Frog Rock and the station](https://www.google.com/maps/dir/?api=1&origin=Liya+Beach+Ahangama+Kathaluwa&waypoints=Frog+Rock+Dalawella+Sri+Lanka%7CGalle+Railway+Station&destination=Galle+Fort+Lighthouse+Sri+Lanka) · [Galle counter · 06:00–18:00](https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations) · [Galle tide forecast](https://www.tide-forecast.com/locations/Galle-Sri-Lanka/tides/latest) · [Guide and rates](https://www.galleexperience.com/kayak) · [Museum alternative](https://www.martinwickramasinghe.com/museum.html) · [Sail Lanka · availability pending](https://saillanka.lk/experiences/whale-and-dolphin-discovery-sail) · [Raja · full](https://rajaandthewhales.com/booking/) · [Museum · LKR 2,000 for two](https://www.martinwickramasinghe.com/museum.html) · [Weather advisories](https://was.meteo.gov.lk/) · [Kandy opening and entrance](https://sridaladamaligawa.lk/faq/) · [Sri Pada route](https://www.sripada.org/nallathanni_trail.htm)
 
@@ -194,88 +221,49 @@ Finish work early on 31 December. Eat and get ready before the 19:00 pickup at V
 | --- | --- | --- | --- |
 | 20 Dec · Sun | CMB → Liya Beach, Kathaluwa | 13:45 landing · 2½–3 h on the road after airport exit | Fabloos confirmed a private sedan for two, flight tracking, waiting, tolls and a short People’s Bank ATM stop. Meet the name board after customs. Pay LKR 19,500 cash to the driver at Liya. |
 | 27 Dec · Sun | Liya → Yala → Tina | 11:00 confirmed · 14:00–18:00 jeep · 20:00–21:00 Tina | Safa confirmed an 11:00 pickup, private car, private Block 1 jeep and park tickets for two, then a direct ride to Tina. Pay LKR 98,483 cash to the jeep driver at the start of the safari. Nothing is due to the car driver. Get driver details by 20:00 Saturday. |
-| 30 Dec · Wed | Tina → Villa Verde | 10:30 pickup · 13:00 workspace · 14:00 standard check-in | Villa Verde confirmed 10:30 from Tina. The original LKR 6,000 quote covered a smaller load. The hotel has the updated luggage count. Confirm a suitable vehicle for the last hill, help with loading and the final fare before agreeing to any changes. |
+| 30 Dec · Wed | Tina → Villa Verde | 10:30 checkout · 11:00 pickup | The hotel confirmed the 11:00 jeep from 3rd Mile Post for LKR 10,000 total. Verify the exact meeting point with reception and get help loading all six bags. Ask reception to secure all six bags before check-in. If storage is unavailable, stay with the bags and meet at the hotel. |
 | 31 Dec → 1 Jan | Villa Verde ↔ Ravana | 19:00 pickup · 02:15 notify driver · 03:00 return | Villa Verde confirmed both rides for LKR 11,500 total. Leave reception at 19:00. Message the driver at 02:15 on 1 January and meet at Ravana Pool Club Parking at 03:00 for the ride back. |
-| 2 Jan · Sat | Ella → Nuwara Eliya if hiking | 10:30 proposed · allow 2–3 hours door to door | Use a private van with room for all luggage. Check door access, help with bags and the total price first. Keep valuables with you. For sightseeing stops, use secure hotel storage or a locked vehicle with the driver present. |
-| 3 Jan · Sun | Nuwara Eliya → Kandy | After the hike and luggage collection | Check the driving time after the hike. Choose a short tea stop only if rested. |
-| 9 Jan · Sat | Kandy → Dambulla | 10:30 proposed | Leave all luggage at the hotel before the afternoon jeep. |
-| 16 Jan · Sat | Dambulla → Sigiriya → Colombo | After lunch | Confirm luggage stays locked and attended, plus the cost of waiting at the rock. Fabloos was asked for a quote covering this stop and the other long drives. |
-| 19 Jan · Tue evening | Colombo → CMB | 21:00 pickup · allow 45–90 min · reach CMB by 22:40 | Confirm capacity and tolls for the current return flight. Revisit only if the flight changes. |
+| 2 Jan · Sat | Villa Verde → Sigiriya → CMB | 09:40 pickup · target 15:00 Sigiriya and 22:30 CMB · flight 02:40 next day | Allow time for the Sigiriya climb and photos first. Add the tank viewpoint and roadside Golden Buddha in Dambulla only if on schedule. Skip the caves and Polonnaruwa. Keep breaks short and allow driver rest. |
+| 3 Jan · Sun | CMB → Sharjah → Gdańsk | CMB 02:40 → SHJ 05:50 · SHJ 08:15 → GDN 12:15 | Saturday night airport arrival. All times local. |
 
 ## Travelling with luggage
 
-Leave the tickets unused unless a separate luggage plan is agreed. Third class allows 25 kg free per adult. Passengers load their own bags, space is limited and the railway prohibits heavy luggage.
+R.P. Travels confirmed a 09:40 pickup at Villa Verde reception. The private Prius fits six bags and two belted passengers. LKR 46,000 includes fuel, tolls, parking and waiting. Site admission is extra. Confirm the driver, plate and payment method in private. The driver stays with the locked vehicle at stops. Keep valuables with you.
 
-**2 January · van recommended** · Use a private van with room for all luggage. Check door access, help with bags and the total price first. Keep valuables with you. For sightseeing stops, use secure hotel storage or a locked vehicle with the driver present.
-
-Use the public viewpoint at Nine Arch Bridge on 28 December. No station transfer is needed for the road plan. [Sri Lanka Railways luggage rules](https://seatreservation.railway.gov.lk/mtktwebslr/).
-
-## The other places you suggested
-
-### Dambulla workweek
-
-**[Only with proven internet](https://www.booking.com/hotel/lk/moi-dambulla.html?aid=2438770&checkin=2027-01-09&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=PLN&highlighted_blocks=1286797601_439587656_2_42_0)** — If the Dambulla work setup fails, keep just 9 Jan at Moi (549.95 zł), then return on Sunday to a proven Kandy desk. Mirage showed 2,418 zł for 10–16 Jan. Allow for backtracking and choose one Sunday highlight. Recheck the route before committing.
-
-### Hurulu Eco Park
-
-**[9 Jan · afternoon proposal](https://hurulusafari.com/product/hurulu-eco-park-halfday-safari/)** — Allow about 2–3 hours to Dambulla, leave the bags securely and transfer to a private jeep. Choose Hurulu or the operating park with recent wild herds. Stay in the vehicle and avoid crowding the elephants.
-
-### Nuwara Eliya
-
-**[One night for World’s End](https://www.srilanka.travel/attractions/horton-plains)** — World’s End is the priority. A 05:30 pickup is only a proposal requiring explicit approval. The main loop is roughly 9 km with grassland and forest. Check weather, guide, path and safe luggage storage first. No outdoor trail can guarantee zero snakes.
-
-### Polonnaruwa
-
-**[10 Jan · adapted visit requested](https://www.primates.lk/tour-programs-and-schedules/)** — Asked the Primate Center for a private introduction to a macaque family, individual identification and observation from a vehicle, shelter or broad paved areas. Standard tours include forest walking. Wait for an adapted route and price. Keep a distance with no feeding or touching.
-
-### Adam’s Peak
-
-**[Leave out of the proposed route](https://www.sripada.org/nallathanni_trail.htm)** — Keep the Sunday at World’s End and two wildlife days. The pilgrimage climb adds a trailhead stay, a long climb and extra travel.
-
-### Pinnawala Elephant Orphanage
-
-**[Optional detour · not in the default calendar](https://nationalzoo.gov.lk/pinnawala-elephant-orphanage/)** — Focus on a wild elephant drive instead of a captive-elephant venue. Keep the Polonnaruwa day free for the research programme.
-
-### Wilpattu National Park
-
-**[Alternative safari branch](https://www.dwc.gov.lk/)** — Requires an overnight near the northern park and a substantial safari block. Treat it as a replacement for another major experience, not a quick extra from Sigiriya. No alternative lodging or transport is included in this budget.
-
-
-### tuktukrental.com
-
-Use local drivers for early starts and the hotel access lane. A self-drive rental is optional for another trip.
-
-Before paying, obtain written confirmation that the current Sri Lankan three-wheeler permit covers the actual Polish licence/IDP and is accepted by the insurer. A 2026 Court of Appeal case concerns these permits; a final December resolution was not verified. Do not assume a Polish category-B card alone is sufficient.
-
-These are published tariffs, not an available date quote. Ahangama delivery needs its own quote. Standard vehicle insurance has a US$150 excess; the optional US$50 product removes that excess but does not cover personal belongings, and personal-injury limits are low. Rental spending is not in the default budget: replace the overlapping local-ride allowance instead of adding it twice. The company also lists a US$49 plus fuel train-relocation service if a longer rental is chosen.
-
-[Official rates](https://tuktukrental.com/tuktuk-pricing/) · [Weligama delivery fees](https://tuktukrental.com/location/weligama-49/) · [Insurance limits](https://tuktukrental.com/peace-of-mind/) · [Required documents](https://tuktukrental.com/get-prepared/) · [Sri Lanka Police licence requirements](https://www.police.lk/?p=20858) · [Court of Appeal February 2026 index](https://judgements.courtofappeal.lk/?page_id=15630)
+[Route with stops](https://www.google.com/maps/dir/?api=1&origin=Villa+Verde+Ella%2C+7th+Mild+Post%2C+Ella+-+Passara+Rd%2C+Ella%2C+Sri+Lanka&destination=Bandaranaike+International+Airport+Departures%2C+Katunayake%2C+Sri+Lanka&travelmode=driving&waypoints=Sigiriya+Lion+Rock%2C+Sigiriya%2C+Sri+Lanka%7CSigiriya+Lake%2C+Sigiriya%2C+Sri+Lanka%7CGolden+Temple+of+Dambulla%2C+Dambulla%2C+Sri+Lanka) · [Skip the photo stops](https://www.google.com/maps/dir/?api=1&origin=Sigiriya+Lion+Rock%2C+Sigiriya%2C+Sri+Lanka&destination=Bandaranaike+International+Airport+Departures%2C+Katunayake%2C+Sri+Lanka&travelmode=driving) · [Yala access](https://www.yalasrilanka.lk/) · [Weather and road alerts](https://www.dmc.gov.lk/index.php?lang=en&option=com_dmcreports&view=reports) · [CMB departures](https://www.airport.lk/passenger_guide/departure_info/procedures)
 
 ## Budget for two
 
-**45 854 zł with the default selections.** Confirmed stays through 2 January. The remaining rooms are proposals priced in PLN for two. The 8% reserve is a planning allowance. Prices can change.
+13 room nights and revised flights. Flexible spending caps from the longer plan are unchanged. The total is a conservative ceiling, with unquoted visits excluded.
 
 | Item | PLN for two |
 | --- | --- |
-| Flights | 10 031 |
-| Accommodation including 2,344 zł for Ella | 14 707 |
+| Flights including the change | 11 040 |
+| 13 hotel nights | 5 207 |
 | Food and cafés | 4 500 |
-| Transfers and rail | 5 500 |
+| Transfers and local transport | 5 500 |
 | Training | 850 |
-| Possible tourist extensions | 830 |
-| Insurance allowance | 900 |
+| Insurance | 900 |
 | Mobile data | 280 |
-| Laundry, tips and other | 1 100 |
-| Selected experiences | 3 760 |
-| 8% reserve | 3 397 |
-| Total | 45 854 |
+| Miscellaneous including HairPort | 1 100 |
+| Selected experiences | 2 562 |
+| 8% reserve | 2 555 |
+| Total ceiling | 34 494 |
 
-US$294.86 for two, payable in cash at safari start. Budget 556 zł for the car within transport and 668 zł for the jeep and tickets within activities. The total estimate is 1,224 zł. Totals use unrounded inputs.
+Includes the change to the 3 January return.
 
-Planning allowances for two include 623 zł for the US$150 whale trip with car, 249 zł for the waterfall and 500 zł for Lost Horizon including extras. The spa, cooking class, optional zipline, primate guide and karting are not included.
+The existing transport ceiling covers the airport cars, the road portion of Yala, local rides, the LKR 10,000 jeep, LKR 11,500 party return and LKR 46,000 airport day. Do not add them again.
+
+US$294.86 for two, payable in cash at safari start. Budget 556 zł for the car within transport and 668 zł for the jeep and tickets within activities. The total estimate is 1,224 zł.
+
+Food, travel, gym and miscellaneous amounts retain the original spending limits. The LKR 5,000 grooming visit comes from miscellaneous spending. These limits are not bills.
+
+Travel insurance appears in flight paperwork. Keep this allowance until coverage dates, activities and exclusions have been verified.
+
+The optional swing uses an approximate 93 zł for LKR 7,500. The Sky Deck, drinks, Majentra pool and other unquoted visits are excluded. Lost Horizon includes an allowance for extras.
 
 ## Sources and booking status
 
-Ella update · 28 December 2026. Prices cover two. Rooms after 2 January and onward transfers are proposals. The original return flight remains booked. Recheck prices and work connections before committing.
+Updated 29 December 2026. All times are local. Status reflects the last check. Allow for traffic, weather and the steep access road.
 
-[Official reservations / current timetable](https://seatreservation.railway.gov.lk/mtktwebslr/) · [Rail reservation FAQ · 30-day booking window](https://seatreservation.railway.gov.lk/mtktwebslr/faq) · [Government: Nanu Oya reopening](https://news.lk/news/train-services-between-badulla-and-nanu-oya-to-resume-from-june-20) · [Parliament: through-service restoration target](https://www.parliament.lk/en/home/parliament-news/view/5626) · [Nine Arch Bridge location](https://up.gov.lk/new/activity?id=64&section=excursion) · [Temporary timetable · secondary, reconfirm for travel date](https://www.slrailwayforum.com/ella-railway-station) · [Ahangama → Yala → Ella · both safari times](https://safa.lk/transfers/ahangama-yala-ella) · [Safari transfers and luggage arrangements · independent operator](https://www.yalasafari.lk/safari-tours-with-transit/) · [Horton Plains access from Nuwara Eliya](https://env.gov.lk/web/images/WFRCD/15_-_Horton_Plain_National_Park.pdf) · [Airport pickup terms](https://fablooslankatravel.com/terms/) · [Safari price calculator](https://yalasafarisrilanka.lk/transfers/south-coast-yala-ella/) · [Demodara departures](https://www.slrailwayforum.com/timetables/demodara-to-nanuoya) · [Yala access](https://www.yalasrilanka.lk/) · [Weather and road alerts](https://www.dmc.gov.lk/index.php?lang=en&option=com_dmcreports&view=reports) · [CMB departures](https://www.airport.lk/passenger_guide/departure_info/procedures) · [Backup airport car](https://ahangamatourstaxi.com/airport-transfers/colombo-airport-to-ahangama-taxi/) · [Tourist visa conditions](https://www.immigration.gov.lk/pages_e.php?id=61) · [Immigration fees](https://www.immigration.gov.lk/pages_e.php?id=45) · [Montagna · 2–6 Jan](https://www.booking.com/hotel/lk/montagna-luxury.html?aid=2438770&checkin=2027-01-02&checkout=2027-01-06&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-59f5f0bc72757ad7) · [Floating Mountain Villa · 6–8 Jan](https://www.booking.com/hotel/lk/floating-mountain-villa.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-894e0bda4398f573) · [The Argyle · 6–8 Jan](https://www.booking.com/hotel/lk/argyle-villas.html?aid=2438770&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=PLN&label=mcp_rid-874c3fcdc186e150) · [Galle mTicket counter · 06:00–18:00](https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations) · [Pravesha · unreserved only](https://pravesha.lk/) · [Galle rail counter](https://seatreservation.railway.gov.lk/mtktwebslr/ticketprintinglocations) · [Direct car from Ella](https://taxigo.lk/transfer/taxi-from-ella-to-nuwara-eliya) · [Nuwara Eliya to Adam’s Peak](https://taxi-srilanka.com/taxi/nuwara-eliya-to-adams-peak) · [Sigiriya to Colombo](https://travelsrilankavibes.com/sigiriya-to-colombo-transfer/) · [Colombo to CMB](https://www.yataraceylon.com/sri-lanka-taxi/colombo-to-colombo-airport-taxi)
+[Earlier January route, hotels and research](https://github.com/PawelTroka/travel-protocol/blob/8e1ea80c6f9c7869116dd29a2b83e109f0a27eab/sri-lanka/README.md) · Kept for reference only.

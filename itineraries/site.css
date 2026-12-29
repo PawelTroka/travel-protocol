@@ -65,3 +65,36 @@ main{max-width:1410px;padding:24px clamp(15px,3.8vw,60px) 80px;margin:auto}.sect
 .atm-row a,#money p a{font-size:13px;font-weight:700;color:#125a47;text-decoration:underline}
 .atm-row button{margin-bottom:6px}
 @media(max-width:720px){.atm-row{grid-template-columns:1fr;gap:6px}.atm-row br:last-of-type{display:none}.atm-row strong{display:block}.atm-row button{margin:0 12px 0 0}}
+
+/* Ella day plan */
+#ella-plan{scroll-margin-top:36px}
+.ella-layout{display:grid;grid-template-columns:1.07fr 1fr;gap:20px}
+.ella-layout .panel{padding:0;min-width:0}
+.ella-layout .ella-clock,.ella-body{padding:clamp(18px,2.5vw,30px)}
+.ella-clock ol{list-style:none;padding:0;margin:22px 0 12px}
+.ella-clock li{display:grid;grid-template-columns:52px 1fr;gap:16px;line-height:1.55}
+.ella-clock time{font-weight:750;font-variant-numeric:tabular-nums;color:var(--forest)}
+.ella-clock li span{border-left:1px solid #bfd0c3;padding:0 0 20px 18px;position:relative}
+.ella-clock li span:before{content:"";position:absolute;top:5px;left:-5px;width:9px;height:9px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px var(--cream)}
+.ella-clock li:last-child span{border-color:transparent}
+.ella-directions,.ella-places{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.ella-directions{border-top:1px solid var(--line);padding-top:16px}
+.ella-places{margin-top:18px}
+.ella-places a{display:inline-flex;padding:9px 12px;background:#e3ece3;border-radius:5px;text-decoration:none;font-size:13px;font-weight:650}
+.ella-places a:hover,.ella-options button:hover{outline:2px solid var(--good)}
+.ella-preview figure{position:relative;margin:0}
+.ella-preview figure img{width:100%;height:clamp(100px,12vw,156px);object-fit:cover;display:block}
+.ella-preview figcaption{position:absolute;right:10px;bottom:10px;background:var(--forest);padding:3px 9px;border-radius:3px}
+.ella-preview figcaption a{color:white}
+.ella-body h3{margin-top:6px}
+.ella-body>small{color:var(--mute)}
+.ella-options{display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0}
+.ella-options button{cursor:pointer;font:inherit;padding:8px 2px;border:1px solid #bdcdc0;background:transparent;border-radius:6px;color:var(--forest)}
+.ella-options strong,.ella-options small{display:block}
+.ella-options small{font-size:11px}
+.ella-options button[aria-pressed=true]{background:var(--forest);color:var(--cream)}
+.ella-result b{color:#80471f}
+.ella-result p{margin:4px 0 10px;font-size:14px}
+@media(max-width:800px){.ella-layout{grid-template-columns:1fr}.ella-places .caps{flex-basis:100%}.ella-clock li{gap:10px}#ella-plan{scroll-margin-top:94px}}
+.ella-options button[aria-pressed=true] small{color:inherit}
+@media screen and (max-width:800px){body:has(#ella-plan) .nav{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify-content:flex-start}body:has(#ella-plan) .nav a{font-size:12px;padding:9px 8px}#ella-plan{scroll-margin-top:0}}
